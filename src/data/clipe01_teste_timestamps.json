@@ -1,0 +1,875 @@
+{
+  "clipId": "Clipe01-Teste",
+  "slug": "clipe01_teste",
+  "audioFile": "audio/clipe01_teste.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 17.04,
+  "durationSeconds": 17.69,
+  "durationInFrames": 531,
+  "text": "Se você investir quinhentos reais por mês a dez por cento ao ano por vinte anos, sai cento e vinte mil do seu bolso. Mas com os juros compostos, a curva acelera no décimo ano e chega a trezentos e cinquenta e nove mil reais. O tempo trabalha por você.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Se",
+      "startSec": 0.1,
+      "endSec": 0.3,
+      "startFrame": 3,
+      "endFrame": 9
+    },
+    {
+      "index": 1,
+      "word": "você",
+      "startSec": 0.3125,
+      "endSec": 0.5625,
+      "startFrame": 9,
+      "endFrame": 17
+    },
+    {
+      "index": 2,
+      "word": "investir",
+      "startSec": 0.575,
+      "endSec": 1.1,
+      "startFrame": 17,
+      "endFrame": 33
+    },
+    {
+      "index": 3,
+      "word": "quinhentos",
+      "startSec": 1.1125,
+      "endSec": 1.7125,
+      "startFrame": 33,
+      "endFrame": 51
+    },
+    {
+      "index": 4,
+      "word": "reais",
+      "startSec": 1.725,
+      "endSec": 2.0875,
+      "startFrame": 52,
+      "endFrame": 63
+    },
+    {
+      "index": 5,
+      "word": "por",
+      "startSec": 2.1,
+      "endSec": 2.275,
+      "startFrame": 63,
+      "endFrame": 68
+    },
+    {
+      "index": 6,
+      "word": "mês",
+      "startSec": 2.2875,
+      "endSec": 2.5,
+      "startFrame": 69,
+      "endFrame": 75
+    },
+    {
+      "index": 7,
+      "word": "a",
+      "startSec": 2.5125,
+      "endSec": 2.65,
+      "startFrame": 75,
+      "endFrame": 80
+    },
+    {
+      "index": 8,
+      "word": "dez",
+      "startSec": 2.6625,
+      "endSec": 2.9125,
+      "startFrame": 80,
+      "endFrame": 87
+    },
+    {
+      "index": 9,
+      "word": "por",
+      "startSec": 2.925,
+      "endSec": 3.0875,
+      "startFrame": 88,
+      "endFrame": 93
+    },
+    {
+      "index": 10,
+      "word": "cento",
+      "startSec": 3.1,
+      "endSec": 3.4375,
+      "startFrame": 93,
+      "endFrame": 103
+    },
+    {
+      "index": 11,
+      "word": "ao",
+      "startSec": 3.45,
+      "endSec": 3.5875,
+      "startFrame": 104,
+      "endFrame": 108
+    },
+    {
+      "index": 12,
+      "word": "ano",
+      "startSec": 3.6,
+      "endSec": 3.8,
+      "startFrame": 108,
+      "endFrame": 114
+    },
+    {
+      "index": 13,
+      "word": "por",
+      "startSec": 3.8125,
+      "endSec": 3.9625,
+      "startFrame": 114,
+      "endFrame": 119
+    },
+    {
+      "index": 14,
+      "word": "vinte",
+      "startSec": 3.975,
+      "endSec": 4.3125,
+      "startFrame": 119,
+      "endFrame": 129
+    },
+    {
+      "index": 15,
+      "word": "anos",
+      "startSec": 4.325,
+      "endSec": 4.6875,
+      "startFrame": 130,
+      "endFrame": 141
+    },
+    {
+      "index": 16,
+      "word": "sai",
+      "startSec": 4.9375,
+      "endSec": 5.1625,
+      "startFrame": 148,
+      "endFrame": 155
+    },
+    {
+      "index": 17,
+      "word": "cento",
+      "startSec": 5.175,
+      "endSec": 5.525,
+      "startFrame": 155,
+      "endFrame": 166
+    },
+    {
+      "index": 18,
+      "word": "e",
+      "startSec": 5.5375,
+      "endSec": 5.575,
+      "startFrame": 166,
+      "endFrame": 167
+    },
+    {
+      "index": 19,
+      "word": "vinte",
+      "startSec": 5.5875,
+      "endSec": 5.9,
+      "startFrame": 168,
+      "endFrame": 177
+    },
+    {
+      "index": 20,
+      "word": "mil",
+      "startSec": 5.9125,
+      "endSec": 6.1375,
+      "startFrame": 177,
+      "endFrame": 184
+    },
+    {
+      "index": 21,
+      "word": "do",
+      "startSec": 6.15,
+      "endSec": 6.25,
+      "startFrame": 184,
+      "endFrame": 188
+    },
+    {
+      "index": 22,
+      "word": "seu",
+      "startSec": 6.2625,
+      "endSec": 6.4625,
+      "startFrame": 188,
+      "endFrame": 194
+    },
+    {
+      "index": 23,
+      "word": "bolso",
+      "startSec": 6.475,
+      "endSec": 6.8875,
+      "startFrame": 194,
+      "endFrame": 207
+    },
+    {
+      "index": 24,
+      "word": "Mas",
+      "startSec": 7.75,
+      "endSec": 8.0625,
+      "startFrame": 232,
+      "endFrame": 242
+    },
+    {
+      "index": 25,
+      "word": "com",
+      "startSec": 8.075,
+      "endSec": 8.25,
+      "startFrame": 242,
+      "endFrame": 248
+    },
+    {
+      "index": 26,
+      "word": "os",
+      "startSec": 8.2625,
+      "endSec": 8.3375,
+      "startFrame": 248,
+      "endFrame": 250
+    },
+    {
+      "index": 27,
+      "word": "juros",
+      "startSec": 8.35,
+      "endSec": 8.675,
+      "startFrame": 250,
+      "endFrame": 260
+    },
+    {
+      "index": 28,
+      "word": "compostos",
+      "startSec": 8.6875,
+      "endSec": 9.3875,
+      "startFrame": 261,
+      "endFrame": 282
+    },
+    {
+      "index": 29,
+      "word": "a",
+      "startSec": 9.6375,
+      "endSec": 9.7125,
+      "startFrame": 289,
+      "endFrame": 291
+    },
+    {
+      "index": 30,
+      "word": "curva",
+      "startSec": 9.725,
+      "endSec": 10.0625,
+      "startFrame": 292,
+      "endFrame": 302
+    },
+    {
+      "index": 31,
+      "word": "acelera",
+      "startSec": 10.075,
+      "endSec": 10.5,
+      "startFrame": 302,
+      "endFrame": 315
+    },
+    {
+      "index": 32,
+      "word": "no",
+      "startSec": 10.5125,
+      "endSec": 10.625,
+      "startFrame": 315,
+      "endFrame": 319
+    },
+    {
+      "index": 33,
+      "word": "décimo",
+      "startSec": 10.6375,
+      "endSec": 11.075,
+      "startFrame": 319,
+      "endFrame": 332
+    },
+    {
+      "index": 34,
+      "word": "ano",
+      "startSec": 11.0875,
+      "endSec": 11.3875,
+      "startFrame": 333,
+      "endFrame": 342
+    },
+    {
+      "index": 35,
+      "word": "e",
+      "startSec": 11.4,
+      "endSec": 11.4375,
+      "startFrame": 342,
+      "endFrame": 343
+    },
+    {
+      "index": 36,
+      "word": "chega",
+      "startSec": 11.45,
+      "endSec": 11.7,
+      "startFrame": 344,
+      "endFrame": 351
+    },
+    {
+      "index": 37,
+      "word": "a",
+      "startSec": 11.7125,
+      "endSec": 11.75,
+      "startFrame": 351,
+      "endFrame": 352
+    },
+    {
+      "index": 38,
+      "word": "trezentos",
+      "startSec": 11.7625,
+      "endSec": 12.2125,
+      "startFrame": 353,
+      "endFrame": 366
+    },
+    {
+      "index": 39,
+      "word": "e",
+      "startSec": 12.225,
+      "endSec": 12.3375,
+      "startFrame": 367,
+      "endFrame": 370
+    },
+    {
+      "index": 40,
+      "word": "cinquenta",
+      "startSec": 12.35,
+      "endSec": 12.725,
+      "startFrame": 370,
+      "endFrame": 382
+    },
+    {
+      "index": 41,
+      "word": "e",
+      "startSec": 12.7375,
+      "endSec": 12.7625,
+      "startFrame": 382,
+      "endFrame": 383
+    },
+    {
+      "index": 42,
+      "word": "nove",
+      "startSec": 12.775,
+      "endSec": 13.0,
+      "startFrame": 383,
+      "endFrame": 390
+    },
+    {
+      "index": 43,
+      "word": "mil",
+      "startSec": 13.0125,
+      "endSec": 13.1875,
+      "startFrame": 390,
+      "endFrame": 396
+    },
+    {
+      "index": 44,
+      "word": "reais",
+      "startSec": 13.2,
+      "endSec": 13.725,
+      "startFrame": 396,
+      "endFrame": 412
+    },
+    {
+      "index": 45,
+      "word": "O",
+      "startSec": 14.5875,
+      "endSec": 14.75,
+      "startFrame": 438,
+      "endFrame": 442
+    },
+    {
+      "index": 46,
+      "word": "tempo",
+      "startSec": 14.7625,
+      "endSec": 15.1125,
+      "startFrame": 443,
+      "endFrame": 453
+    },
+    {
+      "index": 47,
+      "word": "trabalha",
+      "startSec": 15.125,
+      "endSec": 15.575,
+      "startFrame": 454,
+      "endFrame": 467
+    },
+    {
+      "index": 48,
+      "word": "por",
+      "startSec": 15.5875,
+      "endSec": 15.7375,
+      "startFrame": 468,
+      "endFrame": 472
+    },
+    {
+      "index": 49,
+      "word": "você",
+      "startSec": 15.75,
+      "endSec": 16.175,
+      "startFrame": 472,
+      "endFrame": 485
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.4375,
+      "startFrame": 3,
+      "endFrame": 103,
+      "text": "Se você investir quinhentos reais por mês a dez por cento",
+      "words": [
+        {
+          "index": 0,
+          "word": "Se",
+          "startSec": 0.1,
+          "endSec": 0.3,
+          "startFrame": 3,
+          "endFrame": 9
+        },
+        {
+          "index": 1,
+          "word": "você",
+          "startSec": 0.3125,
+          "endSec": 0.5625,
+          "startFrame": 9,
+          "endFrame": 17
+        },
+        {
+          "index": 2,
+          "word": "investir",
+          "startSec": 0.575,
+          "endSec": 1.1,
+          "startFrame": 17,
+          "endFrame": 33
+        },
+        {
+          "index": 3,
+          "word": "quinhentos",
+          "startSec": 1.1125,
+          "endSec": 1.7125,
+          "startFrame": 33,
+          "endFrame": 51
+        },
+        {
+          "index": 4,
+          "word": "reais",
+          "startSec": 1.725,
+          "endSec": 2.0875,
+          "startFrame": 52,
+          "endFrame": 63
+        },
+        {
+          "index": 5,
+          "word": "por",
+          "startSec": 2.1,
+          "endSec": 2.275,
+          "startFrame": 63,
+          "endFrame": 68
+        },
+        {
+          "index": 6,
+          "word": "mês",
+          "startSec": 2.2875,
+          "endSec": 2.5,
+          "startFrame": 69,
+          "endFrame": 75
+        },
+        {
+          "index": 7,
+          "word": "a",
+          "startSec": 2.5125,
+          "endSec": 2.65,
+          "startFrame": 75,
+          "endFrame": 80
+        },
+        {
+          "index": 8,
+          "word": "dez",
+          "startSec": 2.6625,
+          "endSec": 2.9125,
+          "startFrame": 80,
+          "endFrame": 87
+        },
+        {
+          "index": 9,
+          "word": "por",
+          "startSec": 2.925,
+          "endSec": 3.0875,
+          "startFrame": 88,
+          "endFrame": 93
+        },
+        {
+          "index": 10,
+          "word": "cento",
+          "startSec": 3.1,
+          "endSec": 3.4375,
+          "startFrame": 93,
+          "endFrame": 103
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.45,
+      "endSec": 6.25,
+      "startFrame": 104,
+      "endFrame": 188,
+      "text": "ao ano por vinte anos sai cento e vinte mil do",
+      "words": [
+        {
+          "index": 11,
+          "word": "ao",
+          "startSec": 3.45,
+          "endSec": 3.5875,
+          "startFrame": 104,
+          "endFrame": 108
+        },
+        {
+          "index": 12,
+          "word": "ano",
+          "startSec": 3.6,
+          "endSec": 3.8,
+          "startFrame": 108,
+          "endFrame": 114
+        },
+        {
+          "index": 13,
+          "word": "por",
+          "startSec": 3.8125,
+          "endSec": 3.9625,
+          "startFrame": 114,
+          "endFrame": 119
+        },
+        {
+          "index": 14,
+          "word": "vinte",
+          "startSec": 3.975,
+          "endSec": 4.3125,
+          "startFrame": 119,
+          "endFrame": 129
+        },
+        {
+          "index": 15,
+          "word": "anos",
+          "startSec": 4.325,
+          "endSec": 4.6875,
+          "startFrame": 130,
+          "endFrame": 141
+        },
+        {
+          "index": 16,
+          "word": "sai",
+          "startSec": 4.9375,
+          "endSec": 5.1625,
+          "startFrame": 148,
+          "endFrame": 155
+        },
+        {
+          "index": 17,
+          "word": "cento",
+          "startSec": 5.175,
+          "endSec": 5.525,
+          "startFrame": 155,
+          "endFrame": 166
+        },
+        {
+          "index": 18,
+          "word": "e",
+          "startSec": 5.5375,
+          "endSec": 5.575,
+          "startFrame": 166,
+          "endFrame": 167
+        },
+        {
+          "index": 19,
+          "word": "vinte",
+          "startSec": 5.5875,
+          "endSec": 5.9,
+          "startFrame": 168,
+          "endFrame": 177
+        },
+        {
+          "index": 20,
+          "word": "mil",
+          "startSec": 5.9125,
+          "endSec": 6.1375,
+          "startFrame": 177,
+          "endFrame": 184
+        },
+        {
+          "index": 21,
+          "word": "do",
+          "startSec": 6.15,
+          "endSec": 6.25,
+          "startFrame": 184,
+          "endFrame": 188
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.2625,
+      "endSec": 6.8875,
+      "startFrame": 188,
+      "endFrame": 207,
+      "text": "seu bolso",
+      "words": [
+        {
+          "index": 22,
+          "word": "seu",
+          "startSec": 6.2625,
+          "endSec": 6.4625,
+          "startFrame": 188,
+          "endFrame": 194
+        },
+        {
+          "index": 23,
+          "word": "bolso",
+          "startSec": 6.475,
+          "endSec": 6.8875,
+          "startFrame": 194,
+          "endFrame": 207
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 7.75,
+      "endSec": 11.3875,
+      "startFrame": 232,
+      "endFrame": 342,
+      "text": "Mas com os juros compostos a curva acelera no décimo ano",
+      "words": [
+        {
+          "index": 24,
+          "word": "Mas",
+          "startSec": 7.75,
+          "endSec": 8.0625,
+          "startFrame": 232,
+          "endFrame": 242
+        },
+        {
+          "index": 25,
+          "word": "com",
+          "startSec": 8.075,
+          "endSec": 8.25,
+          "startFrame": 242,
+          "endFrame": 248
+        },
+        {
+          "index": 26,
+          "word": "os",
+          "startSec": 8.2625,
+          "endSec": 8.3375,
+          "startFrame": 248,
+          "endFrame": 250
+        },
+        {
+          "index": 27,
+          "word": "juros",
+          "startSec": 8.35,
+          "endSec": 8.675,
+          "startFrame": 250,
+          "endFrame": 260
+        },
+        {
+          "index": 28,
+          "word": "compostos",
+          "startSec": 8.6875,
+          "endSec": 9.3875,
+          "startFrame": 261,
+          "endFrame": 282
+        },
+        {
+          "index": 29,
+          "word": "a",
+          "startSec": 9.6375,
+          "endSec": 9.7125,
+          "startFrame": 289,
+          "endFrame": 291
+        },
+        {
+          "index": 30,
+          "word": "curva",
+          "startSec": 9.725,
+          "endSec": 10.0625,
+          "startFrame": 292,
+          "endFrame": 302
+        },
+        {
+          "index": 31,
+          "word": "acelera",
+          "startSec": 10.075,
+          "endSec": 10.5,
+          "startFrame": 302,
+          "endFrame": 315
+        },
+        {
+          "index": 32,
+          "word": "no",
+          "startSec": 10.5125,
+          "endSec": 10.625,
+          "startFrame": 315,
+          "endFrame": 319
+        },
+        {
+          "index": 33,
+          "word": "décimo",
+          "startSec": 10.6375,
+          "endSec": 11.075,
+          "startFrame": 319,
+          "endFrame": 332
+        },
+        {
+          "index": 34,
+          "word": "ano",
+          "startSec": 11.0875,
+          "endSec": 11.3875,
+          "startFrame": 333,
+          "endFrame": 342
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.4,
+      "endSec": 13.725,
+      "startFrame": 342,
+      "endFrame": 412,
+      "text": "e chega a trezentos e cinquenta e nove mil reais",
+      "words": [
+        {
+          "index": 35,
+          "word": "e",
+          "startSec": 11.4,
+          "endSec": 11.4375,
+          "startFrame": 342,
+          "endFrame": 343
+        },
+        {
+          "index": 36,
+          "word": "chega",
+          "startSec": 11.45,
+          "endSec": 11.7,
+          "startFrame": 344,
+          "endFrame": 351
+        },
+        {
+          "index": 37,
+          "word": "a",
+          "startSec": 11.7125,
+          "endSec": 11.75,
+          "startFrame": 351,
+          "endFrame": 352
+        },
+        {
+          "index": 38,
+          "word": "trezentos",
+          "startSec": 11.7625,
+          "endSec": 12.2125,
+          "startFrame": 353,
+          "endFrame": 366
+        },
+        {
+          "index": 39,
+          "word": "e",
+          "startSec": 12.225,
+          "endSec": 12.3375,
+          "startFrame": 367,
+          "endFrame": 370
+        },
+        {
+          "index": 40,
+          "word": "cinquenta",
+          "startSec": 12.35,
+          "endSec": 12.725,
+          "startFrame": 370,
+          "endFrame": 382
+        },
+        {
+          "index": 41,
+          "word": "e",
+          "startSec": 12.7375,
+          "endSec": 12.7625,
+          "startFrame": 382,
+          "endFrame": 383
+        },
+        {
+          "index": 42,
+          "word": "nove",
+          "startSec": 12.775,
+          "endSec": 13.0,
+          "startFrame": 383,
+          "endFrame": 390
+        },
+        {
+          "index": 43,
+          "word": "mil",
+          "startSec": 13.0125,
+          "endSec": 13.1875,
+          "startFrame": 390,
+          "endFrame": 396
+        },
+        {
+          "index": 44,
+          "word": "reais",
+          "startSec": 13.2,
+          "endSec": 13.725,
+          "startFrame": 396,
+          "endFrame": 412
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.5875,
+      "endSec": 16.175,
+      "startFrame": 438,
+      "endFrame": 485,
+      "text": "O tempo trabalha por você",
+      "words": [
+        {
+          "index": 45,
+          "word": "O",
+          "startSec": 14.5875,
+          "endSec": 14.75,
+          "startFrame": 438,
+          "endFrame": 442
+        },
+        {
+          "index": 46,
+          "word": "tempo",
+          "startSec": 14.7625,
+          "endSec": 15.1125,
+          "startFrame": 443,
+          "endFrame": 453
+        },
+        {
+          "index": 47,
+          "word": "trabalha",
+          "startSec": 15.125,
+          "endSec": 15.575,
+          "startFrame": 454,
+          "endFrame": 467
+        },
+        {
+          "index": 48,
+          "word": "por",
+          "startSec": 15.5875,
+          "endSec": 15.7375,
+          "startFrame": 468,
+          "endFrame": 472
+        },
+        {
+          "index": 49,
+          "word": "você",
+          "startSec": 15.75,
+          "endSec": 16.175,
+          "startFrame": 472,
+          "endFrame": 485
+        }
+      ]
+    }
+  ]
+}

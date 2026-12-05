@@ -1,0 +1,27 @@
+{
+  "name": "quadro-negro-financas",
+  "version": "1.0.0",
+  "description": "Projeto Remotion para clipes de finanças no estilo quadro negro, giz de cera e desenho à mão (1920x1080, 30fps)",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "build": "remotion bundle",
+    "render:teste": "remotion render Clipe01-Teste out/Clipe01-Teste.mp4",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "roughjs": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
