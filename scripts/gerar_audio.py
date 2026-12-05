@@ -3,15 +3,20 @@
 Gera narração em MP3 via edge-tts (pt-BR-AntonioNeural) e extrai timestamps
 palavra por palavra (WordBoundary) já convertidos para frames exatos (30 fps).
 
+Organização padrão por vídeo (--video <VIDEO_ID>):
+  - Áudio : public/audio/<VIDEO_ID>/<slug>.mp3
+  - JSON  : src/data/<VIDEO_ID>/<slug>_timestamps.json
+  - clipId: <VIDEO_ID>-Clipe01 (sempre com hífen e zero à esquerda)
+
 Exemplos de uso:
-  # 1) Bloco de texto direto para um clipe
-  python scripts/gerar_audio.py --clip Clipe01 --text "Seu roteiro aqui..."
+  # 1) Bloco de texto direto dentro de um vídeo
+  python scripts/gerar_audio.py --video video01-juros-compostos --clip Clipe01 --text "Seu roteiro aqui..."
 
-  # 2) Arquivo .txt contendo o roteiro de um único clipe
-  python scripts/gerar_audio.py --clip Clipe01-Teste --file roteiro.txt
+  # 2) Arquivo de roteiro completo dividido em vários clipes (gera todos em lote na pasta do vídeo)
+  python scripts/gerar_audio.py --video video01-juros-compostos --script roteiro_video01.txt
 
-  # 3) Arquivo de roteiro dividido em vários clipes (cabeçalhos === Clipe01-Intro === ou [Clipe01-Intro])
-  python scripts/gerar_audio.py --script roteiro_completo.txt
+  # 3) Modo avulso (sem --video)
+  python scripts/gerar_audio.py --clip Clipe01-Teste --text "Seu roteiro aqui..."
 """
 
 from __future__ import annotations
@@ -36,28 +41,56 @@ AUDIO_DIR = PROJECT_ROOT / "public" / "audio"
 DATA_DIR = PROJECT_ROOT / "src" / "data"
 
 
-def normalize_clip_id(raw_name: str) -> str:
+def normalize_video_id(raw_video: str) -> str:
     """
-    Normaliza para ID válido no Remotion (apenas letras, números e hífen).
-    Nunca utiliza underline (_). Ex.: 'clipe01_teste' -> 'Clipe01-Teste'.
+    Normaliza VIDEO_ID para kebab-case válido no Remotion e em nomes de pastas.
+    Ex.: 'Video 01_Juros Compostos' -> 'video01-juros-compostos'.
+    """
+    cleaned = re.sub(r"[^A-Za-z0-9_\-\s]", "", raw_video.strip().lower())
+    parts = [p for p in re.split(r"[_\-\s]+", cleaned) if p]
+    if not parts:
+        raise ValueError(f"VIDEO_ID inválido: {raw_video!r}")
+    return "-".join(parts)
+
+
+def normalize_clip_id(raw_name: str, video_id: str | None = None) -> tuple[str, str]:
+    """
+    Normaliza o nome do clipe para:
+      - clip_id: ID válido no Remotion (apenas letras, números e hífen; NUNCA underline).
+        Com video_id -> '<video_id>-Clipe01' (preservando zero à esquerda).
+      - slug: nome seguro de arquivo em minúsculas (ex.: 'clipe01').
     """
     cleaned = re.sub(r"[^A-Za-z0-9_\-\s]", "", raw_name.strip())
     parts = [p for p in re.split(r"[_\-\s]+", cleaned) if p]
     if not parts:
         raise ValueError(f"Nome de clipe inválido: {raw_name!r}")
-    normalized = []
+
+    normalized_parts = []
     for part in parts:
-        # Preserva capitalização interna (ex.: Clipe01) mas garante primeira letra maiúscula
-        normalized.append(part[0].upper() + part[1:])
-    return "-".join(normalized)
+        # Garante zero à esquerda em padrões Clipe1 -> Clipe01
+        m = re.fullmatch(r"(clipe)(\d+)", part, flags=re.IGNORECASE)
+        if m:
+            num = int(m.group(2))
+            normalized_parts.append(f"Clipe{num:02d}")
+        else:
+            normalized_parts.append(part[0].upper() + part[1:])
 
+    local_clip_id = "-".join(normalized_parts)
 
-def clip_id_to_slug(clip_id: str) -> str:
-    """
-    Converte ID do clipe para nome de arquivo seguro em minúsculas.
-    Ex.: 'Clipe01' -> 'clipe01', 'Clipe01-Teste' -> 'clipe01_teste'.
-    """
-    return re.sub(r"[^a-z0-9]+", "_", clip_id.lower()).strip("_")
+    if video_id:
+        norm_video = normalize_video_id(video_id)
+        prefix_lower = f"{norm_video}-"
+        if local_clip_id.lower().startswith(prefix_lower):
+            suffix = local_clip_id[len(prefix_lower) :]
+            full_clip_id = f"{norm_video}-{suffix}"
+            slug = re.sub(r"[^a-z0-9]+", "_", suffix.lower()).strip("_")
+        else:
+            full_clip_id = f"{norm_video}-{local_clip_id}"
+            slug = re.sub(r"[^a-z0-9]+", "_", local_clip_id.lower()).strip("_")
+        return full_clip_id, slug
+
+    slug = re.sub(r"[^a-z0-9]+", "_", local_clip_id.lower()).strip("_")
+    return local_clip_id, slug
 
 
 def clean_narration_text(text: str) -> str:
@@ -73,11 +106,9 @@ def estimate_mp3_duration_seconds(mp3_bytes: bytes) -> float:
     Estima a duração de um stream MP3 CBR gerado pelo Edge TTS (MPEG2 Layer III 24kHz 48kbps)
     lendo os headers de frames MPEG quando possível.
     """
-    # Fallback simples para 48 kbps (6000 bytes/s) caso o parser não encontre frames válidos
     if not mp3_bytes:
         return 0.0
 
-    # Tabela simplificada de bitrates (kbps) para MPEG-1/2/2.5 Layer III
     bitrates_mpeg1 = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0]
     bitrates_mpeg2 = [0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160, 0]
     sample_rates = {
@@ -91,7 +122,6 @@ def estimate_mp3_duration_seconds(mp3_bytes: bytes) -> float:
     total_seconds = 0.0
     frames_parsed = 0
 
-    # Pula possível header ID3v2
     if length >= 10 and mp3_bytes[:3] == b"ID3":
         id3_size = (
             ((mp3_bytes[6] & 0x7F) << 21)
@@ -109,7 +139,7 @@ def estimate_mp3_duration_seconds(mp3_bytes: bytes) -> float:
             sr_idx = (mp3_bytes[idx + 2] >> 2) & 0x03
             padding = (mp3_bytes[idx + 2] >> 1) & 0x01
 
-            if version_id in sample_rates and layer_id == 1:  # Layer III
+            if version_id in sample_rates and layer_id == 1:
                 sr = sample_rates[version_id][sr_idx]
                 br_kbps = (
                     bitrates_mpeg1[bitrate_idx]
@@ -179,6 +209,7 @@ async def synthesize_clip(
     clip_name: str,
     raw_text: str,
     *,
+    video_id: str | None = None,
     voice: str = DEFAULT_VOICE,
     fps: int = DEFAULT_FPS,
     rate: str = "+0%",
@@ -187,20 +218,26 @@ async def synthesize_clip(
 ) -> tuple[Path, Path, dict[str, Any]]:
     """
     Sintetiza um único clipe via edge-tts, captura eventos WordBoundary
-    e grava public/audio/<slug>.mp3 + src/data/<slug>_timestamps.json.
+    e grava:
+      - Com video_id: public/audio/<video_id>/<slug>.mp3 + src/data/<video_id>/<slug>_timestamps.json
+      - Sem video_id: public/audio/<slug>.mp3 + src/data/<slug>_timestamps.json
     """
-    clip_id = normalize_clip_id(clip_name)
-    slug = clip_id_to_slug(clip_id)
+    norm_video = normalize_video_id(video_id) if video_id else None
+    clip_id, slug = normalize_clip_id(clip_name, norm_video)
     text = clean_narration_text(raw_text)
 
     if not text:
         raise ValueError(f"O texto do clipe {clip_id} está vazio.")
 
-    AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    target_audio_dir = AUDIO_DIR / norm_video if norm_video else AUDIO_DIR
+    target_data_dir = DATA_DIR / norm_video if norm_video else DATA_DIR
 
-    audio_path = AUDIO_DIR / f"{slug}.mp3"
-    json_path = DATA_DIR / f"{slug}_timestamps.json"
+    target_audio_dir.mkdir(parents=True, exist_ok=True)
+    target_data_dir.mkdir(parents=True, exist_ok=True)
+
+    audio_path = target_audio_dir / f"{slug}.mp3"
+    json_path = target_data_dir / f"{slug}_timestamps.json"
+    audio_rel_static = f"audio/{norm_video}/{slug}.mp3" if norm_video else f"audio/{slug}.mp3"
 
     last_error: Exception | None = None
     audio_chunks = bytearray()
@@ -270,7 +307,7 @@ async def synthesize_clip(
     payload: dict[str, Any] = {
         "clipId": clip_id,
         "slug": slug,
-        "audioFile": f"audio/{slug}.mp3",
+        "audioFile": audio_rel_static,
         "voice": voice,
         "fps": fps,
         "audioDurationSeconds": round(mp3_duration_sec, 3),
@@ -280,6 +317,8 @@ async def synthesize_clip(
         "words": words,
         "segments": segments,
     }
+    if norm_video:
+        payload["videoId"] = norm_video
 
     json_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
@@ -293,10 +332,10 @@ def parse_multi_clip_script(script_text: str) -> list[tuple[str, str]]:
     """
     Extrai múltiplos clipes de um arquivo de roteiro estruturado.
     Formatos aceitos de cabeçalho de bloco:
-      - === Clipe01-Intro ===
-      - [Clipe01-Intro]
-      - # Clipe01-Intro / ## Clipe01-Intro
-      - Clipe01-Intro:
+      - === Clipe01 ===
+      - [Clipe01]
+      - # Clipe01 / ## Clipe02
+      - Clipe01:
     """
     header_pattern = re.compile(
         r"^\s*(?:={2,}\s*(?P<h1>[A-Za-z0-9_\-\s]+?)\s*={2,}"
@@ -334,7 +373,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "clip_pos",
         nargs="?",
-        help="Nome/ID do clipe (ex.: Clipe01 ou Clipe01-Teste) quando usado no modo posicional.",
+        help="Nome/ID do clipe (ex.: Clipe01) quando usado no modo posicional.",
     )
     parser.add_argument(
         "text_or_file_pos",
@@ -342,9 +381,14 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="Texto direto ou caminho para arquivo .txt quando usado no modo posicional.",
     )
     parser.add_argument(
+        "--video",
+        "-v",
+        help="VIDEO_ID do vídeo (ex.: video01-juros-compostos). Organiza saídas em subpastas exclusivas.",
+    )
+    parser.add_argument(
         "--clip",
         "-c",
-        help="Nome/ID do clipe (ex.: Clipe01 ou Clipe01-Teste).",
+        help="Nome/ID do clipe (ex.: Clipe01, Clipe02).",
     )
     parser.add_argument(
         "--text",
@@ -404,7 +448,7 @@ async def main_async(args: argparse.Namespace) -> int:
         jobs = parse_multi_clip_script(raw_script)
         if not jobs:
             print(
-                "[ERRO] Nenhum bloco de clipe encontrado no arquivo. Use cabeçalhos como '=== Clipe01-Intro ===' ou '[Clipe01-Intro]'.",
+                "[ERRO] Nenhum bloco de clipe encontrado no arquivo. Use cabeçalhos como '=== Clipe01 ===' ou '[Clipe01]'.",
                 file=sys.stderr,
             )
             return 1
@@ -443,6 +487,7 @@ async def main_async(args: argparse.Namespace) -> int:
         audio_path, json_path, payload = await synthesize_clip(
             clip_name,
             text,
+            video_id=args.video,
             voice=args.voice,
             fps=args.fps,
             rate=args.rate,

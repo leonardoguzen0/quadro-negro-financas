@@ -78,6 +78,7 @@ export interface SegmentTimestamp {
 }
 
 export interface ClipAudioTimestamps {
+  videoId?: string;
   clipId: string;
   slug: string;
   audioFile: string;
