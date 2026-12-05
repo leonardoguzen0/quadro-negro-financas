@@ -5,8 +5,9 @@ description: >-
   produção para criação de clipes de finanças no Remotion (base 1920x1080
   exportada em 4K com --scale=2, 30fps, 15 a 60 segundos) com estética de quadro
   negro, giz de cera pastel, roughjs, filtros SVG de giz, narração neural via
-  scripts/gerar_audio.py (edge-tts WordBoundary), entrega no GitHub e junção
-  automática em 4K no Google Colab Pro.
+  scripts/gerar_audio.py (edge-tts WordBoundary), 3 thumbnails <Still> + pacote
+  SEO (skill youtube-ctr-seo), entrega no GitHub e junção automática em 4K no
+  Google Colab Pro.
 ---
 
 # Skill: Quadro Negro Finanças (Remotion)
@@ -24,13 +25,14 @@ Cada novo vídeo deve ter um **`VIDEO_ID`** exclusivo em kebab-case com numeraç
 Todos os arquivos de um vídeo ficam isolados em suas pastas exclusivas:
 
 ```text
-src/clips/<VIDEO_ID>/         # Clipes TSX (Clipe01.tsx, Clipe02.tsx, ...)
-src/data/<VIDEO_ID>/          # Timestamps JSON (clipe01_timestamps.json, clipe02_timestamps.json, ...)
+src/clips/<VIDEO_ID>/         # Clipes TSX (Clipe01.tsx, Clipe02.tsx, ...) + Thumbnails.tsx
+src/data/<VIDEO_ID>/          # Timestamps JSON (clipe01_timestamps.json...) + youtube_seo.txt
 public/audio/<VIDEO_ID>/      # Narrações MP3 (clipe01.mp3, clipe02.mp3, ...)
 ```
 
-### Padrão Obrigatório de ID de Composição no `src/Root.tsx`
-- Use sempre `<VIDEO_ID>-Clipe01`, `<VIDEO_ID>-Clipe02`, `<VIDEO_ID>-Clipe03`, ...
+### Padrão Obrigatório de ID de Composição e Still no `src/Root.tsx`
+- **Clipes de vídeo (`<Composition>`)**: `<VIDEO_ID>-Clipe01`, `<VIDEO_ID>-Clipe02`, `<VIDEO_ID>-Clipe03`, ...
+- **Thumbnails (`<Still>` 1280x720)**: `<VIDEO_ID>-Thumb01`, `<VIDEO_ID>-Thumb02`, `<VIDEO_ID>-Thumb03`
 - **Nunca use underline (`_`) no `id`** — o Remotion aceita apenas letras, números e hífen (`-`).
 - **Use sempre zero à esquerda (`01`, `02`, ..., `09`, `10`)** para garantir ordenação alfabética exata na renderização em lote e na junção automática com `ffmpeg concat` no Google Colab.
 
@@ -39,7 +41,7 @@ public/audio/<VIDEO_ID>/      # Narrações MP3 (clipe01.mp3, clipe02.mp3, ...)
 ## 1. Fluxo Obrigatório de Produção (Ponta a Ponta)
 
 Sempre que o usuário colar um roteiro dividido em clipes, defina o `<VIDEO_ID>` e
-execute **obrigatoriamente** as 4 etapas abaixo em ordem:
+execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a skill `.agents/skills/youtube-ctr-seo/SKILL.md`):
 
 ### Etapa (A) — Gerar Áudios e Timestamps Exatos (`scripts/gerar_audio.py`)
 - Rode `python scripts/gerar_audio.py --video <VIDEO_ID> ...` para cada clipe (ou via `--script` em lote) usando a voz padrão `pt-BR-AntonioNeural` e eventos `WordBoundary` (`fps: 30`).
@@ -54,16 +56,30 @@ execute **obrigatoriamente** as 4 etapas abaixo em ordem:
 - Sincronize títulos, subtítulos, curvas de gráfico, cards, anotações e legendas usando diretamente os `startFrame` e `endFrame` reais do JSON (ex.: `getWordFrame(timestamps.words, 'palavra')` ou `secToFrame(sec, 30)`).
 - Exporte `durationInFrames` vindo do próprio JSON (`timestamps.durationInFrames`).
 
-### Etapa (C) — Registrar Todas as Composições no `src/Root.tsx`
-- Registre cada clipe como uma `<Composition>` em `src/Root.tsx` com:
-  - **`id` no padrão `<VIDEO_ID>-Clipe01`, `<VIDEO_ID>-Clipe02`, ...** (sempre com hífen `-` e zero à esquerda, nunca `_`).
-  - `width={1920}`, `height={1080}`, `fps={30}` e `durationInFrames` vindo do JSON de timestamps gerado.
+### Etapa (C) — Criar 3 Thumbnails (`<Still>`) e Pacote SEO (Skill `youtube-ctr-seo`)
+- **Obrigatório em todo vídeo novo** seguindo todas as regras de `.agents/skills/youtube-ctr-seo/SKILL.md`:
+  1. Crie `src/clips/<VIDEO_ID>/Thumbnails.tsx` com 3 componentes de alto CTR (`1280x720`, 3–4 palavras gigantes, alto contraste em quadro negro, giz vibrante):
+     - `Thumb01`: Curiosidade / Contraste
+     - `Thumb02`: Número / Resultado chocante
+     - `Thumb03`: Alerta / Urgência
+  2. Gere `src/data/<VIDEO_ID>/youtube_seo.txt` contendo:
+     - 5 opções de títulos de alto CTR (até 60 caracteres cada)
+     - Descrição otimizada com gancho nas 2 primeiras linhas + resumo + capítulos calculados a partir da duração real dos clipes
+     - Tags separadas por vírgula (até 500 caracteres no total)
+
+### Etapa (D) — Registrar Clipes e Thumbnails no `src/Root.tsx`
+- Registre todos os clipes como `<Composition>` em `src/Root.tsx` (`id` no padrão `<VIDEO_ID>-Clipe01`, `width={1920}`, `height={1080}`, `fps={30}`, `durationInFrames` do JSON).
+- Registre as 3 thumbnails como `<Still>` em `src/Root.tsx` (`id` no padrão `<VIDEO_ID>-Thumb01`, `<VIDEO_ID>-Thumb02`, `<VIDEO_ID>-Thumb03`, `width={1280}`, `height={720}`).
 - Valide com `npm.cmd run typecheck` (`tsc --noEmit`) antes de versionar.
 
-### Etapa (D) — Publicar no GitHub (`git add`, `git commit`, `git push`)
+### Etapa (E) — Publicar no GitHub (`git add`, `git commit`, `git push`)
 - Confirme que `node_modules/`, `out/`, `build/` e `.remotion/` estão no `.gitignore`.
 - Execute `git add .`, `git commit` (com mensagem descritiva do `<VIDEO_ID>` criado/atualizado) e `git push origin main`.
-- Em seguida, no Google Colab Pro (`render_colab.ipynb`), basta informar `NOME_DO_VIDEO = "<VIDEO_ID>"` para renderizar todos os clipes em **4K (`--scale=2` → `3840x2160`)** e gerar automaticamente o vídeo final concatenado `{VIDEO_ID}_FINAL_4K.mp4` no Google Drive.
+- Em seguida, no Google Colab Pro (`render_colab.ipynb`), basta informar `NOME_DO_VIDEO = "<VIDEO_ID>"` para:
+  1. Renderizar todos os clipes em **4K (`--scale=2` → `3840x2160`)** em `.../clipes/`
+  2. Renderizar as 3 thumbnails PNG em `.../thumbnails/`
+  3. Copiar `youtube_seo.txt` para a pasta do vídeo no Drive
+  4. Juntar apenas os `Clipe*` no arquivo final `{VIDEO_ID}_FINAL_4K.mp4` e desligar o Colab automaticamente.
 
 ---
 
@@ -158,21 +174,23 @@ Todos os gráficos, caixas, setas, sublinhados e ilustrações devem usar `rough
 scripts/
 └── gerar_audio.py                       # Gera MP3 (edge-tts) + *_timestamps.json por VIDEO_ID
 src/
-├── Root.tsx                             # Composições <VIDEO_ID>-Clipe01, <VIDEO_ID>-Clipe02...
+├── Root.tsx                             # <VIDEO_ID>-Clipe01..NN + <VIDEO_ID>-Thumb01..03
 ├── index.ts                             # Entry point do Remotion (registerRoot)
 ├── clips/
-│   └── <VIDEO_ID>/                      # Clipes independentes sincronizados com <Audio>
+│   └── <VIDEO_ID>/                      # Clipes sincronizados + Thumbnails <Still>
 │       ├── Clipe01.tsx
-│       └── Clipe02.tsx
+│       ├── Clipe02.tsx
+│       └── Thumbnails.tsx
 ├── components/                          # Componentes-base reutilizáveis
 │   ├── chalkTheme.ts                    # Paleta giz pastel, fontes, secToFrame e getWordFrame
 │   ├── Chalkboard.tsx                   # Fundo de lousa #1A2421 + filtros SVG de giz
 │   ├── ChalkText.tsx                    # Texto manuscrito com escrita progressiva
 │   └── ChalkChart.tsx                   # Gráfico financeiro em roughjs sincronizado
 └── data/
-    └── <VIDEO_ID>/                      # Timestamps JSON gerados por clipe
+    └── <VIDEO_ID>/                      # Timestamps JSON + Pacote SEO YouTube
         ├── clipe01_timestamps.json
-        └── clipe02_timestamps.json
+        ├── clipe02_timestamps.json
+        └── youtube_seo.txt
 public/
 └── audio/
     └── <VIDEO_ID>/                      # Narrações em MP3 geradas pelo edge-tts
