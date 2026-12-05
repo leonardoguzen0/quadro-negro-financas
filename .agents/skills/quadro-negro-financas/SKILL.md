@@ -26,7 +26,7 @@ Todos os arquivos de um vídeo ficam isolados em suas pastas exclusivas:
 
 ```text
 src/clips/<VIDEO_ID>/         # Clipes TSX (Clipe01.tsx, Clipe02.tsx, ...) + Thumbnails.tsx
-src/data/<VIDEO_ID>/          # Timestamps JSON (clipe01_timestamps.json...) + youtube_seo.txt
+src/data/<VIDEO_ID>/          # roteiro.txt (+ roteiro.docx), clipeXX_timestamps.json e youtube_seo.txt
 public/audio/<VIDEO_ID>/      # Narrações MP3 (clipe01.mp3, clipe02.mp3, ...)
 ```
 
@@ -43,8 +43,10 @@ public/audio/<VIDEO_ID>/      # Narrações MP3 (clipe01.mp3, clipe02.mp3, ...)
 Sempre que o usuário colar um roteiro dividido em clipes, defina o `<VIDEO_ID>` e
 execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a skill `.agents/skills/youtube-ctr-seo/SKILL.md`):
 
-### Etapa (A) — Gerar Áudios e Timestamps Exatos (`scripts/gerar_audio.py`)
-- Rode `python scripts/gerar_audio.py --video <VIDEO_ID> ...` para cada clipe (ou via `--script` em lote) usando a voz padrão `pt-BR-AntonioNeural` e eventos `WordBoundary` (`fps: 30`).
+### Etapa (A) — Salvar Roteiro + Gerar Áudios e Timestamps Exatos (`scripts/gerar_audio.py`)
+- Salve o texto completo do roteiro dividido por clipes (com cabeçalhos `=== Clipe01 ===`, `=== Clipe02 ===`, ...) em `src/data/<VIDEO_ID>/roteiro.txt`.
+- Gere também (para abrir diretamente como documento formatado no Google Docs) `src/data/<VIDEO_ID>/roteiro.docx` usando `python-docx` (com título do vídeo e seções por clipe).
+- Rode `python scripts/gerar_audio.py --video <VIDEO_ID> --script src/data/<VIDEO_ID>/roteiro.txt` (ou clipe a clipe) usando a voz padrão `pt-BR-AntonioNeural` e eventos `WordBoundary` (`fps: 30`).
 - O script gera automaticamente:
   - Áudio narrado em `public/audio/<VIDEO_ID>/clipe01.mp3`, `clipe02.mp3`, ...
   - Timestamps exatos em `src/data/<VIDEO_ID>/clipe01_timestamps.json` com `videoId`, `clipId` (`<VIDEO_ID>-Clipe01`), `audioFile`, `fps: 30`, `durationInFrames`, `segments` e `words` contendo `startFrame` e `endFrame` exatos.
@@ -78,8 +80,9 @@ execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a 
 - Em seguida, no Google Colab Pro (`render_colab.ipynb`), basta informar `NOME_DO_VIDEO = "<VIDEO_ID>"` para:
   1. Renderizar todos os clipes em **4K (`--scale=2` → `3840x2160`)** em `.../clipes/`
   2. Renderizar as 3 thumbnails PNG em `.../thumbnails/`
-  3. Copiar `youtube_seo.txt` para a pasta do vídeo no Drive
-  4. Juntar apenas os `Clipe*` no arquivo final `{VIDEO_ID}_FINAL_4K.mp4` e desligar o Colab automaticamente.
+  3. Copiar `youtube_seo.txt`, `roteiro.txt` (e `roteiro.docx`, se existir) para a pasta do vídeo no Drive
+  4. Copiar todos os MP3s para `.../audios/` e gerar `{VIDEO_ID}_AUDIO_COMPLETO.mp3` via `ffmpeg concat`
+  5. Juntar apenas os `Clipe*` no arquivo final `{VIDEO_ID}_FINAL_4K.mp4` e desligar o Colab automaticamente.
 
 ---
 
@@ -187,7 +190,9 @@ src/
 │   ├── ChalkText.tsx                    # Texto manuscrito com escrita progressiva
 │   └── ChalkChart.tsx                   # Gráfico financeiro em roughjs sincronizado
 └── data/
-    └── <VIDEO_ID>/                      # Timestamps JSON + Pacote SEO YouTube
+    └── <VIDEO_ID>/                      # Roteiro, Timestamps JSON e Pacote SEO YouTube
+        ├── roteiro.txt
+        ├── roteiro.docx
         ├── clipe01_timestamps.json
         ├── clipe02_timestamps.json
         └── youtube_seo.txt
