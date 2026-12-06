@@ -9,7 +9,7 @@ import {
   useVideoConfig,
 } from 'remotion';
 import rough from 'roughjs';
-import { Chalkboard } from './Chalkboard';
+import { Chalkboard, ChalkboardBackgroundKey } from './Chalkboard';
 import {
   CHALK_COLORS,
   CHALK_FONTS,
@@ -425,15 +425,23 @@ export const ChalkCaption: React.FC<{
 };
 
 /**
- * Shell padrão dos clipes do vídeo: lousa, áudio sincronizado, selo de capítulo discreto e legenda.
+ * Shell padrão dos clipes do vídeo: lousa com background automático por contexto,
+ * áudio sincronizado, selo de capítulo discreto e legenda.
  */
 export const ChalkClipShell: React.FC<{
   timestamps: ClipAudioTimestamps;
   chapterTag: string;
+  background?: ChalkboardBackgroundKey | 'auto';
   children: React.ReactNode;
-}> = ({ timestamps, chapterTag, children }) => {
+}> = ({ timestamps, chapterTag, background = 'auto', children }) => {
   return (
-    <Chalkboard showFrame showChalkDust padding="46px 78px 104px">
+    <Chalkboard
+      background={background}
+      context={chapterTag}
+      showFrame
+      showChalkDust={false}
+      padding="46px 78px 104px"
+    >
       <Audio src={staticFile(timestamps.audioFile)} />
 
       {/* Tag discreta no canto superior esquerdo */}

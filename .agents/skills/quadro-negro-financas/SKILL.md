@@ -97,14 +97,25 @@ execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a 
 - **Áudio**: Armazenar em `public/audio/<VIDEO_ID>/<slug>.mp3` e referenciar com `<Audio src={staticFile(timestamps.audioFile)} />`.
 - **Regras de Hooks do React (obrigatório)**: Sempre declarar todos os hooks (`useCurrentFrame`, `useVideoConfig`, `useMemo`, `useDrawProgress`, etc.) no topo absoluto do componente, **antes** de qualquer retorno condicional (`if (...) return null`) ou JSX, e nunca chamar hooks dentro de `if`, loops ou ternários, para evitar **React Error #310** no render.
 
-## 3. Estética de Lousa Escura e Paleta Giz Pastel
+## 3. Estética de Lousa, 10 Backgrounds Full HD e Paleta Giz Pastel
 
-O fundo nunca deve ser preto puro (`#000000`). Use a lousa verde-grafite profunda:
+O projeto usa 10 backgrounds reais em Full HD em `public/backgrounds/` integrados ao componente `Chalkboard.tsx` (com seleção automática via `background="auto"` + `context={chapterTag}` no `ChalkClipShell`, ou escolha manual via prop `background`):
 
-- **Fundo principal da lousa**: `#1A2421`
-- **Bordas / vinheta sutil**: `#111816`
-- **Centro iluminado sutil**: `#22302B`
-- **Textura de giz / poeira**: camadas sutis com ruído SVG e riscos esmaecidos de apagador.
+| Key (`background`) | Arquivo em `public/backgrounds/` | Contexto Recomendado |
+| :--- | :--- | :--- |
+| `classica` *(padrão)* | `01_lousa_preta_classica.jpg` | Padrão geral, aberturas, fechamentos e thumbnails limpas |
+| `verde_escolar` | `02_lousa_verde_escolar.jpg` | Aulas conceituais e explicações didáticas clássicas |
+| `ardosia_carvao` | `03_ardosia_carvao_texturizada.jpg` | Contexto histórico (Londres séc. XVII, escambo, ouro) |
+| `grade_quadriculada` | `04_lousa_grade_quadriculada.jpg` | Gráficos (`ChalkChart`), simulações numéricas, juros compostos, estatísticas |
+| `moldura_madeira` | `05_lousa_moldura_madeira.jpg` | Cenas especiais com moldura clássica embutida |
+| `bordas_financas` | `06_lousa_bordas_financas.jpg` | Resumos financeiros e quadros temáticos |
+| `azul_marinho` | `07_lousa_azul_marinho.jpg` | Mapas globais, dólar, proteção internacional, oceano/ilhas |
+| `alerta_vermelho` | `08_lousa_alerta_vermelho_sutil.jpg` | Perdas, inflação, armadilhas, dívida ruim, fraude, alertas |
+| `positivo_verde` | `09_lousa_positivo_verde_sutil.jpg` | Ativos, ganhos, dividendos, 3 baldes, multiplicação, saída |
+| `grade_pontilhada` | `10_lousa_grade_pontilhada.jpg` | Fluxogramas, mapas mentais, passo a passo, linhas do tempo, ciclos |
+
+- **Regra obrigatória**: sempre deixar `background="auto"` no `<ChalkClipShell>` (que escolhe automaticamente via `resolveChalkboardBackground(chapterTag)`) ou passar explicitamente a key mais adequada ao tema da cena quando quiser controle fino.
+- **Cor de fallback da lousa**: `#1A2421` (nunca preto puro `#000000`).
 
 ### Paleta Giz Pastel (Semântica Financeira)
 
@@ -210,6 +221,7 @@ public/
 │   └── <VIDEO_ID>/                      # Narrações em MP3 geradas pelo edge-tts
 │       ├── clipe01.mp3
 │       └── clipe02.mp3
+├── backgrounds/                         # 10 backgrounds Full HD de lousa (01..10)
 ├── mascote/                             # 20 PNGs transparentes do mascote tubarão (01..20)
 └── sfx/                                 # 6 efeitos sonoros locais (chalk_write, pop, whoosh, alert_drop, crack, cash_ding)
 ```
