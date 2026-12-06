@@ -2,12 +2,12 @@
 name: quadro-negro-financas
 description: >-
   Guia oficial de estilo, arquitetura por VIDEO_ID e fluxo automatizado de
-  produção para criação de clipes de finanças no Remotion (base 1920x1080
-  exportada em 4K com --scale=2, 30fps, 15 a 60 segundos) com estética de quadro
-  negro, giz de cera pastel, roughjs, filtros SVG de giz, narração neural via
-  scripts/gerar_audio.py (edge-tts WordBoundary), 3 thumbnails <Still> + pacote
-  SEO (skill youtube-ctr-seo), entrega no GitHub e junção automática em 4K no
-  Google Colab Pro.
+  produção para criação de clipes de finanças no Remotion (Full HD 1080p
+  1920x1080, 30fps, 15 a 60 segundos) com estética de quadro negro, giz de cera
+  pastel, roughjs, filtros SVG de giz, narração neural via scripts/gerar_audio.py
+  (edge-tts WordBoundary), 3 thumbnails <Still> + pacote SEO (skill
+  youtube-ctr-seo), entrega no GitHub e junção automática em 1080p no Google
+  Colab Pro.
 ---
 
 # Skill: Quadro Negro Finanças (Remotion)
@@ -78,17 +78,17 @@ execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a 
 - Confirme que `node_modules/`, `out/`, `build/` e `.remotion/` estão no `.gitignore`.
 - Execute `git add .`, `git commit` (com mensagem descritiva do `<VIDEO_ID>` criado/atualizado) e `git push origin main`.
 - Em seguida, no Google Colab Pro (`render_colab.ipynb`), basta informar `NOME_DO_VIDEO = "<VIDEO_ID>"` para:
-  1. Renderizar todos os clipes em **4K (`--scale=2` → `3840x2160`)** em `.../clipes/`
+  1. Renderizar todos os clipes nativamente em **Full HD 1080p (`1920x1080`, 30fps, H.264 `yuv420p`)** em `.../clipes/`
   2. Renderizar as 3 thumbnails PNG em `.../thumbnails/`
   3. Copiar `youtube_seo.txt`, `roteiro.txt` (e `roteiro.docx`, se existir) para a pasta do vídeo no Drive
   4. Copiar todos os MP3s para `.../audios/` e gerar `{VIDEO_ID}_AUDIO_COMPLETO.mp3` via `ffmpeg concat`
-  5. Juntar apenas os `Clipe*` no arquivo final `{VIDEO_ID}_FINAL_4K.mp4` e desligar o Colab automaticamente.
+  5. Juntar apenas os `Clipe*` no arquivo final `{VIDEO_ID}_FINAL_1080P.mp4` e desligar o Colab automaticamente.
 
 ---
 
 ## 2. Especificações Técnicas Obrigatórias
 
-- **Canvas base de composição**: `1920x1080` (Full HD 16:9) — exportado em **4K real (`3840x2160`)** no Colab via `--scale=2`, preservando 100% de nitidez vetorial de SVG, `roughjs` e Google Fonts.
+- **Resolução padrão**: **Full HD 1080p (`1920x1080`, 16:9)** — exportada nativamente sem `--scale=2` (`--codec=h264 --pixel-format=yuv420p`), combinando alta nitidez vetorial de SVG/`roughjs`/Google Fonts com render rápido em CPU no Colab Pro.
 - **Framerate**: `30 fps`
 - **Duração por clipe**: Definida exatamente por `durationInFrames` do `*_timestamps.json` gerado pelo `edge-tts` (normalmente 15 a 60 segundos = `450` a `1800` frames).
 - **Áudio**: Armazenar em `public/audio/<VIDEO_ID>/<slug>.mp3` e referenciar com `<Audio src={staticFile(timestamps.audioFile)} />`.
