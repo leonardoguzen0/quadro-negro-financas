@@ -1,0 +1,2204 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe05",
+  "slug": "clipe05",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe05.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 50.904,
+  "durationSeconds": 51.554,
+  "durationInFrames": 1547,
+  "text": "Na verdade, o escambo só aparece quando o sistema de dinheiro quebra — como aconteceu na Rússia nos anos noventa ou na Argentina em dois mil e dois. Ele nunca foi a origem; foi o plano de emergência. O que veio primeiro de verdade foi muito mais simples: promessas. Você ajudava seu vizinho a levantar o telhado e ele te ajudava na colheita depois. A escrita mais antiga já encontrada pela humanidade, com mais de cinco mil anos na Mesopotâmia, não é um poema, nem uma lei, nem uma oração. É um caderno de dívidas riscado na argila. Pessoas anotando quem devia ferramentas ou grãos para quem. As primeiras moedas só apareceram dois mil e setecentos anos depois. Durante milênios, civilizações inteiras funcionaram sem moedas — apenas com promessas registradas.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Na",
+      "startSec": 0.1,
+      "endSec": 0.275,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "index": 1,
+      "word": "verdade",
+      "startSec": 0.2875,
+      "endSec": 0.825,
+      "startFrame": 9,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 1.1,
+      "endSec": 1.175,
+      "startFrame": 33,
+      "endFrame": 35
+    },
+    {
+      "index": 3,
+      "word": "escambo",
+      "startSec": 1.1875,
+      "endSec": 1.6375,
+      "startFrame": 36,
+      "endFrame": 49
+    },
+    {
+      "index": 4,
+      "word": "só",
+      "startSec": 1.65,
+      "endSec": 1.8375,
+      "startFrame": 50,
+      "endFrame": 55
+    },
+    {
+      "index": 5,
+      "word": "aparece",
+      "startSec": 1.85,
+      "endSec": 2.3375,
+      "startFrame": 56,
+      "endFrame": 70
+    },
+    {
+      "index": 6,
+      "word": "quando",
+      "startSec": 2.35,
+      "endSec": 2.525,
+      "startFrame": 70,
+      "endFrame": 76
+    },
+    {
+      "index": 7,
+      "word": "o",
+      "startSec": 2.5375,
+      "endSec": 2.5625,
+      "startFrame": 76,
+      "endFrame": 77
+    },
+    {
+      "index": 8,
+      "word": "sistema",
+      "startSec": 2.575,
+      "endSec": 3.0625,
+      "startFrame": 77,
+      "endFrame": 92
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "startSec": 3.075,
+      "endSec": 3.175,
+      "startFrame": 92,
+      "endFrame": 95
+    },
+    {
+      "index": 10,
+      "word": "dinheiro",
+      "startSec": 3.1875,
+      "endSec": 3.5625,
+      "startFrame": 96,
+      "endFrame": 107
+    },
+    {
+      "index": 11,
+      "word": "quebra",
+      "startSec": 3.575,
+      "endSec": 3.95,
+      "startFrame": 107,
+      "endFrame": 118
+    },
+    {
+      "index": 12,
+      "word": "como",
+      "startSec": 4.2375,
+      "endSec": 4.45,
+      "startFrame": 127,
+      "endFrame": 134
+    },
+    {
+      "index": 13,
+      "word": "aconteceu",
+      "startSec": 4.4625,
+      "endSec": 4.9625,
+      "startFrame": 134,
+      "endFrame": 149
+    },
+    {
+      "index": 14,
+      "word": "na",
+      "startSec": 4.975,
+      "endSec": 5.1,
+      "startFrame": 149,
+      "endFrame": 153
+    },
+    {
+      "index": 15,
+      "word": "Rússia",
+      "startSec": 5.1125,
+      "endSec": 5.4125,
+      "startFrame": 153,
+      "endFrame": 162
+    },
+    {
+      "index": 16,
+      "word": "nos",
+      "startSec": 5.425,
+      "endSec": 5.525,
+      "startFrame": 163,
+      "endFrame": 166
+    },
+    {
+      "index": 17,
+      "word": "anos",
+      "startSec": 5.5375,
+      "endSec": 5.9,
+      "startFrame": 166,
+      "endFrame": 177
+    },
+    {
+      "index": 18,
+      "word": "noventa",
+      "startSec": 5.9125,
+      "endSec": 6.3875,
+      "startFrame": 177,
+      "endFrame": 192
+    },
+    {
+      "index": 19,
+      "word": "ou",
+      "startSec": 6.4,
+      "endSec": 6.475,
+      "startFrame": 192,
+      "endFrame": 194
+    },
+    {
+      "index": 20,
+      "word": "na",
+      "startSec": 6.4875,
+      "endSec": 6.575,
+      "startFrame": 195,
+      "endFrame": 197
+    },
+    {
+      "index": 21,
+      "word": "Argentina",
+      "startSec": 6.5875,
+      "endSec": 7.1,
+      "startFrame": 198,
+      "endFrame": 213
+    },
+    {
+      "index": 22,
+      "word": "em",
+      "startSec": 7.1125,
+      "endSec": 7.1625,
+      "startFrame": 213,
+      "endFrame": 215
+    },
+    {
+      "index": 23,
+      "word": "dois",
+      "startSec": 7.175,
+      "endSec": 7.3875,
+      "startFrame": 215,
+      "endFrame": 222
+    },
+    {
+      "index": 24,
+      "word": "mil",
+      "startSec": 7.4,
+      "endSec": 7.525,
+      "startFrame": 222,
+      "endFrame": 226
+    },
+    {
+      "index": 25,
+      "word": "e",
+      "startSec": 7.5375,
+      "endSec": 7.5875,
+      "startFrame": 226,
+      "endFrame": 228
+    },
+    {
+      "index": 26,
+      "word": "dois",
+      "startSec": 7.6,
+      "endSec": 7.975,
+      "startFrame": 228,
+      "endFrame": 239
+    },
+    {
+      "index": 27,
+      "word": "Ele",
+      "startSec": 8.8375,
+      "endSec": 9.0625,
+      "startFrame": 265,
+      "endFrame": 272
+    },
+    {
+      "index": 28,
+      "word": "nunca",
+      "startSec": 9.075,
+      "endSec": 9.4875,
+      "startFrame": 272,
+      "endFrame": 285
+    },
+    {
+      "index": 29,
+      "word": "foi",
+      "startSec": 9.5,
+      "endSec": 9.6625,
+      "startFrame": 285,
+      "endFrame": 290
+    },
+    {
+      "index": 30,
+      "word": "a",
+      "startSec": 9.675,
+      "endSec": 9.7625,
+      "startFrame": 290,
+      "endFrame": 293
+    },
+    {
+      "index": 31,
+      "word": "origem",
+      "startSec": 9.775,
+      "endSec": 10.2125,
+      "startFrame": 293,
+      "endFrame": 306
+    },
+    {
+      "index": 32,
+      "word": "foi",
+      "startSec": 10.4625,
+      "endSec": 10.5875,
+      "startFrame": 314,
+      "endFrame": 318
+    },
+    {
+      "index": 33,
+      "word": "o",
+      "startSec": 10.6,
+      "endSec": 10.6875,
+      "startFrame": 318,
+      "endFrame": 321
+    },
+    {
+      "index": 34,
+      "word": "plano",
+      "startSec": 10.7,
+      "endSec": 11.075,
+      "startFrame": 321,
+      "endFrame": 332
+    },
+    {
+      "index": 35,
+      "word": "de",
+      "startSec": 11.0875,
+      "endSec": 11.1625,
+      "startFrame": 333,
+      "endFrame": 335
+    },
+    {
+      "index": 36,
+      "word": "emergência",
+      "startSec": 11.175,
+      "endSec": 11.825,
+      "startFrame": 335,
+      "endFrame": 355
+    },
+    {
+      "index": 37,
+      "word": "O",
+      "startSec": 12.6875,
+      "endSec": 12.7875,
+      "startFrame": 381,
+      "endFrame": 384
+    },
+    {
+      "index": 38,
+      "word": "que",
+      "startSec": 12.8,
+      "endSec": 12.95,
+      "startFrame": 384,
+      "endFrame": 388
+    },
+    {
+      "index": 39,
+      "word": "veio",
+      "startSec": 12.9625,
+      "endSec": 13.25,
+      "startFrame": 389,
+      "endFrame": 398
+    },
+    {
+      "index": 40,
+      "word": "primeiro",
+      "startSec": 13.2625,
+      "endSec": 13.6125,
+      "startFrame": 398,
+      "endFrame": 408
+    },
+    {
+      "index": 41,
+      "word": "de",
+      "startSec": 13.625,
+      "endSec": 13.6875,
+      "startFrame": 409,
+      "endFrame": 411
+    },
+    {
+      "index": 42,
+      "word": "verdade",
+      "startSec": 13.7,
+      "endSec": 14.2625,
+      "startFrame": 411,
+      "endFrame": 428
+    },
+    {
+      "index": 43,
+      "word": "foi",
+      "startSec": 14.275,
+      "endSec": 14.4375,
+      "startFrame": 428,
+      "endFrame": 433
+    },
+    {
+      "index": 44,
+      "word": "muito",
+      "startSec": 14.45,
+      "endSec": 14.8375,
+      "startFrame": 434,
+      "endFrame": 445
+    },
+    {
+      "index": 45,
+      "word": "mais",
+      "startSec": 14.85,
+      "endSec": 15.0625,
+      "startFrame": 446,
+      "endFrame": 452
+    },
+    {
+      "index": 46,
+      "word": "simples",
+      "startSec": 15.075,
+      "endSec": 15.6375,
+      "startFrame": 452,
+      "endFrame": 469
+    },
+    {
+      "index": 47,
+      "word": "promessas",
+      "startSec": 15.9125,
+      "endSec": 16.65,
+      "startFrame": 477,
+      "endFrame": 499
+    },
+    {
+      "index": 48,
+      "word": "Você",
+      "startSec": 17.5125,
+      "endSec": 17.8625,
+      "startFrame": 525,
+      "endFrame": 536
+    },
+    {
+      "index": 49,
+      "word": "ajudava",
+      "startSec": 17.875,
+      "endSec": 18.3375,
+      "startFrame": 536,
+      "endFrame": 550
+    },
+    {
+      "index": 50,
+      "word": "seu",
+      "startSec": 18.35,
+      "endSec": 18.5125,
+      "startFrame": 550,
+      "endFrame": 555
+    },
+    {
+      "index": 51,
+      "word": "vizinho",
+      "startSec": 18.525,
+      "endSec": 18.925,
+      "startFrame": 556,
+      "endFrame": 568
+    },
+    {
+      "index": 52,
+      "word": "a",
+      "startSec": 18.9375,
+      "endSec": 18.9625,
+      "startFrame": 568,
+      "endFrame": 569
+    },
+    {
+      "index": 53,
+      "word": "levantar",
+      "startSec": 18.975,
+      "endSec": 19.4625,
+      "startFrame": 569,
+      "endFrame": 584
+    },
+    {
+      "index": 54,
+      "word": "o",
+      "startSec": 19.475,
+      "endSec": 19.525,
+      "startFrame": 584,
+      "endFrame": 586
+    },
+    {
+      "index": 55,
+      "word": "telhado",
+      "startSec": 19.5375,
+      "endSec": 20.0,
+      "startFrame": 586,
+      "endFrame": 600
+    },
+    {
+      "index": 56,
+      "word": "e",
+      "startSec": 20.0125,
+      "endSec": 20.05,
+      "startFrame": 600,
+      "endFrame": 602
+    },
+    {
+      "index": 57,
+      "word": "ele",
+      "startSec": 20.0625,
+      "endSec": 20.2,
+      "startFrame": 602,
+      "endFrame": 606
+    },
+    {
+      "index": 58,
+      "word": "te",
+      "startSec": 20.2125,
+      "endSec": 20.3,
+      "startFrame": 606,
+      "endFrame": 609
+    },
+    {
+      "index": 59,
+      "word": "ajudava",
+      "startSec": 20.3125,
+      "endSec": 20.775,
+      "startFrame": 609,
+      "endFrame": 623
+    },
+    {
+      "index": 60,
+      "word": "na",
+      "startSec": 20.7875,
+      "endSec": 20.9,
+      "startFrame": 624,
+      "endFrame": 627
+    },
+    {
+      "index": 61,
+      "word": "colheita",
+      "startSec": 20.9125,
+      "endSec": 21.3125,
+      "startFrame": 627,
+      "endFrame": 639
+    },
+    {
+      "index": 62,
+      "word": "depois",
+      "startSec": 21.325,
+      "endSec": 21.875,
+      "startFrame": 640,
+      "endFrame": 656
+    },
+    {
+      "index": 63,
+      "word": "A",
+      "startSec": 22.7375,
+      "endSec": 22.8375,
+      "startFrame": 682,
+      "endFrame": 685
+    },
+    {
+      "index": 64,
+      "word": "escrita",
+      "startSec": 22.85,
+      "endSec": 23.3,
+      "startFrame": 686,
+      "endFrame": 699
+    },
+    {
+      "index": 65,
+      "word": "mais",
+      "startSec": 23.3125,
+      "endSec": 23.475,
+      "startFrame": 699,
+      "endFrame": 704
+    },
+    {
+      "index": 66,
+      "word": "antiga",
+      "startSec": 23.4875,
+      "endSec": 23.9375,
+      "startFrame": 705,
+      "endFrame": 718
+    },
+    {
+      "index": 67,
+      "word": "já",
+      "startSec": 23.95,
+      "endSec": 24.075,
+      "startFrame": 718,
+      "endFrame": 722
+    },
+    {
+      "index": 68,
+      "word": "encontrada",
+      "startSec": 24.0875,
+      "endSec": 24.675,
+      "startFrame": 723,
+      "endFrame": 740
+    },
+    {
+      "index": 69,
+      "word": "pela",
+      "startSec": 24.6875,
+      "endSec": 24.85,
+      "startFrame": 741,
+      "endFrame": 746
+    },
+    {
+      "index": 70,
+      "word": "humanidade",
+      "startSec": 24.8625,
+      "endSec": 25.4625,
+      "startFrame": 746,
+      "endFrame": 764
+    },
+    {
+      "index": 71,
+      "word": "com",
+      "startSec": 25.7375,
+      "endSec": 25.9,
+      "startFrame": 772,
+      "endFrame": 777
+    },
+    {
+      "index": 72,
+      "word": "mais",
+      "startSec": 25.9125,
+      "endSec": 26.125,
+      "startFrame": 777,
+      "endFrame": 784
+    },
+    {
+      "index": 73,
+      "word": "de",
+      "startSec": 26.1375,
+      "endSec": 26.2375,
+      "startFrame": 784,
+      "endFrame": 787
+    },
+    {
+      "index": 74,
+      "word": "cinco",
+      "startSec": 26.25,
+      "endSec": 26.625,
+      "startFrame": 788,
+      "endFrame": 799
+    },
+    {
+      "index": 75,
+      "word": "mil",
+      "startSec": 26.6375,
+      "endSec": 26.9,
+      "startFrame": 799,
+      "endFrame": 807
+    },
+    {
+      "index": 76,
+      "word": "anos",
+      "startSec": 26.9125,
+      "endSec": 27.1625,
+      "startFrame": 807,
+      "endFrame": 815
+    },
+    {
+      "index": 77,
+      "word": "na",
+      "startSec": 27.175,
+      "endSec": 27.2625,
+      "startFrame": 815,
+      "endFrame": 818
+    },
+    {
+      "index": 78,
+      "word": "Mesopotâmia",
+      "startSec": 27.275,
+      "endSec": 28.0375,
+      "startFrame": 818,
+      "endFrame": 841
+    },
+    {
+      "index": 79,
+      "word": "não",
+      "startSec": 28.3125,
+      "endSec": 28.55,
+      "startFrame": 849,
+      "endFrame": 856
+    },
+    {
+      "index": 80,
+      "word": "é",
+      "startSec": 28.5625,
+      "endSec": 28.625,
+      "startFrame": 857,
+      "endFrame": 859
+    },
+    {
+      "index": 81,
+      "word": "um",
+      "startSec": 28.6375,
+      "endSec": 28.75,
+      "startFrame": 859,
+      "endFrame": 862
+    },
+    {
+      "index": 82,
+      "word": "poema",
+      "startSec": 28.7625,
+      "endSec": 29.15,
+      "startFrame": 863,
+      "endFrame": 874
+    },
+    {
+      "index": 83,
+      "word": "nem",
+      "startSec": 29.3375,
+      "endSec": 29.5,
+      "startFrame": 880,
+      "endFrame": 885
+    },
+    {
+      "index": 84,
+      "word": "uma",
+      "startSec": 29.5125,
+      "endSec": 29.6875,
+      "startFrame": 885,
+      "endFrame": 891
+    },
+    {
+      "index": 85,
+      "word": "lei",
+      "startSec": 29.7,
+      "endSec": 29.9625,
+      "startFrame": 891,
+      "endFrame": 899
+    },
+    {
+      "index": 86,
+      "word": "nem",
+      "startSec": 30.15,
+      "endSec": 30.375,
+      "startFrame": 904,
+      "endFrame": 911
+    },
+    {
+      "index": 87,
+      "word": "uma",
+      "startSec": 30.3875,
+      "endSec": 30.525,
+      "startFrame": 912,
+      "endFrame": 916
+    },
+    {
+      "index": 88,
+      "word": "oração",
+      "startSec": 30.5375,
+      "endSec": 31.0625,
+      "startFrame": 916,
+      "endFrame": 932
+    },
+    {
+      "index": 89,
+      "word": "É",
+      "startSec": 31.925,
+      "endSec": 32.025,
+      "startFrame": 958,
+      "endFrame": 961
+    },
+    {
+      "index": 90,
+      "word": "um",
+      "startSec": 32.0375,
+      "endSec": 32.1375,
+      "startFrame": 961,
+      "endFrame": 964
+    },
+    {
+      "index": 91,
+      "word": "caderno",
+      "startSec": 32.15,
+      "endSec": 32.65,
+      "startFrame": 964,
+      "endFrame": 980
+    },
+    {
+      "index": 92,
+      "word": "de",
+      "startSec": 32.6625,
+      "endSec": 32.7875,
+      "startFrame": 980,
+      "endFrame": 984
+    },
+    {
+      "index": 93,
+      "word": "dívidas",
+      "startSec": 32.8,
+      "endSec": 33.2,
+      "startFrame": 984,
+      "endFrame": 996
+    },
+    {
+      "index": 94,
+      "word": "riscado",
+      "startSec": 33.2125,
+      "endSec": 33.6875,
+      "startFrame": 996,
+      "endFrame": 1011
+    },
+    {
+      "index": 95,
+      "word": "na",
+      "startSec": 33.7,
+      "endSec": 33.775,
+      "startFrame": 1011,
+      "endFrame": 1013
+    },
+    {
+      "index": 96,
+      "word": "argila",
+      "startSec": 33.7875,
+      "endSec": 34.275,
+      "startFrame": 1014,
+      "endFrame": 1028
+    },
+    {
+      "index": 97,
+      "word": "Pessoas",
+      "startSec": 35.1375,
+      "endSec": 35.575,
+      "startFrame": 1054,
+      "endFrame": 1067
+    },
+    {
+      "index": 98,
+      "word": "anotando",
+      "startSec": 35.5875,
+      "endSec": 36.1625,
+      "startFrame": 1068,
+      "endFrame": 1085
+    },
+    {
+      "index": 99,
+      "word": "quem",
+      "startSec": 36.175,
+      "endSec": 36.3375,
+      "startFrame": 1085,
+      "endFrame": 1090
+    },
+    {
+      "index": 100,
+      "word": "devia",
+      "startSec": 36.35,
+      "endSec": 36.675,
+      "startFrame": 1090,
+      "endFrame": 1100
+    },
+    {
+      "index": 101,
+      "word": "ferramentas",
+      "startSec": 36.6875,
+      "endSec": 37.2875,
+      "startFrame": 1101,
+      "endFrame": 1119
+    },
+    {
+      "index": 102,
+      "word": "ou",
+      "startSec": 37.3,
+      "endSec": 37.4625,
+      "startFrame": 1119,
+      "endFrame": 1124
+    },
+    {
+      "index": 103,
+      "word": "grãos",
+      "startSec": 37.475,
+      "endSec": 37.825,
+      "startFrame": 1124,
+      "endFrame": 1135
+    },
+    {
+      "index": 104,
+      "word": "para",
+      "startSec": 37.8375,
+      "endSec": 38.05,
+      "startFrame": 1135,
+      "endFrame": 1142
+    },
+    {
+      "index": 105,
+      "word": "quem",
+      "startSec": 38.0625,
+      "endSec": 38.3625,
+      "startFrame": 1142,
+      "endFrame": 1151
+    },
+    {
+      "index": 106,
+      "word": "As",
+      "startSec": 39.225,
+      "endSec": 39.425,
+      "startFrame": 1177,
+      "endFrame": 1183
+    },
+    {
+      "index": 107,
+      "word": "primeiras",
+      "startSec": 39.4375,
+      "endSec": 39.85,
+      "startFrame": 1183,
+      "endFrame": 1196
+    },
+    {
+      "index": 108,
+      "word": "moedas",
+      "startSec": 39.8625,
+      "endSec": 40.35,
+      "startFrame": 1196,
+      "endFrame": 1210
+    },
+    {
+      "index": 109,
+      "word": "só",
+      "startSec": 40.3625,
+      "endSec": 40.525,
+      "startFrame": 1211,
+      "endFrame": 1216
+    },
+    {
+      "index": 110,
+      "word": "apareceram",
+      "startSec": 40.5375,
+      "endSec": 41.0625,
+      "startFrame": 1216,
+      "endFrame": 1232
+    },
+    {
+      "index": 111,
+      "word": "dois",
+      "startSec": 41.075,
+      "endSec": 41.2875,
+      "startFrame": 1232,
+      "endFrame": 1239
+    },
+    {
+      "index": 112,
+      "word": "mil",
+      "startSec": 41.3,
+      "endSec": 41.4625,
+      "startFrame": 1239,
+      "endFrame": 1244
+    },
+    {
+      "index": 113,
+      "word": "e",
+      "startSec": 41.475,
+      "endSec": 41.525,
+      "startFrame": 1244,
+      "endFrame": 1246
+    },
+    {
+      "index": 114,
+      "word": "setecentos",
+      "startSec": 41.5375,
+      "endSec": 42.2125,
+      "startFrame": 1246,
+      "endFrame": 1266
+    },
+    {
+      "index": 115,
+      "word": "anos",
+      "startSec": 42.225,
+      "endSec": 42.575,
+      "startFrame": 1267,
+      "endFrame": 1277
+    },
+    {
+      "index": 116,
+      "word": "depois",
+      "startSec": 42.5875,
+      "endSec": 43.15,
+      "startFrame": 1278,
+      "endFrame": 1294
+    },
+    {
+      "index": 117,
+      "word": "Durante",
+      "startSec": 44.0125,
+      "endSec": 44.45,
+      "startFrame": 1320,
+      "endFrame": 1334
+    },
+    {
+      "index": 118,
+      "word": "milênios",
+      "startSec": 44.4625,
+      "endSec": 44.9875,
+      "startFrame": 1334,
+      "endFrame": 1350
+    },
+    {
+      "index": 119,
+      "word": "civilizações",
+      "startSec": 45.275,
+      "endSec": 45.9875,
+      "startFrame": 1358,
+      "endFrame": 1380
+    },
+    {
+      "index": 120,
+      "word": "inteiras",
+      "startSec": 46.0,
+      "endSec": 46.525,
+      "startFrame": 1380,
+      "endFrame": 1396
+    },
+    {
+      "index": 121,
+      "word": "funcionaram",
+      "startSec": 46.5375,
+      "endSec": 47.1125,
+      "startFrame": 1396,
+      "endFrame": 1413
+    },
+    {
+      "index": 122,
+      "word": "sem",
+      "startSec": 47.125,
+      "endSec": 47.35,
+      "startFrame": 1414,
+      "endFrame": 1420
+    },
+    {
+      "index": 123,
+      "word": "moedas",
+      "startSec": 47.3625,
+      "endSec": 47.9,
+      "startFrame": 1421,
+      "endFrame": 1437
+    },
+    {
+      "index": 124,
+      "word": "apenas",
+      "startSec": 48.0875,
+      "endSec": 48.5375,
+      "startFrame": 1443,
+      "endFrame": 1456
+    },
+    {
+      "index": 125,
+      "word": "com",
+      "startSec": 48.55,
+      "endSec": 48.7,
+      "startFrame": 1456,
+      "endFrame": 1461
+    },
+    {
+      "index": 126,
+      "word": "promessas",
+      "startSec": 48.7125,
+      "endSec": 49.2125,
+      "startFrame": 1461,
+      "endFrame": 1476
+    },
+    {
+      "index": 127,
+      "word": "registradas",
+      "startSec": 49.225,
+      "endSec": 50.025,
+      "startFrame": 1477,
+      "endFrame": 1501
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.5625,
+      "startFrame": 3,
+      "endFrame": 107,
+      "text": "Na verdade o escambo só aparece quando o sistema de dinheiro",
+      "words": [
+        {
+          "index": 0,
+          "word": "Na",
+          "startSec": 0.1,
+          "endSec": 0.275,
+          "startFrame": 3,
+          "endFrame": 8
+        },
+        {
+          "index": 1,
+          "word": "verdade",
+          "startSec": 0.2875,
+          "endSec": 0.825,
+          "startFrame": 9,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 1.1,
+          "endSec": 1.175,
+          "startFrame": 33,
+          "endFrame": 35
+        },
+        {
+          "index": 3,
+          "word": "escambo",
+          "startSec": 1.1875,
+          "endSec": 1.6375,
+          "startFrame": 36,
+          "endFrame": 49
+        },
+        {
+          "index": 4,
+          "word": "só",
+          "startSec": 1.65,
+          "endSec": 1.8375,
+          "startFrame": 50,
+          "endFrame": 55
+        },
+        {
+          "index": 5,
+          "word": "aparece",
+          "startSec": 1.85,
+          "endSec": 2.3375,
+          "startFrame": 56,
+          "endFrame": 70
+        },
+        {
+          "index": 6,
+          "word": "quando",
+          "startSec": 2.35,
+          "endSec": 2.525,
+          "startFrame": 70,
+          "endFrame": 76
+        },
+        {
+          "index": 7,
+          "word": "o",
+          "startSec": 2.5375,
+          "endSec": 2.5625,
+          "startFrame": 76,
+          "endFrame": 77
+        },
+        {
+          "index": 8,
+          "word": "sistema",
+          "startSec": 2.575,
+          "endSec": 3.0625,
+          "startFrame": 77,
+          "endFrame": 92
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "startSec": 3.075,
+          "endSec": 3.175,
+          "startFrame": 92,
+          "endFrame": 95
+        },
+        {
+          "index": 10,
+          "word": "dinheiro",
+          "startSec": 3.1875,
+          "endSec": 3.5625,
+          "startFrame": 96,
+          "endFrame": 107
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.575,
+      "endSec": 7.1,
+      "startFrame": 107,
+      "endFrame": 213,
+      "text": "quebra como aconteceu na Rússia nos anos noventa ou na Argentina",
+      "words": [
+        {
+          "index": 11,
+          "word": "quebra",
+          "startSec": 3.575,
+          "endSec": 3.95,
+          "startFrame": 107,
+          "endFrame": 118
+        },
+        {
+          "index": 12,
+          "word": "como",
+          "startSec": 4.2375,
+          "endSec": 4.45,
+          "startFrame": 127,
+          "endFrame": 134
+        },
+        {
+          "index": 13,
+          "word": "aconteceu",
+          "startSec": 4.4625,
+          "endSec": 4.9625,
+          "startFrame": 134,
+          "endFrame": 149
+        },
+        {
+          "index": 14,
+          "word": "na",
+          "startSec": 4.975,
+          "endSec": 5.1,
+          "startFrame": 149,
+          "endFrame": 153
+        },
+        {
+          "index": 15,
+          "word": "Rússia",
+          "startSec": 5.1125,
+          "endSec": 5.4125,
+          "startFrame": 153,
+          "endFrame": 162
+        },
+        {
+          "index": 16,
+          "word": "nos",
+          "startSec": 5.425,
+          "endSec": 5.525,
+          "startFrame": 163,
+          "endFrame": 166
+        },
+        {
+          "index": 17,
+          "word": "anos",
+          "startSec": 5.5375,
+          "endSec": 5.9,
+          "startFrame": 166,
+          "endFrame": 177
+        },
+        {
+          "index": 18,
+          "word": "noventa",
+          "startSec": 5.9125,
+          "endSec": 6.3875,
+          "startFrame": 177,
+          "endFrame": 192
+        },
+        {
+          "index": 19,
+          "word": "ou",
+          "startSec": 6.4,
+          "endSec": 6.475,
+          "startFrame": 192,
+          "endFrame": 194
+        },
+        {
+          "index": 20,
+          "word": "na",
+          "startSec": 6.4875,
+          "endSec": 6.575,
+          "startFrame": 195,
+          "endFrame": 197
+        },
+        {
+          "index": 21,
+          "word": "Argentina",
+          "startSec": 6.5875,
+          "endSec": 7.1,
+          "startFrame": 198,
+          "endFrame": 213
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.1125,
+      "endSec": 7.975,
+      "startFrame": 213,
+      "endFrame": 239,
+      "text": "em dois mil e dois",
+      "words": [
+        {
+          "index": 22,
+          "word": "em",
+          "startSec": 7.1125,
+          "endSec": 7.1625,
+          "startFrame": 213,
+          "endFrame": 215
+        },
+        {
+          "index": 23,
+          "word": "dois",
+          "startSec": 7.175,
+          "endSec": 7.3875,
+          "startFrame": 215,
+          "endFrame": 222
+        },
+        {
+          "index": 24,
+          "word": "mil",
+          "startSec": 7.4,
+          "endSec": 7.525,
+          "startFrame": 222,
+          "endFrame": 226
+        },
+        {
+          "index": 25,
+          "word": "e",
+          "startSec": 7.5375,
+          "endSec": 7.5875,
+          "startFrame": 226,
+          "endFrame": 228
+        },
+        {
+          "index": 26,
+          "word": "dois",
+          "startSec": 7.6,
+          "endSec": 7.975,
+          "startFrame": 228,
+          "endFrame": 239
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.8375,
+      "endSec": 11.825,
+      "startFrame": 265,
+      "endFrame": 355,
+      "text": "Ele nunca foi a origem foi o plano de emergência",
+      "words": [
+        {
+          "index": 27,
+          "word": "Ele",
+          "startSec": 8.8375,
+          "endSec": 9.0625,
+          "startFrame": 265,
+          "endFrame": 272
+        },
+        {
+          "index": 28,
+          "word": "nunca",
+          "startSec": 9.075,
+          "endSec": 9.4875,
+          "startFrame": 272,
+          "endFrame": 285
+        },
+        {
+          "index": 29,
+          "word": "foi",
+          "startSec": 9.5,
+          "endSec": 9.6625,
+          "startFrame": 285,
+          "endFrame": 290
+        },
+        {
+          "index": 30,
+          "word": "a",
+          "startSec": 9.675,
+          "endSec": 9.7625,
+          "startFrame": 290,
+          "endFrame": 293
+        },
+        {
+          "index": 31,
+          "word": "origem",
+          "startSec": 9.775,
+          "endSec": 10.2125,
+          "startFrame": 293,
+          "endFrame": 306
+        },
+        {
+          "index": 32,
+          "word": "foi",
+          "startSec": 10.4625,
+          "endSec": 10.5875,
+          "startFrame": 314,
+          "endFrame": 318
+        },
+        {
+          "index": 33,
+          "word": "o",
+          "startSec": 10.6,
+          "endSec": 10.6875,
+          "startFrame": 318,
+          "endFrame": 321
+        },
+        {
+          "index": 34,
+          "word": "plano",
+          "startSec": 10.7,
+          "endSec": 11.075,
+          "startFrame": 321,
+          "endFrame": 332
+        },
+        {
+          "index": 35,
+          "word": "de",
+          "startSec": 11.0875,
+          "endSec": 11.1625,
+          "startFrame": 333,
+          "endFrame": 335
+        },
+        {
+          "index": 36,
+          "word": "emergência",
+          "startSec": 11.175,
+          "endSec": 11.825,
+          "startFrame": 335,
+          "endFrame": 355
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.6875,
+      "endSec": 16.65,
+      "startFrame": 381,
+      "endFrame": 499,
+      "text": "O que veio primeiro de verdade foi muito mais simples promessas",
+      "words": [
+        {
+          "index": 37,
+          "word": "O",
+          "startSec": 12.6875,
+          "endSec": 12.7875,
+          "startFrame": 381,
+          "endFrame": 384
+        },
+        {
+          "index": 38,
+          "word": "que",
+          "startSec": 12.8,
+          "endSec": 12.95,
+          "startFrame": 384,
+          "endFrame": 388
+        },
+        {
+          "index": 39,
+          "word": "veio",
+          "startSec": 12.9625,
+          "endSec": 13.25,
+          "startFrame": 389,
+          "endFrame": 398
+        },
+        {
+          "index": 40,
+          "word": "primeiro",
+          "startSec": 13.2625,
+          "endSec": 13.6125,
+          "startFrame": 398,
+          "endFrame": 408
+        },
+        {
+          "index": 41,
+          "word": "de",
+          "startSec": 13.625,
+          "endSec": 13.6875,
+          "startFrame": 409,
+          "endFrame": 411
+        },
+        {
+          "index": 42,
+          "word": "verdade",
+          "startSec": 13.7,
+          "endSec": 14.2625,
+          "startFrame": 411,
+          "endFrame": 428
+        },
+        {
+          "index": 43,
+          "word": "foi",
+          "startSec": 14.275,
+          "endSec": 14.4375,
+          "startFrame": 428,
+          "endFrame": 433
+        },
+        {
+          "index": 44,
+          "word": "muito",
+          "startSec": 14.45,
+          "endSec": 14.8375,
+          "startFrame": 434,
+          "endFrame": 445
+        },
+        {
+          "index": 45,
+          "word": "mais",
+          "startSec": 14.85,
+          "endSec": 15.0625,
+          "startFrame": 446,
+          "endFrame": 452
+        },
+        {
+          "index": 46,
+          "word": "simples",
+          "startSec": 15.075,
+          "endSec": 15.6375,
+          "startFrame": 452,
+          "endFrame": 469
+        },
+        {
+          "index": 47,
+          "word": "promessas",
+          "startSec": 15.9125,
+          "endSec": 16.65,
+          "startFrame": 477,
+          "endFrame": 499
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 17.5125,
+      "endSec": 20.3,
+      "startFrame": 525,
+      "endFrame": 609,
+      "text": "Você ajudava seu vizinho a levantar o telhado e ele te",
+      "words": [
+        {
+          "index": 48,
+          "word": "Você",
+          "startSec": 17.5125,
+          "endSec": 17.8625,
+          "startFrame": 525,
+          "endFrame": 536
+        },
+        {
+          "index": 49,
+          "word": "ajudava",
+          "startSec": 17.875,
+          "endSec": 18.3375,
+          "startFrame": 536,
+          "endFrame": 550
+        },
+        {
+          "index": 50,
+          "word": "seu",
+          "startSec": 18.35,
+          "endSec": 18.5125,
+          "startFrame": 550,
+          "endFrame": 555
+        },
+        {
+          "index": 51,
+          "word": "vizinho",
+          "startSec": 18.525,
+          "endSec": 18.925,
+          "startFrame": 556,
+          "endFrame": 568
+        },
+        {
+          "index": 52,
+          "word": "a",
+          "startSec": 18.9375,
+          "endSec": 18.9625,
+          "startFrame": 568,
+          "endFrame": 569
+        },
+        {
+          "index": 53,
+          "word": "levantar",
+          "startSec": 18.975,
+          "endSec": 19.4625,
+          "startFrame": 569,
+          "endFrame": 584
+        },
+        {
+          "index": 54,
+          "word": "o",
+          "startSec": 19.475,
+          "endSec": 19.525,
+          "startFrame": 584,
+          "endFrame": 586
+        },
+        {
+          "index": 55,
+          "word": "telhado",
+          "startSec": 19.5375,
+          "endSec": 20.0,
+          "startFrame": 586,
+          "endFrame": 600
+        },
+        {
+          "index": 56,
+          "word": "e",
+          "startSec": 20.0125,
+          "endSec": 20.05,
+          "startFrame": 600,
+          "endFrame": 602
+        },
+        {
+          "index": 57,
+          "word": "ele",
+          "startSec": 20.0625,
+          "endSec": 20.2,
+          "startFrame": 602,
+          "endFrame": 606
+        },
+        {
+          "index": 58,
+          "word": "te",
+          "startSec": 20.2125,
+          "endSec": 20.3,
+          "startFrame": 606,
+          "endFrame": 609
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 20.3125,
+      "endSec": 21.875,
+      "startFrame": 609,
+      "endFrame": 656,
+      "text": "ajudava na colheita depois",
+      "words": [
+        {
+          "index": 59,
+          "word": "ajudava",
+          "startSec": 20.3125,
+          "endSec": 20.775,
+          "startFrame": 609,
+          "endFrame": 623
+        },
+        {
+          "index": 60,
+          "word": "na",
+          "startSec": 20.7875,
+          "endSec": 20.9,
+          "startFrame": 624,
+          "endFrame": 627
+        },
+        {
+          "index": 61,
+          "word": "colheita",
+          "startSec": 20.9125,
+          "endSec": 21.3125,
+          "startFrame": 627,
+          "endFrame": 639
+        },
+        {
+          "index": 62,
+          "word": "depois",
+          "startSec": 21.325,
+          "endSec": 21.875,
+          "startFrame": 640,
+          "endFrame": 656
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 22.7375,
+      "endSec": 26.2375,
+      "startFrame": 682,
+      "endFrame": 787,
+      "text": "A escrita mais antiga já encontrada pela humanidade com mais de",
+      "words": [
+        {
+          "index": 63,
+          "word": "A",
+          "startSec": 22.7375,
+          "endSec": 22.8375,
+          "startFrame": 682,
+          "endFrame": 685
+        },
+        {
+          "index": 64,
+          "word": "escrita",
+          "startSec": 22.85,
+          "endSec": 23.3,
+          "startFrame": 686,
+          "endFrame": 699
+        },
+        {
+          "index": 65,
+          "word": "mais",
+          "startSec": 23.3125,
+          "endSec": 23.475,
+          "startFrame": 699,
+          "endFrame": 704
+        },
+        {
+          "index": 66,
+          "word": "antiga",
+          "startSec": 23.4875,
+          "endSec": 23.9375,
+          "startFrame": 705,
+          "endFrame": 718
+        },
+        {
+          "index": 67,
+          "word": "já",
+          "startSec": 23.95,
+          "endSec": 24.075,
+          "startFrame": 718,
+          "endFrame": 722
+        },
+        {
+          "index": 68,
+          "word": "encontrada",
+          "startSec": 24.0875,
+          "endSec": 24.675,
+          "startFrame": 723,
+          "endFrame": 740
+        },
+        {
+          "index": 69,
+          "word": "pela",
+          "startSec": 24.6875,
+          "endSec": 24.85,
+          "startFrame": 741,
+          "endFrame": 746
+        },
+        {
+          "index": 70,
+          "word": "humanidade",
+          "startSec": 24.8625,
+          "endSec": 25.4625,
+          "startFrame": 746,
+          "endFrame": 764
+        },
+        {
+          "index": 71,
+          "word": "com",
+          "startSec": 25.7375,
+          "endSec": 25.9,
+          "startFrame": 772,
+          "endFrame": 777
+        },
+        {
+          "index": 72,
+          "word": "mais",
+          "startSec": 25.9125,
+          "endSec": 26.125,
+          "startFrame": 777,
+          "endFrame": 784
+        },
+        {
+          "index": 73,
+          "word": "de",
+          "startSec": 26.1375,
+          "endSec": 26.2375,
+          "startFrame": 784,
+          "endFrame": 787
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 26.25,
+      "endSec": 29.6875,
+      "startFrame": 788,
+      "endFrame": 891,
+      "text": "cinco mil anos na Mesopotâmia não é um poema nem uma",
+      "words": [
+        {
+          "index": 74,
+          "word": "cinco",
+          "startSec": 26.25,
+          "endSec": 26.625,
+          "startFrame": 788,
+          "endFrame": 799
+        },
+        {
+          "index": 75,
+          "word": "mil",
+          "startSec": 26.6375,
+          "endSec": 26.9,
+          "startFrame": 799,
+          "endFrame": 807
+        },
+        {
+          "index": 76,
+          "word": "anos",
+          "startSec": 26.9125,
+          "endSec": 27.1625,
+          "startFrame": 807,
+          "endFrame": 815
+        },
+        {
+          "index": 77,
+          "word": "na",
+          "startSec": 27.175,
+          "endSec": 27.2625,
+          "startFrame": 815,
+          "endFrame": 818
+        },
+        {
+          "index": 78,
+          "word": "Mesopotâmia",
+          "startSec": 27.275,
+          "endSec": 28.0375,
+          "startFrame": 818,
+          "endFrame": 841
+        },
+        {
+          "index": 79,
+          "word": "não",
+          "startSec": 28.3125,
+          "endSec": 28.55,
+          "startFrame": 849,
+          "endFrame": 856
+        },
+        {
+          "index": 80,
+          "word": "é",
+          "startSec": 28.5625,
+          "endSec": 28.625,
+          "startFrame": 857,
+          "endFrame": 859
+        },
+        {
+          "index": 81,
+          "word": "um",
+          "startSec": 28.6375,
+          "endSec": 28.75,
+          "startFrame": 859,
+          "endFrame": 862
+        },
+        {
+          "index": 82,
+          "word": "poema",
+          "startSec": 28.7625,
+          "endSec": 29.15,
+          "startFrame": 863,
+          "endFrame": 874
+        },
+        {
+          "index": 83,
+          "word": "nem",
+          "startSec": 29.3375,
+          "endSec": 29.5,
+          "startFrame": 880,
+          "endFrame": 885
+        },
+        {
+          "index": 84,
+          "word": "uma",
+          "startSec": 29.5125,
+          "endSec": 29.6875,
+          "startFrame": 885,
+          "endFrame": 891
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.7,
+      "endSec": 31.0625,
+      "startFrame": 891,
+      "endFrame": 932,
+      "text": "lei nem uma oração",
+      "words": [
+        {
+          "index": 85,
+          "word": "lei",
+          "startSec": 29.7,
+          "endSec": 29.9625,
+          "startFrame": 891,
+          "endFrame": 899
+        },
+        {
+          "index": 86,
+          "word": "nem",
+          "startSec": 30.15,
+          "endSec": 30.375,
+          "startFrame": 904,
+          "endFrame": 911
+        },
+        {
+          "index": 87,
+          "word": "uma",
+          "startSec": 30.3875,
+          "endSec": 30.525,
+          "startFrame": 912,
+          "endFrame": 916
+        },
+        {
+          "index": 88,
+          "word": "oração",
+          "startSec": 30.5375,
+          "endSec": 31.0625,
+          "startFrame": 916,
+          "endFrame": 932
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.925,
+      "endSec": 34.275,
+      "startFrame": 958,
+      "endFrame": 1028,
+      "text": "É um caderno de dívidas riscado na argila",
+      "words": [
+        {
+          "index": 89,
+          "word": "É",
+          "startSec": 31.925,
+          "endSec": 32.025,
+          "startFrame": 958,
+          "endFrame": 961
+        },
+        {
+          "index": 90,
+          "word": "um",
+          "startSec": 32.0375,
+          "endSec": 32.1375,
+          "startFrame": 961,
+          "endFrame": 964
+        },
+        {
+          "index": 91,
+          "word": "caderno",
+          "startSec": 32.15,
+          "endSec": 32.65,
+          "startFrame": 964,
+          "endFrame": 980
+        },
+        {
+          "index": 92,
+          "word": "de",
+          "startSec": 32.6625,
+          "endSec": 32.7875,
+          "startFrame": 980,
+          "endFrame": 984
+        },
+        {
+          "index": 93,
+          "word": "dívidas",
+          "startSec": 32.8,
+          "endSec": 33.2,
+          "startFrame": 984,
+          "endFrame": 996
+        },
+        {
+          "index": 94,
+          "word": "riscado",
+          "startSec": 33.2125,
+          "endSec": 33.6875,
+          "startFrame": 996,
+          "endFrame": 1011
+        },
+        {
+          "index": 95,
+          "word": "na",
+          "startSec": 33.7,
+          "endSec": 33.775,
+          "startFrame": 1011,
+          "endFrame": 1013
+        },
+        {
+          "index": 96,
+          "word": "argila",
+          "startSec": 33.7875,
+          "endSec": 34.275,
+          "startFrame": 1014,
+          "endFrame": 1028
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 35.1375,
+      "endSec": 38.3625,
+      "startFrame": 1054,
+      "endFrame": 1151,
+      "text": "Pessoas anotando quem devia ferramentas ou grãos para quem",
+      "words": [
+        {
+          "index": 97,
+          "word": "Pessoas",
+          "startSec": 35.1375,
+          "endSec": 35.575,
+          "startFrame": 1054,
+          "endFrame": 1067
+        },
+        {
+          "index": 98,
+          "word": "anotando",
+          "startSec": 35.5875,
+          "endSec": 36.1625,
+          "startFrame": 1068,
+          "endFrame": 1085
+        },
+        {
+          "index": 99,
+          "word": "quem",
+          "startSec": 36.175,
+          "endSec": 36.3375,
+          "startFrame": 1085,
+          "endFrame": 1090
+        },
+        {
+          "index": 100,
+          "word": "devia",
+          "startSec": 36.35,
+          "endSec": 36.675,
+          "startFrame": 1090,
+          "endFrame": 1100
+        },
+        {
+          "index": 101,
+          "word": "ferramentas",
+          "startSec": 36.6875,
+          "endSec": 37.2875,
+          "startFrame": 1101,
+          "endFrame": 1119
+        },
+        {
+          "index": 102,
+          "word": "ou",
+          "startSec": 37.3,
+          "endSec": 37.4625,
+          "startFrame": 1119,
+          "endFrame": 1124
+        },
+        {
+          "index": 103,
+          "word": "grãos",
+          "startSec": 37.475,
+          "endSec": 37.825,
+          "startFrame": 1124,
+          "endFrame": 1135
+        },
+        {
+          "index": 104,
+          "word": "para",
+          "startSec": 37.8375,
+          "endSec": 38.05,
+          "startFrame": 1135,
+          "endFrame": 1142
+        },
+        {
+          "index": 105,
+          "word": "quem",
+          "startSec": 38.0625,
+          "endSec": 38.3625,
+          "startFrame": 1142,
+          "endFrame": 1151
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 39.225,
+      "endSec": 43.15,
+      "startFrame": 1177,
+      "endFrame": 1294,
+      "text": "As primeiras moedas só apareceram dois mil e setecentos anos depois",
+      "words": [
+        {
+          "index": 106,
+          "word": "As",
+          "startSec": 39.225,
+          "endSec": 39.425,
+          "startFrame": 1177,
+          "endFrame": 1183
+        },
+        {
+          "index": 107,
+          "word": "primeiras",
+          "startSec": 39.4375,
+          "endSec": 39.85,
+          "startFrame": 1183,
+          "endFrame": 1196
+        },
+        {
+          "index": 108,
+          "word": "moedas",
+          "startSec": 39.8625,
+          "endSec": 40.35,
+          "startFrame": 1196,
+          "endFrame": 1210
+        },
+        {
+          "index": 109,
+          "word": "só",
+          "startSec": 40.3625,
+          "endSec": 40.525,
+          "startFrame": 1211,
+          "endFrame": 1216
+        },
+        {
+          "index": 110,
+          "word": "apareceram",
+          "startSec": 40.5375,
+          "endSec": 41.0625,
+          "startFrame": 1216,
+          "endFrame": 1232
+        },
+        {
+          "index": 111,
+          "word": "dois",
+          "startSec": 41.075,
+          "endSec": 41.2875,
+          "startFrame": 1232,
+          "endFrame": 1239
+        },
+        {
+          "index": 112,
+          "word": "mil",
+          "startSec": 41.3,
+          "endSec": 41.4625,
+          "startFrame": 1239,
+          "endFrame": 1244
+        },
+        {
+          "index": 113,
+          "word": "e",
+          "startSec": 41.475,
+          "endSec": 41.525,
+          "startFrame": 1244,
+          "endFrame": 1246
+        },
+        {
+          "index": 114,
+          "word": "setecentos",
+          "startSec": 41.5375,
+          "endSec": 42.2125,
+          "startFrame": 1246,
+          "endFrame": 1266
+        },
+        {
+          "index": 115,
+          "word": "anos",
+          "startSec": 42.225,
+          "endSec": 42.575,
+          "startFrame": 1267,
+          "endFrame": 1277
+        },
+        {
+          "index": 116,
+          "word": "depois",
+          "startSec": 42.5875,
+          "endSec": 43.15,
+          "startFrame": 1278,
+          "endFrame": 1294
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 44.0125,
+      "endSec": 50.025,
+      "startFrame": 1320,
+      "endFrame": 1501,
+      "text": "Durante milênios civilizações inteiras funcionaram sem moedas apenas com promessas registradas",
+      "words": [
+        {
+          "index": 117,
+          "word": "Durante",
+          "startSec": 44.0125,
+          "endSec": 44.45,
+          "startFrame": 1320,
+          "endFrame": 1334
+        },
+        {
+          "index": 118,
+          "word": "milênios",
+          "startSec": 44.4625,
+          "endSec": 44.9875,
+          "startFrame": 1334,
+          "endFrame": 1350
+        },
+        {
+          "index": 119,
+          "word": "civilizações",
+          "startSec": 45.275,
+          "endSec": 45.9875,
+          "startFrame": 1358,
+          "endFrame": 1380
+        },
+        {
+          "index": 120,
+          "word": "inteiras",
+          "startSec": 46.0,
+          "endSec": 46.525,
+          "startFrame": 1380,
+          "endFrame": 1396
+        },
+        {
+          "index": 121,
+          "word": "funcionaram",
+          "startSec": 46.5375,
+          "endSec": 47.1125,
+          "startFrame": 1396,
+          "endFrame": 1413
+        },
+        {
+          "index": 122,
+          "word": "sem",
+          "startSec": 47.125,
+          "endSec": 47.35,
+          "startFrame": 1414,
+          "endFrame": 1420
+        },
+        {
+          "index": 123,
+          "word": "moedas",
+          "startSec": 47.3625,
+          "endSec": 47.9,
+          "startFrame": 1421,
+          "endFrame": 1437
+        },
+        {
+          "index": 124,
+          "word": "apenas",
+          "startSec": 48.0875,
+          "endSec": 48.5375,
+          "startFrame": 1443,
+          "endFrame": 1456
+        },
+        {
+          "index": 125,
+          "word": "com",
+          "startSec": 48.55,
+          "endSec": 48.7,
+          "startFrame": 1456,
+          "endFrame": 1461
+        },
+        {
+          "index": 126,
+          "word": "promessas",
+          "startSec": 48.7125,
+          "endSec": 49.2125,
+          "startFrame": 1461,
+          "endFrame": 1476
+        },
+        {
+          "index": 127,
+          "word": "registradas",
+          "startSec": 49.225,
+          "endSec": 50.025,
+          "startFrame": 1477,
+          "endFrame": 1501
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

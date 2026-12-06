@@ -1,0 +1,1958 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe09",
+  "slug": "clipe09",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe09.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 44.328,
+  "durationSeconds": 44.978,
+  "durationInFrames": 1349,
+  "text": "Agora pula para Londres, século dezessete. Mesmo padrão, só que agora nasce o truque que controla o seu dinheiro até hoje. As ruas eram perigosas. Guardar ouro em casa era pedir para ser assaltado. Então as pessoas deixavam seu ouro guardado no cofre do ourives local, pagando uma pequena taxa. Em troca, ele entregava um recibo de papel dizendo quanto ouro você tinha lá dentro. Como quase toda a cidade usava o mesmo ourives, ninguém mais ia buscar o ouro físico para pagar o vizinho. Você só entregava o recibo. Dez vezes mais prático. Só que numa noite qualquer, o ourives deitou na cama e teve uma ideia que mudou o mundo.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.525,
+      "startFrame": 3,
+      "endFrame": 16
+    },
+    {
+      "index": 1,
+      "word": "pula",
+      "startSec": 0.5375,
+      "endSec": 0.825,
+      "startFrame": 16,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "para",
+      "startSec": 0.8375,
+      "endSec": 1.0,
+      "startFrame": 25,
+      "endFrame": 30
+    },
+    {
+      "index": 3,
+      "word": "Londres",
+      "startSec": 1.0125,
+      "endSec": 1.5375,
+      "startFrame": 30,
+      "endFrame": 46
+    },
+    {
+      "index": 4,
+      "word": "século",
+      "startSec": 1.7625,
+      "endSec": 2.2125,
+      "startFrame": 53,
+      "endFrame": 66
+    },
+    {
+      "index": 5,
+      "word": "dezessete",
+      "startSec": 2.225,
+      "endSec": 2.925,
+      "startFrame": 67,
+      "endFrame": 88
+    },
+    {
+      "index": 6,
+      "word": "Mesmo",
+      "startSec": 3.7875,
+      "endSec": 4.2,
+      "startFrame": 114,
+      "endFrame": 126
+    },
+    {
+      "index": 7,
+      "word": "padrão",
+      "startSec": 4.2125,
+      "endSec": 4.6375,
+      "startFrame": 126,
+      "endFrame": 139
+    },
+    {
+      "index": 8,
+      "word": "só",
+      "startSec": 4.875,
+      "endSec": 5.0875,
+      "startFrame": 146,
+      "endFrame": 153
+    },
+    {
+      "index": 9,
+      "word": "que",
+      "startSec": 5.1,
+      "endSec": 5.1875,
+      "startFrame": 153,
+      "endFrame": 156
+    },
+    {
+      "index": 10,
+      "word": "agora",
+      "startSec": 5.2,
+      "endSec": 5.5,
+      "startFrame": 156,
+      "endFrame": 165
+    },
+    {
+      "index": 11,
+      "word": "nasce",
+      "startSec": 5.5125,
+      "endSec": 5.7625,
+      "startFrame": 165,
+      "endFrame": 173
+    },
+    {
+      "index": 12,
+      "word": "o",
+      "startSec": 5.775,
+      "endSec": 5.8125,
+      "startFrame": 173,
+      "endFrame": 174
+    },
+    {
+      "index": 13,
+      "word": "truque",
+      "startSec": 5.825,
+      "endSec": 6.1375,
+      "startFrame": 175,
+      "endFrame": 184
+    },
+    {
+      "index": 14,
+      "word": "que",
+      "startSec": 6.15,
+      "endSec": 6.25,
+      "startFrame": 184,
+      "endFrame": 188
+    },
+    {
+      "index": 15,
+      "word": "controla",
+      "startSec": 6.2625,
+      "endSec": 6.75,
+      "startFrame": 188,
+      "endFrame": 202
+    },
+    {
+      "index": 16,
+      "word": "o",
+      "startSec": 6.7625,
+      "endSec": 6.825,
+      "startFrame": 203,
+      "endFrame": 205
+    },
+    {
+      "index": 17,
+      "word": "seu",
+      "startSec": 6.8375,
+      "endSec": 7.05,
+      "startFrame": 205,
+      "endFrame": 212
+    },
+    {
+      "index": 18,
+      "word": "dinheiro",
+      "startSec": 7.0625,
+      "endSec": 7.4375,
+      "startFrame": 212,
+      "endFrame": 223
+    },
+    {
+      "index": 19,
+      "word": "até",
+      "startSec": 7.45,
+      "endSec": 7.675,
+      "startFrame": 224,
+      "endFrame": 230
+    },
+    {
+      "index": 20,
+      "word": "hoje",
+      "startSec": 7.6875,
+      "endSec": 8.1,
+      "startFrame": 231,
+      "endFrame": 243
+    },
+    {
+      "index": 21,
+      "word": "As",
+      "startSec": 8.9625,
+      "endSec": 9.175,
+      "startFrame": 269,
+      "endFrame": 275
+    },
+    {
+      "index": 22,
+      "word": "ruas",
+      "startSec": 9.1875,
+      "endSec": 9.4875,
+      "startFrame": 276,
+      "endFrame": 285
+    },
+    {
+      "index": 23,
+      "word": "eram",
+      "startSec": 9.5,
+      "endSec": 9.7625,
+      "startFrame": 285,
+      "endFrame": 293
+    },
+    {
+      "index": 24,
+      "word": "perigosas",
+      "startSec": 9.775,
+      "endSec": 10.5125,
+      "startFrame": 293,
+      "endFrame": 315
+    },
+    {
+      "index": 25,
+      "word": "Guardar",
+      "startSec": 11.375,
+      "endSec": 11.825,
+      "startFrame": 341,
+      "endFrame": 355
+    },
+    {
+      "index": 26,
+      "word": "ouro",
+      "startSec": 11.8375,
+      "endSec": 12.025,
+      "startFrame": 355,
+      "endFrame": 361
+    },
+    {
+      "index": 27,
+      "word": "em",
+      "startSec": 12.0375,
+      "endSec": 12.1125,
+      "startFrame": 361,
+      "endFrame": 363
+    },
+    {
+      "index": 28,
+      "word": "casa",
+      "startSec": 12.125,
+      "endSec": 12.4875,
+      "startFrame": 364,
+      "endFrame": 375
+    },
+    {
+      "index": 29,
+      "word": "era",
+      "startSec": 12.5,
+      "endSec": 12.6375,
+      "startFrame": 375,
+      "endFrame": 379
+    },
+    {
+      "index": 30,
+      "word": "pedir",
+      "startSec": 12.65,
+      "endSec": 12.95,
+      "startFrame": 380,
+      "endFrame": 388
+    },
+    {
+      "index": 31,
+      "word": "para",
+      "startSec": 12.9625,
+      "endSec": 13.175,
+      "startFrame": 389,
+      "endFrame": 395
+    },
+    {
+      "index": 32,
+      "word": "ser",
+      "startSec": 13.1875,
+      "endSec": 13.3625,
+      "startFrame": 396,
+      "endFrame": 401
+    },
+    {
+      "index": 33,
+      "word": "assaltado",
+      "startSec": 13.375,
+      "endSec": 14.0125,
+      "startFrame": 401,
+      "endFrame": 420
+    },
+    {
+      "index": 34,
+      "word": "Então",
+      "startSec": 14.875,
+      "endSec": 15.3125,
+      "startFrame": 446,
+      "endFrame": 459
+    },
+    {
+      "index": 35,
+      "word": "as",
+      "startSec": 15.325,
+      "endSec": 15.4375,
+      "startFrame": 460,
+      "endFrame": 463
+    },
+    {
+      "index": 36,
+      "word": "pessoas",
+      "startSec": 15.45,
+      "endSec": 15.925,
+      "startFrame": 464,
+      "endFrame": 478
+    },
+    {
+      "index": 37,
+      "word": "deixavam",
+      "startSec": 15.9375,
+      "endSec": 16.4,
+      "startFrame": 478,
+      "endFrame": 492
+    },
+    {
+      "index": 38,
+      "word": "seu",
+      "startSec": 16.4125,
+      "endSec": 16.625,
+      "startFrame": 492,
+      "endFrame": 499
+    },
+    {
+      "index": 39,
+      "word": "ouro",
+      "startSec": 16.6375,
+      "endSec": 16.8375,
+      "startFrame": 499,
+      "endFrame": 505
+    },
+    {
+      "index": 40,
+      "word": "guardado",
+      "startSec": 16.85,
+      "endSec": 17.375,
+      "startFrame": 506,
+      "endFrame": 521
+    },
+    {
+      "index": 41,
+      "word": "no",
+      "startSec": 17.3875,
+      "endSec": 17.5,
+      "startFrame": 522,
+      "endFrame": 525
+    },
+    {
+      "index": 42,
+      "word": "cofre",
+      "startSec": 17.5125,
+      "endSec": 17.875,
+      "startFrame": 525,
+      "endFrame": 536
+    },
+    {
+      "index": 43,
+      "word": "do",
+      "startSec": 17.8875,
+      "endSec": 17.975,
+      "startFrame": 537,
+      "endFrame": 539
+    },
+    {
+      "index": 44,
+      "word": "ourives",
+      "startSec": 17.9875,
+      "endSec": 18.4125,
+      "startFrame": 540,
+      "endFrame": 552
+    },
+    {
+      "index": 45,
+      "word": "local",
+      "startSec": 18.425,
+      "endSec": 18.8625,
+      "startFrame": 553,
+      "endFrame": 566
+    },
+    {
+      "index": 46,
+      "word": "pagando",
+      "startSec": 19.15,
+      "endSec": 19.575,
+      "startFrame": 574,
+      "endFrame": 587
+    },
+    {
+      "index": 47,
+      "word": "uma",
+      "startSec": 19.5875,
+      "endSec": 19.75,
+      "startFrame": 588,
+      "endFrame": 592
+    },
+    {
+      "index": 48,
+      "word": "pequena",
+      "startSec": 19.7625,
+      "endSec": 20.1875,
+      "startFrame": 593,
+      "endFrame": 606
+    },
+    {
+      "index": 49,
+      "word": "taxa",
+      "startSec": 20.2,
+      "endSec": 20.6,
+      "startFrame": 606,
+      "endFrame": 618
+    },
+    {
+      "index": 50,
+      "word": "Em",
+      "startSec": 21.4625,
+      "endSec": 21.6125,
+      "startFrame": 644,
+      "endFrame": 648
+    },
+    {
+      "index": 51,
+      "word": "troca",
+      "startSec": 21.625,
+      "endSec": 22.05,
+      "startFrame": 649,
+      "endFrame": 662
+    },
+    {
+      "index": 52,
+      "word": "ele",
+      "startSec": 22.275,
+      "endSec": 22.3875,
+      "startFrame": 668,
+      "endFrame": 672
+    },
+    {
+      "index": 53,
+      "word": "entregava",
+      "startSec": 22.4,
+      "endSec": 22.8875,
+      "startFrame": 672,
+      "endFrame": 687
+    },
+    {
+      "index": 54,
+      "word": "um",
+      "startSec": 22.9,
+      "endSec": 22.95,
+      "startFrame": 687,
+      "endFrame": 688
+    },
+    {
+      "index": 55,
+      "word": "recibo",
+      "startSec": 22.9625,
+      "endSec": 23.4,
+      "startFrame": 689,
+      "endFrame": 702
+    },
+    {
+      "index": 56,
+      "word": "de",
+      "startSec": 23.4125,
+      "endSec": 23.475,
+      "startFrame": 702,
+      "endFrame": 704
+    },
+    {
+      "index": 57,
+      "word": "papel",
+      "startSec": 23.4875,
+      "endSec": 23.8375,
+      "startFrame": 705,
+      "endFrame": 715
+    },
+    {
+      "index": 58,
+      "word": "dizendo",
+      "startSec": 23.85,
+      "endSec": 24.2625,
+      "startFrame": 716,
+      "endFrame": 728
+    },
+    {
+      "index": 59,
+      "word": "quanto",
+      "startSec": 24.275,
+      "endSec": 24.575,
+      "startFrame": 728,
+      "endFrame": 737
+    },
+    {
+      "index": 60,
+      "word": "ouro",
+      "startSec": 24.5875,
+      "endSec": 24.8125,
+      "startFrame": 738,
+      "endFrame": 744
+    },
+    {
+      "index": 61,
+      "word": "você",
+      "startSec": 24.825,
+      "endSec": 25.0875,
+      "startFrame": 745,
+      "endFrame": 753
+    },
+    {
+      "index": 62,
+      "word": "tinha",
+      "startSec": 25.1,
+      "endSec": 25.3875,
+      "startFrame": 753,
+      "endFrame": 762
+    },
+    {
+      "index": 63,
+      "word": "lá",
+      "startSec": 25.4,
+      "endSec": 25.525,
+      "startFrame": 762,
+      "endFrame": 766
+    },
+    {
+      "index": 64,
+      "word": "dentro",
+      "startSec": 25.5375,
+      "endSec": 25.975,
+      "startFrame": 766,
+      "endFrame": 779
+    },
+    {
+      "index": 65,
+      "word": "Como",
+      "startSec": 26.8375,
+      "endSec": 27.1125,
+      "startFrame": 805,
+      "endFrame": 813
+    },
+    {
+      "index": 66,
+      "word": "quase",
+      "startSec": 27.125,
+      "endSec": 27.5625,
+      "startFrame": 814,
+      "endFrame": 827
+    },
+    {
+      "index": 67,
+      "word": "toda",
+      "startSec": 27.575,
+      "endSec": 27.8,
+      "startFrame": 827,
+      "endFrame": 834
+    },
+    {
+      "index": 68,
+      "word": "a",
+      "startSec": 27.8125,
+      "endSec": 27.8375,
+      "startFrame": 834,
+      "endFrame": 835
+    },
+    {
+      "index": 69,
+      "word": "cidade",
+      "startSec": 27.85,
+      "endSec": 28.2625,
+      "startFrame": 836,
+      "endFrame": 848
+    },
+    {
+      "index": 70,
+      "word": "usava",
+      "startSec": 28.275,
+      "endSec": 28.6125,
+      "startFrame": 848,
+      "endFrame": 858
+    },
+    {
+      "index": 71,
+      "word": "o",
+      "startSec": 28.625,
+      "endSec": 28.65,
+      "startFrame": 859,
+      "endFrame": 860
+    },
+    {
+      "index": 72,
+      "word": "mesmo",
+      "startSec": 28.6625,
+      "endSec": 28.95,
+      "startFrame": 860,
+      "endFrame": 868
+    },
+    {
+      "index": 73,
+      "word": "ourives",
+      "startSec": 28.9625,
+      "endSec": 29.4625,
+      "startFrame": 869,
+      "endFrame": 884
+    },
+    {
+      "index": 74,
+      "word": "ninguém",
+      "startSec": 29.6875,
+      "endSec": 30.1125,
+      "startFrame": 891,
+      "endFrame": 903
+    },
+    {
+      "index": 75,
+      "word": "mais",
+      "startSec": 30.125,
+      "endSec": 30.35,
+      "startFrame": 904,
+      "endFrame": 910
+    },
+    {
+      "index": 76,
+      "word": "ia",
+      "startSec": 30.3625,
+      "endSec": 30.625,
+      "startFrame": 911,
+      "endFrame": 919
+    },
+    {
+      "index": 77,
+      "word": "buscar",
+      "startSec": 30.6375,
+      "endSec": 31.0375,
+      "startFrame": 919,
+      "endFrame": 931
+    },
+    {
+      "index": 78,
+      "word": "o",
+      "startSec": 31.05,
+      "endSec": 31.1,
+      "startFrame": 932,
+      "endFrame": 933
+    },
+    {
+      "index": 79,
+      "word": "ouro",
+      "startSec": 31.1125,
+      "endSec": 31.375,
+      "startFrame": 933,
+      "endFrame": 941
+    },
+    {
+      "index": 80,
+      "word": "físico",
+      "startSec": 31.3875,
+      "endSec": 31.8375,
+      "startFrame": 942,
+      "endFrame": 955
+    },
+    {
+      "index": 81,
+      "word": "para",
+      "startSec": 31.85,
+      "endSec": 32.0375,
+      "startFrame": 956,
+      "endFrame": 961
+    },
+    {
+      "index": 82,
+      "word": "pagar",
+      "startSec": 32.05,
+      "endSec": 32.325,
+      "startFrame": 961,
+      "endFrame": 970
+    },
+    {
+      "index": 83,
+      "word": "o",
+      "startSec": 32.3375,
+      "endSec": 32.375,
+      "startFrame": 970,
+      "endFrame": 971
+    },
+    {
+      "index": 84,
+      "word": "vizinho",
+      "startSec": 32.3875,
+      "endSec": 32.875,
+      "startFrame": 972,
+      "endFrame": 986
+    },
+    {
+      "index": 85,
+      "word": "Você",
+      "startSec": 33.7375,
+      "endSec": 34.1375,
+      "startFrame": 1012,
+      "endFrame": 1024
+    },
+    {
+      "index": 86,
+      "word": "só",
+      "startSec": 34.15,
+      "endSec": 34.3625,
+      "startFrame": 1024,
+      "endFrame": 1031
+    },
+    {
+      "index": 87,
+      "word": "entregava",
+      "startSec": 34.375,
+      "endSec": 34.925,
+      "startFrame": 1031,
+      "endFrame": 1048
+    },
+    {
+      "index": 88,
+      "word": "o",
+      "startSec": 34.9375,
+      "endSec": 34.95,
+      "startFrame": 1048,
+      "endFrame": 1049
+    },
+    {
+      "index": 89,
+      "word": "recibo",
+      "startSec": 34.9625,
+      "endSec": 35.5125,
+      "startFrame": 1049,
+      "endFrame": 1065
+    },
+    {
+      "index": 90,
+      "word": "Dez",
+      "startSec": 36.375,
+      "endSec": 36.7375,
+      "startFrame": 1091,
+      "endFrame": 1102
+    },
+    {
+      "index": 91,
+      "word": "vezes",
+      "startSec": 36.75,
+      "endSec": 37.0875,
+      "startFrame": 1102,
+      "endFrame": 1113
+    },
+    {
+      "index": 92,
+      "word": "mais",
+      "startSec": 37.1,
+      "endSec": 37.3375,
+      "startFrame": 1113,
+      "endFrame": 1120
+    },
+    {
+      "index": 93,
+      "word": "prático",
+      "startSec": 37.35,
+      "endSec": 37.875,
+      "startFrame": 1120,
+      "endFrame": 1136
+    },
+    {
+      "index": 94,
+      "word": "Só",
+      "startSec": 38.7375,
+      "endSec": 39.0375,
+      "startFrame": 1162,
+      "endFrame": 1171
+    },
+    {
+      "index": 95,
+      "word": "que",
+      "startSec": 39.05,
+      "endSec": 39.15,
+      "startFrame": 1172,
+      "endFrame": 1174
+    },
+    {
+      "index": 96,
+      "word": "numa",
+      "startSec": 39.1625,
+      "endSec": 39.375,
+      "startFrame": 1175,
+      "endFrame": 1181
+    },
+    {
+      "index": 97,
+      "word": "noite",
+      "startSec": 39.3875,
+      "endSec": 39.7125,
+      "startFrame": 1182,
+      "endFrame": 1191
+    },
+    {
+      "index": 98,
+      "word": "qualquer",
+      "startSec": 39.725,
+      "endSec": 40.175,
+      "startFrame": 1192,
+      "endFrame": 1205
+    },
+    {
+      "index": 99,
+      "word": "o",
+      "startSec": 40.4625,
+      "endSec": 40.4875,
+      "startFrame": 1214,
+      "endFrame": 1215
+    },
+    {
+      "index": 100,
+      "word": "ourives",
+      "startSec": 40.5,
+      "endSec": 40.9625,
+      "startFrame": 1215,
+      "endFrame": 1229
+    },
+    {
+      "index": 101,
+      "word": "deitou",
+      "startSec": 40.975,
+      "endSec": 41.2875,
+      "startFrame": 1229,
+      "endFrame": 1239
+    },
+    {
+      "index": 102,
+      "word": "na",
+      "startSec": 41.3,
+      "endSec": 41.425,
+      "startFrame": 1239,
+      "endFrame": 1243
+    },
+    {
+      "index": 103,
+      "word": "cama",
+      "startSec": 41.4375,
+      "endSec": 41.775,
+      "startFrame": 1243,
+      "endFrame": 1253
+    },
+    {
+      "index": 104,
+      "word": "e",
+      "startSec": 41.7875,
+      "endSec": 41.85,
+      "startFrame": 1254,
+      "endFrame": 1256
+    },
+    {
+      "index": 105,
+      "word": "teve",
+      "startSec": 41.8625,
+      "endSec": 42.075,
+      "startFrame": 1256,
+      "endFrame": 1262
+    },
+    {
+      "index": 106,
+      "word": "uma",
+      "startSec": 42.0875,
+      "endSec": 42.1875,
+      "startFrame": 1263,
+      "endFrame": 1266
+    },
+    {
+      "index": 107,
+      "word": "ideia",
+      "startSec": 42.2,
+      "endSec": 42.575,
+      "startFrame": 1266,
+      "endFrame": 1277
+    },
+    {
+      "index": 108,
+      "word": "que",
+      "startSec": 42.5875,
+      "endSec": 42.7,
+      "startFrame": 1278,
+      "endFrame": 1281
+    },
+    {
+      "index": 109,
+      "word": "mudou",
+      "startSec": 42.7125,
+      "endSec": 43.0375,
+      "startFrame": 1281,
+      "endFrame": 1291
+    },
+    {
+      "index": 110,
+      "word": "o",
+      "startSec": 43.05,
+      "endSec": 43.075,
+      "startFrame": 1292,
+      "endFrame": 1293
+    },
+    {
+      "index": 111,
+      "word": "mundo",
+      "startSec": 43.0875,
+      "endSec": 43.45,
+      "startFrame": 1293,
+      "endFrame": 1304
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.925,
+      "startFrame": 3,
+      "endFrame": 88,
+      "text": "Agora pula para Londres século dezessete",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.525,
+          "startFrame": 3,
+          "endFrame": 16
+        },
+        {
+          "index": 1,
+          "word": "pula",
+          "startSec": 0.5375,
+          "endSec": 0.825,
+          "startFrame": 16,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "para",
+          "startSec": 0.8375,
+          "endSec": 1.0,
+          "startFrame": 25,
+          "endFrame": 30
+        },
+        {
+          "index": 3,
+          "word": "Londres",
+          "startSec": 1.0125,
+          "endSec": 1.5375,
+          "startFrame": 30,
+          "endFrame": 46
+        },
+        {
+          "index": 4,
+          "word": "século",
+          "startSec": 1.7625,
+          "endSec": 2.2125,
+          "startFrame": 53,
+          "endFrame": 66
+        },
+        {
+          "index": 5,
+          "word": "dezessete",
+          "startSec": 2.225,
+          "endSec": 2.925,
+          "startFrame": 67,
+          "endFrame": 88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.7875,
+      "endSec": 6.825,
+      "startFrame": 114,
+      "endFrame": 205,
+      "text": "Mesmo padrão só que agora nasce o truque que controla o",
+      "words": [
+        {
+          "index": 6,
+          "word": "Mesmo",
+          "startSec": 3.7875,
+          "endSec": 4.2,
+          "startFrame": 114,
+          "endFrame": 126
+        },
+        {
+          "index": 7,
+          "word": "padrão",
+          "startSec": 4.2125,
+          "endSec": 4.6375,
+          "startFrame": 126,
+          "endFrame": 139
+        },
+        {
+          "index": 8,
+          "word": "só",
+          "startSec": 4.875,
+          "endSec": 5.0875,
+          "startFrame": 146,
+          "endFrame": 153
+        },
+        {
+          "index": 9,
+          "word": "que",
+          "startSec": 5.1,
+          "endSec": 5.1875,
+          "startFrame": 153,
+          "endFrame": 156
+        },
+        {
+          "index": 10,
+          "word": "agora",
+          "startSec": 5.2,
+          "endSec": 5.5,
+          "startFrame": 156,
+          "endFrame": 165
+        },
+        {
+          "index": 11,
+          "word": "nasce",
+          "startSec": 5.5125,
+          "endSec": 5.7625,
+          "startFrame": 165,
+          "endFrame": 173
+        },
+        {
+          "index": 12,
+          "word": "o",
+          "startSec": 5.775,
+          "endSec": 5.8125,
+          "startFrame": 173,
+          "endFrame": 174
+        },
+        {
+          "index": 13,
+          "word": "truque",
+          "startSec": 5.825,
+          "endSec": 6.1375,
+          "startFrame": 175,
+          "endFrame": 184
+        },
+        {
+          "index": 14,
+          "word": "que",
+          "startSec": 6.15,
+          "endSec": 6.25,
+          "startFrame": 184,
+          "endFrame": 188
+        },
+        {
+          "index": 15,
+          "word": "controla",
+          "startSec": 6.2625,
+          "endSec": 6.75,
+          "startFrame": 188,
+          "endFrame": 202
+        },
+        {
+          "index": 16,
+          "word": "o",
+          "startSec": 6.7625,
+          "endSec": 6.825,
+          "startFrame": 203,
+          "endFrame": 205
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.8375,
+      "endSec": 8.1,
+      "startFrame": 205,
+      "endFrame": 243,
+      "text": "seu dinheiro até hoje",
+      "words": [
+        {
+          "index": 17,
+          "word": "seu",
+          "startSec": 6.8375,
+          "endSec": 7.05,
+          "startFrame": 205,
+          "endFrame": 212
+        },
+        {
+          "index": 18,
+          "word": "dinheiro",
+          "startSec": 7.0625,
+          "endSec": 7.4375,
+          "startFrame": 212,
+          "endFrame": 223
+        },
+        {
+          "index": 19,
+          "word": "até",
+          "startSec": 7.45,
+          "endSec": 7.675,
+          "startFrame": 224,
+          "endFrame": 230
+        },
+        {
+          "index": 20,
+          "word": "hoje",
+          "startSec": 7.6875,
+          "endSec": 8.1,
+          "startFrame": 231,
+          "endFrame": 243
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.9625,
+      "endSec": 10.5125,
+      "startFrame": 269,
+      "endFrame": 315,
+      "text": "As ruas eram perigosas",
+      "words": [
+        {
+          "index": 21,
+          "word": "As",
+          "startSec": 8.9625,
+          "endSec": 9.175,
+          "startFrame": 269,
+          "endFrame": 275
+        },
+        {
+          "index": 22,
+          "word": "ruas",
+          "startSec": 9.1875,
+          "endSec": 9.4875,
+          "startFrame": 276,
+          "endFrame": 285
+        },
+        {
+          "index": 23,
+          "word": "eram",
+          "startSec": 9.5,
+          "endSec": 9.7625,
+          "startFrame": 285,
+          "endFrame": 293
+        },
+        {
+          "index": 24,
+          "word": "perigosas",
+          "startSec": 9.775,
+          "endSec": 10.5125,
+          "startFrame": 293,
+          "endFrame": 315
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.375,
+      "endSec": 14.0125,
+      "startFrame": 341,
+      "endFrame": 420,
+      "text": "Guardar ouro em casa era pedir para ser assaltado",
+      "words": [
+        {
+          "index": 25,
+          "word": "Guardar",
+          "startSec": 11.375,
+          "endSec": 11.825,
+          "startFrame": 341,
+          "endFrame": 355
+        },
+        {
+          "index": 26,
+          "word": "ouro",
+          "startSec": 11.8375,
+          "endSec": 12.025,
+          "startFrame": 355,
+          "endFrame": 361
+        },
+        {
+          "index": 27,
+          "word": "em",
+          "startSec": 12.0375,
+          "endSec": 12.1125,
+          "startFrame": 361,
+          "endFrame": 363
+        },
+        {
+          "index": 28,
+          "word": "casa",
+          "startSec": 12.125,
+          "endSec": 12.4875,
+          "startFrame": 364,
+          "endFrame": 375
+        },
+        {
+          "index": 29,
+          "word": "era",
+          "startSec": 12.5,
+          "endSec": 12.6375,
+          "startFrame": 375,
+          "endFrame": 379
+        },
+        {
+          "index": 30,
+          "word": "pedir",
+          "startSec": 12.65,
+          "endSec": 12.95,
+          "startFrame": 380,
+          "endFrame": 388
+        },
+        {
+          "index": 31,
+          "word": "para",
+          "startSec": 12.9625,
+          "endSec": 13.175,
+          "startFrame": 389,
+          "endFrame": 395
+        },
+        {
+          "index": 32,
+          "word": "ser",
+          "startSec": 13.1875,
+          "endSec": 13.3625,
+          "startFrame": 396,
+          "endFrame": 401
+        },
+        {
+          "index": 33,
+          "word": "assaltado",
+          "startSec": 13.375,
+          "endSec": 14.0125,
+          "startFrame": 401,
+          "endFrame": 420
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.875,
+      "endSec": 18.4125,
+      "startFrame": 446,
+      "endFrame": 552,
+      "text": "Então as pessoas deixavam seu ouro guardado no cofre do ourives",
+      "words": [
+        {
+          "index": 34,
+          "word": "Então",
+          "startSec": 14.875,
+          "endSec": 15.3125,
+          "startFrame": 446,
+          "endFrame": 459
+        },
+        {
+          "index": 35,
+          "word": "as",
+          "startSec": 15.325,
+          "endSec": 15.4375,
+          "startFrame": 460,
+          "endFrame": 463
+        },
+        {
+          "index": 36,
+          "word": "pessoas",
+          "startSec": 15.45,
+          "endSec": 15.925,
+          "startFrame": 464,
+          "endFrame": 478
+        },
+        {
+          "index": 37,
+          "word": "deixavam",
+          "startSec": 15.9375,
+          "endSec": 16.4,
+          "startFrame": 478,
+          "endFrame": 492
+        },
+        {
+          "index": 38,
+          "word": "seu",
+          "startSec": 16.4125,
+          "endSec": 16.625,
+          "startFrame": 492,
+          "endFrame": 499
+        },
+        {
+          "index": 39,
+          "word": "ouro",
+          "startSec": 16.6375,
+          "endSec": 16.8375,
+          "startFrame": 499,
+          "endFrame": 505
+        },
+        {
+          "index": 40,
+          "word": "guardado",
+          "startSec": 16.85,
+          "endSec": 17.375,
+          "startFrame": 506,
+          "endFrame": 521
+        },
+        {
+          "index": 41,
+          "word": "no",
+          "startSec": 17.3875,
+          "endSec": 17.5,
+          "startFrame": 522,
+          "endFrame": 525
+        },
+        {
+          "index": 42,
+          "word": "cofre",
+          "startSec": 17.5125,
+          "endSec": 17.875,
+          "startFrame": 525,
+          "endFrame": 536
+        },
+        {
+          "index": 43,
+          "word": "do",
+          "startSec": 17.8875,
+          "endSec": 17.975,
+          "startFrame": 537,
+          "endFrame": 539
+        },
+        {
+          "index": 44,
+          "word": "ourives",
+          "startSec": 17.9875,
+          "endSec": 18.4125,
+          "startFrame": 540,
+          "endFrame": 552
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.425,
+      "endSec": 20.6,
+      "startFrame": 553,
+      "endFrame": 618,
+      "text": "local pagando uma pequena taxa",
+      "words": [
+        {
+          "index": 45,
+          "word": "local",
+          "startSec": 18.425,
+          "endSec": 18.8625,
+          "startFrame": 553,
+          "endFrame": 566
+        },
+        {
+          "index": 46,
+          "word": "pagando",
+          "startSec": 19.15,
+          "endSec": 19.575,
+          "startFrame": 574,
+          "endFrame": 587
+        },
+        {
+          "index": 47,
+          "word": "uma",
+          "startSec": 19.5875,
+          "endSec": 19.75,
+          "startFrame": 588,
+          "endFrame": 592
+        },
+        {
+          "index": 48,
+          "word": "pequena",
+          "startSec": 19.7625,
+          "endSec": 20.1875,
+          "startFrame": 593,
+          "endFrame": 606
+        },
+        {
+          "index": 49,
+          "word": "taxa",
+          "startSec": 20.2,
+          "endSec": 20.6,
+          "startFrame": 606,
+          "endFrame": 618
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.4625,
+      "endSec": 24.8125,
+      "startFrame": 644,
+      "endFrame": 744,
+      "text": "Em troca ele entregava um recibo de papel dizendo quanto ouro",
+      "words": [
+        {
+          "index": 50,
+          "word": "Em",
+          "startSec": 21.4625,
+          "endSec": 21.6125,
+          "startFrame": 644,
+          "endFrame": 648
+        },
+        {
+          "index": 51,
+          "word": "troca",
+          "startSec": 21.625,
+          "endSec": 22.05,
+          "startFrame": 649,
+          "endFrame": 662
+        },
+        {
+          "index": 52,
+          "word": "ele",
+          "startSec": 22.275,
+          "endSec": 22.3875,
+          "startFrame": 668,
+          "endFrame": 672
+        },
+        {
+          "index": 53,
+          "word": "entregava",
+          "startSec": 22.4,
+          "endSec": 22.8875,
+          "startFrame": 672,
+          "endFrame": 687
+        },
+        {
+          "index": 54,
+          "word": "um",
+          "startSec": 22.9,
+          "endSec": 22.95,
+          "startFrame": 687,
+          "endFrame": 688
+        },
+        {
+          "index": 55,
+          "word": "recibo",
+          "startSec": 22.9625,
+          "endSec": 23.4,
+          "startFrame": 689,
+          "endFrame": 702
+        },
+        {
+          "index": 56,
+          "word": "de",
+          "startSec": 23.4125,
+          "endSec": 23.475,
+          "startFrame": 702,
+          "endFrame": 704
+        },
+        {
+          "index": 57,
+          "word": "papel",
+          "startSec": 23.4875,
+          "endSec": 23.8375,
+          "startFrame": 705,
+          "endFrame": 715
+        },
+        {
+          "index": 58,
+          "word": "dizendo",
+          "startSec": 23.85,
+          "endSec": 24.2625,
+          "startFrame": 716,
+          "endFrame": 728
+        },
+        {
+          "index": 59,
+          "word": "quanto",
+          "startSec": 24.275,
+          "endSec": 24.575,
+          "startFrame": 728,
+          "endFrame": 737
+        },
+        {
+          "index": 60,
+          "word": "ouro",
+          "startSec": 24.5875,
+          "endSec": 24.8125,
+          "startFrame": 738,
+          "endFrame": 744
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.825,
+      "endSec": 25.975,
+      "startFrame": 745,
+      "endFrame": 779,
+      "text": "você tinha lá dentro",
+      "words": [
+        {
+          "index": 61,
+          "word": "você",
+          "startSec": 24.825,
+          "endSec": 25.0875,
+          "startFrame": 745,
+          "endFrame": 753
+        },
+        {
+          "index": 62,
+          "word": "tinha",
+          "startSec": 25.1,
+          "endSec": 25.3875,
+          "startFrame": 753,
+          "endFrame": 762
+        },
+        {
+          "index": 63,
+          "word": "lá",
+          "startSec": 25.4,
+          "endSec": 25.525,
+          "startFrame": 762,
+          "endFrame": 766
+        },
+        {
+          "index": 64,
+          "word": "dentro",
+          "startSec": 25.5375,
+          "endSec": 25.975,
+          "startFrame": 766,
+          "endFrame": 779
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 26.8375,
+      "endSec": 30.35,
+      "startFrame": 805,
+      "endFrame": 910,
+      "text": "Como quase toda a cidade usava o mesmo ourives ninguém mais",
+      "words": [
+        {
+          "index": 65,
+          "word": "Como",
+          "startSec": 26.8375,
+          "endSec": 27.1125,
+          "startFrame": 805,
+          "endFrame": 813
+        },
+        {
+          "index": 66,
+          "word": "quase",
+          "startSec": 27.125,
+          "endSec": 27.5625,
+          "startFrame": 814,
+          "endFrame": 827
+        },
+        {
+          "index": 67,
+          "word": "toda",
+          "startSec": 27.575,
+          "endSec": 27.8,
+          "startFrame": 827,
+          "endFrame": 834
+        },
+        {
+          "index": 68,
+          "word": "a",
+          "startSec": 27.8125,
+          "endSec": 27.8375,
+          "startFrame": 834,
+          "endFrame": 835
+        },
+        {
+          "index": 69,
+          "word": "cidade",
+          "startSec": 27.85,
+          "endSec": 28.2625,
+          "startFrame": 836,
+          "endFrame": 848
+        },
+        {
+          "index": 70,
+          "word": "usava",
+          "startSec": 28.275,
+          "endSec": 28.6125,
+          "startFrame": 848,
+          "endFrame": 858
+        },
+        {
+          "index": 71,
+          "word": "o",
+          "startSec": 28.625,
+          "endSec": 28.65,
+          "startFrame": 859,
+          "endFrame": 860
+        },
+        {
+          "index": 72,
+          "word": "mesmo",
+          "startSec": 28.6625,
+          "endSec": 28.95,
+          "startFrame": 860,
+          "endFrame": 868
+        },
+        {
+          "index": 73,
+          "word": "ourives",
+          "startSec": 28.9625,
+          "endSec": 29.4625,
+          "startFrame": 869,
+          "endFrame": 884
+        },
+        {
+          "index": 74,
+          "word": "ninguém",
+          "startSec": 29.6875,
+          "endSec": 30.1125,
+          "startFrame": 891,
+          "endFrame": 903
+        },
+        {
+          "index": 75,
+          "word": "mais",
+          "startSec": 30.125,
+          "endSec": 30.35,
+          "startFrame": 904,
+          "endFrame": 910
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 30.3625,
+      "endSec": 32.875,
+      "startFrame": 911,
+      "endFrame": 986,
+      "text": "ia buscar o ouro físico para pagar o vizinho",
+      "words": [
+        {
+          "index": 76,
+          "word": "ia",
+          "startSec": 30.3625,
+          "endSec": 30.625,
+          "startFrame": 911,
+          "endFrame": 919
+        },
+        {
+          "index": 77,
+          "word": "buscar",
+          "startSec": 30.6375,
+          "endSec": 31.0375,
+          "startFrame": 919,
+          "endFrame": 931
+        },
+        {
+          "index": 78,
+          "word": "o",
+          "startSec": 31.05,
+          "endSec": 31.1,
+          "startFrame": 932,
+          "endFrame": 933
+        },
+        {
+          "index": 79,
+          "word": "ouro",
+          "startSec": 31.1125,
+          "endSec": 31.375,
+          "startFrame": 933,
+          "endFrame": 941
+        },
+        {
+          "index": 80,
+          "word": "físico",
+          "startSec": 31.3875,
+          "endSec": 31.8375,
+          "startFrame": 942,
+          "endFrame": 955
+        },
+        {
+          "index": 81,
+          "word": "para",
+          "startSec": 31.85,
+          "endSec": 32.0375,
+          "startFrame": 956,
+          "endFrame": 961
+        },
+        {
+          "index": 82,
+          "word": "pagar",
+          "startSec": 32.05,
+          "endSec": 32.325,
+          "startFrame": 961,
+          "endFrame": 970
+        },
+        {
+          "index": 83,
+          "word": "o",
+          "startSec": 32.3375,
+          "endSec": 32.375,
+          "startFrame": 970,
+          "endFrame": 971
+        },
+        {
+          "index": 84,
+          "word": "vizinho",
+          "startSec": 32.3875,
+          "endSec": 32.875,
+          "startFrame": 972,
+          "endFrame": 986
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 33.7375,
+      "endSec": 35.5125,
+      "startFrame": 1012,
+      "endFrame": 1065,
+      "text": "Você só entregava o recibo",
+      "words": [
+        {
+          "index": 85,
+          "word": "Você",
+          "startSec": 33.7375,
+          "endSec": 34.1375,
+          "startFrame": 1012,
+          "endFrame": 1024
+        },
+        {
+          "index": 86,
+          "word": "só",
+          "startSec": 34.15,
+          "endSec": 34.3625,
+          "startFrame": 1024,
+          "endFrame": 1031
+        },
+        {
+          "index": 87,
+          "word": "entregava",
+          "startSec": 34.375,
+          "endSec": 34.925,
+          "startFrame": 1031,
+          "endFrame": 1048
+        },
+        {
+          "index": 88,
+          "word": "o",
+          "startSec": 34.9375,
+          "endSec": 34.95,
+          "startFrame": 1048,
+          "endFrame": 1049
+        },
+        {
+          "index": 89,
+          "word": "recibo",
+          "startSec": 34.9625,
+          "endSec": 35.5125,
+          "startFrame": 1049,
+          "endFrame": 1065
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 36.375,
+      "endSec": 37.875,
+      "startFrame": 1091,
+      "endFrame": 1136,
+      "text": "Dez vezes mais prático",
+      "words": [
+        {
+          "index": 90,
+          "word": "Dez",
+          "startSec": 36.375,
+          "endSec": 36.7375,
+          "startFrame": 1091,
+          "endFrame": 1102
+        },
+        {
+          "index": 91,
+          "word": "vezes",
+          "startSec": 36.75,
+          "endSec": 37.0875,
+          "startFrame": 1102,
+          "endFrame": 1113
+        },
+        {
+          "index": 92,
+          "word": "mais",
+          "startSec": 37.1,
+          "endSec": 37.3375,
+          "startFrame": 1113,
+          "endFrame": 1120
+        },
+        {
+          "index": 93,
+          "word": "prático",
+          "startSec": 37.35,
+          "endSec": 37.875,
+          "startFrame": 1120,
+          "endFrame": 1136
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 38.7375,
+      "endSec": 41.85,
+      "startFrame": 1162,
+      "endFrame": 1256,
+      "text": "Só que numa noite qualquer o ourives deitou na cama e",
+      "words": [
+        {
+          "index": 94,
+          "word": "Só",
+          "startSec": 38.7375,
+          "endSec": 39.0375,
+          "startFrame": 1162,
+          "endFrame": 1171
+        },
+        {
+          "index": 95,
+          "word": "que",
+          "startSec": 39.05,
+          "endSec": 39.15,
+          "startFrame": 1172,
+          "endFrame": 1174
+        },
+        {
+          "index": 96,
+          "word": "numa",
+          "startSec": 39.1625,
+          "endSec": 39.375,
+          "startFrame": 1175,
+          "endFrame": 1181
+        },
+        {
+          "index": 97,
+          "word": "noite",
+          "startSec": 39.3875,
+          "endSec": 39.7125,
+          "startFrame": 1182,
+          "endFrame": 1191
+        },
+        {
+          "index": 98,
+          "word": "qualquer",
+          "startSec": 39.725,
+          "endSec": 40.175,
+          "startFrame": 1192,
+          "endFrame": 1205
+        },
+        {
+          "index": 99,
+          "word": "o",
+          "startSec": 40.4625,
+          "endSec": 40.4875,
+          "startFrame": 1214,
+          "endFrame": 1215
+        },
+        {
+          "index": 100,
+          "word": "ourives",
+          "startSec": 40.5,
+          "endSec": 40.9625,
+          "startFrame": 1215,
+          "endFrame": 1229
+        },
+        {
+          "index": 101,
+          "word": "deitou",
+          "startSec": 40.975,
+          "endSec": 41.2875,
+          "startFrame": 1229,
+          "endFrame": 1239
+        },
+        {
+          "index": 102,
+          "word": "na",
+          "startSec": 41.3,
+          "endSec": 41.425,
+          "startFrame": 1239,
+          "endFrame": 1243
+        },
+        {
+          "index": 103,
+          "word": "cama",
+          "startSec": 41.4375,
+          "endSec": 41.775,
+          "startFrame": 1243,
+          "endFrame": 1253
+        },
+        {
+          "index": 104,
+          "word": "e",
+          "startSec": 41.7875,
+          "endSec": 41.85,
+          "startFrame": 1254,
+          "endFrame": 1256
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 41.8625,
+      "endSec": 43.45,
+      "startFrame": 1256,
+      "endFrame": 1304,
+      "text": "teve uma ideia que mudou o mundo",
+      "words": [
+        {
+          "index": 105,
+          "word": "teve",
+          "startSec": 41.8625,
+          "endSec": 42.075,
+          "startFrame": 1256,
+          "endFrame": 1262
+        },
+        {
+          "index": 106,
+          "word": "uma",
+          "startSec": 42.0875,
+          "endSec": 42.1875,
+          "startFrame": 1263,
+          "endFrame": 1266
+        },
+        {
+          "index": 107,
+          "word": "ideia",
+          "startSec": 42.2,
+          "endSec": 42.575,
+          "startFrame": 1266,
+          "endFrame": 1277
+        },
+        {
+          "index": 108,
+          "word": "que",
+          "startSec": 42.5875,
+          "endSec": 42.7,
+          "startFrame": 1278,
+          "endFrame": 1281
+        },
+        {
+          "index": 109,
+          "word": "mudou",
+          "startSec": 42.7125,
+          "endSec": 43.0375,
+          "startFrame": 1281,
+          "endFrame": 1291
+        },
+        {
+          "index": 110,
+          "word": "o",
+          "startSec": 43.05,
+          "endSec": 43.075,
+          "startFrame": 1292,
+          "endFrame": 1293
+        },
+        {
+          "index": 111,
+          "word": "mundo",
+          "startSec": 43.0875,
+          "endSec": 43.45,
+          "startFrame": 1293,
+          "endFrame": 1304
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

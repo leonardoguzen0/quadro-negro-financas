@@ -1,0 +1,1896 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe14",
+  "slug": "clipe14",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe14.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 40.872,
+  "durationSeconds": 41.522,
+  "durationInFrames": 1246,
+  "text": "Sabe o que aconteceu com quem guardou dinheiro depois daquela noite? Se você tivesse cem dólares no bolso em setenta e um, hoje essa mesma nota compraria apenas oito dólares em produtos. Noventa e dois por cento do valor evaporou, enquanto o número impresso no papel continuou idêntico. E no Brasil o choque é ainda mais brutal. Quando o Plano Real nasceu em noventa e quatro, uma nota de cem reais enchia um carrinho inteiro de supermercado. Hoje, aqueles mesmos cem reais compram o equivalente a cerca de doze reais daquela época. Quase noventa por cento do seu trabalho guardado foi corroído em silêncio — sem ninguém encostar na sua carteira.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Sabe",
+      "startSec": 0.1,
+      "endSec": 0.4375,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "index": 1,
+      "word": "o",
+      "startSec": 0.45,
+      "endSec": 0.5,
+      "startFrame": 14,
+      "endFrame": 15
+    },
+    {
+      "index": 2,
+      "word": "que",
+      "startSec": 0.5125,
+      "endSec": 0.575,
+      "startFrame": 15,
+      "endFrame": 17
+    },
+    {
+      "index": 3,
+      "word": "aconteceu",
+      "startSec": 0.5875,
+      "endSec": 1.1375,
+      "startFrame": 18,
+      "endFrame": 34
+    },
+    {
+      "index": 4,
+      "word": "com",
+      "startSec": 1.15,
+      "endSec": 1.3125,
+      "startFrame": 34,
+      "endFrame": 39
+    },
+    {
+      "index": 5,
+      "word": "quem",
+      "startSec": 1.325,
+      "endSec": 1.525,
+      "startFrame": 40,
+      "endFrame": 46
+    },
+    {
+      "index": 6,
+      "word": "guardou",
+      "startSec": 1.5375,
+      "endSec": 1.9375,
+      "startFrame": 46,
+      "endFrame": 58
+    },
+    {
+      "index": 7,
+      "word": "dinheiro",
+      "startSec": 1.95,
+      "endSec": 2.3375,
+      "startFrame": 58,
+      "endFrame": 70
+    },
+    {
+      "index": 8,
+      "word": "depois",
+      "startSec": 2.35,
+      "endSec": 2.675,
+      "startFrame": 70,
+      "endFrame": 80
+    },
+    {
+      "index": 9,
+      "word": "daquela",
+      "startSec": 2.6875,
+      "endSec": 3.0125,
+      "startFrame": 81,
+      "endFrame": 90
+    },
+    {
+      "index": 10,
+      "word": "noite",
+      "startSec": 3.025,
+      "endSec": 3.45,
+      "startFrame": 91,
+      "endFrame": 104
+    },
+    {
+      "index": 11,
+      "word": "Se",
+      "startSec": 4.3125,
+      "endSec": 4.5125,
+      "startFrame": 129,
+      "endFrame": 135
+    },
+    {
+      "index": 12,
+      "word": "você",
+      "startSec": 4.525,
+      "endSec": 4.7625,
+      "startFrame": 136,
+      "endFrame": 143
+    },
+    {
+      "index": 13,
+      "word": "tivesse",
+      "startSec": 4.775,
+      "endSec": 5.2125,
+      "startFrame": 143,
+      "endFrame": 156
+    },
+    {
+      "index": 14,
+      "word": "cem",
+      "startSec": 5.225,
+      "endSec": 5.4875,
+      "startFrame": 157,
+      "endFrame": 165
+    },
+    {
+      "index": 15,
+      "word": "dólares",
+      "startSec": 5.5,
+      "endSec": 5.95,
+      "startFrame": 165,
+      "endFrame": 178
+    },
+    {
+      "index": 16,
+      "word": "no",
+      "startSec": 5.9625,
+      "endSec": 6.0625,
+      "startFrame": 179,
+      "endFrame": 182
+    },
+    {
+      "index": 17,
+      "word": "bolso",
+      "startSec": 6.075,
+      "endSec": 6.4125,
+      "startFrame": 182,
+      "endFrame": 192
+    },
+    {
+      "index": 18,
+      "word": "em",
+      "startSec": 6.425,
+      "endSec": 6.475,
+      "startFrame": 193,
+      "endFrame": 194
+    },
+    {
+      "index": 19,
+      "word": "setenta",
+      "startSec": 6.4875,
+      "endSec": 6.85,
+      "startFrame": 195,
+      "endFrame": 206
+    },
+    {
+      "index": 20,
+      "word": "e",
+      "startSec": 6.8625,
+      "endSec": 6.9,
+      "startFrame": 206,
+      "endFrame": 207
+    },
+    {
+      "index": 21,
+      "word": "um",
+      "startSec": 6.9125,
+      "endSec": 7.1,
+      "startFrame": 207,
+      "endFrame": 213
+    },
+    {
+      "index": 22,
+      "word": "hoje",
+      "startSec": 7.4125,
+      "endSec": 7.6375,
+      "startFrame": 222,
+      "endFrame": 229
+    },
+    {
+      "index": 23,
+      "word": "essa",
+      "startSec": 7.65,
+      "endSec": 7.8625,
+      "startFrame": 230,
+      "endFrame": 236
+    },
+    {
+      "index": 24,
+      "word": "mesma",
+      "startSec": 7.875,
+      "endSec": 8.175,
+      "startFrame": 236,
+      "endFrame": 245
+    },
+    {
+      "index": 25,
+      "word": "nota",
+      "startSec": 8.1875,
+      "endSec": 8.4875,
+      "startFrame": 246,
+      "endFrame": 255
+    },
+    {
+      "index": 26,
+      "word": "compraria",
+      "startSec": 8.5,
+      "endSec": 8.925,
+      "startFrame": 255,
+      "endFrame": 268
+    },
+    {
+      "index": 27,
+      "word": "apenas",
+      "startSec": 8.9375,
+      "endSec": 9.275,
+      "startFrame": 268,
+      "endFrame": 278
+    },
+    {
+      "index": 28,
+      "word": "oito",
+      "startSec": 9.2875,
+      "endSec": 9.65,
+      "startFrame": 279,
+      "endFrame": 290
+    },
+    {
+      "index": 29,
+      "word": "dólares",
+      "startSec": 9.6625,
+      "endSec": 10.05,
+      "startFrame": 290,
+      "endFrame": 302
+    },
+    {
+      "index": 30,
+      "word": "em",
+      "startSec": 10.0625,
+      "endSec": 10.2125,
+      "startFrame": 302,
+      "endFrame": 306
+    },
+    {
+      "index": 31,
+      "word": "produtos",
+      "startSec": 10.225,
+      "endSec": 10.875,
+      "startFrame": 307,
+      "endFrame": 326
+    },
+    {
+      "index": 32,
+      "word": "Noventa",
+      "startSec": 11.7375,
+      "endSec": 12.225,
+      "startFrame": 352,
+      "endFrame": 367
+    },
+    {
+      "index": 33,
+      "word": "e",
+      "startSec": 12.2375,
+      "endSec": 12.2625,
+      "startFrame": 367,
+      "endFrame": 368
+    },
+    {
+      "index": 34,
+      "word": "dois",
+      "startSec": 12.275,
+      "endSec": 12.45,
+      "startFrame": 368,
+      "endFrame": 374
+    },
+    {
+      "index": 35,
+      "word": "por",
+      "startSec": 12.4625,
+      "endSec": 12.625,
+      "startFrame": 374,
+      "endFrame": 379
+    },
+    {
+      "index": 36,
+      "word": "cento",
+      "startSec": 12.6375,
+      "endSec": 12.9625,
+      "startFrame": 379,
+      "endFrame": 389
+    },
+    {
+      "index": 37,
+      "word": "do",
+      "startSec": 12.975,
+      "endSec": 13.05,
+      "startFrame": 389,
+      "endFrame": 392
+    },
+    {
+      "index": 38,
+      "word": "valor",
+      "startSec": 13.0625,
+      "endSec": 13.3625,
+      "startFrame": 392,
+      "endFrame": 401
+    },
+    {
+      "index": 39,
+      "word": "evaporou",
+      "startSec": 13.375,
+      "endSec": 13.925,
+      "startFrame": 401,
+      "endFrame": 418
+    },
+    {
+      "index": 40,
+      "word": "enquanto",
+      "startSec": 14.2125,
+      "endSec": 14.6625,
+      "startFrame": 426,
+      "endFrame": 440
+    },
+    {
+      "index": 41,
+      "word": "o",
+      "startSec": 14.675,
+      "endSec": 14.6875,
+      "startFrame": 440,
+      "endFrame": 441
+    },
+    {
+      "index": 42,
+      "word": "número",
+      "startSec": 14.7,
+      "endSec": 14.9875,
+      "startFrame": 441,
+      "endFrame": 450
+    },
+    {
+      "index": 43,
+      "word": "impresso",
+      "startSec": 15.0,
+      "endSec": 15.4375,
+      "startFrame": 450,
+      "endFrame": 463
+    },
+    {
+      "index": 44,
+      "word": "no",
+      "startSec": 15.45,
+      "endSec": 15.5375,
+      "startFrame": 464,
+      "endFrame": 466
+    },
+    {
+      "index": 45,
+      "word": "papel",
+      "startSec": 15.55,
+      "endSec": 15.9,
+      "startFrame": 466,
+      "endFrame": 477
+    },
+    {
+      "index": 46,
+      "word": "continuou",
+      "startSec": 15.9125,
+      "endSec": 16.5,
+      "startFrame": 477,
+      "endFrame": 495
+    },
+    {
+      "index": 47,
+      "word": "idêntico",
+      "startSec": 16.5125,
+      "endSec": 17.0375,
+      "startFrame": 495,
+      "endFrame": 511
+    },
+    {
+      "index": 48,
+      "word": "E",
+      "startSec": 17.9,
+      "endSec": 18.0,
+      "startFrame": 537,
+      "endFrame": 540
+    },
+    {
+      "index": 49,
+      "word": "no",
+      "startSec": 18.0125,
+      "endSec": 18.1125,
+      "startFrame": 540,
+      "endFrame": 543
+    },
+    {
+      "index": 50,
+      "word": "Brasil",
+      "startSec": 18.125,
+      "endSec": 18.5625,
+      "startFrame": 544,
+      "endFrame": 557
+    },
+    {
+      "index": 51,
+      "word": "o",
+      "startSec": 18.575,
+      "endSec": 18.6,
+      "startFrame": 557,
+      "endFrame": 558
+    },
+    {
+      "index": 52,
+      "word": "choque",
+      "startSec": 18.6125,
+      "endSec": 19.025,
+      "startFrame": 558,
+      "endFrame": 571
+    },
+    {
+      "index": 53,
+      "word": "é",
+      "startSec": 19.0375,
+      "endSec": 19.075,
+      "startFrame": 571,
+      "endFrame": 572
+    },
+    {
+      "index": 54,
+      "word": "ainda",
+      "startSec": 19.0875,
+      "endSec": 19.4375,
+      "startFrame": 573,
+      "endFrame": 583
+    },
+    {
+      "index": 55,
+      "word": "mais",
+      "startSec": 19.45,
+      "endSec": 19.675,
+      "startFrame": 584,
+      "endFrame": 590
+    },
+    {
+      "index": 56,
+      "word": "brutal",
+      "startSec": 19.6875,
+      "endSec": 20.15,
+      "startFrame": 591,
+      "endFrame": 604
+    },
+    {
+      "index": 57,
+      "word": "Quando",
+      "startSec": 21.0125,
+      "endSec": 21.2875,
+      "startFrame": 630,
+      "endFrame": 639
+    },
+    {
+      "index": 58,
+      "word": "o",
+      "startSec": 21.3,
+      "endSec": 21.325,
+      "startFrame": 639,
+      "endFrame": 640
+    },
+    {
+      "index": 59,
+      "word": "Plano",
+      "startSec": 21.3375,
+      "endSec": 21.625,
+      "startFrame": 640,
+      "endFrame": 649
+    },
+    {
+      "index": 60,
+      "word": "Real",
+      "startSec": 21.6375,
+      "endSec": 21.9375,
+      "startFrame": 649,
+      "endFrame": 658
+    },
+    {
+      "index": 61,
+      "word": "nasceu",
+      "startSec": 21.95,
+      "endSec": 22.275,
+      "startFrame": 658,
+      "endFrame": 668
+    },
+    {
+      "index": 62,
+      "word": "em",
+      "startSec": 22.2875,
+      "endSec": 22.35,
+      "startFrame": 669,
+      "endFrame": 670
+    },
+    {
+      "index": 63,
+      "word": "noventa",
+      "startSec": 22.3625,
+      "endSec": 22.7125,
+      "startFrame": 671,
+      "endFrame": 681
+    },
+    {
+      "index": 64,
+      "word": "e",
+      "startSec": 22.725,
+      "endSec": 22.75,
+      "startFrame": 682,
+      "endFrame": 683
+    },
+    {
+      "index": 65,
+      "word": "quatro",
+      "startSec": 22.7625,
+      "endSec": 23.2,
+      "startFrame": 683,
+      "endFrame": 696
+    },
+    {
+      "index": 66,
+      "word": "uma",
+      "startSec": 23.525,
+      "endSec": 23.725,
+      "startFrame": 706,
+      "endFrame": 712
+    },
+    {
+      "index": 67,
+      "word": "nota",
+      "startSec": 23.7375,
+      "endSec": 24.1,
+      "startFrame": 712,
+      "endFrame": 723
+    },
+    {
+      "index": 68,
+      "word": "de",
+      "startSec": 24.1125,
+      "endSec": 24.225,
+      "startFrame": 723,
+      "endFrame": 727
+    },
+    {
+      "index": 69,
+      "word": "cem",
+      "startSec": 24.2375,
+      "endSec": 24.475,
+      "startFrame": 727,
+      "endFrame": 734
+    },
+    {
+      "index": 70,
+      "word": "reais",
+      "startSec": 24.4875,
+      "endSec": 24.8125,
+      "startFrame": 735,
+      "endFrame": 744
+    },
+    {
+      "index": 71,
+      "word": "enchia",
+      "startSec": 24.825,
+      "endSec": 25.225,
+      "startFrame": 745,
+      "endFrame": 757
+    },
+    {
+      "index": 72,
+      "word": "um",
+      "startSec": 25.2375,
+      "endSec": 25.3,
+      "startFrame": 757,
+      "endFrame": 759
+    },
+    {
+      "index": 73,
+      "word": "carrinho",
+      "startSec": 25.3125,
+      "endSec": 25.675,
+      "startFrame": 759,
+      "endFrame": 770
+    },
+    {
+      "index": 74,
+      "word": "inteiro",
+      "startSec": 25.6875,
+      "endSec": 26.1,
+      "startFrame": 771,
+      "endFrame": 783
+    },
+    {
+      "index": 75,
+      "word": "de",
+      "startSec": 26.1125,
+      "endSec": 26.2,
+      "startFrame": 783,
+      "endFrame": 786
+    },
+    {
+      "index": 76,
+      "word": "supermercado",
+      "startSec": 26.2125,
+      "endSec": 27.05,
+      "startFrame": 786,
+      "endFrame": 812
+    },
+    {
+      "index": 77,
+      "word": "Hoje",
+      "startSec": 27.9125,
+      "endSec": 28.325,
+      "startFrame": 837,
+      "endFrame": 850
+    },
+    {
+      "index": 78,
+      "word": "aqueles",
+      "startSec": 28.5375,
+      "endSec": 28.875,
+      "startFrame": 856,
+      "endFrame": 866
+    },
+    {
+      "index": 79,
+      "word": "mesmos",
+      "startSec": 28.8875,
+      "endSec": 29.3,
+      "startFrame": 867,
+      "endFrame": 879
+    },
+    {
+      "index": 80,
+      "word": "cem",
+      "startSec": 29.3125,
+      "endSec": 29.5125,
+      "startFrame": 879,
+      "endFrame": 885
+    },
+    {
+      "index": 81,
+      "word": "reais",
+      "startSec": 29.525,
+      "endSec": 29.9375,
+      "startFrame": 886,
+      "endFrame": 898
+    },
+    {
+      "index": 82,
+      "word": "compram",
+      "startSec": 29.95,
+      "endSec": 30.2875,
+      "startFrame": 898,
+      "endFrame": 909
+    },
+    {
+      "index": 83,
+      "word": "o",
+      "startSec": 30.3,
+      "endSec": 30.3625,
+      "startFrame": 909,
+      "endFrame": 911
+    },
+    {
+      "index": 84,
+      "word": "equivalente",
+      "startSec": 30.375,
+      "endSec": 30.925,
+      "startFrame": 911,
+      "endFrame": 928
+    },
+    {
+      "index": 85,
+      "word": "a",
+      "startSec": 30.9375,
+      "endSec": 30.975,
+      "startFrame": 928,
+      "endFrame": 929
+    },
+    {
+      "index": 86,
+      "word": "cerca",
+      "startSec": 30.9875,
+      "endSec": 31.3625,
+      "startFrame": 930,
+      "endFrame": 941
+    },
+    {
+      "index": 87,
+      "word": "de",
+      "startSec": 31.375,
+      "endSec": 31.4875,
+      "startFrame": 941,
+      "endFrame": 945
+    },
+    {
+      "index": 88,
+      "word": "doze",
+      "startSec": 31.5,
+      "endSec": 31.8625,
+      "startFrame": 945,
+      "endFrame": 956
+    },
+    {
+      "index": 89,
+      "word": "reais",
+      "startSec": 31.875,
+      "endSec": 32.25,
+      "startFrame": 956,
+      "endFrame": 968
+    },
+    {
+      "index": 90,
+      "word": "daquela",
+      "startSec": 32.2625,
+      "endSec": 32.65,
+      "startFrame": 968,
+      "endFrame": 980
+    },
+    {
+      "index": 91,
+      "word": "época",
+      "startSec": 32.6625,
+      "endSec": 33.0875,
+      "startFrame": 980,
+      "endFrame": 993
+    },
+    {
+      "index": 92,
+      "word": "Quase",
+      "startSec": 33.95,
+      "endSec": 34.3125,
+      "startFrame": 1019,
+      "endFrame": 1029
+    },
+    {
+      "index": 93,
+      "word": "noventa",
+      "startSec": 34.325,
+      "endSec": 34.75,
+      "startFrame": 1030,
+      "endFrame": 1042
+    },
+    {
+      "index": 94,
+      "word": "por",
+      "startSec": 34.7625,
+      "endSec": 34.9,
+      "startFrame": 1043,
+      "endFrame": 1047
+    },
+    {
+      "index": 95,
+      "word": "cento",
+      "startSec": 34.9125,
+      "endSec": 35.2375,
+      "startFrame": 1047,
+      "endFrame": 1057
+    },
+    {
+      "index": 96,
+      "word": "do",
+      "startSec": 35.25,
+      "endSec": 35.3375,
+      "startFrame": 1058,
+      "endFrame": 1060
+    },
+    {
+      "index": 97,
+      "word": "seu",
+      "startSec": 35.35,
+      "endSec": 35.5,
+      "startFrame": 1060,
+      "endFrame": 1065
+    },
+    {
+      "index": 98,
+      "word": "trabalho",
+      "startSec": 35.5125,
+      "endSec": 35.8375,
+      "startFrame": 1065,
+      "endFrame": 1075
+    },
+    {
+      "index": 99,
+      "word": "guardado",
+      "startSec": 35.85,
+      "endSec": 36.4,
+      "startFrame": 1076,
+      "endFrame": 1092
+    },
+    {
+      "index": 100,
+      "word": "foi",
+      "startSec": 36.4125,
+      "endSec": 36.575,
+      "startFrame": 1092,
+      "endFrame": 1097
+    },
+    {
+      "index": 101,
+      "word": "corroído",
+      "startSec": 36.5875,
+      "endSec": 37.0625,
+      "startFrame": 1098,
+      "endFrame": 1112
+    },
+    {
+      "index": 102,
+      "word": "em",
+      "startSec": 37.075,
+      "endSec": 37.1375,
+      "startFrame": 1112,
+      "endFrame": 1114
+    },
+    {
+      "index": 103,
+      "word": "silêncio",
+      "startSec": 37.15,
+      "endSec": 37.7125,
+      "startFrame": 1114,
+      "endFrame": 1131
+    },
+    {
+      "index": 104,
+      "word": "sem",
+      "startSec": 38.0,
+      "endSec": 38.2,
+      "startFrame": 1140,
+      "endFrame": 1146
+    },
+    {
+      "index": 105,
+      "word": "ninguém",
+      "startSec": 38.2125,
+      "endSec": 38.5875,
+      "startFrame": 1146,
+      "endFrame": 1158
+    },
+    {
+      "index": 106,
+      "word": "encostar",
+      "startSec": 38.6,
+      "endSec": 39.0875,
+      "startFrame": 1158,
+      "endFrame": 1173
+    },
+    {
+      "index": 107,
+      "word": "na",
+      "startSec": 39.1,
+      "endSec": 39.2,
+      "startFrame": 1173,
+      "endFrame": 1176
+    },
+    {
+      "index": 108,
+      "word": "sua",
+      "startSec": 39.2125,
+      "endSec": 39.4375,
+      "startFrame": 1176,
+      "endFrame": 1183
+    },
+    {
+      "index": 109,
+      "word": "carteira",
+      "startSec": 39.45,
+      "endSec": 40.0,
+      "startFrame": 1184,
+      "endFrame": 1200
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.45,
+      "startFrame": 3,
+      "endFrame": 104,
+      "text": "Sabe o que aconteceu com quem guardou dinheiro depois daquela noite",
+      "words": [
+        {
+          "index": 0,
+          "word": "Sabe",
+          "startSec": 0.1,
+          "endSec": 0.4375,
+          "startFrame": 3,
+          "endFrame": 13
+        },
+        {
+          "index": 1,
+          "word": "o",
+          "startSec": 0.45,
+          "endSec": 0.5,
+          "startFrame": 14,
+          "endFrame": 15
+        },
+        {
+          "index": 2,
+          "word": "que",
+          "startSec": 0.5125,
+          "endSec": 0.575,
+          "startFrame": 15,
+          "endFrame": 17
+        },
+        {
+          "index": 3,
+          "word": "aconteceu",
+          "startSec": 0.5875,
+          "endSec": 1.1375,
+          "startFrame": 18,
+          "endFrame": 34
+        },
+        {
+          "index": 4,
+          "word": "com",
+          "startSec": 1.15,
+          "endSec": 1.3125,
+          "startFrame": 34,
+          "endFrame": 39
+        },
+        {
+          "index": 5,
+          "word": "quem",
+          "startSec": 1.325,
+          "endSec": 1.525,
+          "startFrame": 40,
+          "endFrame": 46
+        },
+        {
+          "index": 6,
+          "word": "guardou",
+          "startSec": 1.5375,
+          "endSec": 1.9375,
+          "startFrame": 46,
+          "endFrame": 58
+        },
+        {
+          "index": 7,
+          "word": "dinheiro",
+          "startSec": 1.95,
+          "endSec": 2.3375,
+          "startFrame": 58,
+          "endFrame": 70
+        },
+        {
+          "index": 8,
+          "word": "depois",
+          "startSec": 2.35,
+          "endSec": 2.675,
+          "startFrame": 70,
+          "endFrame": 80
+        },
+        {
+          "index": 9,
+          "word": "daquela",
+          "startSec": 2.6875,
+          "endSec": 3.0125,
+          "startFrame": 81,
+          "endFrame": 90
+        },
+        {
+          "index": 10,
+          "word": "noite",
+          "startSec": 3.025,
+          "endSec": 3.45,
+          "startFrame": 91,
+          "endFrame": 104
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.3125,
+      "endSec": 7.1,
+      "startFrame": 129,
+      "endFrame": 213,
+      "text": "Se você tivesse cem dólares no bolso em setenta e um",
+      "words": [
+        {
+          "index": 11,
+          "word": "Se",
+          "startSec": 4.3125,
+          "endSec": 4.5125,
+          "startFrame": 129,
+          "endFrame": 135
+        },
+        {
+          "index": 12,
+          "word": "você",
+          "startSec": 4.525,
+          "endSec": 4.7625,
+          "startFrame": 136,
+          "endFrame": 143
+        },
+        {
+          "index": 13,
+          "word": "tivesse",
+          "startSec": 4.775,
+          "endSec": 5.2125,
+          "startFrame": 143,
+          "endFrame": 156
+        },
+        {
+          "index": 14,
+          "word": "cem",
+          "startSec": 5.225,
+          "endSec": 5.4875,
+          "startFrame": 157,
+          "endFrame": 165
+        },
+        {
+          "index": 15,
+          "word": "dólares",
+          "startSec": 5.5,
+          "endSec": 5.95,
+          "startFrame": 165,
+          "endFrame": 178
+        },
+        {
+          "index": 16,
+          "word": "no",
+          "startSec": 5.9625,
+          "endSec": 6.0625,
+          "startFrame": 179,
+          "endFrame": 182
+        },
+        {
+          "index": 17,
+          "word": "bolso",
+          "startSec": 6.075,
+          "endSec": 6.4125,
+          "startFrame": 182,
+          "endFrame": 192
+        },
+        {
+          "index": 18,
+          "word": "em",
+          "startSec": 6.425,
+          "endSec": 6.475,
+          "startFrame": 193,
+          "endFrame": 194
+        },
+        {
+          "index": 19,
+          "word": "setenta",
+          "startSec": 6.4875,
+          "endSec": 6.85,
+          "startFrame": 195,
+          "endFrame": 206
+        },
+        {
+          "index": 20,
+          "word": "e",
+          "startSec": 6.8625,
+          "endSec": 6.9,
+          "startFrame": 206,
+          "endFrame": 207
+        },
+        {
+          "index": 21,
+          "word": "um",
+          "startSec": 6.9125,
+          "endSec": 7.1,
+          "startFrame": 207,
+          "endFrame": 213
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.4125,
+      "endSec": 10.875,
+      "startFrame": 222,
+      "endFrame": 326,
+      "text": "hoje essa mesma nota compraria apenas oito dólares em produtos",
+      "words": [
+        {
+          "index": 22,
+          "word": "hoje",
+          "startSec": 7.4125,
+          "endSec": 7.6375,
+          "startFrame": 222,
+          "endFrame": 229
+        },
+        {
+          "index": 23,
+          "word": "essa",
+          "startSec": 7.65,
+          "endSec": 7.8625,
+          "startFrame": 230,
+          "endFrame": 236
+        },
+        {
+          "index": 24,
+          "word": "mesma",
+          "startSec": 7.875,
+          "endSec": 8.175,
+          "startFrame": 236,
+          "endFrame": 245
+        },
+        {
+          "index": 25,
+          "word": "nota",
+          "startSec": 8.1875,
+          "endSec": 8.4875,
+          "startFrame": 246,
+          "endFrame": 255
+        },
+        {
+          "index": 26,
+          "word": "compraria",
+          "startSec": 8.5,
+          "endSec": 8.925,
+          "startFrame": 255,
+          "endFrame": 268
+        },
+        {
+          "index": 27,
+          "word": "apenas",
+          "startSec": 8.9375,
+          "endSec": 9.275,
+          "startFrame": 268,
+          "endFrame": 278
+        },
+        {
+          "index": 28,
+          "word": "oito",
+          "startSec": 9.2875,
+          "endSec": 9.65,
+          "startFrame": 279,
+          "endFrame": 290
+        },
+        {
+          "index": 29,
+          "word": "dólares",
+          "startSec": 9.6625,
+          "endSec": 10.05,
+          "startFrame": 290,
+          "endFrame": 302
+        },
+        {
+          "index": 30,
+          "word": "em",
+          "startSec": 10.0625,
+          "endSec": 10.2125,
+          "startFrame": 302,
+          "endFrame": 306
+        },
+        {
+          "index": 31,
+          "word": "produtos",
+          "startSec": 10.225,
+          "endSec": 10.875,
+          "startFrame": 307,
+          "endFrame": 326
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 11.7375,
+      "endSec": 14.9875,
+      "startFrame": 352,
+      "endFrame": 450,
+      "text": "Noventa e dois por cento do valor evaporou enquanto o número",
+      "words": [
+        {
+          "index": 32,
+          "word": "Noventa",
+          "startSec": 11.7375,
+          "endSec": 12.225,
+          "startFrame": 352,
+          "endFrame": 367
+        },
+        {
+          "index": 33,
+          "word": "e",
+          "startSec": 12.2375,
+          "endSec": 12.2625,
+          "startFrame": 367,
+          "endFrame": 368
+        },
+        {
+          "index": 34,
+          "word": "dois",
+          "startSec": 12.275,
+          "endSec": 12.45,
+          "startFrame": 368,
+          "endFrame": 374
+        },
+        {
+          "index": 35,
+          "word": "por",
+          "startSec": 12.4625,
+          "endSec": 12.625,
+          "startFrame": 374,
+          "endFrame": 379
+        },
+        {
+          "index": 36,
+          "word": "cento",
+          "startSec": 12.6375,
+          "endSec": 12.9625,
+          "startFrame": 379,
+          "endFrame": 389
+        },
+        {
+          "index": 37,
+          "word": "do",
+          "startSec": 12.975,
+          "endSec": 13.05,
+          "startFrame": 389,
+          "endFrame": 392
+        },
+        {
+          "index": 38,
+          "word": "valor",
+          "startSec": 13.0625,
+          "endSec": 13.3625,
+          "startFrame": 392,
+          "endFrame": 401
+        },
+        {
+          "index": 39,
+          "word": "evaporou",
+          "startSec": 13.375,
+          "endSec": 13.925,
+          "startFrame": 401,
+          "endFrame": 418
+        },
+        {
+          "index": 40,
+          "word": "enquanto",
+          "startSec": 14.2125,
+          "endSec": 14.6625,
+          "startFrame": 426,
+          "endFrame": 440
+        },
+        {
+          "index": 41,
+          "word": "o",
+          "startSec": 14.675,
+          "endSec": 14.6875,
+          "startFrame": 440,
+          "endFrame": 441
+        },
+        {
+          "index": 42,
+          "word": "número",
+          "startSec": 14.7,
+          "endSec": 14.9875,
+          "startFrame": 441,
+          "endFrame": 450
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 15.0,
+      "endSec": 17.0375,
+      "startFrame": 450,
+      "endFrame": 511,
+      "text": "impresso no papel continuou idêntico",
+      "words": [
+        {
+          "index": 43,
+          "word": "impresso",
+          "startSec": 15.0,
+          "endSec": 15.4375,
+          "startFrame": 450,
+          "endFrame": 463
+        },
+        {
+          "index": 44,
+          "word": "no",
+          "startSec": 15.45,
+          "endSec": 15.5375,
+          "startFrame": 464,
+          "endFrame": 466
+        },
+        {
+          "index": 45,
+          "word": "papel",
+          "startSec": 15.55,
+          "endSec": 15.9,
+          "startFrame": 466,
+          "endFrame": 477
+        },
+        {
+          "index": 46,
+          "word": "continuou",
+          "startSec": 15.9125,
+          "endSec": 16.5,
+          "startFrame": 477,
+          "endFrame": 495
+        },
+        {
+          "index": 47,
+          "word": "idêntico",
+          "startSec": 16.5125,
+          "endSec": 17.0375,
+          "startFrame": 495,
+          "endFrame": 511
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 17.9,
+      "endSec": 20.15,
+      "startFrame": 537,
+      "endFrame": 604,
+      "text": "E no Brasil o choque é ainda mais brutal",
+      "words": [
+        {
+          "index": 48,
+          "word": "E",
+          "startSec": 17.9,
+          "endSec": 18.0,
+          "startFrame": 537,
+          "endFrame": 540
+        },
+        {
+          "index": 49,
+          "word": "no",
+          "startSec": 18.0125,
+          "endSec": 18.1125,
+          "startFrame": 540,
+          "endFrame": 543
+        },
+        {
+          "index": 50,
+          "word": "Brasil",
+          "startSec": 18.125,
+          "endSec": 18.5625,
+          "startFrame": 544,
+          "endFrame": 557
+        },
+        {
+          "index": 51,
+          "word": "o",
+          "startSec": 18.575,
+          "endSec": 18.6,
+          "startFrame": 557,
+          "endFrame": 558
+        },
+        {
+          "index": 52,
+          "word": "choque",
+          "startSec": 18.6125,
+          "endSec": 19.025,
+          "startFrame": 558,
+          "endFrame": 571
+        },
+        {
+          "index": 53,
+          "word": "é",
+          "startSec": 19.0375,
+          "endSec": 19.075,
+          "startFrame": 571,
+          "endFrame": 572
+        },
+        {
+          "index": 54,
+          "word": "ainda",
+          "startSec": 19.0875,
+          "endSec": 19.4375,
+          "startFrame": 573,
+          "endFrame": 583
+        },
+        {
+          "index": 55,
+          "word": "mais",
+          "startSec": 19.45,
+          "endSec": 19.675,
+          "startFrame": 584,
+          "endFrame": 590
+        },
+        {
+          "index": 56,
+          "word": "brutal",
+          "startSec": 19.6875,
+          "endSec": 20.15,
+          "startFrame": 591,
+          "endFrame": 604
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 21.0125,
+      "endSec": 24.1,
+      "startFrame": 630,
+      "endFrame": 723,
+      "text": "Quando o Plano Real nasceu em noventa e quatro uma nota",
+      "words": [
+        {
+          "index": 57,
+          "word": "Quando",
+          "startSec": 21.0125,
+          "endSec": 21.2875,
+          "startFrame": 630,
+          "endFrame": 639
+        },
+        {
+          "index": 58,
+          "word": "o",
+          "startSec": 21.3,
+          "endSec": 21.325,
+          "startFrame": 639,
+          "endFrame": 640
+        },
+        {
+          "index": 59,
+          "word": "Plano",
+          "startSec": 21.3375,
+          "endSec": 21.625,
+          "startFrame": 640,
+          "endFrame": 649
+        },
+        {
+          "index": 60,
+          "word": "Real",
+          "startSec": 21.6375,
+          "endSec": 21.9375,
+          "startFrame": 649,
+          "endFrame": 658
+        },
+        {
+          "index": 61,
+          "word": "nasceu",
+          "startSec": 21.95,
+          "endSec": 22.275,
+          "startFrame": 658,
+          "endFrame": 668
+        },
+        {
+          "index": 62,
+          "word": "em",
+          "startSec": 22.2875,
+          "endSec": 22.35,
+          "startFrame": 669,
+          "endFrame": 670
+        },
+        {
+          "index": 63,
+          "word": "noventa",
+          "startSec": 22.3625,
+          "endSec": 22.7125,
+          "startFrame": 671,
+          "endFrame": 681
+        },
+        {
+          "index": 64,
+          "word": "e",
+          "startSec": 22.725,
+          "endSec": 22.75,
+          "startFrame": 682,
+          "endFrame": 683
+        },
+        {
+          "index": 65,
+          "word": "quatro",
+          "startSec": 22.7625,
+          "endSec": 23.2,
+          "startFrame": 683,
+          "endFrame": 696
+        },
+        {
+          "index": 66,
+          "word": "uma",
+          "startSec": 23.525,
+          "endSec": 23.725,
+          "startFrame": 706,
+          "endFrame": 712
+        },
+        {
+          "index": 67,
+          "word": "nota",
+          "startSec": 23.7375,
+          "endSec": 24.1,
+          "startFrame": 712,
+          "endFrame": 723
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 24.1125,
+      "endSec": 27.05,
+      "startFrame": 723,
+      "endFrame": 812,
+      "text": "de cem reais enchia um carrinho inteiro de supermercado",
+      "words": [
+        {
+          "index": 68,
+          "word": "de",
+          "startSec": 24.1125,
+          "endSec": 24.225,
+          "startFrame": 723,
+          "endFrame": 727
+        },
+        {
+          "index": 69,
+          "word": "cem",
+          "startSec": 24.2375,
+          "endSec": 24.475,
+          "startFrame": 727,
+          "endFrame": 734
+        },
+        {
+          "index": 70,
+          "word": "reais",
+          "startSec": 24.4875,
+          "endSec": 24.8125,
+          "startFrame": 735,
+          "endFrame": 744
+        },
+        {
+          "index": 71,
+          "word": "enchia",
+          "startSec": 24.825,
+          "endSec": 25.225,
+          "startFrame": 745,
+          "endFrame": 757
+        },
+        {
+          "index": 72,
+          "word": "um",
+          "startSec": 25.2375,
+          "endSec": 25.3,
+          "startFrame": 757,
+          "endFrame": 759
+        },
+        {
+          "index": 73,
+          "word": "carrinho",
+          "startSec": 25.3125,
+          "endSec": 25.675,
+          "startFrame": 759,
+          "endFrame": 770
+        },
+        {
+          "index": 74,
+          "word": "inteiro",
+          "startSec": 25.6875,
+          "endSec": 26.1,
+          "startFrame": 771,
+          "endFrame": 783
+        },
+        {
+          "index": 75,
+          "word": "de",
+          "startSec": 26.1125,
+          "endSec": 26.2,
+          "startFrame": 783,
+          "endFrame": 786
+        },
+        {
+          "index": 76,
+          "word": "supermercado",
+          "startSec": 26.2125,
+          "endSec": 27.05,
+          "startFrame": 786,
+          "endFrame": 812
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 27.9125,
+      "endSec": 31.4875,
+      "startFrame": 837,
+      "endFrame": 945,
+      "text": "Hoje aqueles mesmos cem reais compram o equivalente a cerca de",
+      "words": [
+        {
+          "index": 77,
+          "word": "Hoje",
+          "startSec": 27.9125,
+          "endSec": 28.325,
+          "startFrame": 837,
+          "endFrame": 850
+        },
+        {
+          "index": 78,
+          "word": "aqueles",
+          "startSec": 28.5375,
+          "endSec": 28.875,
+          "startFrame": 856,
+          "endFrame": 866
+        },
+        {
+          "index": 79,
+          "word": "mesmos",
+          "startSec": 28.8875,
+          "endSec": 29.3,
+          "startFrame": 867,
+          "endFrame": 879
+        },
+        {
+          "index": 80,
+          "word": "cem",
+          "startSec": 29.3125,
+          "endSec": 29.5125,
+          "startFrame": 879,
+          "endFrame": 885
+        },
+        {
+          "index": 81,
+          "word": "reais",
+          "startSec": 29.525,
+          "endSec": 29.9375,
+          "startFrame": 886,
+          "endFrame": 898
+        },
+        {
+          "index": 82,
+          "word": "compram",
+          "startSec": 29.95,
+          "endSec": 30.2875,
+          "startFrame": 898,
+          "endFrame": 909
+        },
+        {
+          "index": 83,
+          "word": "o",
+          "startSec": 30.3,
+          "endSec": 30.3625,
+          "startFrame": 909,
+          "endFrame": 911
+        },
+        {
+          "index": 84,
+          "word": "equivalente",
+          "startSec": 30.375,
+          "endSec": 30.925,
+          "startFrame": 911,
+          "endFrame": 928
+        },
+        {
+          "index": 85,
+          "word": "a",
+          "startSec": 30.9375,
+          "endSec": 30.975,
+          "startFrame": 928,
+          "endFrame": 929
+        },
+        {
+          "index": 86,
+          "word": "cerca",
+          "startSec": 30.9875,
+          "endSec": 31.3625,
+          "startFrame": 930,
+          "endFrame": 941
+        },
+        {
+          "index": 87,
+          "word": "de",
+          "startSec": 31.375,
+          "endSec": 31.4875,
+          "startFrame": 941,
+          "endFrame": 945
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 31.5,
+      "endSec": 33.0875,
+      "startFrame": 945,
+      "endFrame": 993,
+      "text": "doze reais daquela época",
+      "words": [
+        {
+          "index": 88,
+          "word": "doze",
+          "startSec": 31.5,
+          "endSec": 31.8625,
+          "startFrame": 945,
+          "endFrame": 956
+        },
+        {
+          "index": 89,
+          "word": "reais",
+          "startSec": 31.875,
+          "endSec": 32.25,
+          "startFrame": 956,
+          "endFrame": 968
+        },
+        {
+          "index": 90,
+          "word": "daquela",
+          "startSec": 32.2625,
+          "endSec": 32.65,
+          "startFrame": 968,
+          "endFrame": 980
+        },
+        {
+          "index": 91,
+          "word": "época",
+          "startSec": 32.6625,
+          "endSec": 33.0875,
+          "startFrame": 980,
+          "endFrame": 993
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 33.95,
+      "endSec": 37.1375,
+      "startFrame": 1019,
+      "endFrame": 1114,
+      "text": "Quase noventa por cento do seu trabalho guardado foi corroído em",
+      "words": [
+        {
+          "index": 92,
+          "word": "Quase",
+          "startSec": 33.95,
+          "endSec": 34.3125,
+          "startFrame": 1019,
+          "endFrame": 1029
+        },
+        {
+          "index": 93,
+          "word": "noventa",
+          "startSec": 34.325,
+          "endSec": 34.75,
+          "startFrame": 1030,
+          "endFrame": 1042
+        },
+        {
+          "index": 94,
+          "word": "por",
+          "startSec": 34.7625,
+          "endSec": 34.9,
+          "startFrame": 1043,
+          "endFrame": 1047
+        },
+        {
+          "index": 95,
+          "word": "cento",
+          "startSec": 34.9125,
+          "endSec": 35.2375,
+          "startFrame": 1047,
+          "endFrame": 1057
+        },
+        {
+          "index": 96,
+          "word": "do",
+          "startSec": 35.25,
+          "endSec": 35.3375,
+          "startFrame": 1058,
+          "endFrame": 1060
+        },
+        {
+          "index": 97,
+          "word": "seu",
+          "startSec": 35.35,
+          "endSec": 35.5,
+          "startFrame": 1060,
+          "endFrame": 1065
+        },
+        {
+          "index": 98,
+          "word": "trabalho",
+          "startSec": 35.5125,
+          "endSec": 35.8375,
+          "startFrame": 1065,
+          "endFrame": 1075
+        },
+        {
+          "index": 99,
+          "word": "guardado",
+          "startSec": 35.85,
+          "endSec": 36.4,
+          "startFrame": 1076,
+          "endFrame": 1092
+        },
+        {
+          "index": 100,
+          "word": "foi",
+          "startSec": 36.4125,
+          "endSec": 36.575,
+          "startFrame": 1092,
+          "endFrame": 1097
+        },
+        {
+          "index": 101,
+          "word": "corroído",
+          "startSec": 36.5875,
+          "endSec": 37.0625,
+          "startFrame": 1098,
+          "endFrame": 1112
+        },
+        {
+          "index": 102,
+          "word": "em",
+          "startSec": 37.075,
+          "endSec": 37.1375,
+          "startFrame": 1112,
+          "endFrame": 1114
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 37.15,
+      "endSec": 40.0,
+      "startFrame": 1114,
+      "endFrame": 1200,
+      "text": "silêncio sem ninguém encostar na sua carteira",
+      "words": [
+        {
+          "index": 103,
+          "word": "silêncio",
+          "startSec": 37.15,
+          "endSec": 37.7125,
+          "startFrame": 1114,
+          "endFrame": 1131
+        },
+        {
+          "index": 104,
+          "word": "sem",
+          "startSec": 38.0,
+          "endSec": 38.2,
+          "startFrame": 1140,
+          "endFrame": 1146
+        },
+        {
+          "index": 105,
+          "word": "ninguém",
+          "startSec": 38.2125,
+          "endSec": 38.5875,
+          "startFrame": 1146,
+          "endFrame": 1158
+        },
+        {
+          "index": 106,
+          "word": "encostar",
+          "startSec": 38.6,
+          "endSec": 39.0875,
+          "startFrame": 1158,
+          "endFrame": 1173
+        },
+        {
+          "index": 107,
+          "word": "na",
+          "startSec": 39.1,
+          "endSec": 39.2,
+          "startFrame": 1173,
+          "endFrame": 1176
+        },
+        {
+          "index": 108,
+          "word": "sua",
+          "startSec": 39.2125,
+          "endSec": 39.4375,
+          "startFrame": 1176,
+          "endFrame": 1183
+        },
+        {
+          "index": 109,
+          "word": "carteira",
+          "startSec": 39.45,
+          "endSec": 40.0,
+          "startFrame": 1184,
+          "endFrame": 1200
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

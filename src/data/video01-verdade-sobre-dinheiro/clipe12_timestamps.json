@@ -1,0 +1,1912 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe12",
+  "slug": "clipe12",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe12.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 42.792,
+  "durationSeconds": 43.442,
+  "durationInFrames": 1303,
+  "text": "Assim nasceu o Banco da Inglaterra. Um grupo de banqueiros emprestou dinheiro à coroa e, em troca, ganhou uma licença oficial do rei para emitir papel-moeda — lastreado não em ouro de verdade, mas na promessa do rei de pagar de volta. O ourives criava dinheiro do nada e chamava de recibo. O banco criava dinheiro do nada e chamava de cédula bancária. Nome diferente, exatamente o mesmo golpe. A fraude não foi encerrada; ela ganhou uma coroa na cabeça. E quase todos os países do planeta copiaram esse modelo. Todo banco em que você já pisou na vida roda hoje em cima do sistema que aquele ourives inventou sem conseguir dormir.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Assim",
+      "startSec": 0.1,
+      "endSec": 0.55,
+      "startFrame": 3,
+      "endFrame": 16
+    },
+    {
+      "index": 1,
+      "word": "nasceu",
+      "startSec": 0.5625,
+      "endSec": 0.95,
+      "startFrame": 17,
+      "endFrame": 28
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 0.9625,
+      "endSec": 1.0125,
+      "startFrame": 29,
+      "endFrame": 30
+    },
+    {
+      "index": 3,
+      "word": "Banco",
+      "startSec": 1.025,
+      "endSec": 1.375,
+      "startFrame": 31,
+      "endFrame": 41
+    },
+    {
+      "index": 4,
+      "word": "da",
+      "startSec": 1.3875,
+      "endSec": 1.45,
+      "startFrame": 42,
+      "endFrame": 44
+    },
+    {
+      "index": 5,
+      "word": "Inglaterra",
+      "startSec": 1.4625,
+      "endSec": 2.175,
+      "startFrame": 44,
+      "endFrame": 65
+    },
+    {
+      "index": 6,
+      "word": "Um",
+      "startSec": 3.0375,
+      "endSec": 3.2,
+      "startFrame": 91,
+      "endFrame": 96
+    },
+    {
+      "index": 7,
+      "word": "grupo",
+      "startSec": 3.2125,
+      "endSec": 3.5375,
+      "startFrame": 96,
+      "endFrame": 106
+    },
+    {
+      "index": 8,
+      "word": "de",
+      "startSec": 3.55,
+      "endSec": 3.6125,
+      "startFrame": 106,
+      "endFrame": 108
+    },
+    {
+      "index": 9,
+      "word": "banqueiros",
+      "startSec": 3.625,
+      "endSec": 4.0875,
+      "startFrame": 109,
+      "endFrame": 123
+    },
+    {
+      "index": 10,
+      "word": "emprestou",
+      "startSec": 4.1,
+      "endSec": 4.6125,
+      "startFrame": 123,
+      "endFrame": 138
+    },
+    {
+      "index": 11,
+      "word": "dinheiro",
+      "startSec": 4.625,
+      "endSec": 4.9875,
+      "startFrame": 139,
+      "endFrame": 150
+    },
+    {
+      "index": 12,
+      "word": "à",
+      "startSec": 5.0,
+      "endSec": 5.0375,
+      "startFrame": 150,
+      "endFrame": 151
+    },
+    {
+      "index": 13,
+      "word": "coroa",
+      "startSec": 5.05,
+      "endSec": 5.4375,
+      "startFrame": 152,
+      "endFrame": 163
+    },
+    {
+      "index": 14,
+      "word": "e",
+      "startSec": 5.45,
+      "endSec": 5.525,
+      "startFrame": 164,
+      "endFrame": 166
+    },
+    {
+      "index": 15,
+      "word": "em",
+      "startSec": 5.7375,
+      "endSec": 5.8625,
+      "startFrame": 172,
+      "endFrame": 176
+    },
+    {
+      "index": 16,
+      "word": "troca",
+      "startSec": 5.875,
+      "endSec": 6.2625,
+      "startFrame": 176,
+      "endFrame": 188
+    },
+    {
+      "index": 17,
+      "word": "ganhou",
+      "startSec": 6.575,
+      "endSec": 6.9,
+      "startFrame": 197,
+      "endFrame": 207
+    },
+    {
+      "index": 18,
+      "word": "uma",
+      "startSec": 6.9125,
+      "endSec": 7.025,
+      "startFrame": 207,
+      "endFrame": 211
+    },
+    {
+      "index": 19,
+      "word": "licença",
+      "startSec": 7.0375,
+      "endSec": 7.5375,
+      "startFrame": 211,
+      "endFrame": 226
+    },
+    {
+      "index": 20,
+      "word": "oficial",
+      "startSec": 7.55,
+      "endSec": 8.0375,
+      "startFrame": 226,
+      "endFrame": 241
+    },
+    {
+      "index": 21,
+      "word": "do",
+      "startSec": 8.05,
+      "endSec": 8.1375,
+      "startFrame": 242,
+      "endFrame": 244
+    },
+    {
+      "index": 22,
+      "word": "rei",
+      "startSec": 8.15,
+      "endSec": 8.375,
+      "startFrame": 244,
+      "endFrame": 251
+    },
+    {
+      "index": 23,
+      "word": "para",
+      "startSec": 8.3875,
+      "endSec": 8.5375,
+      "startFrame": 252,
+      "endFrame": 256
+    },
+    {
+      "index": 24,
+      "word": "emitir",
+      "startSec": 8.55,
+      "endSec": 8.8875,
+      "startFrame": 256,
+      "endFrame": 267
+    },
+    {
+      "index": 25,
+      "word": "papel-moeda",
+      "startSec": 8.9,
+      "endSec": 9.6125,
+      "startFrame": 267,
+      "endFrame": 288
+    },
+    {
+      "index": 26,
+      "word": "lastreado",
+      "startSec": 9.925,
+      "endSec": 10.55,
+      "startFrame": 298,
+      "endFrame": 316
+    },
+    {
+      "index": 27,
+      "word": "não",
+      "startSec": 10.5625,
+      "endSec": 10.8,
+      "startFrame": 317,
+      "endFrame": 324
+    },
+    {
+      "index": 28,
+      "word": "em",
+      "startSec": 10.8125,
+      "endSec": 10.9375,
+      "startFrame": 324,
+      "endFrame": 328
+    },
+    {
+      "index": 29,
+      "word": "ouro",
+      "startSec": 10.95,
+      "endSec": 11.2,
+      "startFrame": 328,
+      "endFrame": 336
+    },
+    {
+      "index": 30,
+      "word": "de",
+      "startSec": 11.2125,
+      "endSec": 11.2875,
+      "startFrame": 336,
+      "endFrame": 339
+    },
+    {
+      "index": 31,
+      "word": "verdade",
+      "startSec": 11.3,
+      "endSec": 11.8375,
+      "startFrame": 339,
+      "endFrame": 355
+    },
+    {
+      "index": 32,
+      "word": "mas",
+      "startSec": 12.15,
+      "endSec": 12.3375,
+      "startFrame": 364,
+      "endFrame": 370
+    },
+    {
+      "index": 33,
+      "word": "na",
+      "startSec": 12.35,
+      "endSec": 12.45,
+      "startFrame": 370,
+      "endFrame": 374
+    },
+    {
+      "index": 34,
+      "word": "promessa",
+      "startSec": 12.4625,
+      "endSec": 12.9125,
+      "startFrame": 374,
+      "endFrame": 387
+    },
+    {
+      "index": 35,
+      "word": "do",
+      "startSec": 12.925,
+      "endSec": 13.025,
+      "startFrame": 388,
+      "endFrame": 391
+    },
+    {
+      "index": 36,
+      "word": "rei",
+      "startSec": 13.0375,
+      "endSec": 13.2625,
+      "startFrame": 391,
+      "endFrame": 398
+    },
+    {
+      "index": 37,
+      "word": "de",
+      "startSec": 13.275,
+      "endSec": 13.3875,
+      "startFrame": 398,
+      "endFrame": 402
+    },
+    {
+      "index": 38,
+      "word": "pagar",
+      "startSec": 13.4,
+      "endSec": 13.725,
+      "startFrame": 402,
+      "endFrame": 412
+    },
+    {
+      "index": 39,
+      "word": "de",
+      "startSec": 13.7375,
+      "endSec": 13.8375,
+      "startFrame": 412,
+      "endFrame": 415
+    },
+    {
+      "index": 40,
+      "word": "volta",
+      "startSec": 13.85,
+      "endSec": 14.2375,
+      "startFrame": 416,
+      "endFrame": 427
+    },
+    {
+      "index": 41,
+      "word": "O",
+      "startSec": 15.1,
+      "endSec": 15.175,
+      "startFrame": 453,
+      "endFrame": 455
+    },
+    {
+      "index": 42,
+      "word": "ourives",
+      "startSec": 15.1875,
+      "endSec": 15.6625,
+      "startFrame": 456,
+      "endFrame": 470
+    },
+    {
+      "index": 43,
+      "word": "criava",
+      "startSec": 15.675,
+      "endSec": 16.1,
+      "startFrame": 470,
+      "endFrame": 483
+    },
+    {
+      "index": 44,
+      "word": "dinheiro",
+      "startSec": 16.1125,
+      "endSec": 16.5625,
+      "startFrame": 483,
+      "endFrame": 497
+    },
+    {
+      "index": 45,
+      "word": "do",
+      "startSec": 16.575,
+      "endSec": 16.6875,
+      "startFrame": 497,
+      "endFrame": 501
+    },
+    {
+      "index": 46,
+      "word": "nada",
+      "startSec": 16.7,
+      "endSec": 17.075,
+      "startFrame": 501,
+      "endFrame": 512
+    },
+    {
+      "index": 47,
+      "word": "e",
+      "startSec": 17.0875,
+      "endSec": 17.125,
+      "startFrame": 513,
+      "endFrame": 514
+    },
+    {
+      "index": 48,
+      "word": "chamava",
+      "startSec": 17.1375,
+      "endSec": 17.6,
+      "startFrame": 514,
+      "endFrame": 528
+    },
+    {
+      "index": 49,
+      "word": "de",
+      "startSec": 17.6125,
+      "endSec": 17.7,
+      "startFrame": 528,
+      "endFrame": 531
+    },
+    {
+      "index": 50,
+      "word": "recibo",
+      "startSec": 17.7125,
+      "endSec": 18.2625,
+      "startFrame": 531,
+      "endFrame": 548
+    },
+    {
+      "index": 51,
+      "word": "O",
+      "startSec": 19.125,
+      "endSec": 19.2625,
+      "startFrame": 574,
+      "endFrame": 578
+    },
+    {
+      "index": 52,
+      "word": "banco",
+      "startSec": 19.275,
+      "endSec": 19.675,
+      "startFrame": 578,
+      "endFrame": 590
+    },
+    {
+      "index": 53,
+      "word": "criava",
+      "startSec": 19.6875,
+      "endSec": 20.0875,
+      "startFrame": 591,
+      "endFrame": 603
+    },
+    {
+      "index": 54,
+      "word": "dinheiro",
+      "startSec": 20.1,
+      "endSec": 20.5125,
+      "startFrame": 603,
+      "endFrame": 615
+    },
+    {
+      "index": 55,
+      "word": "do",
+      "startSec": 20.525,
+      "endSec": 20.6375,
+      "startFrame": 616,
+      "endFrame": 619
+    },
+    {
+      "index": 56,
+      "word": "nada",
+      "startSec": 20.65,
+      "endSec": 21.0125,
+      "startFrame": 620,
+      "endFrame": 630
+    },
+    {
+      "index": 57,
+      "word": "e",
+      "startSec": 21.025,
+      "endSec": 21.075,
+      "startFrame": 631,
+      "endFrame": 632
+    },
+    {
+      "index": 58,
+      "word": "chamava",
+      "startSec": 21.0875,
+      "endSec": 21.575,
+      "startFrame": 633,
+      "endFrame": 647
+    },
+    {
+      "index": 59,
+      "word": "de",
+      "startSec": 21.5875,
+      "endSec": 21.6875,
+      "startFrame": 648,
+      "endFrame": 651
+    },
+    {
+      "index": 60,
+      "word": "cédula",
+      "startSec": 21.7,
+      "endSec": 22.2,
+      "startFrame": 651,
+      "endFrame": 666
+    },
+    {
+      "index": 61,
+      "word": "bancária",
+      "startSec": 22.2125,
+      "endSec": 22.7875,
+      "startFrame": 666,
+      "endFrame": 684
+    },
+    {
+      "index": 62,
+      "word": "Nome",
+      "startSec": 23.65,
+      "endSec": 24.0,
+      "startFrame": 710,
+      "endFrame": 720
+    },
+    {
+      "index": 63,
+      "word": "diferente",
+      "startSec": 24.0125,
+      "endSec": 24.6625,
+      "startFrame": 720,
+      "endFrame": 740
+    },
+    {
+      "index": 64,
+      "word": "exatamente",
+      "startSec": 24.8625,
+      "endSec": 25.55,
+      "startFrame": 746,
+      "endFrame": 766
+    },
+    {
+      "index": 65,
+      "word": "o",
+      "startSec": 25.5625,
+      "endSec": 25.5875,
+      "startFrame": 767,
+      "endFrame": 768
+    },
+    {
+      "index": 66,
+      "word": "mesmo",
+      "startSec": 25.6,
+      "endSec": 25.975,
+      "startFrame": 768,
+      "endFrame": 779
+    },
+    {
+      "index": 67,
+      "word": "golpe",
+      "startSec": 25.9875,
+      "endSec": 26.425,
+      "startFrame": 780,
+      "endFrame": 793
+    },
+    {
+      "index": 68,
+      "word": "A",
+      "startSec": 27.2875,
+      "endSec": 27.4125,
+      "startFrame": 819,
+      "endFrame": 822
+    },
+    {
+      "index": 69,
+      "word": "fraude",
+      "startSec": 27.425,
+      "endSec": 27.8375,
+      "startFrame": 823,
+      "endFrame": 835
+    },
+    {
+      "index": 70,
+      "word": "não",
+      "startSec": 27.85,
+      "endSec": 28.0,
+      "startFrame": 836,
+      "endFrame": 840
+    },
+    {
+      "index": 71,
+      "word": "foi",
+      "startSec": 28.0125,
+      "endSec": 28.1625,
+      "startFrame": 840,
+      "endFrame": 845
+    },
+    {
+      "index": 72,
+      "word": "encerrada",
+      "startSec": 28.175,
+      "endSec": 28.8,
+      "startFrame": 845,
+      "endFrame": 864
+    },
+    {
+      "index": 73,
+      "word": "ela",
+      "startSec": 29.0625,
+      "endSec": 29.25,
+      "startFrame": 872,
+      "endFrame": 878
+    },
+    {
+      "index": 74,
+      "word": "ganhou",
+      "startSec": 29.2625,
+      "endSec": 29.55,
+      "startFrame": 878,
+      "endFrame": 886
+    },
+    {
+      "index": 75,
+      "word": "uma",
+      "startSec": 29.5625,
+      "endSec": 29.7,
+      "startFrame": 887,
+      "endFrame": 891
+    },
+    {
+      "index": 76,
+      "word": "coroa",
+      "startSec": 29.7125,
+      "endSec": 30.0875,
+      "startFrame": 891,
+      "endFrame": 903
+    },
+    {
+      "index": 77,
+      "word": "na",
+      "startSec": 30.1,
+      "endSec": 30.1875,
+      "startFrame": 903,
+      "endFrame": 906
+    },
+    {
+      "index": 78,
+      "word": "cabeça",
+      "startSec": 30.2,
+      "endSec": 30.7625,
+      "startFrame": 906,
+      "endFrame": 923
+    },
+    {
+      "index": 79,
+      "word": "E",
+      "startSec": 31.625,
+      "endSec": 31.7375,
+      "startFrame": 949,
+      "endFrame": 952
+    },
+    {
+      "index": 80,
+      "word": "quase",
+      "startSec": 31.75,
+      "endSec": 32.175,
+      "startFrame": 952,
+      "endFrame": 965
+    },
+    {
+      "index": 81,
+      "word": "todos",
+      "startSec": 32.1875,
+      "endSec": 32.4875,
+      "startFrame": 966,
+      "endFrame": 975
+    },
+    {
+      "index": 82,
+      "word": "os",
+      "startSec": 32.5,
+      "endSec": 32.6375,
+      "startFrame": 975,
+      "endFrame": 979
+    },
+    {
+      "index": 83,
+      "word": "países",
+      "startSec": 32.65,
+      "endSec": 33.075,
+      "startFrame": 980,
+      "endFrame": 992
+    },
+    {
+      "index": 84,
+      "word": "do",
+      "startSec": 33.0875,
+      "endSec": 33.1875,
+      "startFrame": 993,
+      "endFrame": 996
+    },
+    {
+      "index": 85,
+      "word": "planeta",
+      "startSec": 33.2,
+      "endSec": 33.7,
+      "startFrame": 996,
+      "endFrame": 1011
+    },
+    {
+      "index": 86,
+      "word": "copiaram",
+      "startSec": 33.7125,
+      "endSec": 34.2875,
+      "startFrame": 1011,
+      "endFrame": 1029
+    },
+    {
+      "index": 87,
+      "word": "esse",
+      "startSec": 34.3,
+      "endSec": 34.4875,
+      "startFrame": 1029,
+      "endFrame": 1035
+    },
+    {
+      "index": 88,
+      "word": "modelo",
+      "startSec": 34.5,
+      "endSec": 34.95,
+      "startFrame": 1035,
+      "endFrame": 1048
+    },
+    {
+      "index": 89,
+      "word": "Todo",
+      "startSec": 35.8125,
+      "endSec": 36.125,
+      "startFrame": 1074,
+      "endFrame": 1084
+    },
+    {
+      "index": 90,
+      "word": "banco",
+      "startSec": 36.1375,
+      "endSec": 36.5125,
+      "startFrame": 1084,
+      "endFrame": 1095
+    },
+    {
+      "index": 91,
+      "word": "em",
+      "startSec": 36.525,
+      "endSec": 36.575,
+      "startFrame": 1096,
+      "endFrame": 1097
+    },
+    {
+      "index": 92,
+      "word": "que",
+      "startSec": 36.5875,
+      "endSec": 36.675,
+      "startFrame": 1098,
+      "endFrame": 1100
+    },
+    {
+      "index": 93,
+      "word": "você",
+      "startSec": 36.6875,
+      "endSec": 36.95,
+      "startFrame": 1101,
+      "endFrame": 1108
+    },
+    {
+      "index": 94,
+      "word": "já",
+      "startSec": 36.9625,
+      "endSec": 37.0875,
+      "startFrame": 1109,
+      "endFrame": 1113
+    },
+    {
+      "index": 95,
+      "word": "pisou",
+      "startSec": 37.1,
+      "endSec": 37.4375,
+      "startFrame": 1113,
+      "endFrame": 1123
+    },
+    {
+      "index": 96,
+      "word": "na",
+      "startSec": 37.45,
+      "endSec": 37.5875,
+      "startFrame": 1124,
+      "endFrame": 1128
+    },
+    {
+      "index": 97,
+      "word": "vida",
+      "startSec": 37.6,
+      "endSec": 37.8375,
+      "startFrame": 1128,
+      "endFrame": 1135
+    },
+    {
+      "index": 98,
+      "word": "roda",
+      "startSec": 37.85,
+      "endSec": 38.175,
+      "startFrame": 1136,
+      "endFrame": 1145
+    },
+    {
+      "index": 99,
+      "word": "hoje",
+      "startSec": 38.1875,
+      "endSec": 38.4125,
+      "startFrame": 1146,
+      "endFrame": 1152
+    },
+    {
+      "index": 100,
+      "word": "em",
+      "startSec": 38.425,
+      "endSec": 38.5,
+      "startFrame": 1153,
+      "endFrame": 1155
+    },
+    {
+      "index": 101,
+      "word": "cima",
+      "startSec": 38.5125,
+      "endSec": 38.8125,
+      "startFrame": 1155,
+      "endFrame": 1164
+    },
+    {
+      "index": 102,
+      "word": "do",
+      "startSec": 38.825,
+      "endSec": 38.9125,
+      "startFrame": 1165,
+      "endFrame": 1167
+    },
+    {
+      "index": 103,
+      "word": "sistema",
+      "startSec": 38.925,
+      "endSec": 39.475,
+      "startFrame": 1168,
+      "endFrame": 1184
+    },
+    {
+      "index": 104,
+      "word": "que",
+      "startSec": 39.4875,
+      "endSec": 39.575,
+      "startFrame": 1185,
+      "endFrame": 1187
+    },
+    {
+      "index": 105,
+      "word": "aquele",
+      "startSec": 39.5875,
+      "endSec": 39.825,
+      "startFrame": 1188,
+      "endFrame": 1195
+    },
+    {
+      "index": 106,
+      "word": "ourives",
+      "startSec": 39.8375,
+      "endSec": 40.175,
+      "startFrame": 1195,
+      "endFrame": 1205
+    },
+    {
+      "index": 107,
+      "word": "inventou",
+      "startSec": 40.1875,
+      "endSec": 40.7125,
+      "startFrame": 1206,
+      "endFrame": 1221
+    },
+    {
+      "index": 108,
+      "word": "sem",
+      "startSec": 40.725,
+      "endSec": 40.9875,
+      "startFrame": 1222,
+      "endFrame": 1230
+    },
+    {
+      "index": 109,
+      "word": "conseguir",
+      "startSec": 41.0,
+      "endSec": 41.5125,
+      "startFrame": 1230,
+      "endFrame": 1245
+    },
+    {
+      "index": 110,
+      "word": "dormir",
+      "startSec": 41.525,
+      "endSec": 41.9125,
+      "startFrame": 1246,
+      "endFrame": 1257
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.175,
+      "startFrame": 3,
+      "endFrame": 65,
+      "text": "Assim nasceu o Banco da Inglaterra",
+      "words": [
+        {
+          "index": 0,
+          "word": "Assim",
+          "startSec": 0.1,
+          "endSec": 0.55,
+          "startFrame": 3,
+          "endFrame": 16
+        },
+        {
+          "index": 1,
+          "word": "nasceu",
+          "startSec": 0.5625,
+          "endSec": 0.95,
+          "startFrame": 17,
+          "endFrame": 28
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 0.9625,
+          "endSec": 1.0125,
+          "startFrame": 29,
+          "endFrame": 30
+        },
+        {
+          "index": 3,
+          "word": "Banco",
+          "startSec": 1.025,
+          "endSec": 1.375,
+          "startFrame": 31,
+          "endFrame": 41
+        },
+        {
+          "index": 4,
+          "word": "da",
+          "startSec": 1.3875,
+          "endSec": 1.45,
+          "startFrame": 42,
+          "endFrame": 44
+        },
+        {
+          "index": 5,
+          "word": "Inglaterra",
+          "startSec": 1.4625,
+          "endSec": 2.175,
+          "startFrame": 44,
+          "endFrame": 65
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.0375,
+      "endSec": 6.2625,
+      "startFrame": 91,
+      "endFrame": 188,
+      "text": "Um grupo de banqueiros emprestou dinheiro à coroa e em troca",
+      "words": [
+        {
+          "index": 6,
+          "word": "Um",
+          "startSec": 3.0375,
+          "endSec": 3.2,
+          "startFrame": 91,
+          "endFrame": 96
+        },
+        {
+          "index": 7,
+          "word": "grupo",
+          "startSec": 3.2125,
+          "endSec": 3.5375,
+          "startFrame": 96,
+          "endFrame": 106
+        },
+        {
+          "index": 8,
+          "word": "de",
+          "startSec": 3.55,
+          "endSec": 3.6125,
+          "startFrame": 106,
+          "endFrame": 108
+        },
+        {
+          "index": 9,
+          "word": "banqueiros",
+          "startSec": 3.625,
+          "endSec": 4.0875,
+          "startFrame": 109,
+          "endFrame": 123
+        },
+        {
+          "index": 10,
+          "word": "emprestou",
+          "startSec": 4.1,
+          "endSec": 4.6125,
+          "startFrame": 123,
+          "endFrame": 138
+        },
+        {
+          "index": 11,
+          "word": "dinheiro",
+          "startSec": 4.625,
+          "endSec": 4.9875,
+          "startFrame": 139,
+          "endFrame": 150
+        },
+        {
+          "index": 12,
+          "word": "à",
+          "startSec": 5.0,
+          "endSec": 5.0375,
+          "startFrame": 150,
+          "endFrame": 151
+        },
+        {
+          "index": 13,
+          "word": "coroa",
+          "startSec": 5.05,
+          "endSec": 5.4375,
+          "startFrame": 152,
+          "endFrame": 163
+        },
+        {
+          "index": 14,
+          "word": "e",
+          "startSec": 5.45,
+          "endSec": 5.525,
+          "startFrame": 164,
+          "endFrame": 166
+        },
+        {
+          "index": 15,
+          "word": "em",
+          "startSec": 5.7375,
+          "endSec": 5.8625,
+          "startFrame": 172,
+          "endFrame": 176
+        },
+        {
+          "index": 16,
+          "word": "troca",
+          "startSec": 5.875,
+          "endSec": 6.2625,
+          "startFrame": 176,
+          "endFrame": 188
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.575,
+      "endSec": 10.8,
+      "startFrame": 197,
+      "endFrame": 324,
+      "text": "ganhou uma licença oficial do rei para emitir papel-moeda lastreado não",
+      "words": [
+        {
+          "index": 17,
+          "word": "ganhou",
+          "startSec": 6.575,
+          "endSec": 6.9,
+          "startFrame": 197,
+          "endFrame": 207
+        },
+        {
+          "index": 18,
+          "word": "uma",
+          "startSec": 6.9125,
+          "endSec": 7.025,
+          "startFrame": 207,
+          "endFrame": 211
+        },
+        {
+          "index": 19,
+          "word": "licença",
+          "startSec": 7.0375,
+          "endSec": 7.5375,
+          "startFrame": 211,
+          "endFrame": 226
+        },
+        {
+          "index": 20,
+          "word": "oficial",
+          "startSec": 7.55,
+          "endSec": 8.0375,
+          "startFrame": 226,
+          "endFrame": 241
+        },
+        {
+          "index": 21,
+          "word": "do",
+          "startSec": 8.05,
+          "endSec": 8.1375,
+          "startFrame": 242,
+          "endFrame": 244
+        },
+        {
+          "index": 22,
+          "word": "rei",
+          "startSec": 8.15,
+          "endSec": 8.375,
+          "startFrame": 244,
+          "endFrame": 251
+        },
+        {
+          "index": 23,
+          "word": "para",
+          "startSec": 8.3875,
+          "endSec": 8.5375,
+          "startFrame": 252,
+          "endFrame": 256
+        },
+        {
+          "index": 24,
+          "word": "emitir",
+          "startSec": 8.55,
+          "endSec": 8.8875,
+          "startFrame": 256,
+          "endFrame": 267
+        },
+        {
+          "index": 25,
+          "word": "papel-moeda",
+          "startSec": 8.9,
+          "endSec": 9.6125,
+          "startFrame": 267,
+          "endFrame": 288
+        },
+        {
+          "index": 26,
+          "word": "lastreado",
+          "startSec": 9.925,
+          "endSec": 10.55,
+          "startFrame": 298,
+          "endFrame": 316
+        },
+        {
+          "index": 27,
+          "word": "não",
+          "startSec": 10.5625,
+          "endSec": 10.8,
+          "startFrame": 317,
+          "endFrame": 324
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.8125,
+      "endSec": 13.725,
+      "startFrame": 324,
+      "endFrame": 412,
+      "text": "em ouro de verdade mas na promessa do rei de pagar",
+      "words": [
+        {
+          "index": 28,
+          "word": "em",
+          "startSec": 10.8125,
+          "endSec": 10.9375,
+          "startFrame": 324,
+          "endFrame": 328
+        },
+        {
+          "index": 29,
+          "word": "ouro",
+          "startSec": 10.95,
+          "endSec": 11.2,
+          "startFrame": 328,
+          "endFrame": 336
+        },
+        {
+          "index": 30,
+          "word": "de",
+          "startSec": 11.2125,
+          "endSec": 11.2875,
+          "startFrame": 336,
+          "endFrame": 339
+        },
+        {
+          "index": 31,
+          "word": "verdade",
+          "startSec": 11.3,
+          "endSec": 11.8375,
+          "startFrame": 339,
+          "endFrame": 355
+        },
+        {
+          "index": 32,
+          "word": "mas",
+          "startSec": 12.15,
+          "endSec": 12.3375,
+          "startFrame": 364,
+          "endFrame": 370
+        },
+        {
+          "index": 33,
+          "word": "na",
+          "startSec": 12.35,
+          "endSec": 12.45,
+          "startFrame": 370,
+          "endFrame": 374
+        },
+        {
+          "index": 34,
+          "word": "promessa",
+          "startSec": 12.4625,
+          "endSec": 12.9125,
+          "startFrame": 374,
+          "endFrame": 387
+        },
+        {
+          "index": 35,
+          "word": "do",
+          "startSec": 12.925,
+          "endSec": 13.025,
+          "startFrame": 388,
+          "endFrame": 391
+        },
+        {
+          "index": 36,
+          "word": "rei",
+          "startSec": 13.0375,
+          "endSec": 13.2625,
+          "startFrame": 391,
+          "endFrame": 398
+        },
+        {
+          "index": 37,
+          "word": "de",
+          "startSec": 13.275,
+          "endSec": 13.3875,
+          "startFrame": 398,
+          "endFrame": 402
+        },
+        {
+          "index": 38,
+          "word": "pagar",
+          "startSec": 13.4,
+          "endSec": 13.725,
+          "startFrame": 402,
+          "endFrame": 412
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.7375,
+      "endSec": 14.2375,
+      "startFrame": 412,
+      "endFrame": 427,
+      "text": "de volta",
+      "words": [
+        {
+          "index": 39,
+          "word": "de",
+          "startSec": 13.7375,
+          "endSec": 13.8375,
+          "startFrame": 412,
+          "endFrame": 415
+        },
+        {
+          "index": 40,
+          "word": "volta",
+          "startSec": 13.85,
+          "endSec": 14.2375,
+          "startFrame": 416,
+          "endFrame": 427
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.1,
+      "endSec": 18.2625,
+      "startFrame": 453,
+      "endFrame": 548,
+      "text": "O ourives criava dinheiro do nada e chamava de recibo",
+      "words": [
+        {
+          "index": 41,
+          "word": "O",
+          "startSec": 15.1,
+          "endSec": 15.175,
+          "startFrame": 453,
+          "endFrame": 455
+        },
+        {
+          "index": 42,
+          "word": "ourives",
+          "startSec": 15.1875,
+          "endSec": 15.6625,
+          "startFrame": 456,
+          "endFrame": 470
+        },
+        {
+          "index": 43,
+          "word": "criava",
+          "startSec": 15.675,
+          "endSec": 16.1,
+          "startFrame": 470,
+          "endFrame": 483
+        },
+        {
+          "index": 44,
+          "word": "dinheiro",
+          "startSec": 16.1125,
+          "endSec": 16.5625,
+          "startFrame": 483,
+          "endFrame": 497
+        },
+        {
+          "index": 45,
+          "word": "do",
+          "startSec": 16.575,
+          "endSec": 16.6875,
+          "startFrame": 497,
+          "endFrame": 501
+        },
+        {
+          "index": 46,
+          "word": "nada",
+          "startSec": 16.7,
+          "endSec": 17.075,
+          "startFrame": 501,
+          "endFrame": 512
+        },
+        {
+          "index": 47,
+          "word": "e",
+          "startSec": 17.0875,
+          "endSec": 17.125,
+          "startFrame": 513,
+          "endFrame": 514
+        },
+        {
+          "index": 48,
+          "word": "chamava",
+          "startSec": 17.1375,
+          "endSec": 17.6,
+          "startFrame": 514,
+          "endFrame": 528
+        },
+        {
+          "index": 49,
+          "word": "de",
+          "startSec": 17.6125,
+          "endSec": 17.7,
+          "startFrame": 528,
+          "endFrame": 531
+        },
+        {
+          "index": 50,
+          "word": "recibo",
+          "startSec": 17.7125,
+          "endSec": 18.2625,
+          "startFrame": 531,
+          "endFrame": 548
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.125,
+      "endSec": 22.7875,
+      "startFrame": 574,
+      "endFrame": 684,
+      "text": "O banco criava dinheiro do nada e chamava de cédula bancária",
+      "words": [
+        {
+          "index": 51,
+          "word": "O",
+          "startSec": 19.125,
+          "endSec": 19.2625,
+          "startFrame": 574,
+          "endFrame": 578
+        },
+        {
+          "index": 52,
+          "word": "banco",
+          "startSec": 19.275,
+          "endSec": 19.675,
+          "startFrame": 578,
+          "endFrame": 590
+        },
+        {
+          "index": 53,
+          "word": "criava",
+          "startSec": 19.6875,
+          "endSec": 20.0875,
+          "startFrame": 591,
+          "endFrame": 603
+        },
+        {
+          "index": 54,
+          "word": "dinheiro",
+          "startSec": 20.1,
+          "endSec": 20.5125,
+          "startFrame": 603,
+          "endFrame": 615
+        },
+        {
+          "index": 55,
+          "word": "do",
+          "startSec": 20.525,
+          "endSec": 20.6375,
+          "startFrame": 616,
+          "endFrame": 619
+        },
+        {
+          "index": 56,
+          "word": "nada",
+          "startSec": 20.65,
+          "endSec": 21.0125,
+          "startFrame": 620,
+          "endFrame": 630
+        },
+        {
+          "index": 57,
+          "word": "e",
+          "startSec": 21.025,
+          "endSec": 21.075,
+          "startFrame": 631,
+          "endFrame": 632
+        },
+        {
+          "index": 58,
+          "word": "chamava",
+          "startSec": 21.0875,
+          "endSec": 21.575,
+          "startFrame": 633,
+          "endFrame": 647
+        },
+        {
+          "index": 59,
+          "word": "de",
+          "startSec": 21.5875,
+          "endSec": 21.6875,
+          "startFrame": 648,
+          "endFrame": 651
+        },
+        {
+          "index": 60,
+          "word": "cédula",
+          "startSec": 21.7,
+          "endSec": 22.2,
+          "startFrame": 651,
+          "endFrame": 666
+        },
+        {
+          "index": 61,
+          "word": "bancária",
+          "startSec": 22.2125,
+          "endSec": 22.7875,
+          "startFrame": 666,
+          "endFrame": 684
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 23.65,
+      "endSec": 26.425,
+      "startFrame": 710,
+      "endFrame": 793,
+      "text": "Nome diferente exatamente o mesmo golpe",
+      "words": [
+        {
+          "index": 62,
+          "word": "Nome",
+          "startSec": 23.65,
+          "endSec": 24.0,
+          "startFrame": 710,
+          "endFrame": 720
+        },
+        {
+          "index": 63,
+          "word": "diferente",
+          "startSec": 24.0125,
+          "endSec": 24.6625,
+          "startFrame": 720,
+          "endFrame": 740
+        },
+        {
+          "index": 64,
+          "word": "exatamente",
+          "startSec": 24.8625,
+          "endSec": 25.55,
+          "startFrame": 746,
+          "endFrame": 766
+        },
+        {
+          "index": 65,
+          "word": "o",
+          "startSec": 25.5625,
+          "endSec": 25.5875,
+          "startFrame": 767,
+          "endFrame": 768
+        },
+        {
+          "index": 66,
+          "word": "mesmo",
+          "startSec": 25.6,
+          "endSec": 25.975,
+          "startFrame": 768,
+          "endFrame": 779
+        },
+        {
+          "index": 67,
+          "word": "golpe",
+          "startSec": 25.9875,
+          "endSec": 26.425,
+          "startFrame": 780,
+          "endFrame": 793
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 27.2875,
+      "endSec": 30.7625,
+      "startFrame": 819,
+      "endFrame": 923,
+      "text": "A fraude não foi encerrada ela ganhou uma coroa na cabeça",
+      "words": [
+        {
+          "index": 68,
+          "word": "A",
+          "startSec": 27.2875,
+          "endSec": 27.4125,
+          "startFrame": 819,
+          "endFrame": 822
+        },
+        {
+          "index": 69,
+          "word": "fraude",
+          "startSec": 27.425,
+          "endSec": 27.8375,
+          "startFrame": 823,
+          "endFrame": 835
+        },
+        {
+          "index": 70,
+          "word": "não",
+          "startSec": 27.85,
+          "endSec": 28.0,
+          "startFrame": 836,
+          "endFrame": 840
+        },
+        {
+          "index": 71,
+          "word": "foi",
+          "startSec": 28.0125,
+          "endSec": 28.1625,
+          "startFrame": 840,
+          "endFrame": 845
+        },
+        {
+          "index": 72,
+          "word": "encerrada",
+          "startSec": 28.175,
+          "endSec": 28.8,
+          "startFrame": 845,
+          "endFrame": 864
+        },
+        {
+          "index": 73,
+          "word": "ela",
+          "startSec": 29.0625,
+          "endSec": 29.25,
+          "startFrame": 872,
+          "endFrame": 878
+        },
+        {
+          "index": 74,
+          "word": "ganhou",
+          "startSec": 29.2625,
+          "endSec": 29.55,
+          "startFrame": 878,
+          "endFrame": 886
+        },
+        {
+          "index": 75,
+          "word": "uma",
+          "startSec": 29.5625,
+          "endSec": 29.7,
+          "startFrame": 887,
+          "endFrame": 891
+        },
+        {
+          "index": 76,
+          "word": "coroa",
+          "startSec": 29.7125,
+          "endSec": 30.0875,
+          "startFrame": 891,
+          "endFrame": 903
+        },
+        {
+          "index": 77,
+          "word": "na",
+          "startSec": 30.1,
+          "endSec": 30.1875,
+          "startFrame": 903,
+          "endFrame": 906
+        },
+        {
+          "index": 78,
+          "word": "cabeça",
+          "startSec": 30.2,
+          "endSec": 30.7625,
+          "startFrame": 906,
+          "endFrame": 923
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 31.625,
+      "endSec": 34.95,
+      "startFrame": 949,
+      "endFrame": 1048,
+      "text": "E quase todos os países do planeta copiaram esse modelo",
+      "words": [
+        {
+          "index": 79,
+          "word": "E",
+          "startSec": 31.625,
+          "endSec": 31.7375,
+          "startFrame": 949,
+          "endFrame": 952
+        },
+        {
+          "index": 80,
+          "word": "quase",
+          "startSec": 31.75,
+          "endSec": 32.175,
+          "startFrame": 952,
+          "endFrame": 965
+        },
+        {
+          "index": 81,
+          "word": "todos",
+          "startSec": 32.1875,
+          "endSec": 32.4875,
+          "startFrame": 966,
+          "endFrame": 975
+        },
+        {
+          "index": 82,
+          "word": "os",
+          "startSec": 32.5,
+          "endSec": 32.6375,
+          "startFrame": 975,
+          "endFrame": 979
+        },
+        {
+          "index": 83,
+          "word": "países",
+          "startSec": 32.65,
+          "endSec": 33.075,
+          "startFrame": 980,
+          "endFrame": 992
+        },
+        {
+          "index": 84,
+          "word": "do",
+          "startSec": 33.0875,
+          "endSec": 33.1875,
+          "startFrame": 993,
+          "endFrame": 996
+        },
+        {
+          "index": 85,
+          "word": "planeta",
+          "startSec": 33.2,
+          "endSec": 33.7,
+          "startFrame": 996,
+          "endFrame": 1011
+        },
+        {
+          "index": 86,
+          "word": "copiaram",
+          "startSec": 33.7125,
+          "endSec": 34.2875,
+          "startFrame": 1011,
+          "endFrame": 1029
+        },
+        {
+          "index": 87,
+          "word": "esse",
+          "startSec": 34.3,
+          "endSec": 34.4875,
+          "startFrame": 1029,
+          "endFrame": 1035
+        },
+        {
+          "index": 88,
+          "word": "modelo",
+          "startSec": 34.5,
+          "endSec": 34.95,
+          "startFrame": 1035,
+          "endFrame": 1048
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 35.8125,
+      "endSec": 38.4125,
+      "startFrame": 1074,
+      "endFrame": 1152,
+      "text": "Todo banco em que você já pisou na vida roda hoje",
+      "words": [
+        {
+          "index": 89,
+          "word": "Todo",
+          "startSec": 35.8125,
+          "endSec": 36.125,
+          "startFrame": 1074,
+          "endFrame": 1084
+        },
+        {
+          "index": 90,
+          "word": "banco",
+          "startSec": 36.1375,
+          "endSec": 36.5125,
+          "startFrame": 1084,
+          "endFrame": 1095
+        },
+        {
+          "index": 91,
+          "word": "em",
+          "startSec": 36.525,
+          "endSec": 36.575,
+          "startFrame": 1096,
+          "endFrame": 1097
+        },
+        {
+          "index": 92,
+          "word": "que",
+          "startSec": 36.5875,
+          "endSec": 36.675,
+          "startFrame": 1098,
+          "endFrame": 1100
+        },
+        {
+          "index": 93,
+          "word": "você",
+          "startSec": 36.6875,
+          "endSec": 36.95,
+          "startFrame": 1101,
+          "endFrame": 1108
+        },
+        {
+          "index": 94,
+          "word": "já",
+          "startSec": 36.9625,
+          "endSec": 37.0875,
+          "startFrame": 1109,
+          "endFrame": 1113
+        },
+        {
+          "index": 95,
+          "word": "pisou",
+          "startSec": 37.1,
+          "endSec": 37.4375,
+          "startFrame": 1113,
+          "endFrame": 1123
+        },
+        {
+          "index": 96,
+          "word": "na",
+          "startSec": 37.45,
+          "endSec": 37.5875,
+          "startFrame": 1124,
+          "endFrame": 1128
+        },
+        {
+          "index": 97,
+          "word": "vida",
+          "startSec": 37.6,
+          "endSec": 37.8375,
+          "startFrame": 1128,
+          "endFrame": 1135
+        },
+        {
+          "index": 98,
+          "word": "roda",
+          "startSec": 37.85,
+          "endSec": 38.175,
+          "startFrame": 1136,
+          "endFrame": 1145
+        },
+        {
+          "index": 99,
+          "word": "hoje",
+          "startSec": 38.1875,
+          "endSec": 38.4125,
+          "startFrame": 1146,
+          "endFrame": 1152
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 38.425,
+      "endSec": 41.9125,
+      "startFrame": 1153,
+      "endFrame": 1257,
+      "text": "em cima do sistema que aquele ourives inventou sem conseguir dormir",
+      "words": [
+        {
+          "index": 100,
+          "word": "em",
+          "startSec": 38.425,
+          "endSec": 38.5,
+          "startFrame": 1153,
+          "endFrame": 1155
+        },
+        {
+          "index": 101,
+          "word": "cima",
+          "startSec": 38.5125,
+          "endSec": 38.8125,
+          "startFrame": 1155,
+          "endFrame": 1164
+        },
+        {
+          "index": 102,
+          "word": "do",
+          "startSec": 38.825,
+          "endSec": 38.9125,
+          "startFrame": 1165,
+          "endFrame": 1167
+        },
+        {
+          "index": 103,
+          "word": "sistema",
+          "startSec": 38.925,
+          "endSec": 39.475,
+          "startFrame": 1168,
+          "endFrame": 1184
+        },
+        {
+          "index": 104,
+          "word": "que",
+          "startSec": 39.4875,
+          "endSec": 39.575,
+          "startFrame": 1185,
+          "endFrame": 1187
+        },
+        {
+          "index": 105,
+          "word": "aquele",
+          "startSec": 39.5875,
+          "endSec": 39.825,
+          "startFrame": 1188,
+          "endFrame": 1195
+        },
+        {
+          "index": 106,
+          "word": "ourives",
+          "startSec": 39.8375,
+          "endSec": 40.175,
+          "startFrame": 1195,
+          "endFrame": 1205
+        },
+        {
+          "index": 107,
+          "word": "inventou",
+          "startSec": 40.1875,
+          "endSec": 40.7125,
+          "startFrame": 1206,
+          "endFrame": 1221
+        },
+        {
+          "index": 108,
+          "word": "sem",
+          "startSec": 40.725,
+          "endSec": 40.9875,
+          "startFrame": 1222,
+          "endFrame": 1230
+        },
+        {
+          "index": 109,
+          "word": "conseguir",
+          "startSec": 41.0,
+          "endSec": 41.5125,
+          "startFrame": 1230,
+          "endFrame": 1245
+        },
+        {
+          "index": 110,
+          "word": "dormir",
+          "startSec": 41.525,
+          "endSec": 41.9125,
+          "startFrame": 1246,
+          "endFrame": 1257
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

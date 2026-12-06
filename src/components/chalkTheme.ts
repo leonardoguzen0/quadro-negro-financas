@@ -94,25 +94,33 @@ export interface ClipAudioTimestamps {
 
 /**
  * Helper para localizar o startFrame (ou endFrame) de uma palavra específica
- * no JSON gerado pelo edge-tts, com busca case-insensitive e ocorrência opcional.
+ * no JSON gerado pelo edge-tts, ignorando pontuação e caixa, com ocorrência opcional.
  */
 export const getWordFrame = (
   words: WordTimestamp[],
   match: string,
-  options?: { occurrence?: number; edge?: 'start' | 'end'; fallback?: number },
+  options?: { occurrence?: number; edge?: 'start' | 'end'; fallback?: number; offsetFrames?: number },
 ): number => {
-  const target = match.toLowerCase();
+  const clean = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]/g, '');
+
+  const target = clean(match);
   const occurrence = options?.occurrence ?? 0;
   const edge = options?.edge ?? 'start';
+  const offset = options?.offsetFrames ?? 0;
 
   let foundCount = 0;
   for (const w of words) {
-    if (w.word.toLowerCase() === target) {
+    if (clean(w.word) === target) {
       if (foundCount === occurrence) {
-        return edge === 'end' ? w.endFrame : w.startFrame;
+        return Math.max(0, (edge === 'end' ? w.endFrame : w.startFrame) + offset);
       }
       foundCount += 1;
     }
   }
-  return options?.fallback ?? 0;
+  return Math.max(0, (options?.fallback ?? 0) + offset);
 };

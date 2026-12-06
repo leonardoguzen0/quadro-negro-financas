@@ -243,7 +243,7 @@ async def synthesize_clip(
     audio_chunks = bytearray()
     words: list[dict[str, Any]] = []
 
-    for attempt in range(1, 4):
+    for attempt in range(1, 7):
         audio_chunks = bytearray()
         words = []
         try:
@@ -285,8 +285,8 @@ async def synthesize_clip(
                 break
         except Exception as exc:  # noqa: BLE001
             last_error = exc
-            if attempt < 3:
-                await asyncio.sleep(1.5 * attempt)
+            if attempt < 6:
+                await asyncio.sleep(2.0 * attempt)
 
     if last_error is not None:
         raise last_error
@@ -328,6 +328,33 @@ async def synthesize_clip(
     return audio_path, json_path, payload
 
 
+def extract_narration_only(block_text: str) -> str:
+    """
+    Se o bloco contiver seções estruturadas 'VISUAL:' e 'NARRAÇÃO:' (ou 'NARRACAO:'),
+    extrai exclusivamente o texto da narração, ignorando instruções visuais e separadores '---'.
+    """
+    cleaned_lines = [
+        line for line in block_text.splitlines() if not re.fullmatch(r"\s*-{3,}\s*", line)
+    ]
+    cleaned = "\n".join(cleaned_lines).strip()
+
+    narration_match = re.search(
+        r"(?:^|\n)\s*NARRA[ÇC][ÃA]O\s*:\s*(.*)$",
+        cleaned,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    if narration_match:
+        return narration_match.group(1).strip()
+
+    # Remove linhas iniciadas por VISUAL: se não houver cabeçalho NARRAÇÃO:
+    non_visual = [
+        line
+        for line in cleaned.splitlines()
+        if not re.match(r"^\s*VISUAL\s*:", line, flags=re.IGNORECASE)
+    ]
+    return "\n".join(non_visual).strip()
+
+
 def parse_multi_clip_script(script_text: str) -> list[tuple[str, str]]:
     """
     Extrai múltiplos clipes de um arquivo de roteiro estruturado.
@@ -336,6 +363,7 @@ def parse_multi_clip_script(script_text: str) -> list[tuple[str, str]]:
       - [Clipe01]
       - # Clipe01 / ## Clipe02
       - Clipe01:
+    Se o bloco tiver 'VISUAL:' e 'NARRAÇÃO:', narra somente o trecho de 'NARRAÇÃO:'.
     """
     header_pattern = re.compile(
         r"^\s*(?:={2,}\s*(?P<h1>[A-Za-z0-9_\-\s]+?)\s*={2,}"
@@ -353,7 +381,9 @@ def parse_multi_clip_script(script_text: str) -> list[tuple[str, str]]:
         match = header_pattern.match(line)
         if match:
             if current_name and any(l.strip() for l in current_lines):
-                clips.append((current_name, "\n".join(current_lines).strip()))
+                narration = extract_narration_only("\n".join(current_lines))
+                if narration:
+                    clips.append((current_name, narration))
             current_name = next(g for g in match.groups() if g is not None).strip()
             current_lines = []
         else:
@@ -361,7 +391,9 @@ def parse_multi_clip_script(script_text: str) -> list[tuple[str, str]]:
                 current_lines.append(line)
 
     if current_name and any(l.strip() for l in current_lines):
-        clips.append((current_name, "\n".join(current_lines).strip()))
+        narration = extract_narration_only("\n".join(current_lines))
+        if narration:
+            clips.append((current_name, narration))
 
     return clips
 
@@ -434,6 +466,11 @@ def build_arg_parser() -> argparse.ArgumentParser:
         default=DEFAULT_TAIL_SEC,
         help=f"Folga em segundos após a última palavra (padrão: {DEFAULT_TAIL_SEC}s).",
     )
+    parser.add_argument(
+        "--skip-existing",
+        action="store_true",
+        help="Pula clipes que já possuem MP3 e JSON gerados.",
+    )
     return parser
 
 
@@ -483,7 +520,16 @@ async def main_async(args: argparse.Namespace) -> int:
 
         jobs.append((clip_name, text))
 
-    for clip_name, text in jobs:
+    norm_video = normalize_video_id(args.video) if args.video else None
+    for idx, (clip_name, text) in enumerate(jobs):
+        clip_id, slug = normalize_clip_id(clip_name, norm_video)
+        target_audio = (AUDIO_DIR / norm_video if norm_video else AUDIO_DIR) / f"{slug}.mp3"
+        target_json = (DATA_DIR / norm_video if norm_video else DATA_DIR) / f"{slug}_timestamps.json"
+
+        if args.skip_existing and target_audio.exists() and target_json.exists():
+            print(f"[SKIP] {clip_id} já existe.", flush=True)
+            continue
+
         audio_path, json_path, payload = await synthesize_clip(
             clip_name,
             text,
@@ -497,10 +543,13 @@ async def main_async(args: argparse.Namespace) -> int:
         print(
             f"[OK] {payload['clipId']} | {payload['durationSeconds']}s "
             f"({payload['durationInFrames']} frames @ {payload['fps']}fps) | "
-            f"{len(payload['words'])} palavras"
+            f"{len(payload['words'])} palavras",
+            flush=True,
         )
-        print(f"     MP3 : {audio_path.relative_to(PROJECT_ROOT)}")
-        print(f"     JSON: {json_path.relative_to(PROJECT_ROOT)}")
+        print(f"     MP3 : {audio_path.relative_to(PROJECT_ROOT)}", flush=True)
+        print(f"     JSON: {json_path.relative_to(PROJECT_ROOT)}", flush=True)
+        if idx + 1 < len(jobs):
+            await asyncio.sleep(1.2)
 
     return 0
 

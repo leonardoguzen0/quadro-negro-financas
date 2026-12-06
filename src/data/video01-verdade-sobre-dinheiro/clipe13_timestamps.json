@@ -1,0 +1,2272 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe13",
+  "slug": "clipe13",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe13.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 48.768,
+  "durationSeconds": 49.418,
+  "durationInFrames": 1483,
+  "text": "O mundo ainda tentou segurar a régua uma última vez. Em mil novecentos e quarenta e quatro, depois da guerra, o Ocidente fez um pacto: todas as moedas ficariam ligadas ao dólar, e o dólar ficaria preso ao ouro. Por um tempo funcionou. Até os Estados Unidos começarem a gastar muito mais do que tinham em guerras e programas internos, imprimindo dólares sem aumentar o ouro no cofre. Outros países desconfiaram e começaram a exigir o ouro de volta. A França foi a primeira. O cofre estava esvaziando rápido demais. Então, num domingo à noite em agosto de mil novecentos e setenta e um, o presidente Nixon foi à TV e anunciou o fim da conversão em ouro. Da noite para o dia, a última âncora do dinheiro mundial foi cortada.",
+  "words": [
+    {
+      "index": 0,
+      "word": "O",
+      "startSec": 0.1,
+      "endSec": 0.2125,
+      "startFrame": 3,
+      "endFrame": 6
+    },
+    {
+      "index": 1,
+      "word": "mundo",
+      "startSec": 0.225,
+      "endSec": 0.5875,
+      "startFrame": 7,
+      "endFrame": 18
+    },
+    {
+      "index": 2,
+      "word": "ainda",
+      "startSec": 0.6,
+      "endSec": 0.85,
+      "startFrame": 18,
+      "endFrame": 26
+    },
+    {
+      "index": 3,
+      "word": "tentou",
+      "startSec": 0.8625,
+      "endSec": 1.2375,
+      "startFrame": 26,
+      "endFrame": 37
+    },
+    {
+      "index": 4,
+      "word": "segurar",
+      "startSec": 1.25,
+      "endSec": 1.675,
+      "startFrame": 38,
+      "endFrame": 50
+    },
+    {
+      "index": 5,
+      "word": "a",
+      "startSec": 1.6875,
+      "endSec": 1.75,
+      "startFrame": 51,
+      "endFrame": 52
+    },
+    {
+      "index": 6,
+      "word": "régua",
+      "startSec": 1.7625,
+      "endSec": 2.0875,
+      "startFrame": 53,
+      "endFrame": 63
+    },
+    {
+      "index": 7,
+      "word": "uma",
+      "startSec": 2.1,
+      "endSec": 2.3,
+      "startFrame": 63,
+      "endFrame": 69
+    },
+    {
+      "index": 8,
+      "word": "última",
+      "startSec": 2.3125,
+      "endSec": 2.75,
+      "startFrame": 69,
+      "endFrame": 82
+    },
+    {
+      "index": 9,
+      "word": "vez",
+      "startSec": 2.7625,
+      "endSec": 3.175,
+      "startFrame": 83,
+      "endFrame": 95
+    },
+    {
+      "index": 10,
+      "word": "Em",
+      "startSec": 4.0375,
+      "endSec": 4.2,
+      "startFrame": 121,
+      "endFrame": 126
+    },
+    {
+      "index": 11,
+      "word": "mil",
+      "startSec": 4.2125,
+      "endSec": 4.35,
+      "startFrame": 126,
+      "endFrame": 130
+    },
+    {
+      "index": 12,
+      "word": "novecentos",
+      "startSec": 4.3625,
+      "endSec": 4.925,
+      "startFrame": 131,
+      "endFrame": 148
+    },
+    {
+      "index": 13,
+      "word": "e",
+      "startSec": 4.9375,
+      "endSec": 5.0375,
+      "startFrame": 148,
+      "endFrame": 151
+    },
+    {
+      "index": 14,
+      "word": "quarenta",
+      "startSec": 5.05,
+      "endSec": 5.35,
+      "startFrame": 152,
+      "endFrame": 160
+    },
+    {
+      "index": 15,
+      "word": "e",
+      "startSec": 5.3625,
+      "endSec": 5.4,
+      "startFrame": 161,
+      "endFrame": 162
+    },
+    {
+      "index": 16,
+      "word": "quatro",
+      "startSec": 5.4125,
+      "endSec": 5.825,
+      "startFrame": 162,
+      "endFrame": 175
+    },
+    {
+      "index": 17,
+      "word": "depois",
+      "startSec": 6.1,
+      "endSec": 6.4875,
+      "startFrame": 183,
+      "endFrame": 195
+    },
+    {
+      "index": 18,
+      "word": "da",
+      "startSec": 6.5,
+      "endSec": 6.625,
+      "startFrame": 195,
+      "endFrame": 199
+    },
+    {
+      "index": 19,
+      "word": "guerra",
+      "startSec": 6.6375,
+      "endSec": 7.0125,
+      "startFrame": 199,
+      "endFrame": 210
+    },
+    {
+      "index": 20,
+      "word": "o",
+      "startSec": 7.275,
+      "endSec": 7.3125,
+      "startFrame": 218,
+      "endFrame": 219
+    },
+    {
+      "index": 21,
+      "word": "Ocidente",
+      "startSec": 7.325,
+      "endSec": 7.8625,
+      "startFrame": 220,
+      "endFrame": 236
+    },
+    {
+      "index": 22,
+      "word": "fez",
+      "startSec": 7.875,
+      "endSec": 8.025,
+      "startFrame": 236,
+      "endFrame": 241
+    },
+    {
+      "index": 23,
+      "word": "um",
+      "startSec": 8.0375,
+      "endSec": 8.2,
+      "startFrame": 241,
+      "endFrame": 246
+    },
+    {
+      "index": 24,
+      "word": "pacto",
+      "startSec": 8.2125,
+      "endSec": 8.6125,
+      "startFrame": 246,
+      "endFrame": 258
+    },
+    {
+      "index": 25,
+      "word": "todas",
+      "startSec": 8.8375,
+      "endSec": 9.125,
+      "startFrame": 265,
+      "endFrame": 274
+    },
+    {
+      "index": 26,
+      "word": "as",
+      "startSec": 9.1375,
+      "endSec": 9.2875,
+      "startFrame": 274,
+      "endFrame": 279
+    },
+    {
+      "index": 27,
+      "word": "moedas",
+      "startSec": 9.3,
+      "endSec": 9.7625,
+      "startFrame": 279,
+      "endFrame": 293
+    },
+    {
+      "index": 28,
+      "word": "ficariam",
+      "startSec": 9.775,
+      "endSec": 10.2,
+      "startFrame": 293,
+      "endFrame": 306
+    },
+    {
+      "index": 29,
+      "word": "ligadas",
+      "startSec": 10.2125,
+      "endSec": 10.6375,
+      "startFrame": 306,
+      "endFrame": 319
+    },
+    {
+      "index": 30,
+      "word": "ao",
+      "startSec": 10.65,
+      "endSec": 10.825,
+      "startFrame": 320,
+      "endFrame": 325
+    },
+    {
+      "index": 31,
+      "word": "dólar",
+      "startSec": 10.8375,
+      "endSec": 11.2,
+      "startFrame": 325,
+      "endFrame": 336
+    },
+    {
+      "index": 32,
+      "word": "e",
+      "startSec": 11.525,
+      "endSec": 11.6,
+      "startFrame": 346,
+      "endFrame": 348
+    },
+    {
+      "index": 33,
+      "word": "o",
+      "startSec": 11.6125,
+      "endSec": 11.6875,
+      "startFrame": 348,
+      "endFrame": 351
+    },
+    {
+      "index": 34,
+      "word": "dólar",
+      "startSec": 11.7,
+      "endSec": 12.05,
+      "startFrame": 351,
+      "endFrame": 362
+    },
+    {
+      "index": 35,
+      "word": "ficaria",
+      "startSec": 12.0625,
+      "endSec": 12.5,
+      "startFrame": 362,
+      "endFrame": 375
+    },
+    {
+      "index": 36,
+      "word": "preso",
+      "startSec": 12.5125,
+      "endSec": 12.85,
+      "startFrame": 375,
+      "endFrame": 386
+    },
+    {
+      "index": 37,
+      "word": "ao",
+      "startSec": 12.8625,
+      "endSec": 12.975,
+      "startFrame": 386,
+      "endFrame": 389
+    },
+    {
+      "index": 38,
+      "word": "ouro",
+      "startSec": 12.9875,
+      "endSec": 13.3125,
+      "startFrame": 390,
+      "endFrame": 399
+    },
+    {
+      "index": 39,
+      "word": "Por",
+      "startSec": 14.175,
+      "endSec": 14.3375,
+      "startFrame": 425,
+      "endFrame": 430
+    },
+    {
+      "index": 40,
+      "word": "um",
+      "startSec": 14.35,
+      "endSec": 14.5,
+      "startFrame": 430,
+      "endFrame": 435
+    },
+    {
+      "index": 41,
+      "word": "tempo",
+      "startSec": 14.5125,
+      "endSec": 14.875,
+      "startFrame": 435,
+      "endFrame": 446
+    },
+    {
+      "index": 42,
+      "word": "funcionou",
+      "startSec": 14.8875,
+      "endSec": 15.525,
+      "startFrame": 447,
+      "endFrame": 466
+    },
+    {
+      "index": 43,
+      "word": "Até",
+      "startSec": 16.3875,
+      "endSec": 16.7125,
+      "startFrame": 492,
+      "endFrame": 501
+    },
+    {
+      "index": 44,
+      "word": "os",
+      "startSec": 16.725,
+      "endSec": 16.775,
+      "startFrame": 502,
+      "endFrame": 503
+    },
+    {
+      "index": 45,
+      "word": "Estados",
+      "startSec": 16.7875,
+      "endSec": 17.225,
+      "startFrame": 504,
+      "endFrame": 517
+    },
+    {
+      "index": 46,
+      "word": "Unidos",
+      "startSec": 17.2375,
+      "endSec": 17.6625,
+      "startFrame": 517,
+      "endFrame": 530
+    },
+    {
+      "index": 47,
+      "word": "começarem",
+      "startSec": 17.675,
+      "endSec": 18.25,
+      "startFrame": 530,
+      "endFrame": 548
+    },
+    {
+      "index": 48,
+      "word": "a",
+      "startSec": 18.2625,
+      "endSec": 18.3125,
+      "startFrame": 548,
+      "endFrame": 549
+    },
+    {
+      "index": 49,
+      "word": "gastar",
+      "startSec": 18.325,
+      "endSec": 18.7125,
+      "startFrame": 550,
+      "endFrame": 561
+    },
+    {
+      "index": 50,
+      "word": "muito",
+      "startSec": 18.725,
+      "endSec": 19.1125,
+      "startFrame": 562,
+      "endFrame": 573
+    },
+    {
+      "index": 51,
+      "word": "mais",
+      "startSec": 19.125,
+      "endSec": 19.325,
+      "startFrame": 574,
+      "endFrame": 580
+    },
+    {
+      "index": 52,
+      "word": "do",
+      "startSec": 19.3375,
+      "endSec": 19.45,
+      "startFrame": 580,
+      "endFrame": 584
+    },
+    {
+      "index": 53,
+      "word": "que",
+      "startSec": 19.4625,
+      "endSec": 19.575,
+      "startFrame": 584,
+      "endFrame": 587
+    },
+    {
+      "index": 54,
+      "word": "tinham",
+      "startSec": 19.5875,
+      "endSec": 19.8125,
+      "startFrame": 588,
+      "endFrame": 594
+    },
+    {
+      "index": 55,
+      "word": "em",
+      "startSec": 19.825,
+      "endSec": 19.8875,
+      "startFrame": 595,
+      "endFrame": 597
+    },
+    {
+      "index": 56,
+      "word": "guerras",
+      "startSec": 19.9,
+      "endSec": 20.225,
+      "startFrame": 597,
+      "endFrame": 607
+    },
+    {
+      "index": 57,
+      "word": "e",
+      "startSec": 20.2375,
+      "endSec": 20.3375,
+      "startFrame": 607,
+      "endFrame": 610
+    },
+    {
+      "index": 58,
+      "word": "programas",
+      "startSec": 20.35,
+      "endSec": 20.7875,
+      "startFrame": 610,
+      "endFrame": 624
+    },
+    {
+      "index": 59,
+      "word": "internos",
+      "startSec": 20.8,
+      "endSec": 21.45,
+      "startFrame": 624,
+      "endFrame": 644
+    },
+    {
+      "index": 60,
+      "word": "imprimindo",
+      "startSec": 21.7375,
+      "endSec": 22.2375,
+      "startFrame": 652,
+      "endFrame": 667
+    },
+    {
+      "index": 61,
+      "word": "dólares",
+      "startSec": 22.25,
+      "endSec": 22.6375,
+      "startFrame": 668,
+      "endFrame": 679
+    },
+    {
+      "index": 62,
+      "word": "sem",
+      "startSec": 22.65,
+      "endSec": 22.8125,
+      "startFrame": 680,
+      "endFrame": 684
+    },
+    {
+      "index": 63,
+      "word": "aumentar",
+      "startSec": 22.825,
+      "endSec": 23.35,
+      "startFrame": 685,
+      "endFrame": 700
+    },
+    {
+      "index": 64,
+      "word": "o",
+      "startSec": 23.3625,
+      "endSec": 23.4625,
+      "startFrame": 701,
+      "endFrame": 704
+    },
+    {
+      "index": 65,
+      "word": "ouro",
+      "startSec": 23.475,
+      "endSec": 23.7,
+      "startFrame": 704,
+      "endFrame": 711
+    },
+    {
+      "index": 66,
+      "word": "no",
+      "startSec": 23.7125,
+      "endSec": 23.825,
+      "startFrame": 711,
+      "endFrame": 715
+    },
+    {
+      "index": 67,
+      "word": "cofre",
+      "startSec": 23.8375,
+      "endSec": 24.2625,
+      "startFrame": 715,
+      "endFrame": 728
+    },
+    {
+      "index": 68,
+      "word": "Outros",
+      "startSec": 25.125,
+      "endSec": 25.5125,
+      "startFrame": 754,
+      "endFrame": 765
+    },
+    {
+      "index": 69,
+      "word": "países",
+      "startSec": 25.525,
+      "endSec": 26.025,
+      "startFrame": 766,
+      "endFrame": 781
+    },
+    {
+      "index": 70,
+      "word": "desconfiaram",
+      "startSec": 26.0375,
+      "endSec": 26.775,
+      "startFrame": 781,
+      "endFrame": 803
+    },
+    {
+      "index": 71,
+      "word": "e",
+      "startSec": 26.7875,
+      "endSec": 26.8375,
+      "startFrame": 804,
+      "endFrame": 805
+    },
+    {
+      "index": 72,
+      "word": "começaram",
+      "startSec": 26.85,
+      "endSec": 27.4625,
+      "startFrame": 806,
+      "endFrame": 824
+    },
+    {
+      "index": 73,
+      "word": "a",
+      "startSec": 27.475,
+      "endSec": 27.5375,
+      "startFrame": 824,
+      "endFrame": 826
+    },
+    {
+      "index": 74,
+      "word": "exigir",
+      "startSec": 27.55,
+      "endSec": 27.9625,
+      "startFrame": 826,
+      "endFrame": 839
+    },
+    {
+      "index": 75,
+      "word": "o",
+      "startSec": 27.975,
+      "endSec": 28.0625,
+      "startFrame": 839,
+      "endFrame": 842
+    },
+    {
+      "index": 76,
+      "word": "ouro",
+      "startSec": 28.075,
+      "endSec": 28.325,
+      "startFrame": 842,
+      "endFrame": 850
+    },
+    {
+      "index": 77,
+      "word": "de",
+      "startSec": 28.3375,
+      "endSec": 28.4375,
+      "startFrame": 850,
+      "endFrame": 853
+    },
+    {
+      "index": 78,
+      "word": "volta",
+      "startSec": 28.45,
+      "endSec": 28.85,
+      "startFrame": 854,
+      "endFrame": 866
+    },
+    {
+      "index": 79,
+      "word": "A",
+      "startSec": 29.7125,
+      "endSec": 29.85,
+      "startFrame": 891,
+      "endFrame": 896
+    },
+    {
+      "index": 80,
+      "word": "França",
+      "startSec": 29.8625,
+      "endSec": 30.35,
+      "startFrame": 896,
+      "endFrame": 910
+    },
+    {
+      "index": 81,
+      "word": "foi",
+      "startSec": 30.3625,
+      "endSec": 30.5,
+      "startFrame": 911,
+      "endFrame": 915
+    },
+    {
+      "index": 82,
+      "word": "a",
+      "startSec": 30.5125,
+      "endSec": 30.575,
+      "startFrame": 915,
+      "endFrame": 917
+    },
+    {
+      "index": 83,
+      "word": "primeira",
+      "startSec": 30.5875,
+      "endSec": 31.075,
+      "startFrame": 918,
+      "endFrame": 932
+    },
+    {
+      "index": 84,
+      "word": "O",
+      "startSec": 31.9375,
+      "endSec": 32.0875,
+      "startFrame": 958,
+      "endFrame": 963
+    },
+    {
+      "index": 85,
+      "word": "cofre",
+      "startSec": 32.1,
+      "endSec": 32.5125,
+      "startFrame": 963,
+      "endFrame": 975
+    },
+    {
+      "index": 86,
+      "word": "estava",
+      "startSec": 32.525,
+      "endSec": 32.8125,
+      "startFrame": 976,
+      "endFrame": 984
+    },
+    {
+      "index": 87,
+      "word": "esvaziando",
+      "startSec": 32.825,
+      "endSec": 33.3875,
+      "startFrame": 985,
+      "endFrame": 1002
+    },
+    {
+      "index": 88,
+      "word": "rápido",
+      "startSec": 33.4,
+      "endSec": 33.8125,
+      "startFrame": 1002,
+      "endFrame": 1014
+    },
+    {
+      "index": 89,
+      "word": "demais",
+      "startSec": 33.825,
+      "endSec": 34.4,
+      "startFrame": 1015,
+      "endFrame": 1032
+    },
+    {
+      "index": 90,
+      "word": "Então",
+      "startSec": 35.2625,
+      "endSec": 35.7625,
+      "startFrame": 1058,
+      "endFrame": 1073
+    },
+    {
+      "index": 91,
+      "word": "num",
+      "startSec": 36.0375,
+      "endSec": 36.15,
+      "startFrame": 1081,
+      "endFrame": 1084
+    },
+    {
+      "index": 92,
+      "word": "domingo",
+      "startSec": 36.1625,
+      "endSec": 36.5625,
+      "startFrame": 1085,
+      "endFrame": 1097
+    },
+    {
+      "index": 93,
+      "word": "à",
+      "startSec": 36.575,
+      "endSec": 36.6125,
+      "startFrame": 1097,
+      "endFrame": 1098
+    },
+    {
+      "index": 94,
+      "word": "noite",
+      "startSec": 36.625,
+      "endSec": 36.9625,
+      "startFrame": 1099,
+      "endFrame": 1109
+    },
+    {
+      "index": 95,
+      "word": "em",
+      "startSec": 36.975,
+      "endSec": 37.0375,
+      "startFrame": 1109,
+      "endFrame": 1111
+    },
+    {
+      "index": 96,
+      "word": "agosto",
+      "startSec": 37.05,
+      "endSec": 37.5375,
+      "startFrame": 1112,
+      "endFrame": 1126
+    },
+    {
+      "index": 97,
+      "word": "de",
+      "startSec": 37.55,
+      "endSec": 37.65,
+      "startFrame": 1126,
+      "endFrame": 1130
+    },
+    {
+      "index": 98,
+      "word": "mil",
+      "startSec": 37.6625,
+      "endSec": 37.8,
+      "startFrame": 1130,
+      "endFrame": 1134
+    },
+    {
+      "index": 99,
+      "word": "novecentos",
+      "startSec": 37.8125,
+      "endSec": 38.3625,
+      "startFrame": 1134,
+      "endFrame": 1151
+    },
+    {
+      "index": 100,
+      "word": "e",
+      "startSec": 38.375,
+      "endSec": 38.45,
+      "startFrame": 1151,
+      "endFrame": 1154
+    },
+    {
+      "index": 101,
+      "word": "setenta",
+      "startSec": 38.4625,
+      "endSec": 38.7875,
+      "startFrame": 1154,
+      "endFrame": 1164
+    },
+    {
+      "index": 102,
+      "word": "e",
+      "startSec": 38.8,
+      "endSec": 38.8375,
+      "startFrame": 1164,
+      "endFrame": 1165
+    },
+    {
+      "index": 103,
+      "word": "um",
+      "startSec": 38.85,
+      "endSec": 39.0,
+      "startFrame": 1166,
+      "endFrame": 1170
+    },
+    {
+      "index": 104,
+      "word": "o",
+      "startSec": 39.3125,
+      "endSec": 39.3875,
+      "startFrame": 1179,
+      "endFrame": 1182
+    },
+    {
+      "index": 105,
+      "word": "presidente",
+      "startSec": 39.4,
+      "endSec": 39.925,
+      "startFrame": 1182,
+      "endFrame": 1198
+    },
+    {
+      "index": 106,
+      "word": "Nixon",
+      "startSec": 39.9375,
+      "endSec": 40.35,
+      "startFrame": 1198,
+      "endFrame": 1210
+    },
+    {
+      "index": 107,
+      "word": "foi",
+      "startSec": 40.3625,
+      "endSec": 40.5125,
+      "startFrame": 1211,
+      "endFrame": 1215
+    },
+    {
+      "index": 108,
+      "word": "à",
+      "startSec": 40.525,
+      "endSec": 40.575,
+      "startFrame": 1216,
+      "endFrame": 1217
+    },
+    {
+      "index": 109,
+      "word": "TV",
+      "startSec": 40.5875,
+      "endSec": 40.95,
+      "startFrame": 1218,
+      "endFrame": 1228
+    },
+    {
+      "index": 110,
+      "word": "e",
+      "startSec": 40.9625,
+      "endSec": 41.05,
+      "startFrame": 1229,
+      "endFrame": 1232
+    },
+    {
+      "index": 111,
+      "word": "anunciou",
+      "startSec": 41.0625,
+      "endSec": 41.575,
+      "startFrame": 1232,
+      "endFrame": 1247
+    },
+    {
+      "index": 112,
+      "word": "o",
+      "startSec": 41.5875,
+      "endSec": 41.6375,
+      "startFrame": 1248,
+      "endFrame": 1249
+    },
+    {
+      "index": 113,
+      "word": "fim",
+      "startSec": 41.65,
+      "endSec": 41.8625,
+      "startFrame": 1250,
+      "endFrame": 1256
+    },
+    {
+      "index": 114,
+      "word": "da",
+      "startSec": 41.875,
+      "endSec": 42.0,
+      "startFrame": 1256,
+      "endFrame": 1260
+    },
+    {
+      "index": 115,
+      "word": "conversão",
+      "startSec": 42.0125,
+      "endSec": 42.5875,
+      "startFrame": 1260,
+      "endFrame": 1278
+    },
+    {
+      "index": 116,
+      "word": "em",
+      "startSec": 42.6,
+      "endSec": 42.7,
+      "startFrame": 1278,
+      "endFrame": 1281
+    },
+    {
+      "index": 117,
+      "word": "ouro",
+      "startSec": 42.7125,
+      "endSec": 43.0125,
+      "startFrame": 1281,
+      "endFrame": 1290
+    },
+    {
+      "index": 118,
+      "word": "Da",
+      "startSec": 43.875,
+      "endSec": 44.0625,
+      "startFrame": 1316,
+      "endFrame": 1322
+    },
+    {
+      "index": 119,
+      "word": "noite",
+      "startSec": 44.075,
+      "endSec": 44.4625,
+      "startFrame": 1322,
+      "endFrame": 1334
+    },
+    {
+      "index": 120,
+      "word": "para",
+      "startSec": 44.475,
+      "endSec": 44.6375,
+      "startFrame": 1334,
+      "endFrame": 1339
+    },
+    {
+      "index": 121,
+      "word": "o",
+      "startSec": 44.65,
+      "endSec": 44.6875,
+      "startFrame": 1340,
+      "endFrame": 1341
+    },
+    {
+      "index": 122,
+      "word": "dia",
+      "startSec": 44.7,
+      "endSec": 45.0,
+      "startFrame": 1341,
+      "endFrame": 1350
+    },
+    {
+      "index": 123,
+      "word": "a",
+      "startSec": 45.1875,
+      "endSec": 45.3375,
+      "startFrame": 1356,
+      "endFrame": 1360
+    },
+    {
+      "index": 124,
+      "word": "última",
+      "startSec": 45.35,
+      "endSec": 45.75,
+      "startFrame": 1360,
+      "endFrame": 1372
+    },
+    {
+      "index": 125,
+      "word": "âncora",
+      "startSec": 45.7625,
+      "endSec": 46.1375,
+      "startFrame": 1373,
+      "endFrame": 1384
+    },
+    {
+      "index": 126,
+      "word": "do",
+      "startSec": 46.15,
+      "endSec": 46.2625,
+      "startFrame": 1384,
+      "endFrame": 1388
+    },
+    {
+      "index": 127,
+      "word": "dinheiro",
+      "startSec": 46.275,
+      "endSec": 46.65,
+      "startFrame": 1388,
+      "endFrame": 1400
+    },
+    {
+      "index": 128,
+      "word": "mundial",
+      "startSec": 46.6625,
+      "endSec": 47.125,
+      "startFrame": 1400,
+      "endFrame": 1414
+    },
+    {
+      "index": 129,
+      "word": "foi",
+      "startSec": 47.1375,
+      "endSec": 47.325,
+      "startFrame": 1414,
+      "endFrame": 1420
+    },
+    {
+      "index": 130,
+      "word": "cortada",
+      "startSec": 47.3375,
+      "endSec": 47.9,
+      "startFrame": 1420,
+      "endFrame": 1437
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.175,
+      "startFrame": 3,
+      "endFrame": 95,
+      "text": "O mundo ainda tentou segurar a régua uma última vez",
+      "words": [
+        {
+          "index": 0,
+          "word": "O",
+          "startSec": 0.1,
+          "endSec": 0.2125,
+          "startFrame": 3,
+          "endFrame": 6
+        },
+        {
+          "index": 1,
+          "word": "mundo",
+          "startSec": 0.225,
+          "endSec": 0.5875,
+          "startFrame": 7,
+          "endFrame": 18
+        },
+        {
+          "index": 2,
+          "word": "ainda",
+          "startSec": 0.6,
+          "endSec": 0.85,
+          "startFrame": 18,
+          "endFrame": 26
+        },
+        {
+          "index": 3,
+          "word": "tentou",
+          "startSec": 0.8625,
+          "endSec": 1.2375,
+          "startFrame": 26,
+          "endFrame": 37
+        },
+        {
+          "index": 4,
+          "word": "segurar",
+          "startSec": 1.25,
+          "endSec": 1.675,
+          "startFrame": 38,
+          "endFrame": 50
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "startSec": 1.6875,
+          "endSec": 1.75,
+          "startFrame": 51,
+          "endFrame": 52
+        },
+        {
+          "index": 6,
+          "word": "régua",
+          "startSec": 1.7625,
+          "endSec": 2.0875,
+          "startFrame": 53,
+          "endFrame": 63
+        },
+        {
+          "index": 7,
+          "word": "uma",
+          "startSec": 2.1,
+          "endSec": 2.3,
+          "startFrame": 63,
+          "endFrame": 69
+        },
+        {
+          "index": 8,
+          "word": "última",
+          "startSec": 2.3125,
+          "endSec": 2.75,
+          "startFrame": 69,
+          "endFrame": 82
+        },
+        {
+          "index": 9,
+          "word": "vez",
+          "startSec": 2.7625,
+          "endSec": 3.175,
+          "startFrame": 83,
+          "endFrame": 95
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.0375,
+      "endSec": 7.3125,
+      "startFrame": 121,
+      "endFrame": 219,
+      "text": "Em mil novecentos e quarenta e quatro depois da guerra o",
+      "words": [
+        {
+          "index": 10,
+          "word": "Em",
+          "startSec": 4.0375,
+          "endSec": 4.2,
+          "startFrame": 121,
+          "endFrame": 126
+        },
+        {
+          "index": 11,
+          "word": "mil",
+          "startSec": 4.2125,
+          "endSec": 4.35,
+          "startFrame": 126,
+          "endFrame": 130
+        },
+        {
+          "index": 12,
+          "word": "novecentos",
+          "startSec": 4.3625,
+          "endSec": 4.925,
+          "startFrame": 131,
+          "endFrame": 148
+        },
+        {
+          "index": 13,
+          "word": "e",
+          "startSec": 4.9375,
+          "endSec": 5.0375,
+          "startFrame": 148,
+          "endFrame": 151
+        },
+        {
+          "index": 14,
+          "word": "quarenta",
+          "startSec": 5.05,
+          "endSec": 5.35,
+          "startFrame": 152,
+          "endFrame": 160
+        },
+        {
+          "index": 15,
+          "word": "e",
+          "startSec": 5.3625,
+          "endSec": 5.4,
+          "startFrame": 161,
+          "endFrame": 162
+        },
+        {
+          "index": 16,
+          "word": "quatro",
+          "startSec": 5.4125,
+          "endSec": 5.825,
+          "startFrame": 162,
+          "endFrame": 175
+        },
+        {
+          "index": 17,
+          "word": "depois",
+          "startSec": 6.1,
+          "endSec": 6.4875,
+          "startFrame": 183,
+          "endFrame": 195
+        },
+        {
+          "index": 18,
+          "word": "da",
+          "startSec": 6.5,
+          "endSec": 6.625,
+          "startFrame": 195,
+          "endFrame": 199
+        },
+        {
+          "index": 19,
+          "word": "guerra",
+          "startSec": 6.6375,
+          "endSec": 7.0125,
+          "startFrame": 199,
+          "endFrame": 210
+        },
+        {
+          "index": 20,
+          "word": "o",
+          "startSec": 7.275,
+          "endSec": 7.3125,
+          "startFrame": 218,
+          "endFrame": 219
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.325,
+      "endSec": 11.2,
+      "startFrame": 220,
+      "endFrame": 336,
+      "text": "Ocidente fez um pacto todas as moedas ficariam ligadas ao dólar",
+      "words": [
+        {
+          "index": 21,
+          "word": "Ocidente",
+          "startSec": 7.325,
+          "endSec": 7.8625,
+          "startFrame": 220,
+          "endFrame": 236
+        },
+        {
+          "index": 22,
+          "word": "fez",
+          "startSec": 7.875,
+          "endSec": 8.025,
+          "startFrame": 236,
+          "endFrame": 241
+        },
+        {
+          "index": 23,
+          "word": "um",
+          "startSec": 8.0375,
+          "endSec": 8.2,
+          "startFrame": 241,
+          "endFrame": 246
+        },
+        {
+          "index": 24,
+          "word": "pacto",
+          "startSec": 8.2125,
+          "endSec": 8.6125,
+          "startFrame": 246,
+          "endFrame": 258
+        },
+        {
+          "index": 25,
+          "word": "todas",
+          "startSec": 8.8375,
+          "endSec": 9.125,
+          "startFrame": 265,
+          "endFrame": 274
+        },
+        {
+          "index": 26,
+          "word": "as",
+          "startSec": 9.1375,
+          "endSec": 9.2875,
+          "startFrame": 274,
+          "endFrame": 279
+        },
+        {
+          "index": 27,
+          "word": "moedas",
+          "startSec": 9.3,
+          "endSec": 9.7625,
+          "startFrame": 279,
+          "endFrame": 293
+        },
+        {
+          "index": 28,
+          "word": "ficariam",
+          "startSec": 9.775,
+          "endSec": 10.2,
+          "startFrame": 293,
+          "endFrame": 306
+        },
+        {
+          "index": 29,
+          "word": "ligadas",
+          "startSec": 10.2125,
+          "endSec": 10.6375,
+          "startFrame": 306,
+          "endFrame": 319
+        },
+        {
+          "index": 30,
+          "word": "ao",
+          "startSec": 10.65,
+          "endSec": 10.825,
+          "startFrame": 320,
+          "endFrame": 325
+        },
+        {
+          "index": 31,
+          "word": "dólar",
+          "startSec": 10.8375,
+          "endSec": 11.2,
+          "startFrame": 325,
+          "endFrame": 336
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 11.525,
+      "endSec": 13.3125,
+      "startFrame": 346,
+      "endFrame": 399,
+      "text": "e o dólar ficaria preso ao ouro",
+      "words": [
+        {
+          "index": 32,
+          "word": "e",
+          "startSec": 11.525,
+          "endSec": 11.6,
+          "startFrame": 346,
+          "endFrame": 348
+        },
+        {
+          "index": 33,
+          "word": "o",
+          "startSec": 11.6125,
+          "endSec": 11.6875,
+          "startFrame": 348,
+          "endFrame": 351
+        },
+        {
+          "index": 34,
+          "word": "dólar",
+          "startSec": 11.7,
+          "endSec": 12.05,
+          "startFrame": 351,
+          "endFrame": 362
+        },
+        {
+          "index": 35,
+          "word": "ficaria",
+          "startSec": 12.0625,
+          "endSec": 12.5,
+          "startFrame": 362,
+          "endFrame": 375
+        },
+        {
+          "index": 36,
+          "word": "preso",
+          "startSec": 12.5125,
+          "endSec": 12.85,
+          "startFrame": 375,
+          "endFrame": 386
+        },
+        {
+          "index": 37,
+          "word": "ao",
+          "startSec": 12.8625,
+          "endSec": 12.975,
+          "startFrame": 386,
+          "endFrame": 389
+        },
+        {
+          "index": 38,
+          "word": "ouro",
+          "startSec": 12.9875,
+          "endSec": 13.3125,
+          "startFrame": 390,
+          "endFrame": 399
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 14.175,
+      "endSec": 15.525,
+      "startFrame": 425,
+      "endFrame": 466,
+      "text": "Por um tempo funcionou",
+      "words": [
+        {
+          "index": 39,
+          "word": "Por",
+          "startSec": 14.175,
+          "endSec": 14.3375,
+          "startFrame": 425,
+          "endFrame": 430
+        },
+        {
+          "index": 40,
+          "word": "um",
+          "startSec": 14.35,
+          "endSec": 14.5,
+          "startFrame": 430,
+          "endFrame": 435
+        },
+        {
+          "index": 41,
+          "word": "tempo",
+          "startSec": 14.5125,
+          "endSec": 14.875,
+          "startFrame": 435,
+          "endFrame": 446
+        },
+        {
+          "index": 42,
+          "word": "funcionou",
+          "startSec": 14.8875,
+          "endSec": 15.525,
+          "startFrame": 447,
+          "endFrame": 466
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 16.3875,
+      "endSec": 19.575,
+      "startFrame": 492,
+      "endFrame": 587,
+      "text": "Até os Estados Unidos começarem a gastar muito mais do que",
+      "words": [
+        {
+          "index": 43,
+          "word": "Até",
+          "startSec": 16.3875,
+          "endSec": 16.7125,
+          "startFrame": 492,
+          "endFrame": 501
+        },
+        {
+          "index": 44,
+          "word": "os",
+          "startSec": 16.725,
+          "endSec": 16.775,
+          "startFrame": 502,
+          "endFrame": 503
+        },
+        {
+          "index": 45,
+          "word": "Estados",
+          "startSec": 16.7875,
+          "endSec": 17.225,
+          "startFrame": 504,
+          "endFrame": 517
+        },
+        {
+          "index": 46,
+          "word": "Unidos",
+          "startSec": 17.2375,
+          "endSec": 17.6625,
+          "startFrame": 517,
+          "endFrame": 530
+        },
+        {
+          "index": 47,
+          "word": "começarem",
+          "startSec": 17.675,
+          "endSec": 18.25,
+          "startFrame": 530,
+          "endFrame": 548
+        },
+        {
+          "index": 48,
+          "word": "a",
+          "startSec": 18.2625,
+          "endSec": 18.3125,
+          "startFrame": 548,
+          "endFrame": 549
+        },
+        {
+          "index": 49,
+          "word": "gastar",
+          "startSec": 18.325,
+          "endSec": 18.7125,
+          "startFrame": 550,
+          "endFrame": 561
+        },
+        {
+          "index": 50,
+          "word": "muito",
+          "startSec": 18.725,
+          "endSec": 19.1125,
+          "startFrame": 562,
+          "endFrame": 573
+        },
+        {
+          "index": 51,
+          "word": "mais",
+          "startSec": 19.125,
+          "endSec": 19.325,
+          "startFrame": 574,
+          "endFrame": 580
+        },
+        {
+          "index": 52,
+          "word": "do",
+          "startSec": 19.3375,
+          "endSec": 19.45,
+          "startFrame": 580,
+          "endFrame": 584
+        },
+        {
+          "index": 53,
+          "word": "que",
+          "startSec": 19.4625,
+          "endSec": 19.575,
+          "startFrame": 584,
+          "endFrame": 587
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.5875,
+      "endSec": 23.4625,
+      "startFrame": 588,
+      "endFrame": 704,
+      "text": "tinham em guerras e programas internos imprimindo dólares sem aumentar o",
+      "words": [
+        {
+          "index": 54,
+          "word": "tinham",
+          "startSec": 19.5875,
+          "endSec": 19.8125,
+          "startFrame": 588,
+          "endFrame": 594
+        },
+        {
+          "index": 55,
+          "word": "em",
+          "startSec": 19.825,
+          "endSec": 19.8875,
+          "startFrame": 595,
+          "endFrame": 597
+        },
+        {
+          "index": 56,
+          "word": "guerras",
+          "startSec": 19.9,
+          "endSec": 20.225,
+          "startFrame": 597,
+          "endFrame": 607
+        },
+        {
+          "index": 57,
+          "word": "e",
+          "startSec": 20.2375,
+          "endSec": 20.3375,
+          "startFrame": 607,
+          "endFrame": 610
+        },
+        {
+          "index": 58,
+          "word": "programas",
+          "startSec": 20.35,
+          "endSec": 20.7875,
+          "startFrame": 610,
+          "endFrame": 624
+        },
+        {
+          "index": 59,
+          "word": "internos",
+          "startSec": 20.8,
+          "endSec": 21.45,
+          "startFrame": 624,
+          "endFrame": 644
+        },
+        {
+          "index": 60,
+          "word": "imprimindo",
+          "startSec": 21.7375,
+          "endSec": 22.2375,
+          "startFrame": 652,
+          "endFrame": 667
+        },
+        {
+          "index": 61,
+          "word": "dólares",
+          "startSec": 22.25,
+          "endSec": 22.6375,
+          "startFrame": 668,
+          "endFrame": 679
+        },
+        {
+          "index": 62,
+          "word": "sem",
+          "startSec": 22.65,
+          "endSec": 22.8125,
+          "startFrame": 680,
+          "endFrame": 684
+        },
+        {
+          "index": 63,
+          "word": "aumentar",
+          "startSec": 22.825,
+          "endSec": 23.35,
+          "startFrame": 685,
+          "endFrame": 700
+        },
+        {
+          "index": 64,
+          "word": "o",
+          "startSec": 23.3625,
+          "endSec": 23.4625,
+          "startFrame": 701,
+          "endFrame": 704
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 23.475,
+      "endSec": 24.2625,
+      "startFrame": 704,
+      "endFrame": 728,
+      "text": "ouro no cofre",
+      "words": [
+        {
+          "index": 65,
+          "word": "ouro",
+          "startSec": 23.475,
+          "endSec": 23.7,
+          "startFrame": 704,
+          "endFrame": 711
+        },
+        {
+          "index": 66,
+          "word": "no",
+          "startSec": 23.7125,
+          "endSec": 23.825,
+          "startFrame": 711,
+          "endFrame": 715
+        },
+        {
+          "index": 67,
+          "word": "cofre",
+          "startSec": 23.8375,
+          "endSec": 24.2625,
+          "startFrame": 715,
+          "endFrame": 728
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.125,
+      "endSec": 28.85,
+      "startFrame": 754,
+      "endFrame": 866,
+      "text": "Outros países desconfiaram e começaram a exigir o ouro de volta",
+      "words": [
+        {
+          "index": 68,
+          "word": "Outros",
+          "startSec": 25.125,
+          "endSec": 25.5125,
+          "startFrame": 754,
+          "endFrame": 765
+        },
+        {
+          "index": 69,
+          "word": "países",
+          "startSec": 25.525,
+          "endSec": 26.025,
+          "startFrame": 766,
+          "endFrame": 781
+        },
+        {
+          "index": 70,
+          "word": "desconfiaram",
+          "startSec": 26.0375,
+          "endSec": 26.775,
+          "startFrame": 781,
+          "endFrame": 803
+        },
+        {
+          "index": 71,
+          "word": "e",
+          "startSec": 26.7875,
+          "endSec": 26.8375,
+          "startFrame": 804,
+          "endFrame": 805
+        },
+        {
+          "index": 72,
+          "word": "começaram",
+          "startSec": 26.85,
+          "endSec": 27.4625,
+          "startFrame": 806,
+          "endFrame": 824
+        },
+        {
+          "index": 73,
+          "word": "a",
+          "startSec": 27.475,
+          "endSec": 27.5375,
+          "startFrame": 824,
+          "endFrame": 826
+        },
+        {
+          "index": 74,
+          "word": "exigir",
+          "startSec": 27.55,
+          "endSec": 27.9625,
+          "startFrame": 826,
+          "endFrame": 839
+        },
+        {
+          "index": 75,
+          "word": "o",
+          "startSec": 27.975,
+          "endSec": 28.0625,
+          "startFrame": 839,
+          "endFrame": 842
+        },
+        {
+          "index": 76,
+          "word": "ouro",
+          "startSec": 28.075,
+          "endSec": 28.325,
+          "startFrame": 842,
+          "endFrame": 850
+        },
+        {
+          "index": 77,
+          "word": "de",
+          "startSec": 28.3375,
+          "endSec": 28.4375,
+          "startFrame": 850,
+          "endFrame": 853
+        },
+        {
+          "index": 78,
+          "word": "volta",
+          "startSec": 28.45,
+          "endSec": 28.85,
+          "startFrame": 854,
+          "endFrame": 866
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.7125,
+      "endSec": 31.075,
+      "startFrame": 891,
+      "endFrame": 932,
+      "text": "A França foi a primeira",
+      "words": [
+        {
+          "index": 79,
+          "word": "A",
+          "startSec": 29.7125,
+          "endSec": 29.85,
+          "startFrame": 891,
+          "endFrame": 896
+        },
+        {
+          "index": 80,
+          "word": "França",
+          "startSec": 29.8625,
+          "endSec": 30.35,
+          "startFrame": 896,
+          "endFrame": 910
+        },
+        {
+          "index": 81,
+          "word": "foi",
+          "startSec": 30.3625,
+          "endSec": 30.5,
+          "startFrame": 911,
+          "endFrame": 915
+        },
+        {
+          "index": 82,
+          "word": "a",
+          "startSec": 30.5125,
+          "endSec": 30.575,
+          "startFrame": 915,
+          "endFrame": 917
+        },
+        {
+          "index": 83,
+          "word": "primeira",
+          "startSec": 30.5875,
+          "endSec": 31.075,
+          "startFrame": 918,
+          "endFrame": 932
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.9375,
+      "endSec": 34.4,
+      "startFrame": 958,
+      "endFrame": 1032,
+      "text": "O cofre estava esvaziando rápido demais",
+      "words": [
+        {
+          "index": 84,
+          "word": "O",
+          "startSec": 31.9375,
+          "endSec": 32.0875,
+          "startFrame": 958,
+          "endFrame": 963
+        },
+        {
+          "index": 85,
+          "word": "cofre",
+          "startSec": 32.1,
+          "endSec": 32.5125,
+          "startFrame": 963,
+          "endFrame": 975
+        },
+        {
+          "index": 86,
+          "word": "estava",
+          "startSec": 32.525,
+          "endSec": 32.8125,
+          "startFrame": 976,
+          "endFrame": 984
+        },
+        {
+          "index": 87,
+          "word": "esvaziando",
+          "startSec": 32.825,
+          "endSec": 33.3875,
+          "startFrame": 985,
+          "endFrame": 1002
+        },
+        {
+          "index": 88,
+          "word": "rápido",
+          "startSec": 33.4,
+          "endSec": 33.8125,
+          "startFrame": 1002,
+          "endFrame": 1014
+        },
+        {
+          "index": 89,
+          "word": "demais",
+          "startSec": 33.825,
+          "endSec": 34.4,
+          "startFrame": 1015,
+          "endFrame": 1032
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 35.2625,
+      "endSec": 38.45,
+      "startFrame": 1058,
+      "endFrame": 1154,
+      "text": "Então num domingo à noite em agosto de mil novecentos e",
+      "words": [
+        {
+          "index": 90,
+          "word": "Então",
+          "startSec": 35.2625,
+          "endSec": 35.7625,
+          "startFrame": 1058,
+          "endFrame": 1073
+        },
+        {
+          "index": 91,
+          "word": "num",
+          "startSec": 36.0375,
+          "endSec": 36.15,
+          "startFrame": 1081,
+          "endFrame": 1084
+        },
+        {
+          "index": 92,
+          "word": "domingo",
+          "startSec": 36.1625,
+          "endSec": 36.5625,
+          "startFrame": 1085,
+          "endFrame": 1097
+        },
+        {
+          "index": 93,
+          "word": "à",
+          "startSec": 36.575,
+          "endSec": 36.6125,
+          "startFrame": 1097,
+          "endFrame": 1098
+        },
+        {
+          "index": 94,
+          "word": "noite",
+          "startSec": 36.625,
+          "endSec": 36.9625,
+          "startFrame": 1099,
+          "endFrame": 1109
+        },
+        {
+          "index": 95,
+          "word": "em",
+          "startSec": 36.975,
+          "endSec": 37.0375,
+          "startFrame": 1109,
+          "endFrame": 1111
+        },
+        {
+          "index": 96,
+          "word": "agosto",
+          "startSec": 37.05,
+          "endSec": 37.5375,
+          "startFrame": 1112,
+          "endFrame": 1126
+        },
+        {
+          "index": 97,
+          "word": "de",
+          "startSec": 37.55,
+          "endSec": 37.65,
+          "startFrame": 1126,
+          "endFrame": 1130
+        },
+        {
+          "index": 98,
+          "word": "mil",
+          "startSec": 37.6625,
+          "endSec": 37.8,
+          "startFrame": 1130,
+          "endFrame": 1134
+        },
+        {
+          "index": 99,
+          "word": "novecentos",
+          "startSec": 37.8125,
+          "endSec": 38.3625,
+          "startFrame": 1134,
+          "endFrame": 1151
+        },
+        {
+          "index": 100,
+          "word": "e",
+          "startSec": 38.375,
+          "endSec": 38.45,
+          "startFrame": 1151,
+          "endFrame": 1154
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 38.4625,
+      "endSec": 41.575,
+      "startFrame": 1154,
+      "endFrame": 1247,
+      "text": "setenta e um o presidente Nixon foi à TV e anunciou",
+      "words": [
+        {
+          "index": 101,
+          "word": "setenta",
+          "startSec": 38.4625,
+          "endSec": 38.7875,
+          "startFrame": 1154,
+          "endFrame": 1164
+        },
+        {
+          "index": 102,
+          "word": "e",
+          "startSec": 38.8,
+          "endSec": 38.8375,
+          "startFrame": 1164,
+          "endFrame": 1165
+        },
+        {
+          "index": 103,
+          "word": "um",
+          "startSec": 38.85,
+          "endSec": 39.0,
+          "startFrame": 1166,
+          "endFrame": 1170
+        },
+        {
+          "index": 104,
+          "word": "o",
+          "startSec": 39.3125,
+          "endSec": 39.3875,
+          "startFrame": 1179,
+          "endFrame": 1182
+        },
+        {
+          "index": 105,
+          "word": "presidente",
+          "startSec": 39.4,
+          "endSec": 39.925,
+          "startFrame": 1182,
+          "endFrame": 1198
+        },
+        {
+          "index": 106,
+          "word": "Nixon",
+          "startSec": 39.9375,
+          "endSec": 40.35,
+          "startFrame": 1198,
+          "endFrame": 1210
+        },
+        {
+          "index": 107,
+          "word": "foi",
+          "startSec": 40.3625,
+          "endSec": 40.5125,
+          "startFrame": 1211,
+          "endFrame": 1215
+        },
+        {
+          "index": 108,
+          "word": "à",
+          "startSec": 40.525,
+          "endSec": 40.575,
+          "startFrame": 1216,
+          "endFrame": 1217
+        },
+        {
+          "index": 109,
+          "word": "TV",
+          "startSec": 40.5875,
+          "endSec": 40.95,
+          "startFrame": 1218,
+          "endFrame": 1228
+        },
+        {
+          "index": 110,
+          "word": "e",
+          "startSec": 40.9625,
+          "endSec": 41.05,
+          "startFrame": 1229,
+          "endFrame": 1232
+        },
+        {
+          "index": 111,
+          "word": "anunciou",
+          "startSec": 41.0625,
+          "endSec": 41.575,
+          "startFrame": 1232,
+          "endFrame": 1247
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 41.5875,
+      "endSec": 43.0125,
+      "startFrame": 1248,
+      "endFrame": 1290,
+      "text": "o fim da conversão em ouro",
+      "words": [
+        {
+          "index": 112,
+          "word": "o",
+          "startSec": 41.5875,
+          "endSec": 41.6375,
+          "startFrame": 1248,
+          "endFrame": 1249
+        },
+        {
+          "index": 113,
+          "word": "fim",
+          "startSec": 41.65,
+          "endSec": 41.8625,
+          "startFrame": 1250,
+          "endFrame": 1256
+        },
+        {
+          "index": 114,
+          "word": "da",
+          "startSec": 41.875,
+          "endSec": 42.0,
+          "startFrame": 1256,
+          "endFrame": 1260
+        },
+        {
+          "index": 115,
+          "word": "conversão",
+          "startSec": 42.0125,
+          "endSec": 42.5875,
+          "startFrame": 1260,
+          "endFrame": 1278
+        },
+        {
+          "index": 116,
+          "word": "em",
+          "startSec": 42.6,
+          "endSec": 42.7,
+          "startFrame": 1278,
+          "endFrame": 1281
+        },
+        {
+          "index": 117,
+          "word": "ouro",
+          "startSec": 42.7125,
+          "endSec": 43.0125,
+          "startFrame": 1281,
+          "endFrame": 1290
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 43.875,
+      "endSec": 47.125,
+      "startFrame": 1316,
+      "endFrame": 1414,
+      "text": "Da noite para o dia a última âncora do dinheiro mundial",
+      "words": [
+        {
+          "index": 118,
+          "word": "Da",
+          "startSec": 43.875,
+          "endSec": 44.0625,
+          "startFrame": 1316,
+          "endFrame": 1322
+        },
+        {
+          "index": 119,
+          "word": "noite",
+          "startSec": 44.075,
+          "endSec": 44.4625,
+          "startFrame": 1322,
+          "endFrame": 1334
+        },
+        {
+          "index": 120,
+          "word": "para",
+          "startSec": 44.475,
+          "endSec": 44.6375,
+          "startFrame": 1334,
+          "endFrame": 1339
+        },
+        {
+          "index": 121,
+          "word": "o",
+          "startSec": 44.65,
+          "endSec": 44.6875,
+          "startFrame": 1340,
+          "endFrame": 1341
+        },
+        {
+          "index": 122,
+          "word": "dia",
+          "startSec": 44.7,
+          "endSec": 45.0,
+          "startFrame": 1341,
+          "endFrame": 1350
+        },
+        {
+          "index": 123,
+          "word": "a",
+          "startSec": 45.1875,
+          "endSec": 45.3375,
+          "startFrame": 1356,
+          "endFrame": 1360
+        },
+        {
+          "index": 124,
+          "word": "última",
+          "startSec": 45.35,
+          "endSec": 45.75,
+          "startFrame": 1360,
+          "endFrame": 1372
+        },
+        {
+          "index": 125,
+          "word": "âncora",
+          "startSec": 45.7625,
+          "endSec": 46.1375,
+          "startFrame": 1373,
+          "endFrame": 1384
+        },
+        {
+          "index": 126,
+          "word": "do",
+          "startSec": 46.15,
+          "endSec": 46.2625,
+          "startFrame": 1384,
+          "endFrame": 1388
+        },
+        {
+          "index": 127,
+          "word": "dinheiro",
+          "startSec": 46.275,
+          "endSec": 46.65,
+          "startFrame": 1388,
+          "endFrame": 1400
+        },
+        {
+          "index": 128,
+          "word": "mundial",
+          "startSec": 46.6625,
+          "endSec": 47.125,
+          "startFrame": 1400,
+          "endFrame": 1414
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 47.1375,
+      "endSec": 47.9,
+      "startFrame": 1414,
+      "endFrame": 1437,
+      "text": "foi cortada",
+      "words": [
+        {
+          "index": 129,
+          "word": "foi",
+          "startSec": 47.1375,
+          "endSec": 47.325,
+          "startFrame": 1414,
+          "endFrame": 1420
+        },
+        {
+          "index": 130,
+          "word": "cortada",
+          "startSec": 47.3375,
+          "endSec": 47.9,
+          "startFrame": 1420,
+          "endFrame": 1437
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

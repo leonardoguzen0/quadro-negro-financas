@@ -1,0 +1,2134 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe07",
+  "slug": "clipe07",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe07.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 50.208,
+  "durationSeconds": 50.858,
+  "durationInFrames": 1526,
+  "text": "Por milhares de anos, a humanidade sabia desse perigo. Por isso o dinheiro era preso a algo físico — ouro ou prata — algo impossível de falsificar ou imprimir do nada. Essa âncora mantinha todo mundo honesto. Então como o mundo aceitou trocar metal sólido por papel? A gente acha que as pessoas do passado foram ingênuas, mas você também teria aceitado. Cerca de mil anos atrás, na China, a moeda era feita de ferro. Era pesada e valia pouco. Para fechar um grande negócio, você precisava carregar quilos de metal por estradas cheias de ladrões. Comerciantes espertos resolveram o problema: deixe seu ferro em uma casa de confiança, pegue um recibo de papel e negocie o recibo. Mais leve, mais rápido e mais seguro.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Por",
+      "startSec": 0.1,
+      "endSec": 0.2625,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "index": 1,
+      "word": "milhares",
+      "startSec": 0.275,
+      "endSec": 0.75,
+      "startFrame": 8,
+      "endFrame": 22
+    },
+    {
+      "index": 2,
+      "word": "de",
+      "startSec": 0.7625,
+      "endSec": 0.8625,
+      "startFrame": 23,
+      "endFrame": 26
+    },
+    {
+      "index": 3,
+      "word": "anos",
+      "startSec": 0.875,
+      "endSec": 1.2125,
+      "startFrame": 26,
+      "endFrame": 36
+    },
+    {
+      "index": 4,
+      "word": "a",
+      "startSec": 1.375,
+      "endSec": 1.4625,
+      "startFrame": 41,
+      "endFrame": 44
+    },
+    {
+      "index": 5,
+      "word": "humanidade",
+      "startSec": 1.475,
+      "endSec": 2.075,
+      "startFrame": 44,
+      "endFrame": 62
+    },
+    {
+      "index": 6,
+      "word": "sabia",
+      "startSec": 2.0875,
+      "endSec": 2.475,
+      "startFrame": 63,
+      "endFrame": 74
+    },
+    {
+      "index": 7,
+      "word": "desse",
+      "startSec": 2.4875,
+      "endSec": 2.7625,
+      "startFrame": 75,
+      "endFrame": 83
+    },
+    {
+      "index": 8,
+      "word": "perigo",
+      "startSec": 2.775,
+      "endSec": 3.1875,
+      "startFrame": 83,
+      "endFrame": 96
+    },
+    {
+      "index": 9,
+      "word": "Por",
+      "startSec": 4.05,
+      "endSec": 4.2375,
+      "startFrame": 122,
+      "endFrame": 127
+    },
+    {
+      "index": 10,
+      "word": "isso",
+      "startSec": 4.25,
+      "endSec": 4.5125,
+      "startFrame": 128,
+      "endFrame": 135
+    },
+    {
+      "index": 11,
+      "word": "o",
+      "startSec": 4.525,
+      "endSec": 4.55,
+      "startFrame": 136,
+      "endFrame": 137
+    },
+    {
+      "index": 12,
+      "word": "dinheiro",
+      "startSec": 4.5625,
+      "endSec": 4.975,
+      "startFrame": 137,
+      "endFrame": 149
+    },
+    {
+      "index": 13,
+      "word": "era",
+      "startSec": 4.9875,
+      "endSec": 5.1375,
+      "startFrame": 150,
+      "endFrame": 154
+    },
+    {
+      "index": 14,
+      "word": "preso",
+      "startSec": 5.15,
+      "endSec": 5.4875,
+      "startFrame": 154,
+      "endFrame": 165
+    },
+    {
+      "index": 15,
+      "word": "a",
+      "startSec": 5.5,
+      "endSec": 5.525,
+      "startFrame": 165,
+      "endFrame": 166
+    },
+    {
+      "index": 16,
+      "word": "algo",
+      "startSec": 5.5375,
+      "endSec": 5.8125,
+      "startFrame": 166,
+      "endFrame": 174
+    },
+    {
+      "index": 17,
+      "word": "físico",
+      "startSec": 5.825,
+      "endSec": 6.3375,
+      "startFrame": 175,
+      "endFrame": 190
+    },
+    {
+      "index": 18,
+      "word": "ouro",
+      "startSec": 6.5875,
+      "endSec": 6.825,
+      "startFrame": 198,
+      "endFrame": 205
+    },
+    {
+      "index": 19,
+      "word": "ou",
+      "startSec": 6.8375,
+      "endSec": 6.9375,
+      "startFrame": 205,
+      "endFrame": 208
+    },
+    {
+      "index": 20,
+      "word": "prata",
+      "startSec": 6.95,
+      "endSec": 7.3875,
+      "startFrame": 208,
+      "endFrame": 222
+    },
+    {
+      "index": 21,
+      "word": "algo",
+      "startSec": 7.625,
+      "endSec": 7.85,
+      "startFrame": 229,
+      "endFrame": 236
+    },
+    {
+      "index": 22,
+      "word": "impossível",
+      "startSec": 7.8625,
+      "endSec": 8.4625,
+      "startFrame": 236,
+      "endFrame": 254
+    },
+    {
+      "index": 23,
+      "word": "de",
+      "startSec": 8.475,
+      "endSec": 8.575,
+      "startFrame": 254,
+      "endFrame": 257
+    },
+    {
+      "index": 24,
+      "word": "falsificar",
+      "startSec": 8.5875,
+      "endSec": 9.2125,
+      "startFrame": 258,
+      "endFrame": 276
+    },
+    {
+      "index": 25,
+      "word": "ou",
+      "startSec": 9.225,
+      "endSec": 9.325,
+      "startFrame": 277,
+      "endFrame": 280
+    },
+    {
+      "index": 26,
+      "word": "imprimir",
+      "startSec": 9.3375,
+      "endSec": 9.7625,
+      "startFrame": 280,
+      "endFrame": 293
+    },
+    {
+      "index": 27,
+      "word": "do",
+      "startSec": 9.775,
+      "endSec": 9.8875,
+      "startFrame": 293,
+      "endFrame": 297
+    },
+    {
+      "index": 28,
+      "word": "nada",
+      "startSec": 9.9,
+      "endSec": 10.25,
+      "startFrame": 297,
+      "endFrame": 308
+    },
+    {
+      "index": 29,
+      "word": "Essa",
+      "startSec": 11.1125,
+      "endSec": 11.4375,
+      "startFrame": 333,
+      "endFrame": 343
+    },
+    {
+      "index": 30,
+      "word": "âncora",
+      "startSec": 11.45,
+      "endSec": 11.8375,
+      "startFrame": 344,
+      "endFrame": 355
+    },
+    {
+      "index": 31,
+      "word": "mantinha",
+      "startSec": 11.85,
+      "endSec": 12.3125,
+      "startFrame": 356,
+      "endFrame": 369
+    },
+    {
+      "index": 32,
+      "word": "todo",
+      "startSec": 12.325,
+      "endSec": 12.625,
+      "startFrame": 370,
+      "endFrame": 379
+    },
+    {
+      "index": 33,
+      "word": "mundo",
+      "startSec": 12.6375,
+      "endSec": 12.9125,
+      "startFrame": 379,
+      "endFrame": 387
+    },
+    {
+      "index": 34,
+      "word": "honesto",
+      "startSec": 12.925,
+      "endSec": 13.375,
+      "startFrame": 388,
+      "endFrame": 401
+    },
+    {
+      "index": 35,
+      "word": "Então",
+      "startSec": 14.2375,
+      "endSec": 14.7,
+      "startFrame": 427,
+      "endFrame": 441
+    },
+    {
+      "index": 36,
+      "word": "como",
+      "startSec": 14.7125,
+      "endSec": 14.925,
+      "startFrame": 441,
+      "endFrame": 448
+    },
+    {
+      "index": 37,
+      "word": "o",
+      "startSec": 14.9375,
+      "endSec": 14.9625,
+      "startFrame": 448,
+      "endFrame": 449
+    },
+    {
+      "index": 38,
+      "word": "mundo",
+      "startSec": 14.975,
+      "endSec": 15.2875,
+      "startFrame": 449,
+      "endFrame": 459
+    },
+    {
+      "index": 39,
+      "word": "aceitou",
+      "startSec": 15.3,
+      "endSec": 15.7,
+      "startFrame": 459,
+      "endFrame": 471
+    },
+    {
+      "index": 40,
+      "word": "trocar",
+      "startSec": 15.7125,
+      "endSec": 16.0625,
+      "startFrame": 471,
+      "endFrame": 482
+    },
+    {
+      "index": 41,
+      "word": "metal",
+      "startSec": 16.075,
+      "endSec": 16.4625,
+      "startFrame": 482,
+      "endFrame": 494
+    },
+    {
+      "index": 42,
+      "word": "sólido",
+      "startSec": 16.475,
+      "endSec": 16.95,
+      "startFrame": 494,
+      "endFrame": 508
+    },
+    {
+      "index": 43,
+      "word": "por",
+      "startSec": 16.9625,
+      "endSec": 17.1,
+      "startFrame": 509,
+      "endFrame": 513
+    },
+    {
+      "index": 44,
+      "word": "papel",
+      "startSec": 17.1125,
+      "endSec": 17.5625,
+      "startFrame": 513,
+      "endFrame": 527
+    },
+    {
+      "index": 45,
+      "word": "A",
+      "startSec": 18.425,
+      "endSec": 18.5375,
+      "startFrame": 553,
+      "endFrame": 556
+    },
+    {
+      "index": 46,
+      "word": "gente",
+      "startSec": 18.55,
+      "endSec": 18.9,
+      "startFrame": 556,
+      "endFrame": 567
+    },
+    {
+      "index": 47,
+      "word": "acha",
+      "startSec": 18.9125,
+      "endSec": 19.2,
+      "startFrame": 567,
+      "endFrame": 576
+    },
+    {
+      "index": 48,
+      "word": "que",
+      "startSec": 19.2125,
+      "endSec": 19.3,
+      "startFrame": 576,
+      "endFrame": 579
+    },
+    {
+      "index": 49,
+      "word": "as",
+      "startSec": 19.3125,
+      "endSec": 19.425,
+      "startFrame": 579,
+      "endFrame": 583
+    },
+    {
+      "index": 50,
+      "word": "pessoas",
+      "startSec": 19.4375,
+      "endSec": 19.8875,
+      "startFrame": 583,
+      "endFrame": 597
+    },
+    {
+      "index": 51,
+      "word": "do",
+      "startSec": 19.9,
+      "endSec": 20.0,
+      "startFrame": 597,
+      "endFrame": 600
+    },
+    {
+      "index": 52,
+      "word": "passado",
+      "startSec": 20.0125,
+      "endSec": 20.525,
+      "startFrame": 600,
+      "endFrame": 616
+    },
+    {
+      "index": 53,
+      "word": "foram",
+      "startSec": 20.5375,
+      "endSec": 20.7875,
+      "startFrame": 616,
+      "endFrame": 624
+    },
+    {
+      "index": 54,
+      "word": "ingênuas",
+      "startSec": 20.8,
+      "endSec": 21.4,
+      "startFrame": 624,
+      "endFrame": 642
+    },
+    {
+      "index": 55,
+      "word": "mas",
+      "startSec": 21.675,
+      "endSec": 21.875,
+      "startFrame": 650,
+      "endFrame": 656
+    },
+    {
+      "index": 56,
+      "word": "você",
+      "startSec": 21.8875,
+      "endSec": 22.175,
+      "startFrame": 657,
+      "endFrame": 665
+    },
+    {
+      "index": 57,
+      "word": "também",
+      "startSec": 22.1875,
+      "endSec": 22.55,
+      "startFrame": 666,
+      "endFrame": 676
+    },
+    {
+      "index": 58,
+      "word": "teria",
+      "startSec": 22.5625,
+      "endSec": 22.825,
+      "startFrame": 677,
+      "endFrame": 685
+    },
+    {
+      "index": 59,
+      "word": "aceitado",
+      "startSec": 22.8375,
+      "endSec": 23.4125,
+      "startFrame": 685,
+      "endFrame": 702
+    },
+    {
+      "index": 60,
+      "word": "Cerca",
+      "startSec": 24.275,
+      "endSec": 24.725,
+      "startFrame": 728,
+      "endFrame": 742
+    },
+    {
+      "index": 61,
+      "word": "de",
+      "startSec": 24.7375,
+      "endSec": 24.8375,
+      "startFrame": 742,
+      "endFrame": 745
+    },
+    {
+      "index": 62,
+      "word": "mil",
+      "startSec": 24.85,
+      "endSec": 25.125,
+      "startFrame": 746,
+      "endFrame": 754
+    },
+    {
+      "index": 63,
+      "word": "anos",
+      "startSec": 25.1375,
+      "endSec": 25.35,
+      "startFrame": 754,
+      "endFrame": 760
+    },
+    {
+      "index": 64,
+      "word": "atrás",
+      "startSec": 25.3625,
+      "endSec": 25.9625,
+      "startFrame": 761,
+      "endFrame": 779
+    },
+    {
+      "index": 65,
+      "word": "na",
+      "startSec": 26.15,
+      "endSec": 26.3375,
+      "startFrame": 784,
+      "endFrame": 790
+    },
+    {
+      "index": 66,
+      "word": "China",
+      "startSec": 26.35,
+      "endSec": 26.7875,
+      "startFrame": 790,
+      "endFrame": 804
+    },
+    {
+      "index": 67,
+      "word": "a",
+      "startSec": 27.0125,
+      "endSec": 27.0625,
+      "startFrame": 810,
+      "endFrame": 812
+    },
+    {
+      "index": 68,
+      "word": "moeda",
+      "startSec": 27.075,
+      "endSec": 27.475,
+      "startFrame": 812,
+      "endFrame": 824
+    },
+    {
+      "index": 69,
+      "word": "era",
+      "startSec": 27.4875,
+      "endSec": 27.6875,
+      "startFrame": 825,
+      "endFrame": 831
+    },
+    {
+      "index": 70,
+      "word": "feita",
+      "startSec": 27.7,
+      "endSec": 28.0375,
+      "startFrame": 831,
+      "endFrame": 841
+    },
+    {
+      "index": 71,
+      "word": "de",
+      "startSec": 28.05,
+      "endSec": 28.1625,
+      "startFrame": 842,
+      "endFrame": 845
+    },
+    {
+      "index": 72,
+      "word": "ferro",
+      "startSec": 28.175,
+      "endSec": 28.575,
+      "startFrame": 845,
+      "endFrame": 857
+    },
+    {
+      "index": 73,
+      "word": "Era",
+      "startSec": 29.4375,
+      "endSec": 29.675,
+      "startFrame": 883,
+      "endFrame": 890
+    },
+    {
+      "index": 74,
+      "word": "pesada",
+      "startSec": 29.6875,
+      "endSec": 30.175,
+      "startFrame": 891,
+      "endFrame": 905
+    },
+    {
+      "index": 75,
+      "word": "e",
+      "startSec": 30.1875,
+      "endSec": 30.2375,
+      "startFrame": 906,
+      "endFrame": 907
+    },
+    {
+      "index": 76,
+      "word": "valia",
+      "startSec": 30.25,
+      "endSec": 30.6125,
+      "startFrame": 908,
+      "endFrame": 918
+    },
+    {
+      "index": 77,
+      "word": "pouco",
+      "startSec": 30.625,
+      "endSec": 31.0125,
+      "startFrame": 919,
+      "endFrame": 930
+    },
+    {
+      "index": 78,
+      "word": "Para",
+      "startSec": 31.875,
+      "endSec": 32.075,
+      "startFrame": 956,
+      "endFrame": 962
+    },
+    {
+      "index": 79,
+      "word": "fechar",
+      "startSec": 32.0875,
+      "endSec": 32.4125,
+      "startFrame": 963,
+      "endFrame": 972
+    },
+    {
+      "index": 80,
+      "word": "um",
+      "startSec": 32.425,
+      "endSec": 32.525,
+      "startFrame": 973,
+      "endFrame": 976
+    },
+    {
+      "index": 81,
+      "word": "grande",
+      "startSec": 32.5375,
+      "endSec": 32.8625,
+      "startFrame": 976,
+      "endFrame": 986
+    },
+    {
+      "index": 82,
+      "word": "negócio",
+      "startSec": 32.875,
+      "endSec": 33.3875,
+      "startFrame": 986,
+      "endFrame": 1002
+    },
+    {
+      "index": 83,
+      "word": "você",
+      "startSec": 33.7125,
+      "endSec": 33.9875,
+      "startFrame": 1011,
+      "endFrame": 1020
+    },
+    {
+      "index": 84,
+      "word": "precisava",
+      "startSec": 34.0,
+      "endSec": 34.4875,
+      "startFrame": 1020,
+      "endFrame": 1035
+    },
+    {
+      "index": 85,
+      "word": "carregar",
+      "startSec": 34.5,
+      "endSec": 34.9625,
+      "startFrame": 1035,
+      "endFrame": 1049
+    },
+    {
+      "index": 86,
+      "word": "quilos",
+      "startSec": 34.975,
+      "endSec": 35.325,
+      "startFrame": 1049,
+      "endFrame": 1060
+    },
+    {
+      "index": 87,
+      "word": "de",
+      "startSec": 35.3375,
+      "endSec": 35.4125,
+      "startFrame": 1060,
+      "endFrame": 1062
+    },
+    {
+      "index": 88,
+      "word": "metal",
+      "startSec": 35.425,
+      "endSec": 35.775,
+      "startFrame": 1063,
+      "endFrame": 1073
+    },
+    {
+      "index": 89,
+      "word": "por",
+      "startSec": 35.7875,
+      "endSec": 35.925,
+      "startFrame": 1074,
+      "endFrame": 1078
+    },
+    {
+      "index": 90,
+      "word": "estradas",
+      "startSec": 35.9375,
+      "endSec": 36.4375,
+      "startFrame": 1078,
+      "endFrame": 1093
+    },
+    {
+      "index": 91,
+      "word": "cheias",
+      "startSec": 36.45,
+      "endSec": 36.7625,
+      "startFrame": 1094,
+      "endFrame": 1103
+    },
+    {
+      "index": 92,
+      "word": "de",
+      "startSec": 36.775,
+      "endSec": 36.85,
+      "startFrame": 1103,
+      "endFrame": 1106
+    },
+    {
+      "index": 93,
+      "word": "ladrões",
+      "startSec": 36.8625,
+      "endSec": 37.5,
+      "startFrame": 1106,
+      "endFrame": 1125
+    },
+    {
+      "index": 94,
+      "word": "Comerciantes",
+      "startSec": 38.3625,
+      "endSec": 39.1,
+      "startFrame": 1151,
+      "endFrame": 1173
+    },
+    {
+      "index": 95,
+      "word": "espertos",
+      "startSec": 39.1125,
+      "endSec": 39.725,
+      "startFrame": 1173,
+      "endFrame": 1192
+    },
+    {
+      "index": 96,
+      "word": "resolveram",
+      "startSec": 39.7375,
+      "endSec": 40.2875,
+      "startFrame": 1192,
+      "endFrame": 1209
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 40.3,
+      "endSec": 40.3375,
+      "startFrame": 1209,
+      "endFrame": 1210
+    },
+    {
+      "index": 98,
+      "word": "problema",
+      "startSec": 40.35,
+      "endSec": 40.85,
+      "startFrame": 1210,
+      "endFrame": 1226
+    },
+    {
+      "index": 99,
+      "word": "deixe",
+      "startSec": 41.175,
+      "endSec": 41.525,
+      "startFrame": 1235,
+      "endFrame": 1246
+    },
+    {
+      "index": 100,
+      "word": "seu",
+      "startSec": 41.5375,
+      "endSec": 41.6875,
+      "startFrame": 1246,
+      "endFrame": 1251
+    },
+    {
+      "index": 101,
+      "word": "ferro",
+      "startSec": 41.7,
+      "endSec": 42.05,
+      "startFrame": 1251,
+      "endFrame": 1262
+    },
+    {
+      "index": 102,
+      "word": "em",
+      "startSec": 42.0625,
+      "endSec": 42.125,
+      "startFrame": 1262,
+      "endFrame": 1264
+    },
+    {
+      "index": 103,
+      "word": "uma",
+      "startSec": 42.1375,
+      "endSec": 42.3125,
+      "startFrame": 1264,
+      "endFrame": 1269
+    },
+    {
+      "index": 104,
+      "word": "casa",
+      "startSec": 42.325,
+      "endSec": 42.6,
+      "startFrame": 1270,
+      "endFrame": 1278
+    },
+    {
+      "index": 105,
+      "word": "de",
+      "startSec": 42.6125,
+      "endSec": 42.7,
+      "startFrame": 1278,
+      "endFrame": 1281
+    },
+    {
+      "index": 106,
+      "word": "confiança",
+      "startSec": 42.7125,
+      "endSec": 43.3375,
+      "startFrame": 1281,
+      "endFrame": 1300
+    },
+    {
+      "index": 107,
+      "word": "pegue",
+      "startSec": 43.6,
+      "endSec": 43.8125,
+      "startFrame": 1308,
+      "endFrame": 1314
+    },
+    {
+      "index": 108,
+      "word": "um",
+      "startSec": 43.825,
+      "endSec": 43.9125,
+      "startFrame": 1315,
+      "endFrame": 1317
+    },
+    {
+      "index": 109,
+      "word": "recibo",
+      "startSec": 43.925,
+      "endSec": 44.375,
+      "startFrame": 1318,
+      "endFrame": 1331
+    },
+    {
+      "index": 110,
+      "word": "de",
+      "startSec": 44.3875,
+      "endSec": 44.475,
+      "startFrame": 1332,
+      "endFrame": 1334
+    },
+    {
+      "index": 111,
+      "word": "papel",
+      "startSec": 44.4875,
+      "endSec": 44.875,
+      "startFrame": 1335,
+      "endFrame": 1346
+    },
+    {
+      "index": 112,
+      "word": "e",
+      "startSec": 44.8875,
+      "endSec": 44.925,
+      "startFrame": 1347,
+      "endFrame": 1348
+    },
+    {
+      "index": 113,
+      "word": "negocie",
+      "startSec": 44.9375,
+      "endSec": 45.4625,
+      "startFrame": 1348,
+      "endFrame": 1364
+    },
+    {
+      "index": 114,
+      "word": "o",
+      "startSec": 45.475,
+      "endSec": 45.5125,
+      "startFrame": 1364,
+      "endFrame": 1365
+    },
+    {
+      "index": 115,
+      "word": "recibo",
+      "startSec": 45.525,
+      "endSec": 46.075,
+      "startFrame": 1366,
+      "endFrame": 1382
+    },
+    {
+      "index": 116,
+      "word": "Mais",
+      "startSec": 46.9375,
+      "endSec": 47.25,
+      "startFrame": 1408,
+      "endFrame": 1418
+    },
+    {
+      "index": 117,
+      "word": "leve",
+      "startSec": 47.2625,
+      "endSec": 47.625,
+      "startFrame": 1418,
+      "endFrame": 1429
+    },
+    {
+      "index": 118,
+      "word": "mais",
+      "startSec": 47.8875,
+      "endSec": 48.1125,
+      "startFrame": 1437,
+      "endFrame": 1443
+    },
+    {
+      "index": 119,
+      "word": "rápido",
+      "startSec": 48.125,
+      "endSec": 48.5125,
+      "startFrame": 1444,
+      "endFrame": 1455
+    },
+    {
+      "index": 120,
+      "word": "e",
+      "startSec": 48.525,
+      "endSec": 48.575,
+      "startFrame": 1456,
+      "endFrame": 1457
+    },
+    {
+      "index": 121,
+      "word": "mais",
+      "startSec": 48.5875,
+      "endSec": 48.85,
+      "startFrame": 1458,
+      "endFrame": 1466
+    },
+    {
+      "index": 122,
+      "word": "seguro",
+      "startSec": 48.8625,
+      "endSec": 49.3375,
+      "startFrame": 1466,
+      "endFrame": 1480
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.1875,
+      "startFrame": 3,
+      "endFrame": 96,
+      "text": "Por milhares de anos a humanidade sabia desse perigo",
+      "words": [
+        {
+          "index": 0,
+          "word": "Por",
+          "startSec": 0.1,
+          "endSec": 0.2625,
+          "startFrame": 3,
+          "endFrame": 8
+        },
+        {
+          "index": 1,
+          "word": "milhares",
+          "startSec": 0.275,
+          "endSec": 0.75,
+          "startFrame": 8,
+          "endFrame": 22
+        },
+        {
+          "index": 2,
+          "word": "de",
+          "startSec": 0.7625,
+          "endSec": 0.8625,
+          "startFrame": 23,
+          "endFrame": 26
+        },
+        {
+          "index": 3,
+          "word": "anos",
+          "startSec": 0.875,
+          "endSec": 1.2125,
+          "startFrame": 26,
+          "endFrame": 36
+        },
+        {
+          "index": 4,
+          "word": "a",
+          "startSec": 1.375,
+          "endSec": 1.4625,
+          "startFrame": 41,
+          "endFrame": 44
+        },
+        {
+          "index": 5,
+          "word": "humanidade",
+          "startSec": 1.475,
+          "endSec": 2.075,
+          "startFrame": 44,
+          "endFrame": 62
+        },
+        {
+          "index": 6,
+          "word": "sabia",
+          "startSec": 2.0875,
+          "endSec": 2.475,
+          "startFrame": 63,
+          "endFrame": 74
+        },
+        {
+          "index": 7,
+          "word": "desse",
+          "startSec": 2.4875,
+          "endSec": 2.7625,
+          "startFrame": 75,
+          "endFrame": 83
+        },
+        {
+          "index": 8,
+          "word": "perigo",
+          "startSec": 2.775,
+          "endSec": 3.1875,
+          "startFrame": 83,
+          "endFrame": 96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.05,
+      "endSec": 6.9375,
+      "startFrame": 122,
+      "endFrame": 208,
+      "text": "Por isso o dinheiro era preso a algo físico ouro ou",
+      "words": [
+        {
+          "index": 9,
+          "word": "Por",
+          "startSec": 4.05,
+          "endSec": 4.2375,
+          "startFrame": 122,
+          "endFrame": 127
+        },
+        {
+          "index": 10,
+          "word": "isso",
+          "startSec": 4.25,
+          "endSec": 4.5125,
+          "startFrame": 128,
+          "endFrame": 135
+        },
+        {
+          "index": 11,
+          "word": "o",
+          "startSec": 4.525,
+          "endSec": 4.55,
+          "startFrame": 136,
+          "endFrame": 137
+        },
+        {
+          "index": 12,
+          "word": "dinheiro",
+          "startSec": 4.5625,
+          "endSec": 4.975,
+          "startFrame": 137,
+          "endFrame": 149
+        },
+        {
+          "index": 13,
+          "word": "era",
+          "startSec": 4.9875,
+          "endSec": 5.1375,
+          "startFrame": 150,
+          "endFrame": 154
+        },
+        {
+          "index": 14,
+          "word": "preso",
+          "startSec": 5.15,
+          "endSec": 5.4875,
+          "startFrame": 154,
+          "endFrame": 165
+        },
+        {
+          "index": 15,
+          "word": "a",
+          "startSec": 5.5,
+          "endSec": 5.525,
+          "startFrame": 165,
+          "endFrame": 166
+        },
+        {
+          "index": 16,
+          "word": "algo",
+          "startSec": 5.5375,
+          "endSec": 5.8125,
+          "startFrame": 166,
+          "endFrame": 174
+        },
+        {
+          "index": 17,
+          "word": "físico",
+          "startSec": 5.825,
+          "endSec": 6.3375,
+          "startFrame": 175,
+          "endFrame": 190
+        },
+        {
+          "index": 18,
+          "word": "ouro",
+          "startSec": 6.5875,
+          "endSec": 6.825,
+          "startFrame": 198,
+          "endFrame": 205
+        },
+        {
+          "index": 19,
+          "word": "ou",
+          "startSec": 6.8375,
+          "endSec": 6.9375,
+          "startFrame": 205,
+          "endFrame": 208
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.95,
+      "endSec": 10.25,
+      "startFrame": 208,
+      "endFrame": 308,
+      "text": "prata algo impossível de falsificar ou imprimir do nada",
+      "words": [
+        {
+          "index": 20,
+          "word": "prata",
+          "startSec": 6.95,
+          "endSec": 7.3875,
+          "startFrame": 208,
+          "endFrame": 222
+        },
+        {
+          "index": 21,
+          "word": "algo",
+          "startSec": 7.625,
+          "endSec": 7.85,
+          "startFrame": 229,
+          "endFrame": 236
+        },
+        {
+          "index": 22,
+          "word": "impossível",
+          "startSec": 7.8625,
+          "endSec": 8.4625,
+          "startFrame": 236,
+          "endFrame": 254
+        },
+        {
+          "index": 23,
+          "word": "de",
+          "startSec": 8.475,
+          "endSec": 8.575,
+          "startFrame": 254,
+          "endFrame": 257
+        },
+        {
+          "index": 24,
+          "word": "falsificar",
+          "startSec": 8.5875,
+          "endSec": 9.2125,
+          "startFrame": 258,
+          "endFrame": 276
+        },
+        {
+          "index": 25,
+          "word": "ou",
+          "startSec": 9.225,
+          "endSec": 9.325,
+          "startFrame": 277,
+          "endFrame": 280
+        },
+        {
+          "index": 26,
+          "word": "imprimir",
+          "startSec": 9.3375,
+          "endSec": 9.7625,
+          "startFrame": 280,
+          "endFrame": 293
+        },
+        {
+          "index": 27,
+          "word": "do",
+          "startSec": 9.775,
+          "endSec": 9.8875,
+          "startFrame": 293,
+          "endFrame": 297
+        },
+        {
+          "index": 28,
+          "word": "nada",
+          "startSec": 9.9,
+          "endSec": 10.25,
+          "startFrame": 297,
+          "endFrame": 308
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 11.1125,
+      "endSec": 13.375,
+      "startFrame": 333,
+      "endFrame": 401,
+      "text": "Essa âncora mantinha todo mundo honesto",
+      "words": [
+        {
+          "index": 29,
+          "word": "Essa",
+          "startSec": 11.1125,
+          "endSec": 11.4375,
+          "startFrame": 333,
+          "endFrame": 343
+        },
+        {
+          "index": 30,
+          "word": "âncora",
+          "startSec": 11.45,
+          "endSec": 11.8375,
+          "startFrame": 344,
+          "endFrame": 355
+        },
+        {
+          "index": 31,
+          "word": "mantinha",
+          "startSec": 11.85,
+          "endSec": 12.3125,
+          "startFrame": 356,
+          "endFrame": 369
+        },
+        {
+          "index": 32,
+          "word": "todo",
+          "startSec": 12.325,
+          "endSec": 12.625,
+          "startFrame": 370,
+          "endFrame": 379
+        },
+        {
+          "index": 33,
+          "word": "mundo",
+          "startSec": 12.6375,
+          "endSec": 12.9125,
+          "startFrame": 379,
+          "endFrame": 387
+        },
+        {
+          "index": 34,
+          "word": "honesto",
+          "startSec": 12.925,
+          "endSec": 13.375,
+          "startFrame": 388,
+          "endFrame": 401
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 14.2375,
+      "endSec": 17.5625,
+      "startFrame": 427,
+      "endFrame": 527,
+      "text": "Então como o mundo aceitou trocar metal sólido por papel",
+      "words": [
+        {
+          "index": 35,
+          "word": "Então",
+          "startSec": 14.2375,
+          "endSec": 14.7,
+          "startFrame": 427,
+          "endFrame": 441
+        },
+        {
+          "index": 36,
+          "word": "como",
+          "startSec": 14.7125,
+          "endSec": 14.925,
+          "startFrame": 441,
+          "endFrame": 448
+        },
+        {
+          "index": 37,
+          "word": "o",
+          "startSec": 14.9375,
+          "endSec": 14.9625,
+          "startFrame": 448,
+          "endFrame": 449
+        },
+        {
+          "index": 38,
+          "word": "mundo",
+          "startSec": 14.975,
+          "endSec": 15.2875,
+          "startFrame": 449,
+          "endFrame": 459
+        },
+        {
+          "index": 39,
+          "word": "aceitou",
+          "startSec": 15.3,
+          "endSec": 15.7,
+          "startFrame": 459,
+          "endFrame": 471
+        },
+        {
+          "index": 40,
+          "word": "trocar",
+          "startSec": 15.7125,
+          "endSec": 16.0625,
+          "startFrame": 471,
+          "endFrame": 482
+        },
+        {
+          "index": 41,
+          "word": "metal",
+          "startSec": 16.075,
+          "endSec": 16.4625,
+          "startFrame": 482,
+          "endFrame": 494
+        },
+        {
+          "index": 42,
+          "word": "sólido",
+          "startSec": 16.475,
+          "endSec": 16.95,
+          "startFrame": 494,
+          "endFrame": 508
+        },
+        {
+          "index": 43,
+          "word": "por",
+          "startSec": 16.9625,
+          "endSec": 17.1,
+          "startFrame": 509,
+          "endFrame": 513
+        },
+        {
+          "index": 44,
+          "word": "papel",
+          "startSec": 17.1125,
+          "endSec": 17.5625,
+          "startFrame": 513,
+          "endFrame": 527
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 18.425,
+      "endSec": 21.875,
+      "startFrame": 553,
+      "endFrame": 656,
+      "text": "A gente acha que as pessoas do passado foram ingênuas mas",
+      "words": [
+        {
+          "index": 45,
+          "word": "A",
+          "startSec": 18.425,
+          "endSec": 18.5375,
+          "startFrame": 553,
+          "endFrame": 556
+        },
+        {
+          "index": 46,
+          "word": "gente",
+          "startSec": 18.55,
+          "endSec": 18.9,
+          "startFrame": 556,
+          "endFrame": 567
+        },
+        {
+          "index": 47,
+          "word": "acha",
+          "startSec": 18.9125,
+          "endSec": 19.2,
+          "startFrame": 567,
+          "endFrame": 576
+        },
+        {
+          "index": 48,
+          "word": "que",
+          "startSec": 19.2125,
+          "endSec": 19.3,
+          "startFrame": 576,
+          "endFrame": 579
+        },
+        {
+          "index": 49,
+          "word": "as",
+          "startSec": 19.3125,
+          "endSec": 19.425,
+          "startFrame": 579,
+          "endFrame": 583
+        },
+        {
+          "index": 50,
+          "word": "pessoas",
+          "startSec": 19.4375,
+          "endSec": 19.8875,
+          "startFrame": 583,
+          "endFrame": 597
+        },
+        {
+          "index": 51,
+          "word": "do",
+          "startSec": 19.9,
+          "endSec": 20.0,
+          "startFrame": 597,
+          "endFrame": 600
+        },
+        {
+          "index": 52,
+          "word": "passado",
+          "startSec": 20.0125,
+          "endSec": 20.525,
+          "startFrame": 600,
+          "endFrame": 616
+        },
+        {
+          "index": 53,
+          "word": "foram",
+          "startSec": 20.5375,
+          "endSec": 20.7875,
+          "startFrame": 616,
+          "endFrame": 624
+        },
+        {
+          "index": 54,
+          "word": "ingênuas",
+          "startSec": 20.8,
+          "endSec": 21.4,
+          "startFrame": 624,
+          "endFrame": 642
+        },
+        {
+          "index": 55,
+          "word": "mas",
+          "startSec": 21.675,
+          "endSec": 21.875,
+          "startFrame": 650,
+          "endFrame": 656
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 21.8875,
+      "endSec": 23.4125,
+      "startFrame": 657,
+      "endFrame": 702,
+      "text": "você também teria aceitado",
+      "words": [
+        {
+          "index": 56,
+          "word": "você",
+          "startSec": 21.8875,
+          "endSec": 22.175,
+          "startFrame": 657,
+          "endFrame": 665
+        },
+        {
+          "index": 57,
+          "word": "também",
+          "startSec": 22.1875,
+          "endSec": 22.55,
+          "startFrame": 666,
+          "endFrame": 676
+        },
+        {
+          "index": 58,
+          "word": "teria",
+          "startSec": 22.5625,
+          "endSec": 22.825,
+          "startFrame": 677,
+          "endFrame": 685
+        },
+        {
+          "index": 59,
+          "word": "aceitado",
+          "startSec": 22.8375,
+          "endSec": 23.4125,
+          "startFrame": 685,
+          "endFrame": 702
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 24.275,
+      "endSec": 28.0375,
+      "startFrame": 728,
+      "endFrame": 841,
+      "text": "Cerca de mil anos atrás na China a moeda era feita",
+      "words": [
+        {
+          "index": 60,
+          "word": "Cerca",
+          "startSec": 24.275,
+          "endSec": 24.725,
+          "startFrame": 728,
+          "endFrame": 742
+        },
+        {
+          "index": 61,
+          "word": "de",
+          "startSec": 24.7375,
+          "endSec": 24.8375,
+          "startFrame": 742,
+          "endFrame": 745
+        },
+        {
+          "index": 62,
+          "word": "mil",
+          "startSec": 24.85,
+          "endSec": 25.125,
+          "startFrame": 746,
+          "endFrame": 754
+        },
+        {
+          "index": 63,
+          "word": "anos",
+          "startSec": 25.1375,
+          "endSec": 25.35,
+          "startFrame": 754,
+          "endFrame": 760
+        },
+        {
+          "index": 64,
+          "word": "atrás",
+          "startSec": 25.3625,
+          "endSec": 25.9625,
+          "startFrame": 761,
+          "endFrame": 779
+        },
+        {
+          "index": 65,
+          "word": "na",
+          "startSec": 26.15,
+          "endSec": 26.3375,
+          "startFrame": 784,
+          "endFrame": 790
+        },
+        {
+          "index": 66,
+          "word": "China",
+          "startSec": 26.35,
+          "endSec": 26.7875,
+          "startFrame": 790,
+          "endFrame": 804
+        },
+        {
+          "index": 67,
+          "word": "a",
+          "startSec": 27.0125,
+          "endSec": 27.0625,
+          "startFrame": 810,
+          "endFrame": 812
+        },
+        {
+          "index": 68,
+          "word": "moeda",
+          "startSec": 27.075,
+          "endSec": 27.475,
+          "startFrame": 812,
+          "endFrame": 824
+        },
+        {
+          "index": 69,
+          "word": "era",
+          "startSec": 27.4875,
+          "endSec": 27.6875,
+          "startFrame": 825,
+          "endFrame": 831
+        },
+        {
+          "index": 70,
+          "word": "feita",
+          "startSec": 27.7,
+          "endSec": 28.0375,
+          "startFrame": 831,
+          "endFrame": 841
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 28.05,
+      "endSec": 28.575,
+      "startFrame": 842,
+      "endFrame": 857,
+      "text": "de ferro",
+      "words": [
+        {
+          "index": 71,
+          "word": "de",
+          "startSec": 28.05,
+          "endSec": 28.1625,
+          "startFrame": 842,
+          "endFrame": 845
+        },
+        {
+          "index": 72,
+          "word": "ferro",
+          "startSec": 28.175,
+          "endSec": 28.575,
+          "startFrame": 845,
+          "endFrame": 857
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.4375,
+      "endSec": 31.0125,
+      "startFrame": 883,
+      "endFrame": 930,
+      "text": "Era pesada e valia pouco",
+      "words": [
+        {
+          "index": 73,
+          "word": "Era",
+          "startSec": 29.4375,
+          "endSec": 29.675,
+          "startFrame": 883,
+          "endFrame": 890
+        },
+        {
+          "index": 74,
+          "word": "pesada",
+          "startSec": 29.6875,
+          "endSec": 30.175,
+          "startFrame": 891,
+          "endFrame": 905
+        },
+        {
+          "index": 75,
+          "word": "e",
+          "startSec": 30.1875,
+          "endSec": 30.2375,
+          "startFrame": 906,
+          "endFrame": 907
+        },
+        {
+          "index": 76,
+          "word": "valia",
+          "startSec": 30.25,
+          "endSec": 30.6125,
+          "startFrame": 908,
+          "endFrame": 918
+        },
+        {
+          "index": 77,
+          "word": "pouco",
+          "startSec": 30.625,
+          "endSec": 31.0125,
+          "startFrame": 919,
+          "endFrame": 930
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.875,
+      "endSec": 35.775,
+      "startFrame": 956,
+      "endFrame": 1073,
+      "text": "Para fechar um grande negócio você precisava carregar quilos de metal",
+      "words": [
+        {
+          "index": 78,
+          "word": "Para",
+          "startSec": 31.875,
+          "endSec": 32.075,
+          "startFrame": 956,
+          "endFrame": 962
+        },
+        {
+          "index": 79,
+          "word": "fechar",
+          "startSec": 32.0875,
+          "endSec": 32.4125,
+          "startFrame": 963,
+          "endFrame": 972
+        },
+        {
+          "index": 80,
+          "word": "um",
+          "startSec": 32.425,
+          "endSec": 32.525,
+          "startFrame": 973,
+          "endFrame": 976
+        },
+        {
+          "index": 81,
+          "word": "grande",
+          "startSec": 32.5375,
+          "endSec": 32.8625,
+          "startFrame": 976,
+          "endFrame": 986
+        },
+        {
+          "index": 82,
+          "word": "negócio",
+          "startSec": 32.875,
+          "endSec": 33.3875,
+          "startFrame": 986,
+          "endFrame": 1002
+        },
+        {
+          "index": 83,
+          "word": "você",
+          "startSec": 33.7125,
+          "endSec": 33.9875,
+          "startFrame": 1011,
+          "endFrame": 1020
+        },
+        {
+          "index": 84,
+          "word": "precisava",
+          "startSec": 34.0,
+          "endSec": 34.4875,
+          "startFrame": 1020,
+          "endFrame": 1035
+        },
+        {
+          "index": 85,
+          "word": "carregar",
+          "startSec": 34.5,
+          "endSec": 34.9625,
+          "startFrame": 1035,
+          "endFrame": 1049
+        },
+        {
+          "index": 86,
+          "word": "quilos",
+          "startSec": 34.975,
+          "endSec": 35.325,
+          "startFrame": 1049,
+          "endFrame": 1060
+        },
+        {
+          "index": 87,
+          "word": "de",
+          "startSec": 35.3375,
+          "endSec": 35.4125,
+          "startFrame": 1060,
+          "endFrame": 1062
+        },
+        {
+          "index": 88,
+          "word": "metal",
+          "startSec": 35.425,
+          "endSec": 35.775,
+          "startFrame": 1063,
+          "endFrame": 1073
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 35.7875,
+      "endSec": 37.5,
+      "startFrame": 1074,
+      "endFrame": 1125,
+      "text": "por estradas cheias de ladrões",
+      "words": [
+        {
+          "index": 89,
+          "word": "por",
+          "startSec": 35.7875,
+          "endSec": 35.925,
+          "startFrame": 1074,
+          "endFrame": 1078
+        },
+        {
+          "index": 90,
+          "word": "estradas",
+          "startSec": 35.9375,
+          "endSec": 36.4375,
+          "startFrame": 1078,
+          "endFrame": 1093
+        },
+        {
+          "index": 91,
+          "word": "cheias",
+          "startSec": 36.45,
+          "endSec": 36.7625,
+          "startFrame": 1094,
+          "endFrame": 1103
+        },
+        {
+          "index": 92,
+          "word": "de",
+          "startSec": 36.775,
+          "endSec": 36.85,
+          "startFrame": 1103,
+          "endFrame": 1106
+        },
+        {
+          "index": 93,
+          "word": "ladrões",
+          "startSec": 36.8625,
+          "endSec": 37.5,
+          "startFrame": 1106,
+          "endFrame": 1125
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 38.3625,
+      "endSec": 42.6,
+      "startFrame": 1151,
+      "endFrame": 1278,
+      "text": "Comerciantes espertos resolveram o problema deixe seu ferro em uma casa",
+      "words": [
+        {
+          "index": 94,
+          "word": "Comerciantes",
+          "startSec": 38.3625,
+          "endSec": 39.1,
+          "startFrame": 1151,
+          "endFrame": 1173
+        },
+        {
+          "index": 95,
+          "word": "espertos",
+          "startSec": 39.1125,
+          "endSec": 39.725,
+          "startFrame": 1173,
+          "endFrame": 1192
+        },
+        {
+          "index": 96,
+          "word": "resolveram",
+          "startSec": 39.7375,
+          "endSec": 40.2875,
+          "startFrame": 1192,
+          "endFrame": 1209
+        },
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 40.3,
+          "endSec": 40.3375,
+          "startFrame": 1209,
+          "endFrame": 1210
+        },
+        {
+          "index": 98,
+          "word": "problema",
+          "startSec": 40.35,
+          "endSec": 40.85,
+          "startFrame": 1210,
+          "endFrame": 1226
+        },
+        {
+          "index": 99,
+          "word": "deixe",
+          "startSec": 41.175,
+          "endSec": 41.525,
+          "startFrame": 1235,
+          "endFrame": 1246
+        },
+        {
+          "index": 100,
+          "word": "seu",
+          "startSec": 41.5375,
+          "endSec": 41.6875,
+          "startFrame": 1246,
+          "endFrame": 1251
+        },
+        {
+          "index": 101,
+          "word": "ferro",
+          "startSec": 41.7,
+          "endSec": 42.05,
+          "startFrame": 1251,
+          "endFrame": 1262
+        },
+        {
+          "index": 102,
+          "word": "em",
+          "startSec": 42.0625,
+          "endSec": 42.125,
+          "startFrame": 1262,
+          "endFrame": 1264
+        },
+        {
+          "index": 103,
+          "word": "uma",
+          "startSec": 42.1375,
+          "endSec": 42.3125,
+          "startFrame": 1264,
+          "endFrame": 1269
+        },
+        {
+          "index": 104,
+          "word": "casa",
+          "startSec": 42.325,
+          "endSec": 42.6,
+          "startFrame": 1270,
+          "endFrame": 1278
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 42.6125,
+      "endSec": 46.075,
+      "startFrame": 1278,
+      "endFrame": 1382,
+      "text": "de confiança pegue um recibo de papel e negocie o recibo",
+      "words": [
+        {
+          "index": 105,
+          "word": "de",
+          "startSec": 42.6125,
+          "endSec": 42.7,
+          "startFrame": 1278,
+          "endFrame": 1281
+        },
+        {
+          "index": 106,
+          "word": "confiança",
+          "startSec": 42.7125,
+          "endSec": 43.3375,
+          "startFrame": 1281,
+          "endFrame": 1300
+        },
+        {
+          "index": 107,
+          "word": "pegue",
+          "startSec": 43.6,
+          "endSec": 43.8125,
+          "startFrame": 1308,
+          "endFrame": 1314
+        },
+        {
+          "index": 108,
+          "word": "um",
+          "startSec": 43.825,
+          "endSec": 43.9125,
+          "startFrame": 1315,
+          "endFrame": 1317
+        },
+        {
+          "index": 109,
+          "word": "recibo",
+          "startSec": 43.925,
+          "endSec": 44.375,
+          "startFrame": 1318,
+          "endFrame": 1331
+        },
+        {
+          "index": 110,
+          "word": "de",
+          "startSec": 44.3875,
+          "endSec": 44.475,
+          "startFrame": 1332,
+          "endFrame": 1334
+        },
+        {
+          "index": 111,
+          "word": "papel",
+          "startSec": 44.4875,
+          "endSec": 44.875,
+          "startFrame": 1335,
+          "endFrame": 1346
+        },
+        {
+          "index": 112,
+          "word": "e",
+          "startSec": 44.8875,
+          "endSec": 44.925,
+          "startFrame": 1347,
+          "endFrame": 1348
+        },
+        {
+          "index": 113,
+          "word": "negocie",
+          "startSec": 44.9375,
+          "endSec": 45.4625,
+          "startFrame": 1348,
+          "endFrame": 1364
+        },
+        {
+          "index": 114,
+          "word": "o",
+          "startSec": 45.475,
+          "endSec": 45.5125,
+          "startFrame": 1364,
+          "endFrame": 1365
+        },
+        {
+          "index": 115,
+          "word": "recibo",
+          "startSec": 45.525,
+          "endSec": 46.075,
+          "startFrame": 1366,
+          "endFrame": 1382
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 46.9375,
+      "endSec": 49.3375,
+      "startFrame": 1408,
+      "endFrame": 1480,
+      "text": "Mais leve mais rápido e mais seguro",
+      "words": [
+        {
+          "index": 116,
+          "word": "Mais",
+          "startSec": 46.9375,
+          "endSec": 47.25,
+          "startFrame": 1408,
+          "endFrame": 1418
+        },
+        {
+          "index": 117,
+          "word": "leve",
+          "startSec": 47.2625,
+          "endSec": 47.625,
+          "startFrame": 1418,
+          "endFrame": 1429
+        },
+        {
+          "index": 118,
+          "word": "mais",
+          "startSec": 47.8875,
+          "endSec": 48.1125,
+          "startFrame": 1437,
+          "endFrame": 1443
+        },
+        {
+          "index": 119,
+          "word": "rápido",
+          "startSec": 48.125,
+          "endSec": 48.5125,
+          "startFrame": 1444,
+          "endFrame": 1455
+        },
+        {
+          "index": 120,
+          "word": "e",
+          "startSec": 48.525,
+          "endSec": 48.575,
+          "startFrame": 1456,
+          "endFrame": 1457
+        },
+        {
+          "index": 121,
+          "word": "mais",
+          "startSec": 48.5875,
+          "endSec": 48.85,
+          "startFrame": 1458,
+          "endFrame": 1466
+        },
+        {
+          "index": 122,
+          "word": "seguro",
+          "startSec": 48.8625,
+          "endSec": 49.3375,
+          "startFrame": 1466,
+          "endFrame": 1480
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

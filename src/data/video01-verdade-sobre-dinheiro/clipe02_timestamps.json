@@ -1,0 +1,2192 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe02",
+  "slug": "clipe02",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe02.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 49.296,
+  "durationSeconds": 49.946,
+  "durationInFrames": 1498,
+  "text": "Para entender o que realmente é o dinheiro, a gente precisa começar em um lugar que quase ninguém conhece. Ano de mil novecentos e três. Um médico americano desembarca em uma pequena ilha no meio do Pacífico chamada Yap. E o que ele encontra lá buga completamente a cabeça dele. O dinheiro daquela ilha não era ouro, nem prata, nem papel. Eram discos gigantes de pedra calcária. Alguns pesavam quatro toneladas — o peso de um elefante adulto. Ninguém conseguia carregar aquilo no bolso. As pedras ficavam paradas na beira da estrada ou na frente das casas. Quando alguém comprava um terreno ou um barco, a pedra não saía do lugar. A vila inteira simplesmente concordava que, a partir daquele dia, aquela pedra pertencia a outra família.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Para",
+      "startSec": 0.1,
+      "endSec": 0.25,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "index": 1,
+      "word": "entender",
+      "startSec": 0.2625,
+      "endSec": 0.7375,
+      "startFrame": 8,
+      "endFrame": 22
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 0.75,
+      "endSec": 0.8125,
+      "startFrame": 22,
+      "endFrame": 24
+    },
+    {
+      "index": 3,
+      "word": "que",
+      "startSec": 0.825,
+      "endSec": 0.925,
+      "startFrame": 25,
+      "endFrame": 28
+    },
+    {
+      "index": 4,
+      "word": "realmente",
+      "startSec": 0.9375,
+      "endSec": 1.5125,
+      "startFrame": 28,
+      "endFrame": 45
+    },
+    {
+      "index": 5,
+      "word": "é",
+      "startSec": 1.525,
+      "endSec": 1.5625,
+      "startFrame": 46,
+      "endFrame": 47
+    },
+    {
+      "index": 6,
+      "word": "o",
+      "startSec": 1.575,
+      "endSec": 1.625,
+      "startFrame": 47,
+      "endFrame": 49
+    },
+    {
+      "index": 7,
+      "word": "dinheiro",
+      "startSec": 1.6375,
+      "endSec": 2.0875,
+      "startFrame": 49,
+      "endFrame": 63
+    },
+    {
+      "index": 8,
+      "word": "a",
+      "startSec": 2.225,
+      "endSec": 2.3,
+      "startFrame": 67,
+      "endFrame": 69
+    },
+    {
+      "index": 9,
+      "word": "gente",
+      "startSec": 2.3125,
+      "endSec": 2.5875,
+      "startFrame": 69,
+      "endFrame": 78
+    },
+    {
+      "index": 10,
+      "word": "precisa",
+      "startSec": 2.6,
+      "endSec": 2.9625,
+      "startFrame": 78,
+      "endFrame": 89
+    },
+    {
+      "index": 11,
+      "word": "começar",
+      "startSec": 2.975,
+      "endSec": 3.45,
+      "startFrame": 89,
+      "endFrame": 104
+    },
+    {
+      "index": 12,
+      "word": "em",
+      "startSec": 3.4625,
+      "endSec": 3.5375,
+      "startFrame": 104,
+      "endFrame": 106
+    },
+    {
+      "index": 13,
+      "word": "um",
+      "startSec": 3.55,
+      "endSec": 3.6375,
+      "startFrame": 106,
+      "endFrame": 109
+    },
+    {
+      "index": 14,
+      "word": "lugar",
+      "startSec": 3.65,
+      "endSec": 4.0125,
+      "startFrame": 110,
+      "endFrame": 120
+    },
+    {
+      "index": 15,
+      "word": "que",
+      "startSec": 4.025,
+      "endSec": 4.175,
+      "startFrame": 121,
+      "endFrame": 125
+    },
+    {
+      "index": 16,
+      "word": "quase",
+      "startSec": 4.1875,
+      "endSec": 4.5375,
+      "startFrame": 126,
+      "endFrame": 136
+    },
+    {
+      "index": 17,
+      "word": "ninguém",
+      "startSec": 4.55,
+      "endSec": 4.9,
+      "startFrame": 136,
+      "endFrame": 147
+    },
+    {
+      "index": 18,
+      "word": "conhece",
+      "startSec": 4.9125,
+      "endSec": 5.5125,
+      "startFrame": 147,
+      "endFrame": 165
+    },
+    {
+      "index": 19,
+      "word": "Ano",
+      "startSec": 6.375,
+      "endSec": 6.65,
+      "startFrame": 191,
+      "endFrame": 200
+    },
+    {
+      "index": 20,
+      "word": "de",
+      "startSec": 6.6625,
+      "endSec": 6.775,
+      "startFrame": 200,
+      "endFrame": 203
+    },
+    {
+      "index": 21,
+      "word": "mil",
+      "startSec": 6.7875,
+      "endSec": 6.95,
+      "startFrame": 204,
+      "endFrame": 208
+    },
+    {
+      "index": 22,
+      "word": "novecentos",
+      "startSec": 6.9625,
+      "endSec": 7.6,
+      "startFrame": 209,
+      "endFrame": 228
+    },
+    {
+      "index": 23,
+      "word": "e",
+      "startSec": 7.6125,
+      "endSec": 7.775,
+      "startFrame": 228,
+      "endFrame": 233
+    },
+    {
+      "index": 24,
+      "word": "três",
+      "startSec": 7.7875,
+      "endSec": 8.2125,
+      "startFrame": 234,
+      "endFrame": 246
+    },
+    {
+      "index": 25,
+      "word": "Um",
+      "startSec": 9.075,
+      "endSec": 9.225,
+      "startFrame": 272,
+      "endFrame": 277
+    },
+    {
+      "index": 26,
+      "word": "médico",
+      "startSec": 9.2375,
+      "endSec": 9.6375,
+      "startFrame": 277,
+      "endFrame": 289
+    },
+    {
+      "index": 27,
+      "word": "americano",
+      "startSec": 9.65,
+      "endSec": 10.1875,
+      "startFrame": 290,
+      "endFrame": 306
+    },
+    {
+      "index": 28,
+      "word": "desembarca",
+      "startSec": 10.2,
+      "endSec": 10.7875,
+      "startFrame": 306,
+      "endFrame": 324
+    },
+    {
+      "index": 29,
+      "word": "em",
+      "startSec": 10.8,
+      "endSec": 10.8625,
+      "startFrame": 324,
+      "endFrame": 326
+    },
+    {
+      "index": 30,
+      "word": "uma",
+      "startSec": 10.875,
+      "endSec": 11.0375,
+      "startFrame": 326,
+      "endFrame": 331
+    },
+    {
+      "index": 31,
+      "word": "pequena",
+      "startSec": 11.05,
+      "endSec": 11.4625,
+      "startFrame": 332,
+      "endFrame": 344
+    },
+    {
+      "index": 32,
+      "word": "ilha",
+      "startSec": 11.475,
+      "endSec": 11.725,
+      "startFrame": 344,
+      "endFrame": 352
+    },
+    {
+      "index": 33,
+      "word": "no",
+      "startSec": 11.7375,
+      "endSec": 11.8375,
+      "startFrame": 352,
+      "endFrame": 355
+    },
+    {
+      "index": 34,
+      "word": "meio",
+      "startSec": 11.85,
+      "endSec": 12.1,
+      "startFrame": 356,
+      "endFrame": 363
+    },
+    {
+      "index": 35,
+      "word": "do",
+      "startSec": 12.1125,
+      "endSec": 12.2125,
+      "startFrame": 363,
+      "endFrame": 366
+    },
+    {
+      "index": 36,
+      "word": "Pacífico",
+      "startSec": 12.225,
+      "endSec": 12.8,
+      "startFrame": 367,
+      "endFrame": 384
+    },
+    {
+      "index": 37,
+      "word": "chamada",
+      "startSec": 12.8125,
+      "endSec": 13.2375,
+      "startFrame": 384,
+      "endFrame": 397
+    },
+    {
+      "index": 38,
+      "word": "Yap",
+      "startSec": 13.25,
+      "endSec": 13.6125,
+      "startFrame": 398,
+      "endFrame": 408
+    },
+    {
+      "index": 39,
+      "word": "E",
+      "startSec": 14.475,
+      "endSec": 14.6,
+      "startFrame": 434,
+      "endFrame": 438
+    },
+    {
+      "index": 40,
+      "word": "o",
+      "startSec": 14.6125,
+      "endSec": 14.6625,
+      "startFrame": 438,
+      "endFrame": 440
+    },
+    {
+      "index": 41,
+      "word": "que",
+      "startSec": 14.675,
+      "endSec": 14.8625,
+      "startFrame": 440,
+      "endFrame": 446
+    },
+    {
+      "index": 42,
+      "word": "ele",
+      "startSec": 14.875,
+      "endSec": 15.0,
+      "startFrame": 446,
+      "endFrame": 450
+    },
+    {
+      "index": 43,
+      "word": "encontra",
+      "startSec": 15.0125,
+      "endSec": 15.45,
+      "startFrame": 450,
+      "endFrame": 464
+    },
+    {
+      "index": 44,
+      "word": "lá",
+      "startSec": 15.4625,
+      "endSec": 15.5625,
+      "startFrame": 464,
+      "endFrame": 467
+    },
+    {
+      "index": 45,
+      "word": "buga",
+      "startSec": 15.575,
+      "endSec": 15.925,
+      "startFrame": 467,
+      "endFrame": 478
+    },
+    {
+      "index": 46,
+      "word": "completamente",
+      "startSec": 15.9375,
+      "endSec": 16.725,
+      "startFrame": 478,
+      "endFrame": 502
+    },
+    {
+      "index": 47,
+      "word": "a",
+      "startSec": 16.7375,
+      "endSec": 16.7625,
+      "startFrame": 502,
+      "endFrame": 503
+    },
+    {
+      "index": 48,
+      "word": "cabeça",
+      "startSec": 16.775,
+      "endSec": 17.225,
+      "startFrame": 503,
+      "endFrame": 517
+    },
+    {
+      "index": 49,
+      "word": "dele",
+      "startSec": 17.2375,
+      "endSec": 17.5875,
+      "startFrame": 517,
+      "endFrame": 528
+    },
+    {
+      "index": 50,
+      "word": "O",
+      "startSec": 18.45,
+      "endSec": 18.575,
+      "startFrame": 554,
+      "endFrame": 557
+    },
+    {
+      "index": 51,
+      "word": "dinheiro",
+      "startSec": 18.5875,
+      "endSec": 18.95,
+      "startFrame": 558,
+      "endFrame": 568
+    },
+    {
+      "index": 52,
+      "word": "daquela",
+      "startSec": 18.9625,
+      "endSec": 19.35,
+      "startFrame": 569,
+      "endFrame": 580
+    },
+    {
+      "index": 53,
+      "word": "ilha",
+      "startSec": 19.3625,
+      "endSec": 19.625,
+      "startFrame": 581,
+      "endFrame": 589
+    },
+    {
+      "index": 54,
+      "word": "não",
+      "startSec": 19.6375,
+      "endSec": 19.775,
+      "startFrame": 589,
+      "endFrame": 593
+    },
+    {
+      "index": 55,
+      "word": "era",
+      "startSec": 19.7875,
+      "endSec": 19.975,
+      "startFrame": 594,
+      "endFrame": 599
+    },
+    {
+      "index": 56,
+      "word": "ouro",
+      "startSec": 19.9875,
+      "endSec": 20.25,
+      "startFrame": 600,
+      "endFrame": 608
+    },
+    {
+      "index": 57,
+      "word": "nem",
+      "startSec": 20.475,
+      "endSec": 20.6875,
+      "startFrame": 614,
+      "endFrame": 621
+    },
+    {
+      "index": 58,
+      "word": "prata",
+      "startSec": 20.7,
+      "endSec": 21.125,
+      "startFrame": 621,
+      "endFrame": 634
+    },
+    {
+      "index": 59,
+      "word": "nem",
+      "startSec": 21.375,
+      "endSec": 21.5375,
+      "startFrame": 641,
+      "endFrame": 646
+    },
+    {
+      "index": 60,
+      "word": "papel.",
+      "startSec": 21.55,
+      "endSec": 21.95,
+      "startFrame": 646,
+      "endFrame": 658
+    },
+    {
+      "index": 61,
+      "word": "Eram",
+      "startSec": 21.9625,
+      "endSec": 22.1375,
+      "startFrame": 659,
+      "endFrame": 664
+    },
+    {
+      "index": 62,
+      "word": "discos",
+      "startSec": 22.15,
+      "endSec": 22.525,
+      "startFrame": 664,
+      "endFrame": 676
+    },
+    {
+      "index": 63,
+      "word": "gigantes",
+      "startSec": 22.5375,
+      "endSec": 23.0,
+      "startFrame": 676,
+      "endFrame": 690
+    },
+    {
+      "index": 64,
+      "word": "de",
+      "startSec": 23.0125,
+      "endSec": 23.1125,
+      "startFrame": 690,
+      "endFrame": 693
+    },
+    {
+      "index": 65,
+      "word": "pedra",
+      "startSec": 23.125,
+      "endSec": 23.4625,
+      "startFrame": 694,
+      "endFrame": 704
+    },
+    {
+      "index": 66,
+      "word": "calcária",
+      "startSec": 23.475,
+      "endSec": 24.0125,
+      "startFrame": 704,
+      "endFrame": 720
+    },
+    {
+      "index": 67,
+      "word": "Alguns",
+      "startSec": 24.875,
+      "endSec": 25.2875,
+      "startFrame": 746,
+      "endFrame": 759
+    },
+    {
+      "index": 68,
+      "word": "pesavam",
+      "startSec": 25.3,
+      "endSec": 25.775,
+      "startFrame": 759,
+      "endFrame": 773
+    },
+    {
+      "index": 69,
+      "word": "quatro",
+      "startSec": 25.7875,
+      "endSec": 26.15,
+      "startFrame": 774,
+      "endFrame": 784
+    },
+    {
+      "index": 70,
+      "word": "toneladas",
+      "startSec": 26.1625,
+      "endSec": 26.8625,
+      "startFrame": 785,
+      "endFrame": 806
+    },
+    {
+      "index": 71,
+      "word": "o",
+      "startSec": 27.15,
+      "endSec": 27.25,
+      "startFrame": 814,
+      "endFrame": 818
+    },
+    {
+      "index": 72,
+      "word": "peso",
+      "startSec": 27.2625,
+      "endSec": 27.6125,
+      "startFrame": 818,
+      "endFrame": 828
+    },
+    {
+      "index": 73,
+      "word": "de",
+      "startSec": 27.625,
+      "endSec": 27.725,
+      "startFrame": 829,
+      "endFrame": 832
+    },
+    {
+      "index": 74,
+      "word": "um",
+      "startSec": 27.7375,
+      "endSec": 27.8375,
+      "startFrame": 832,
+      "endFrame": 835
+    },
+    {
+      "index": 75,
+      "word": "elefante",
+      "startSec": 27.85,
+      "endSec": 28.3125,
+      "startFrame": 836,
+      "endFrame": 849
+    },
+    {
+      "index": 76,
+      "word": "adulto",
+      "startSec": 28.325,
+      "endSec": 28.7375,
+      "startFrame": 850,
+      "endFrame": 862
+    },
+    {
+      "index": 77,
+      "word": "Ninguém",
+      "startSec": 29.6,
+      "endSec": 30.05,
+      "startFrame": 888,
+      "endFrame": 902
+    },
+    {
+      "index": 78,
+      "word": "conseguia",
+      "startSec": 30.0625,
+      "endSec": 30.6375,
+      "startFrame": 902,
+      "endFrame": 919
+    },
+    {
+      "index": 79,
+      "word": "carregar",
+      "startSec": 30.65,
+      "endSec": 31.05,
+      "startFrame": 920,
+      "endFrame": 932
+    },
+    {
+      "index": 80,
+      "word": "aquilo",
+      "startSec": 31.0625,
+      "endSec": 31.4125,
+      "startFrame": 932,
+      "endFrame": 942
+    },
+    {
+      "index": 81,
+      "word": "no",
+      "startSec": 31.425,
+      "endSec": 31.55,
+      "startFrame": 943,
+      "endFrame": 946
+    },
+    {
+      "index": 82,
+      "word": "bolso",
+      "startSec": 31.5625,
+      "endSec": 32.0,
+      "startFrame": 947,
+      "endFrame": 960
+    },
+    {
+      "index": 83,
+      "word": "As",
+      "startSec": 32.8625,
+      "endSec": 33.0875,
+      "startFrame": 986,
+      "endFrame": 993
+    },
+    {
+      "index": 84,
+      "word": "pedras",
+      "startSec": 33.1,
+      "endSec": 33.4625,
+      "startFrame": 993,
+      "endFrame": 1004
+    },
+    {
+      "index": 85,
+      "word": "ficavam",
+      "startSec": 33.475,
+      "endSec": 33.825,
+      "startFrame": 1004,
+      "endFrame": 1015
+    },
+    {
+      "index": 86,
+      "word": "paradas",
+      "startSec": 33.8375,
+      "endSec": 34.3,
+      "startFrame": 1015,
+      "endFrame": 1029
+    },
+    {
+      "index": 87,
+      "word": "na",
+      "startSec": 34.3125,
+      "endSec": 34.4125,
+      "startFrame": 1029,
+      "endFrame": 1032
+    },
+    {
+      "index": 88,
+      "word": "beira",
+      "startSec": 34.425,
+      "endSec": 34.7375,
+      "startFrame": 1033,
+      "endFrame": 1042
+    },
+    {
+      "index": 89,
+      "word": "da",
+      "startSec": 34.75,
+      "endSec": 34.8375,
+      "startFrame": 1042,
+      "endFrame": 1045
+    },
+    {
+      "index": 90,
+      "word": "estrada",
+      "startSec": 34.85,
+      "endSec": 35.3,
+      "startFrame": 1046,
+      "endFrame": 1059
+    },
+    {
+      "index": 91,
+      "word": "ou",
+      "startSec": 35.3125,
+      "endSec": 35.4125,
+      "startFrame": 1059,
+      "endFrame": 1062
+    },
+    {
+      "index": 92,
+      "word": "na",
+      "startSec": 35.425,
+      "endSec": 35.55,
+      "startFrame": 1063,
+      "endFrame": 1066
+    },
+    {
+      "index": 93,
+      "word": "frente",
+      "startSec": 35.5625,
+      "endSec": 35.925,
+      "startFrame": 1067,
+      "endFrame": 1078
+    },
+    {
+      "index": 94,
+      "word": "das",
+      "startSec": 35.9375,
+      "endSec": 36.1125,
+      "startFrame": 1078,
+      "endFrame": 1083
+    },
+    {
+      "index": 95,
+      "word": "casas",
+      "startSec": 36.125,
+      "endSec": 36.6625,
+      "startFrame": 1084,
+      "endFrame": 1100
+    },
+    {
+      "index": 96,
+      "word": "Quando",
+      "startSec": 37.525,
+      "endSec": 37.775,
+      "startFrame": 1126,
+      "endFrame": 1133
+    },
+    {
+      "index": 97,
+      "word": "alguém",
+      "startSec": 37.7875,
+      "endSec": 38.0375,
+      "startFrame": 1134,
+      "endFrame": 1141
+    },
+    {
+      "index": 98,
+      "word": "comprava",
+      "startSec": 38.05,
+      "endSec": 38.4875,
+      "startFrame": 1142,
+      "endFrame": 1155
+    },
+    {
+      "index": 99,
+      "word": "um",
+      "startSec": 38.5,
+      "endSec": 38.5625,
+      "startFrame": 1155,
+      "endFrame": 1157
+    },
+    {
+      "index": 100,
+      "word": "terreno",
+      "startSec": 38.575,
+      "endSec": 38.9875,
+      "startFrame": 1157,
+      "endFrame": 1170
+    },
+    {
+      "index": 101,
+      "word": "ou",
+      "startSec": 39.0,
+      "endSec": 39.0625,
+      "startFrame": 1170,
+      "endFrame": 1172
+    },
+    {
+      "index": 102,
+      "word": "um",
+      "startSec": 39.075,
+      "endSec": 39.2125,
+      "startFrame": 1172,
+      "endFrame": 1176
+    },
+    {
+      "index": 103,
+      "word": "barco",
+      "startSec": 39.225,
+      "endSec": 39.6625,
+      "startFrame": 1177,
+      "endFrame": 1190
+    },
+    {
+      "index": 104,
+      "word": "a",
+      "startSec": 39.85,
+      "endSec": 39.9625,
+      "startFrame": 1196,
+      "endFrame": 1199
+    },
+    {
+      "index": 105,
+      "word": "pedra",
+      "startSec": 39.975,
+      "endSec": 40.3625,
+      "startFrame": 1199,
+      "endFrame": 1211
+    },
+    {
+      "index": 106,
+      "word": "não",
+      "startSec": 40.375,
+      "endSec": 40.55,
+      "startFrame": 1211,
+      "endFrame": 1216
+    },
+    {
+      "index": 107,
+      "word": "saía",
+      "startSec": 40.5625,
+      "endSec": 40.95,
+      "startFrame": 1217,
+      "endFrame": 1228
+    },
+    {
+      "index": 108,
+      "word": "do",
+      "startSec": 40.9625,
+      "endSec": 41.0375,
+      "startFrame": 1229,
+      "endFrame": 1231
+    },
+    {
+      "index": 109,
+      "word": "lugar",
+      "startSec": 41.05,
+      "endSec": 41.4125,
+      "startFrame": 1232,
+      "endFrame": 1242
+    },
+    {
+      "index": 110,
+      "word": "A",
+      "startSec": 42.275,
+      "endSec": 42.4125,
+      "startFrame": 1268,
+      "endFrame": 1272
+    },
+    {
+      "index": 111,
+      "word": "vila",
+      "startSec": 42.425,
+      "endSec": 42.65,
+      "startFrame": 1273,
+      "endFrame": 1280
+    },
+    {
+      "index": 112,
+      "word": "inteira",
+      "startSec": 42.6625,
+      "endSec": 43.025,
+      "startFrame": 1280,
+      "endFrame": 1291
+    },
+    {
+      "index": 113,
+      "word": "simplesmente",
+      "startSec": 43.0375,
+      "endSec": 43.7875,
+      "startFrame": 1291,
+      "endFrame": 1314
+    },
+    {
+      "index": 114,
+      "word": "concordava",
+      "startSec": 43.8,
+      "endSec": 44.375,
+      "startFrame": 1314,
+      "endFrame": 1331
+    },
+    {
+      "index": 115,
+      "word": "que",
+      "startSec": 44.3875,
+      "endSec": 44.625,
+      "startFrame": 1332,
+      "endFrame": 1339
+    },
+    {
+      "index": 116,
+      "word": "a",
+      "startSec": 44.9625,
+      "endSec": 45.0375,
+      "startFrame": 1349,
+      "endFrame": 1351
+    },
+    {
+      "index": 117,
+      "word": "partir",
+      "startSec": 45.05,
+      "endSec": 45.4375,
+      "startFrame": 1352,
+      "endFrame": 1363
+    },
+    {
+      "index": 118,
+      "word": "daquele",
+      "startSec": 45.45,
+      "endSec": 45.8125,
+      "startFrame": 1364,
+      "endFrame": 1374
+    },
+    {
+      "index": 119,
+      "word": "dia",
+      "startSec": 45.825,
+      "endSec": 46.1125,
+      "startFrame": 1375,
+      "endFrame": 1383
+    },
+    {
+      "index": 120,
+      "word": "aquela",
+      "startSec": 46.3375,
+      "endSec": 46.6625,
+      "startFrame": 1390,
+      "endFrame": 1400
+    },
+    {
+      "index": 121,
+      "word": "pedra",
+      "startSec": 46.675,
+      "endSec": 47.0,
+      "startFrame": 1400,
+      "endFrame": 1410
+    },
+    {
+      "index": 122,
+      "word": "pertencia",
+      "startSec": 47.0125,
+      "endSec": 47.5625,
+      "startFrame": 1410,
+      "endFrame": 1427
+    },
+    {
+      "index": 123,
+      "word": "a",
+      "startSec": 47.575,
+      "endSec": 47.6375,
+      "startFrame": 1427,
+      "endFrame": 1429
+    },
+    {
+      "index": 124,
+      "word": "outra",
+      "startSec": 47.65,
+      "endSec": 47.925,
+      "startFrame": 1430,
+      "endFrame": 1438
+    },
+    {
+      "index": 125,
+      "word": "família",
+      "startSec": 47.9375,
+      "endSec": 48.4125,
+      "startFrame": 1438,
+      "endFrame": 1452
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.9625,
+      "startFrame": 3,
+      "endFrame": 89,
+      "text": "Para entender o que realmente é o dinheiro a gente precisa",
+      "words": [
+        {
+          "index": 0,
+          "word": "Para",
+          "startSec": 0.1,
+          "endSec": 0.25,
+          "startFrame": 3,
+          "endFrame": 8
+        },
+        {
+          "index": 1,
+          "word": "entender",
+          "startSec": 0.2625,
+          "endSec": 0.7375,
+          "startFrame": 8,
+          "endFrame": 22
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 0.75,
+          "endSec": 0.8125,
+          "startFrame": 22,
+          "endFrame": 24
+        },
+        {
+          "index": 3,
+          "word": "que",
+          "startSec": 0.825,
+          "endSec": 0.925,
+          "startFrame": 25,
+          "endFrame": 28
+        },
+        {
+          "index": 4,
+          "word": "realmente",
+          "startSec": 0.9375,
+          "endSec": 1.5125,
+          "startFrame": 28,
+          "endFrame": 45
+        },
+        {
+          "index": 5,
+          "word": "é",
+          "startSec": 1.525,
+          "endSec": 1.5625,
+          "startFrame": 46,
+          "endFrame": 47
+        },
+        {
+          "index": 6,
+          "word": "o",
+          "startSec": 1.575,
+          "endSec": 1.625,
+          "startFrame": 47,
+          "endFrame": 49
+        },
+        {
+          "index": 7,
+          "word": "dinheiro",
+          "startSec": 1.6375,
+          "endSec": 2.0875,
+          "startFrame": 49,
+          "endFrame": 63
+        },
+        {
+          "index": 8,
+          "word": "a",
+          "startSec": 2.225,
+          "endSec": 2.3,
+          "startFrame": 67,
+          "endFrame": 69
+        },
+        {
+          "index": 9,
+          "word": "gente",
+          "startSec": 2.3125,
+          "endSec": 2.5875,
+          "startFrame": 69,
+          "endFrame": 78
+        },
+        {
+          "index": 10,
+          "word": "precisa",
+          "startSec": 2.6,
+          "endSec": 2.9625,
+          "startFrame": 78,
+          "endFrame": 89
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 2.975,
+      "endSec": 5.5125,
+      "startFrame": 89,
+      "endFrame": 165,
+      "text": "começar em um lugar que quase ninguém conhece",
+      "words": [
+        {
+          "index": 11,
+          "word": "começar",
+          "startSec": 2.975,
+          "endSec": 3.45,
+          "startFrame": 89,
+          "endFrame": 104
+        },
+        {
+          "index": 12,
+          "word": "em",
+          "startSec": 3.4625,
+          "endSec": 3.5375,
+          "startFrame": 104,
+          "endFrame": 106
+        },
+        {
+          "index": 13,
+          "word": "um",
+          "startSec": 3.55,
+          "endSec": 3.6375,
+          "startFrame": 106,
+          "endFrame": 109
+        },
+        {
+          "index": 14,
+          "word": "lugar",
+          "startSec": 3.65,
+          "endSec": 4.0125,
+          "startFrame": 110,
+          "endFrame": 120
+        },
+        {
+          "index": 15,
+          "word": "que",
+          "startSec": 4.025,
+          "endSec": 4.175,
+          "startFrame": 121,
+          "endFrame": 125
+        },
+        {
+          "index": 16,
+          "word": "quase",
+          "startSec": 4.1875,
+          "endSec": 4.5375,
+          "startFrame": 126,
+          "endFrame": 136
+        },
+        {
+          "index": 17,
+          "word": "ninguém",
+          "startSec": 4.55,
+          "endSec": 4.9,
+          "startFrame": 136,
+          "endFrame": 147
+        },
+        {
+          "index": 18,
+          "word": "conhece",
+          "startSec": 4.9125,
+          "endSec": 5.5125,
+          "startFrame": 147,
+          "endFrame": 165
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.375,
+      "endSec": 8.2125,
+      "startFrame": 191,
+      "endFrame": 246,
+      "text": "Ano de mil novecentos e três",
+      "words": [
+        {
+          "index": 19,
+          "word": "Ano",
+          "startSec": 6.375,
+          "endSec": 6.65,
+          "startFrame": 191,
+          "endFrame": 200
+        },
+        {
+          "index": 20,
+          "word": "de",
+          "startSec": 6.6625,
+          "endSec": 6.775,
+          "startFrame": 200,
+          "endFrame": 203
+        },
+        {
+          "index": 21,
+          "word": "mil",
+          "startSec": 6.7875,
+          "endSec": 6.95,
+          "startFrame": 204,
+          "endFrame": 208
+        },
+        {
+          "index": 22,
+          "word": "novecentos",
+          "startSec": 6.9625,
+          "endSec": 7.6,
+          "startFrame": 209,
+          "endFrame": 228
+        },
+        {
+          "index": 23,
+          "word": "e",
+          "startSec": 7.6125,
+          "endSec": 7.775,
+          "startFrame": 228,
+          "endFrame": 233
+        },
+        {
+          "index": 24,
+          "word": "três",
+          "startSec": 7.7875,
+          "endSec": 8.2125,
+          "startFrame": 234,
+          "endFrame": 246
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 9.075,
+      "endSec": 12.2125,
+      "startFrame": 272,
+      "endFrame": 366,
+      "text": "Um médico americano desembarca em uma pequena ilha no meio do",
+      "words": [
+        {
+          "index": 25,
+          "word": "Um",
+          "startSec": 9.075,
+          "endSec": 9.225,
+          "startFrame": 272,
+          "endFrame": 277
+        },
+        {
+          "index": 26,
+          "word": "médico",
+          "startSec": 9.2375,
+          "endSec": 9.6375,
+          "startFrame": 277,
+          "endFrame": 289
+        },
+        {
+          "index": 27,
+          "word": "americano",
+          "startSec": 9.65,
+          "endSec": 10.1875,
+          "startFrame": 290,
+          "endFrame": 306
+        },
+        {
+          "index": 28,
+          "word": "desembarca",
+          "startSec": 10.2,
+          "endSec": 10.7875,
+          "startFrame": 306,
+          "endFrame": 324
+        },
+        {
+          "index": 29,
+          "word": "em",
+          "startSec": 10.8,
+          "endSec": 10.8625,
+          "startFrame": 324,
+          "endFrame": 326
+        },
+        {
+          "index": 30,
+          "word": "uma",
+          "startSec": 10.875,
+          "endSec": 11.0375,
+          "startFrame": 326,
+          "endFrame": 331
+        },
+        {
+          "index": 31,
+          "word": "pequena",
+          "startSec": 11.05,
+          "endSec": 11.4625,
+          "startFrame": 332,
+          "endFrame": 344
+        },
+        {
+          "index": 32,
+          "word": "ilha",
+          "startSec": 11.475,
+          "endSec": 11.725,
+          "startFrame": 344,
+          "endFrame": 352
+        },
+        {
+          "index": 33,
+          "word": "no",
+          "startSec": 11.7375,
+          "endSec": 11.8375,
+          "startFrame": 352,
+          "endFrame": 355
+        },
+        {
+          "index": 34,
+          "word": "meio",
+          "startSec": 11.85,
+          "endSec": 12.1,
+          "startFrame": 356,
+          "endFrame": 363
+        },
+        {
+          "index": 35,
+          "word": "do",
+          "startSec": 12.1125,
+          "endSec": 12.2125,
+          "startFrame": 363,
+          "endFrame": 366
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.225,
+      "endSec": 13.6125,
+      "startFrame": 367,
+      "endFrame": 408,
+      "text": "Pacífico chamada Yap",
+      "words": [
+        {
+          "index": 36,
+          "word": "Pacífico",
+          "startSec": 12.225,
+          "endSec": 12.8,
+          "startFrame": 367,
+          "endFrame": 384
+        },
+        {
+          "index": 37,
+          "word": "chamada",
+          "startSec": 12.8125,
+          "endSec": 13.2375,
+          "startFrame": 384,
+          "endFrame": 397
+        },
+        {
+          "index": 38,
+          "word": "Yap",
+          "startSec": 13.25,
+          "endSec": 13.6125,
+          "startFrame": 398,
+          "endFrame": 408
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.475,
+      "endSec": 17.5875,
+      "startFrame": 434,
+      "endFrame": 528,
+      "text": "E o que ele encontra lá buga completamente a cabeça dele",
+      "words": [
+        {
+          "index": 39,
+          "word": "E",
+          "startSec": 14.475,
+          "endSec": 14.6,
+          "startFrame": 434,
+          "endFrame": 438
+        },
+        {
+          "index": 40,
+          "word": "o",
+          "startSec": 14.6125,
+          "endSec": 14.6625,
+          "startFrame": 438,
+          "endFrame": 440
+        },
+        {
+          "index": 41,
+          "word": "que",
+          "startSec": 14.675,
+          "endSec": 14.8625,
+          "startFrame": 440,
+          "endFrame": 446
+        },
+        {
+          "index": 42,
+          "word": "ele",
+          "startSec": 14.875,
+          "endSec": 15.0,
+          "startFrame": 446,
+          "endFrame": 450
+        },
+        {
+          "index": 43,
+          "word": "encontra",
+          "startSec": 15.0125,
+          "endSec": 15.45,
+          "startFrame": 450,
+          "endFrame": 464
+        },
+        {
+          "index": 44,
+          "word": "lá",
+          "startSec": 15.4625,
+          "endSec": 15.5625,
+          "startFrame": 464,
+          "endFrame": 467
+        },
+        {
+          "index": 45,
+          "word": "buga",
+          "startSec": 15.575,
+          "endSec": 15.925,
+          "startFrame": 467,
+          "endFrame": 478
+        },
+        {
+          "index": 46,
+          "word": "completamente",
+          "startSec": 15.9375,
+          "endSec": 16.725,
+          "startFrame": 478,
+          "endFrame": 502
+        },
+        {
+          "index": 47,
+          "word": "a",
+          "startSec": 16.7375,
+          "endSec": 16.7625,
+          "startFrame": 502,
+          "endFrame": 503
+        },
+        {
+          "index": 48,
+          "word": "cabeça",
+          "startSec": 16.775,
+          "endSec": 17.225,
+          "startFrame": 503,
+          "endFrame": 517
+        },
+        {
+          "index": 49,
+          "word": "dele",
+          "startSec": 17.2375,
+          "endSec": 17.5875,
+          "startFrame": 517,
+          "endFrame": 528
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.45,
+      "endSec": 21.95,
+      "startFrame": 554,
+      "endFrame": 658,
+      "text": "O dinheiro daquela ilha não era ouro nem prata nem papel.",
+      "words": [
+        {
+          "index": 50,
+          "word": "O",
+          "startSec": 18.45,
+          "endSec": 18.575,
+          "startFrame": 554,
+          "endFrame": 557
+        },
+        {
+          "index": 51,
+          "word": "dinheiro",
+          "startSec": 18.5875,
+          "endSec": 18.95,
+          "startFrame": 558,
+          "endFrame": 568
+        },
+        {
+          "index": 52,
+          "word": "daquela",
+          "startSec": 18.9625,
+          "endSec": 19.35,
+          "startFrame": 569,
+          "endFrame": 580
+        },
+        {
+          "index": 53,
+          "word": "ilha",
+          "startSec": 19.3625,
+          "endSec": 19.625,
+          "startFrame": 581,
+          "endFrame": 589
+        },
+        {
+          "index": 54,
+          "word": "não",
+          "startSec": 19.6375,
+          "endSec": 19.775,
+          "startFrame": 589,
+          "endFrame": 593
+        },
+        {
+          "index": 55,
+          "word": "era",
+          "startSec": 19.7875,
+          "endSec": 19.975,
+          "startFrame": 594,
+          "endFrame": 599
+        },
+        {
+          "index": 56,
+          "word": "ouro",
+          "startSec": 19.9875,
+          "endSec": 20.25,
+          "startFrame": 600,
+          "endFrame": 608
+        },
+        {
+          "index": 57,
+          "word": "nem",
+          "startSec": 20.475,
+          "endSec": 20.6875,
+          "startFrame": 614,
+          "endFrame": 621
+        },
+        {
+          "index": 58,
+          "word": "prata",
+          "startSec": 20.7,
+          "endSec": 21.125,
+          "startFrame": 621,
+          "endFrame": 634
+        },
+        {
+          "index": 59,
+          "word": "nem",
+          "startSec": 21.375,
+          "endSec": 21.5375,
+          "startFrame": 641,
+          "endFrame": 646
+        },
+        {
+          "index": 60,
+          "word": "papel.",
+          "startSec": 21.55,
+          "endSec": 21.95,
+          "startFrame": 646,
+          "endFrame": 658
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.9625,
+      "endSec": 24.0125,
+      "startFrame": 659,
+      "endFrame": 720,
+      "text": "Eram discos gigantes de pedra calcária",
+      "words": [
+        {
+          "index": 61,
+          "word": "Eram",
+          "startSec": 21.9625,
+          "endSec": 22.1375,
+          "startFrame": 659,
+          "endFrame": 664
+        },
+        {
+          "index": 62,
+          "word": "discos",
+          "startSec": 22.15,
+          "endSec": 22.525,
+          "startFrame": 664,
+          "endFrame": 676
+        },
+        {
+          "index": 63,
+          "word": "gigantes",
+          "startSec": 22.5375,
+          "endSec": 23.0,
+          "startFrame": 676,
+          "endFrame": 690
+        },
+        {
+          "index": 64,
+          "word": "de",
+          "startSec": 23.0125,
+          "endSec": 23.1125,
+          "startFrame": 690,
+          "endFrame": 693
+        },
+        {
+          "index": 65,
+          "word": "pedra",
+          "startSec": 23.125,
+          "endSec": 23.4625,
+          "startFrame": 694,
+          "endFrame": 704
+        },
+        {
+          "index": 66,
+          "word": "calcária",
+          "startSec": 23.475,
+          "endSec": 24.0125,
+          "startFrame": 704,
+          "endFrame": 720
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.875,
+      "endSec": 28.7375,
+      "startFrame": 746,
+      "endFrame": 862,
+      "text": "Alguns pesavam quatro toneladas o peso de um elefante adulto",
+      "words": [
+        {
+          "index": 67,
+          "word": "Alguns",
+          "startSec": 24.875,
+          "endSec": 25.2875,
+          "startFrame": 746,
+          "endFrame": 759
+        },
+        {
+          "index": 68,
+          "word": "pesavam",
+          "startSec": 25.3,
+          "endSec": 25.775,
+          "startFrame": 759,
+          "endFrame": 773
+        },
+        {
+          "index": 69,
+          "word": "quatro",
+          "startSec": 25.7875,
+          "endSec": 26.15,
+          "startFrame": 774,
+          "endFrame": 784
+        },
+        {
+          "index": 70,
+          "word": "toneladas",
+          "startSec": 26.1625,
+          "endSec": 26.8625,
+          "startFrame": 785,
+          "endFrame": 806
+        },
+        {
+          "index": 71,
+          "word": "o",
+          "startSec": 27.15,
+          "endSec": 27.25,
+          "startFrame": 814,
+          "endFrame": 818
+        },
+        {
+          "index": 72,
+          "word": "peso",
+          "startSec": 27.2625,
+          "endSec": 27.6125,
+          "startFrame": 818,
+          "endFrame": 828
+        },
+        {
+          "index": 73,
+          "word": "de",
+          "startSec": 27.625,
+          "endSec": 27.725,
+          "startFrame": 829,
+          "endFrame": 832
+        },
+        {
+          "index": 74,
+          "word": "um",
+          "startSec": 27.7375,
+          "endSec": 27.8375,
+          "startFrame": 832,
+          "endFrame": 835
+        },
+        {
+          "index": 75,
+          "word": "elefante",
+          "startSec": 27.85,
+          "endSec": 28.3125,
+          "startFrame": 836,
+          "endFrame": 849
+        },
+        {
+          "index": 76,
+          "word": "adulto",
+          "startSec": 28.325,
+          "endSec": 28.7375,
+          "startFrame": 850,
+          "endFrame": 862
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.6,
+      "endSec": 32.0,
+      "startFrame": 888,
+      "endFrame": 960,
+      "text": "Ninguém conseguia carregar aquilo no bolso",
+      "words": [
+        {
+          "index": 77,
+          "word": "Ninguém",
+          "startSec": 29.6,
+          "endSec": 30.05,
+          "startFrame": 888,
+          "endFrame": 902
+        },
+        {
+          "index": 78,
+          "word": "conseguia",
+          "startSec": 30.0625,
+          "endSec": 30.6375,
+          "startFrame": 902,
+          "endFrame": 919
+        },
+        {
+          "index": 79,
+          "word": "carregar",
+          "startSec": 30.65,
+          "endSec": 31.05,
+          "startFrame": 920,
+          "endFrame": 932
+        },
+        {
+          "index": 80,
+          "word": "aquilo",
+          "startSec": 31.0625,
+          "endSec": 31.4125,
+          "startFrame": 932,
+          "endFrame": 942
+        },
+        {
+          "index": 81,
+          "word": "no",
+          "startSec": 31.425,
+          "endSec": 31.55,
+          "startFrame": 943,
+          "endFrame": 946
+        },
+        {
+          "index": 82,
+          "word": "bolso",
+          "startSec": 31.5625,
+          "endSec": 32.0,
+          "startFrame": 947,
+          "endFrame": 960
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 32.8625,
+      "endSec": 35.925,
+      "startFrame": 986,
+      "endFrame": 1078,
+      "text": "As pedras ficavam paradas na beira da estrada ou na frente",
+      "words": [
+        {
+          "index": 83,
+          "word": "As",
+          "startSec": 32.8625,
+          "endSec": 33.0875,
+          "startFrame": 986,
+          "endFrame": 993
+        },
+        {
+          "index": 84,
+          "word": "pedras",
+          "startSec": 33.1,
+          "endSec": 33.4625,
+          "startFrame": 993,
+          "endFrame": 1004
+        },
+        {
+          "index": 85,
+          "word": "ficavam",
+          "startSec": 33.475,
+          "endSec": 33.825,
+          "startFrame": 1004,
+          "endFrame": 1015
+        },
+        {
+          "index": 86,
+          "word": "paradas",
+          "startSec": 33.8375,
+          "endSec": 34.3,
+          "startFrame": 1015,
+          "endFrame": 1029
+        },
+        {
+          "index": 87,
+          "word": "na",
+          "startSec": 34.3125,
+          "endSec": 34.4125,
+          "startFrame": 1029,
+          "endFrame": 1032
+        },
+        {
+          "index": 88,
+          "word": "beira",
+          "startSec": 34.425,
+          "endSec": 34.7375,
+          "startFrame": 1033,
+          "endFrame": 1042
+        },
+        {
+          "index": 89,
+          "word": "da",
+          "startSec": 34.75,
+          "endSec": 34.8375,
+          "startFrame": 1042,
+          "endFrame": 1045
+        },
+        {
+          "index": 90,
+          "word": "estrada",
+          "startSec": 34.85,
+          "endSec": 35.3,
+          "startFrame": 1046,
+          "endFrame": 1059
+        },
+        {
+          "index": 91,
+          "word": "ou",
+          "startSec": 35.3125,
+          "endSec": 35.4125,
+          "startFrame": 1059,
+          "endFrame": 1062
+        },
+        {
+          "index": 92,
+          "word": "na",
+          "startSec": 35.425,
+          "endSec": 35.55,
+          "startFrame": 1063,
+          "endFrame": 1066
+        },
+        {
+          "index": 93,
+          "word": "frente",
+          "startSec": 35.5625,
+          "endSec": 35.925,
+          "startFrame": 1067,
+          "endFrame": 1078
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 35.9375,
+      "endSec": 36.6625,
+      "startFrame": 1078,
+      "endFrame": 1100,
+      "text": "das casas",
+      "words": [
+        {
+          "index": 94,
+          "word": "das",
+          "startSec": 35.9375,
+          "endSec": 36.1125,
+          "startFrame": 1078,
+          "endFrame": 1083
+        },
+        {
+          "index": 95,
+          "word": "casas",
+          "startSec": 36.125,
+          "endSec": 36.6625,
+          "startFrame": 1084,
+          "endFrame": 1100
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 37.525,
+      "endSec": 40.55,
+      "startFrame": 1126,
+      "endFrame": 1216,
+      "text": "Quando alguém comprava um terreno ou um barco a pedra não",
+      "words": [
+        {
+          "index": 96,
+          "word": "Quando",
+          "startSec": 37.525,
+          "endSec": 37.775,
+          "startFrame": 1126,
+          "endFrame": 1133
+        },
+        {
+          "index": 97,
+          "word": "alguém",
+          "startSec": 37.7875,
+          "endSec": 38.0375,
+          "startFrame": 1134,
+          "endFrame": 1141
+        },
+        {
+          "index": 98,
+          "word": "comprava",
+          "startSec": 38.05,
+          "endSec": 38.4875,
+          "startFrame": 1142,
+          "endFrame": 1155
+        },
+        {
+          "index": 99,
+          "word": "um",
+          "startSec": 38.5,
+          "endSec": 38.5625,
+          "startFrame": 1155,
+          "endFrame": 1157
+        },
+        {
+          "index": 100,
+          "word": "terreno",
+          "startSec": 38.575,
+          "endSec": 38.9875,
+          "startFrame": 1157,
+          "endFrame": 1170
+        },
+        {
+          "index": 101,
+          "word": "ou",
+          "startSec": 39.0,
+          "endSec": 39.0625,
+          "startFrame": 1170,
+          "endFrame": 1172
+        },
+        {
+          "index": 102,
+          "word": "um",
+          "startSec": 39.075,
+          "endSec": 39.2125,
+          "startFrame": 1172,
+          "endFrame": 1176
+        },
+        {
+          "index": 103,
+          "word": "barco",
+          "startSec": 39.225,
+          "endSec": 39.6625,
+          "startFrame": 1177,
+          "endFrame": 1190
+        },
+        {
+          "index": 104,
+          "word": "a",
+          "startSec": 39.85,
+          "endSec": 39.9625,
+          "startFrame": 1196,
+          "endFrame": 1199
+        },
+        {
+          "index": 105,
+          "word": "pedra",
+          "startSec": 39.975,
+          "endSec": 40.3625,
+          "startFrame": 1199,
+          "endFrame": 1211
+        },
+        {
+          "index": 106,
+          "word": "não",
+          "startSec": 40.375,
+          "endSec": 40.55,
+          "startFrame": 1211,
+          "endFrame": 1216
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 40.5625,
+      "endSec": 41.4125,
+      "startFrame": 1217,
+      "endFrame": 1242,
+      "text": "saía do lugar",
+      "words": [
+        {
+          "index": 107,
+          "word": "saía",
+          "startSec": 40.5625,
+          "endSec": 40.95,
+          "startFrame": 1217,
+          "endFrame": 1228
+        },
+        {
+          "index": 108,
+          "word": "do",
+          "startSec": 40.9625,
+          "endSec": 41.0375,
+          "startFrame": 1229,
+          "endFrame": 1231
+        },
+        {
+          "index": 109,
+          "word": "lugar",
+          "startSec": 41.05,
+          "endSec": 41.4125,
+          "startFrame": 1232,
+          "endFrame": 1242
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 42.275,
+      "endSec": 46.6625,
+      "startFrame": 1268,
+      "endFrame": 1400,
+      "text": "A vila inteira simplesmente concordava que a partir daquele dia aquela",
+      "words": [
+        {
+          "index": 110,
+          "word": "A",
+          "startSec": 42.275,
+          "endSec": 42.4125,
+          "startFrame": 1268,
+          "endFrame": 1272
+        },
+        {
+          "index": 111,
+          "word": "vila",
+          "startSec": 42.425,
+          "endSec": 42.65,
+          "startFrame": 1273,
+          "endFrame": 1280
+        },
+        {
+          "index": 112,
+          "word": "inteira",
+          "startSec": 42.6625,
+          "endSec": 43.025,
+          "startFrame": 1280,
+          "endFrame": 1291
+        },
+        {
+          "index": 113,
+          "word": "simplesmente",
+          "startSec": 43.0375,
+          "endSec": 43.7875,
+          "startFrame": 1291,
+          "endFrame": 1314
+        },
+        {
+          "index": 114,
+          "word": "concordava",
+          "startSec": 43.8,
+          "endSec": 44.375,
+          "startFrame": 1314,
+          "endFrame": 1331
+        },
+        {
+          "index": 115,
+          "word": "que",
+          "startSec": 44.3875,
+          "endSec": 44.625,
+          "startFrame": 1332,
+          "endFrame": 1339
+        },
+        {
+          "index": 116,
+          "word": "a",
+          "startSec": 44.9625,
+          "endSec": 45.0375,
+          "startFrame": 1349,
+          "endFrame": 1351
+        },
+        {
+          "index": 117,
+          "word": "partir",
+          "startSec": 45.05,
+          "endSec": 45.4375,
+          "startFrame": 1352,
+          "endFrame": 1363
+        },
+        {
+          "index": 118,
+          "word": "daquele",
+          "startSec": 45.45,
+          "endSec": 45.8125,
+          "startFrame": 1364,
+          "endFrame": 1374
+        },
+        {
+          "index": 119,
+          "word": "dia",
+          "startSec": 45.825,
+          "endSec": 46.1125,
+          "startFrame": 1375,
+          "endFrame": 1383
+        },
+        {
+          "index": 120,
+          "word": "aquela",
+          "startSec": 46.3375,
+          "endSec": 46.6625,
+          "startFrame": 1390,
+          "endFrame": 1400
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 46.675,
+      "endSec": 48.4125,
+      "startFrame": 1400,
+      "endFrame": 1452,
+      "text": "pedra pertencia a outra família",
+      "words": [
+        {
+          "index": 121,
+          "word": "pedra",
+          "startSec": 46.675,
+          "endSec": 47.0,
+          "startFrame": 1400,
+          "endFrame": 1410
+        },
+        {
+          "index": 122,
+          "word": "pertencia",
+          "startSec": 47.0125,
+          "endSec": 47.5625,
+          "startFrame": 1410,
+          "endFrame": 1427
+        },
+        {
+          "index": 123,
+          "word": "a",
+          "startSec": 47.575,
+          "endSec": 47.6375,
+          "startFrame": 1427,
+          "endFrame": 1429
+        },
+        {
+          "index": 124,
+          "word": "outra",
+          "startSec": 47.65,
+          "endSec": 47.925,
+          "startFrame": 1430,
+          "endFrame": 1438
+        },
+        {
+          "index": 125,
+          "word": "família",
+          "startSec": 47.9375,
+          "endSec": 48.4125,
+          "startFrame": 1438,
+          "endFrame": 1452
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

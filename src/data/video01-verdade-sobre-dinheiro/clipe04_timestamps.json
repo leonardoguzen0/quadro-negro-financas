@@ -1,0 +1,2022 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe04",
+  "slug": "clipe04",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe04.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 46.824,
+  "durationSeconds": 47.474,
+  "durationInFrames": 1424,
+  "text": "E se o dinheiro é só um acordo, como esse acordo começou? Na escola, você provavelmente aprendeu a historinha do escambo. Primeiro os humanos trocavam peixe por pão. Depois ficou complicado achar alguém que quisesse exatamente o que você tinha, e aí inventaram a moeda. Pois é... essa história é falsa. Em mil setecentos e setenta e seis, o economista Adam Smith escreveu isso como um exercício de lógica, não como um fato histórico. Mas por duzentos e cinquenta anos, professores e livros repetiram isso como verdade absoluta sem nunca checar. Quando os antropólogos finalmente foram investigar, não encontraram uma única sociedade na história da humanidade que tenha funcionado à base de escambo antes do dinheiro.",
+  "words": [
+    {
+      "index": 0,
+      "word": "E",
+      "startSec": 0.1,
+      "endSec": 0.225,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "index": 1,
+      "word": "se",
+      "startSec": 0.2375,
+      "endSec": 0.3625,
+      "startFrame": 7,
+      "endFrame": 11
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 0.375,
+      "endSec": 0.4375,
+      "startFrame": 11,
+      "endFrame": 13
+    },
+    {
+      "index": 3,
+      "word": "dinheiro",
+      "startSec": 0.45,
+      "endSec": 0.9,
+      "startFrame": 14,
+      "endFrame": 27
+    },
+    {
+      "index": 4,
+      "word": "é",
+      "startSec": 0.9125,
+      "endSec": 0.95,
+      "startFrame": 27,
+      "endFrame": 28
+    },
+    {
+      "index": 5,
+      "word": "só",
+      "startSec": 0.9625,
+      "endSec": 1.1625,
+      "startFrame": 29,
+      "endFrame": 35
+    },
+    {
+      "index": 6,
+      "word": "um",
+      "startSec": 1.175,
+      "endSec": 1.3125,
+      "startFrame": 35,
+      "endFrame": 39
+    },
+    {
+      "index": 7,
+      "word": "acordo",
+      "startSec": 1.325,
+      "endSec": 1.8125,
+      "startFrame": 40,
+      "endFrame": 54
+    },
+    {
+      "index": 8,
+      "word": "como",
+      "startSec": 2.1,
+      "endSec": 2.4,
+      "startFrame": 63,
+      "endFrame": 72
+    },
+    {
+      "index": 9,
+      "word": "esse",
+      "startSec": 2.4125,
+      "endSec": 2.55,
+      "startFrame": 72,
+      "endFrame": 76
+    },
+    {
+      "index": 10,
+      "word": "acordo",
+      "startSec": 2.5625,
+      "endSec": 2.9875,
+      "startFrame": 77,
+      "endFrame": 90
+    },
+    {
+      "index": 11,
+      "word": "começou",
+      "startSec": 3.0,
+      "endSec": 3.55,
+      "startFrame": 90,
+      "endFrame": 106
+    },
+    {
+      "index": 12,
+      "word": "Na",
+      "startSec": 4.4125,
+      "endSec": 4.575,
+      "startFrame": 132,
+      "endFrame": 137
+    },
+    {
+      "index": 13,
+      "word": "escola",
+      "startSec": 4.5875,
+      "endSec": 5.0625,
+      "startFrame": 138,
+      "endFrame": 152
+    },
+    {
+      "index": 14,
+      "word": "você",
+      "startSec": 5.35,
+      "endSec": 5.625,
+      "startFrame": 160,
+      "endFrame": 169
+    },
+    {
+      "index": 15,
+      "word": "provavelmente",
+      "startSec": 5.6375,
+      "endSec": 6.35,
+      "startFrame": 169,
+      "endFrame": 190
+    },
+    {
+      "index": 16,
+      "word": "aprendeu",
+      "startSec": 6.3625,
+      "endSec": 6.7875,
+      "startFrame": 191,
+      "endFrame": 204
+    },
+    {
+      "index": 17,
+      "word": "a",
+      "startSec": 6.8,
+      "endSec": 6.825,
+      "startFrame": 204,
+      "endFrame": 205
+    },
+    {
+      "index": 18,
+      "word": "historinha",
+      "startSec": 6.8375,
+      "endSec": 7.3625,
+      "startFrame": 205,
+      "endFrame": 221
+    },
+    {
+      "index": 19,
+      "word": "do",
+      "startSec": 7.375,
+      "endSec": 7.5125,
+      "startFrame": 221,
+      "endFrame": 225
+    },
+    {
+      "index": 20,
+      "word": "escambo",
+      "startSec": 7.525,
+      "endSec": 8.0625,
+      "startFrame": 226,
+      "endFrame": 242
+    },
+    {
+      "index": 21,
+      "word": "Primeiro",
+      "startSec": 8.925,
+      "endSec": 9.3375,
+      "startFrame": 268,
+      "endFrame": 280
+    },
+    {
+      "index": 22,
+      "word": "os",
+      "startSec": 9.35,
+      "endSec": 9.3875,
+      "startFrame": 280,
+      "endFrame": 282
+    },
+    {
+      "index": 23,
+      "word": "humanos",
+      "startSec": 9.4,
+      "endSec": 9.875,
+      "startFrame": 282,
+      "endFrame": 296
+    },
+    {
+      "index": 24,
+      "word": "trocavam",
+      "startSec": 9.8875,
+      "endSec": 10.425,
+      "startFrame": 297,
+      "endFrame": 313
+    },
+    {
+      "index": 25,
+      "word": "peixe",
+      "startSec": 10.4375,
+      "endSec": 10.7875,
+      "startFrame": 313,
+      "endFrame": 324
+    },
+    {
+      "index": 26,
+      "word": "por",
+      "startSec": 10.8,
+      "endSec": 10.9625,
+      "startFrame": 324,
+      "endFrame": 329
+    },
+    {
+      "index": 27,
+      "word": "pão",
+      "startSec": 10.975,
+      "endSec": 11.25,
+      "startFrame": 329,
+      "endFrame": 338
+    },
+    {
+      "index": 28,
+      "word": "Depois",
+      "startSec": 12.1125,
+      "endSec": 12.625,
+      "startFrame": 363,
+      "endFrame": 379
+    },
+    {
+      "index": 29,
+      "word": "ficou",
+      "startSec": 12.6375,
+      "endSec": 12.8875,
+      "startFrame": 379,
+      "endFrame": 387
+    },
+    {
+      "index": 30,
+      "word": "complicado",
+      "startSec": 12.9,
+      "endSec": 13.4875,
+      "startFrame": 387,
+      "endFrame": 405
+    },
+    {
+      "index": 31,
+      "word": "achar",
+      "startSec": 13.5,
+      "endSec": 13.775,
+      "startFrame": 405,
+      "endFrame": 413
+    },
+    {
+      "index": 32,
+      "word": "alguém",
+      "startSec": 13.7875,
+      "endSec": 14.1125,
+      "startFrame": 414,
+      "endFrame": 423
+    },
+    {
+      "index": 33,
+      "word": "que",
+      "startSec": 14.125,
+      "endSec": 14.2375,
+      "startFrame": 424,
+      "endFrame": 427
+    },
+    {
+      "index": 34,
+      "word": "quisesse",
+      "startSec": 14.25,
+      "endSec": 14.725,
+      "startFrame": 428,
+      "endFrame": 442
+    },
+    {
+      "index": 35,
+      "word": "exatamente",
+      "startSec": 14.7375,
+      "endSec": 15.3125,
+      "startFrame": 442,
+      "endFrame": 459
+    },
+    {
+      "index": 36,
+      "word": "o",
+      "startSec": 15.325,
+      "endSec": 15.35,
+      "startFrame": 460,
+      "endFrame": 461
+    },
+    {
+      "index": 37,
+      "word": "que",
+      "startSec": 15.3625,
+      "endSec": 15.4625,
+      "startFrame": 461,
+      "endFrame": 464
+    },
+    {
+      "index": 38,
+      "word": "você",
+      "startSec": 15.475,
+      "endSec": 15.7375,
+      "startFrame": 464,
+      "endFrame": 472
+    },
+    {
+      "index": 39,
+      "word": "tinha",
+      "startSec": 15.75,
+      "endSec": 16.1375,
+      "startFrame": 472,
+      "endFrame": 484
+    },
+    {
+      "index": 40,
+      "word": "e",
+      "startSec": 16.425,
+      "endSec": 16.5375,
+      "startFrame": 493,
+      "endFrame": 496
+    },
+    {
+      "index": 41,
+      "word": "aí",
+      "startSec": 16.55,
+      "endSec": 16.775,
+      "startFrame": 496,
+      "endFrame": 503
+    },
+    {
+      "index": 42,
+      "word": "inventaram",
+      "startSec": 16.7875,
+      "endSec": 17.425,
+      "startFrame": 504,
+      "endFrame": 523
+    },
+    {
+      "index": 43,
+      "word": "a",
+      "startSec": 17.4375,
+      "endSec": 17.4625,
+      "startFrame": 523,
+      "endFrame": 524
+    },
+    {
+      "index": 44,
+      "word": "moeda",
+      "startSec": 17.475,
+      "endSec": 17.9125,
+      "startFrame": 524,
+      "endFrame": 537
+    },
+    {
+      "index": 45,
+      "word": "Pois",
+      "startSec": 18.775,
+      "endSec": 18.9625,
+      "startFrame": 563,
+      "endFrame": 569
+    },
+    {
+      "index": 46,
+      "word": "é",
+      "startSec": 18.975,
+      "endSec": 19.225,
+      "startFrame": 569,
+      "endFrame": 577
+    },
+    {
+      "index": 47,
+      "word": "essa",
+      "startSec": 19.45,
+      "endSec": 19.675,
+      "startFrame": 584,
+      "endFrame": 590
+    },
+    {
+      "index": 48,
+      "word": "história",
+      "startSec": 19.6875,
+      "endSec": 20.0875,
+      "startFrame": 591,
+      "endFrame": 603
+    },
+    {
+      "index": 49,
+      "word": "é",
+      "startSec": 20.1,
+      "endSec": 20.15,
+      "startFrame": 603,
+      "endFrame": 604
+    },
+    {
+      "index": 50,
+      "word": "falsa",
+      "startSec": 20.1625,
+      "endSec": 20.6875,
+      "startFrame": 605,
+      "endFrame": 621
+    },
+    {
+      "index": 51,
+      "word": "Em",
+      "startSec": 21.55,
+      "endSec": 21.7125,
+      "startFrame": 646,
+      "endFrame": 651
+    },
+    {
+      "index": 52,
+      "word": "mil",
+      "startSec": 21.725,
+      "endSec": 21.9125,
+      "startFrame": 652,
+      "endFrame": 657
+    },
+    {
+      "index": 53,
+      "word": "setecentos",
+      "startSec": 21.925,
+      "endSec": 22.55,
+      "startFrame": 658,
+      "endFrame": 676
+    },
+    {
+      "index": 54,
+      "word": "e",
+      "startSec": 22.5625,
+      "endSec": 22.6625,
+      "startFrame": 677,
+      "endFrame": 680
+    },
+    {
+      "index": 55,
+      "word": "setenta",
+      "startSec": 22.675,
+      "endSec": 22.9875,
+      "startFrame": 680,
+      "endFrame": 690
+    },
+    {
+      "index": 56,
+      "word": "e",
+      "startSec": 23.0,
+      "endSec": 23.0375,
+      "startFrame": 690,
+      "endFrame": 691
+    },
+    {
+      "index": 57,
+      "word": "seis",
+      "startSec": 23.05,
+      "endSec": 23.3875,
+      "startFrame": 692,
+      "endFrame": 702
+    },
+    {
+      "index": 58,
+      "word": "o",
+      "startSec": 23.6375,
+      "endSec": 23.7375,
+      "startFrame": 709,
+      "endFrame": 712
+    },
+    {
+      "index": 59,
+      "word": "economista",
+      "startSec": 23.75,
+      "endSec": 24.3625,
+      "startFrame": 712,
+      "endFrame": 731
+    },
+    {
+      "index": 60,
+      "word": "Adam",
+      "startSec": 24.375,
+      "endSec": 24.575,
+      "startFrame": 731,
+      "endFrame": 737
+    },
+    {
+      "index": 61,
+      "word": "Smith",
+      "startSec": 24.5875,
+      "endSec": 24.975,
+      "startFrame": 738,
+      "endFrame": 749
+    },
+    {
+      "index": 62,
+      "word": "escreveu",
+      "startSec": 24.9875,
+      "endSec": 25.45,
+      "startFrame": 750,
+      "endFrame": 764
+    },
+    {
+      "index": 63,
+      "word": "isso",
+      "startSec": 25.4625,
+      "endSec": 25.7375,
+      "startFrame": 764,
+      "endFrame": 772
+    },
+    {
+      "index": 64,
+      "word": "como",
+      "startSec": 25.75,
+      "endSec": 25.9375,
+      "startFrame": 772,
+      "endFrame": 778
+    },
+    {
+      "index": 65,
+      "word": "um",
+      "startSec": 25.95,
+      "endSec": 26.0375,
+      "startFrame": 778,
+      "endFrame": 781
+    },
+    {
+      "index": 66,
+      "word": "exercício",
+      "startSec": 26.05,
+      "endSec": 26.5875,
+      "startFrame": 782,
+      "endFrame": 798
+    },
+    {
+      "index": 67,
+      "word": "de",
+      "startSec": 26.6,
+      "endSec": 26.7,
+      "startFrame": 798,
+      "endFrame": 801
+    },
+    {
+      "index": 68,
+      "word": "lógica",
+      "startSec": 26.7125,
+      "endSec": 27.175,
+      "startFrame": 801,
+      "endFrame": 815
+    },
+    {
+      "index": 69,
+      "word": "não",
+      "startSec": 27.45,
+      "endSec": 27.6875,
+      "startFrame": 824,
+      "endFrame": 831
+    },
+    {
+      "index": 70,
+      "word": "como",
+      "startSec": 27.7,
+      "endSec": 27.9125,
+      "startFrame": 831,
+      "endFrame": 837
+    },
+    {
+      "index": 71,
+      "word": "um",
+      "startSec": 27.925,
+      "endSec": 28.0125,
+      "startFrame": 838,
+      "endFrame": 840
+    },
+    {
+      "index": 72,
+      "word": "fato",
+      "startSec": 28.025,
+      "endSec": 28.35,
+      "startFrame": 841,
+      "endFrame": 850
+    },
+    {
+      "index": 73,
+      "word": "histórico",
+      "startSec": 28.3625,
+      "endSec": 28.8875,
+      "startFrame": 851,
+      "endFrame": 867
+    },
+    {
+      "index": 74,
+      "word": "Mas",
+      "startSec": 29.75,
+      "endSec": 30.0625,
+      "startFrame": 892,
+      "endFrame": 902
+    },
+    {
+      "index": 75,
+      "word": "por",
+      "startSec": 30.075,
+      "endSec": 30.25,
+      "startFrame": 902,
+      "endFrame": 908
+    },
+    {
+      "index": 76,
+      "word": "duzentos",
+      "startSec": 30.2625,
+      "endSec": 30.7625,
+      "startFrame": 908,
+      "endFrame": 923
+    },
+    {
+      "index": 77,
+      "word": "e",
+      "startSec": 30.775,
+      "endSec": 30.8875,
+      "startFrame": 923,
+      "endFrame": 927
+    },
+    {
+      "index": 78,
+      "word": "cinquenta",
+      "startSec": 30.9,
+      "endSec": 31.3375,
+      "startFrame": 927,
+      "endFrame": 940
+    },
+    {
+      "index": 79,
+      "word": "anos",
+      "startSec": 31.35,
+      "endSec": 31.7375,
+      "startFrame": 940,
+      "endFrame": 952
+    },
+    {
+      "index": 80,
+      "word": "professores",
+      "startSec": 31.975,
+      "endSec": 32.5875,
+      "startFrame": 959,
+      "endFrame": 978
+    },
+    {
+      "index": 81,
+      "word": "e",
+      "startSec": 32.6,
+      "endSec": 32.725,
+      "startFrame": 978,
+      "endFrame": 982
+    },
+    {
+      "index": 82,
+      "word": "livros",
+      "startSec": 32.7375,
+      "endSec": 33.1375,
+      "startFrame": 982,
+      "endFrame": 994
+    },
+    {
+      "index": 83,
+      "word": "repetiram",
+      "startSec": 33.15,
+      "endSec": 33.6625,
+      "startFrame": 994,
+      "endFrame": 1010
+    },
+    {
+      "index": 84,
+      "word": "isso",
+      "startSec": 33.675,
+      "endSec": 33.925,
+      "startFrame": 1010,
+      "endFrame": 1018
+    },
+    {
+      "index": 85,
+      "word": "como",
+      "startSec": 33.9375,
+      "endSec": 34.125,
+      "startFrame": 1018,
+      "endFrame": 1024
+    },
+    {
+      "index": 86,
+      "word": "verdade",
+      "startSec": 34.1375,
+      "endSec": 34.5875,
+      "startFrame": 1024,
+      "endFrame": 1038
+    },
+    {
+      "index": 87,
+      "word": "absoluta",
+      "startSec": 34.6,
+      "endSec": 35.2125,
+      "startFrame": 1038,
+      "endFrame": 1056
+    },
+    {
+      "index": 88,
+      "word": "sem",
+      "startSec": 35.225,
+      "endSec": 35.5,
+      "startFrame": 1057,
+      "endFrame": 1065
+    },
+    {
+      "index": 89,
+      "word": "nunca",
+      "startSec": 35.5125,
+      "endSec": 35.8375,
+      "startFrame": 1065,
+      "endFrame": 1075
+    },
+    {
+      "index": 90,
+      "word": "checar",
+      "startSec": 35.85,
+      "endSec": 36.275,
+      "startFrame": 1076,
+      "endFrame": 1088
+    },
+    {
+      "index": 91,
+      "word": "Quando",
+      "startSec": 37.1375,
+      "endSec": 37.425,
+      "startFrame": 1114,
+      "endFrame": 1123
+    },
+    {
+      "index": 92,
+      "word": "os",
+      "startSec": 37.4375,
+      "endSec": 37.4625,
+      "startFrame": 1123,
+      "endFrame": 1124
+    },
+    {
+      "index": 93,
+      "word": "antropólogos",
+      "startSec": 37.475,
+      "endSec": 38.225,
+      "startFrame": 1124,
+      "endFrame": 1147
+    },
+    {
+      "index": 94,
+      "word": "finalmente",
+      "startSec": 38.2375,
+      "endSec": 38.825,
+      "startFrame": 1147,
+      "endFrame": 1165
+    },
+    {
+      "index": 95,
+      "word": "foram",
+      "startSec": 38.8375,
+      "endSec": 39.05,
+      "startFrame": 1165,
+      "endFrame": 1172
+    },
+    {
+      "index": 96,
+      "word": "investigar",
+      "startSec": 39.0625,
+      "endSec": 39.7125,
+      "startFrame": 1172,
+      "endFrame": 1191
+    },
+    {
+      "index": 97,
+      "word": "não",
+      "startSec": 39.9625,
+      "endSec": 40.1625,
+      "startFrame": 1199,
+      "endFrame": 1205
+    },
+    {
+      "index": 98,
+      "word": "encontraram",
+      "startSec": 40.175,
+      "endSec": 40.725,
+      "startFrame": 1205,
+      "endFrame": 1222
+    },
+    {
+      "index": 99,
+      "word": "uma",
+      "startSec": 40.7375,
+      "endSec": 40.8875,
+      "startFrame": 1222,
+      "endFrame": 1227
+    },
+    {
+      "index": 100,
+      "word": "única",
+      "startSec": 40.9,
+      "endSec": 41.25,
+      "startFrame": 1227,
+      "endFrame": 1238
+    },
+    {
+      "index": 101,
+      "word": "sociedade",
+      "startSec": 41.2625,
+      "endSec": 41.9125,
+      "startFrame": 1238,
+      "endFrame": 1257
+    },
+    {
+      "index": 102,
+      "word": "na",
+      "startSec": 41.925,
+      "endSec": 41.9875,
+      "startFrame": 1258,
+      "endFrame": 1260
+    },
+    {
+      "index": 103,
+      "word": "história",
+      "startSec": 42.0,
+      "endSec": 42.375,
+      "startFrame": 1260,
+      "endFrame": 1271
+    },
+    {
+      "index": 104,
+      "word": "da",
+      "startSec": 42.3875,
+      "endSec": 42.4875,
+      "startFrame": 1272,
+      "endFrame": 1275
+    },
+    {
+      "index": 105,
+      "word": "humanidade",
+      "startSec": 42.5,
+      "endSec": 43.075,
+      "startFrame": 1275,
+      "endFrame": 1292
+    },
+    {
+      "index": 106,
+      "word": "que",
+      "startSec": 43.0875,
+      "endSec": 43.2,
+      "startFrame": 1293,
+      "endFrame": 1296
+    },
+    {
+      "index": 107,
+      "word": "tenha",
+      "startSec": 43.2125,
+      "endSec": 43.4375,
+      "startFrame": 1296,
+      "endFrame": 1303
+    },
+    {
+      "index": 108,
+      "word": "funcionado",
+      "startSec": 43.45,
+      "endSec": 44.0625,
+      "startFrame": 1304,
+      "endFrame": 1322
+    },
+    {
+      "index": 109,
+      "word": "à",
+      "startSec": 44.075,
+      "endSec": 44.1375,
+      "startFrame": 1322,
+      "endFrame": 1324
+    },
+    {
+      "index": 110,
+      "word": "base",
+      "startSec": 44.15,
+      "endSec": 44.525,
+      "startFrame": 1324,
+      "endFrame": 1336
+    },
+    {
+      "index": 111,
+      "word": "de",
+      "startSec": 44.5375,
+      "endSec": 44.625,
+      "startFrame": 1336,
+      "endFrame": 1339
+    },
+    {
+      "index": 112,
+      "word": "escambo",
+      "startSec": 44.6375,
+      "endSec": 45.1,
+      "startFrame": 1339,
+      "endFrame": 1353
+    },
+    {
+      "index": 113,
+      "word": "antes",
+      "startSec": 45.1125,
+      "endSec": 45.3875,
+      "startFrame": 1353,
+      "endFrame": 1362
+    },
+    {
+      "index": 114,
+      "word": "do",
+      "startSec": 45.4,
+      "endSec": 45.5125,
+      "startFrame": 1362,
+      "endFrame": 1365
+    },
+    {
+      "index": 115,
+      "word": "dinheiro",
+      "startSec": 45.525,
+      "endSec": 45.95,
+      "startFrame": 1366,
+      "endFrame": 1378
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.9875,
+      "startFrame": 3,
+      "endFrame": 90,
+      "text": "E se o dinheiro é só um acordo como esse acordo",
+      "words": [
+        {
+          "index": 0,
+          "word": "E",
+          "startSec": 0.1,
+          "endSec": 0.225,
+          "startFrame": 3,
+          "endFrame": 7
+        },
+        {
+          "index": 1,
+          "word": "se",
+          "startSec": 0.2375,
+          "endSec": 0.3625,
+          "startFrame": 7,
+          "endFrame": 11
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 0.375,
+          "endSec": 0.4375,
+          "startFrame": 11,
+          "endFrame": 13
+        },
+        {
+          "index": 3,
+          "word": "dinheiro",
+          "startSec": 0.45,
+          "endSec": 0.9,
+          "startFrame": 14,
+          "endFrame": 27
+        },
+        {
+          "index": 4,
+          "word": "é",
+          "startSec": 0.9125,
+          "endSec": 0.95,
+          "startFrame": 27,
+          "endFrame": 28
+        },
+        {
+          "index": 5,
+          "word": "só",
+          "startSec": 0.9625,
+          "endSec": 1.1625,
+          "startFrame": 29,
+          "endFrame": 35
+        },
+        {
+          "index": 6,
+          "word": "um",
+          "startSec": 1.175,
+          "endSec": 1.3125,
+          "startFrame": 35,
+          "endFrame": 39
+        },
+        {
+          "index": 7,
+          "word": "acordo",
+          "startSec": 1.325,
+          "endSec": 1.8125,
+          "startFrame": 40,
+          "endFrame": 54
+        },
+        {
+          "index": 8,
+          "word": "como",
+          "startSec": 2.1,
+          "endSec": 2.4,
+          "startFrame": 63,
+          "endFrame": 72
+        },
+        {
+          "index": 9,
+          "word": "esse",
+          "startSec": 2.4125,
+          "endSec": 2.55,
+          "startFrame": 72,
+          "endFrame": 76
+        },
+        {
+          "index": 10,
+          "word": "acordo",
+          "startSec": 2.5625,
+          "endSec": 2.9875,
+          "startFrame": 77,
+          "endFrame": 90
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.0,
+      "endSec": 3.55,
+      "startFrame": 90,
+      "endFrame": 106,
+      "text": "começou",
+      "words": [
+        {
+          "index": 11,
+          "word": "começou",
+          "startSec": 3.0,
+          "endSec": 3.55,
+          "startFrame": 90,
+          "endFrame": 106
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 4.4125,
+      "endSec": 8.0625,
+      "startFrame": 132,
+      "endFrame": 242,
+      "text": "Na escola você provavelmente aprendeu a historinha do escambo",
+      "words": [
+        {
+          "index": 12,
+          "word": "Na",
+          "startSec": 4.4125,
+          "endSec": 4.575,
+          "startFrame": 132,
+          "endFrame": 137
+        },
+        {
+          "index": 13,
+          "word": "escola",
+          "startSec": 4.5875,
+          "endSec": 5.0625,
+          "startFrame": 138,
+          "endFrame": 152
+        },
+        {
+          "index": 14,
+          "word": "você",
+          "startSec": 5.35,
+          "endSec": 5.625,
+          "startFrame": 160,
+          "endFrame": 169
+        },
+        {
+          "index": 15,
+          "word": "provavelmente",
+          "startSec": 5.6375,
+          "endSec": 6.35,
+          "startFrame": 169,
+          "endFrame": 190
+        },
+        {
+          "index": 16,
+          "word": "aprendeu",
+          "startSec": 6.3625,
+          "endSec": 6.7875,
+          "startFrame": 191,
+          "endFrame": 204
+        },
+        {
+          "index": 17,
+          "word": "a",
+          "startSec": 6.8,
+          "endSec": 6.825,
+          "startFrame": 204,
+          "endFrame": 205
+        },
+        {
+          "index": 18,
+          "word": "historinha",
+          "startSec": 6.8375,
+          "endSec": 7.3625,
+          "startFrame": 205,
+          "endFrame": 221
+        },
+        {
+          "index": 19,
+          "word": "do",
+          "startSec": 7.375,
+          "endSec": 7.5125,
+          "startFrame": 221,
+          "endFrame": 225
+        },
+        {
+          "index": 20,
+          "word": "escambo",
+          "startSec": 7.525,
+          "endSec": 8.0625,
+          "startFrame": 226,
+          "endFrame": 242
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.925,
+      "endSec": 11.25,
+      "startFrame": 268,
+      "endFrame": 338,
+      "text": "Primeiro os humanos trocavam peixe por pão",
+      "words": [
+        {
+          "index": 21,
+          "word": "Primeiro",
+          "startSec": 8.925,
+          "endSec": 9.3375,
+          "startFrame": 268,
+          "endFrame": 280
+        },
+        {
+          "index": 22,
+          "word": "os",
+          "startSec": 9.35,
+          "endSec": 9.3875,
+          "startFrame": 280,
+          "endFrame": 282
+        },
+        {
+          "index": 23,
+          "word": "humanos",
+          "startSec": 9.4,
+          "endSec": 9.875,
+          "startFrame": 282,
+          "endFrame": 296
+        },
+        {
+          "index": 24,
+          "word": "trocavam",
+          "startSec": 9.8875,
+          "endSec": 10.425,
+          "startFrame": 297,
+          "endFrame": 313
+        },
+        {
+          "index": 25,
+          "word": "peixe",
+          "startSec": 10.4375,
+          "endSec": 10.7875,
+          "startFrame": 313,
+          "endFrame": 324
+        },
+        {
+          "index": 26,
+          "word": "por",
+          "startSec": 10.8,
+          "endSec": 10.9625,
+          "startFrame": 324,
+          "endFrame": 329
+        },
+        {
+          "index": 27,
+          "word": "pão",
+          "startSec": 10.975,
+          "endSec": 11.25,
+          "startFrame": 329,
+          "endFrame": 338
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.1125,
+      "endSec": 15.7375,
+      "startFrame": 363,
+      "endFrame": 472,
+      "text": "Depois ficou complicado achar alguém que quisesse exatamente o que você",
+      "words": [
+        {
+          "index": 28,
+          "word": "Depois",
+          "startSec": 12.1125,
+          "endSec": 12.625,
+          "startFrame": 363,
+          "endFrame": 379
+        },
+        {
+          "index": 29,
+          "word": "ficou",
+          "startSec": 12.6375,
+          "endSec": 12.8875,
+          "startFrame": 379,
+          "endFrame": 387
+        },
+        {
+          "index": 30,
+          "word": "complicado",
+          "startSec": 12.9,
+          "endSec": 13.4875,
+          "startFrame": 387,
+          "endFrame": 405
+        },
+        {
+          "index": 31,
+          "word": "achar",
+          "startSec": 13.5,
+          "endSec": 13.775,
+          "startFrame": 405,
+          "endFrame": 413
+        },
+        {
+          "index": 32,
+          "word": "alguém",
+          "startSec": 13.7875,
+          "endSec": 14.1125,
+          "startFrame": 414,
+          "endFrame": 423
+        },
+        {
+          "index": 33,
+          "word": "que",
+          "startSec": 14.125,
+          "endSec": 14.2375,
+          "startFrame": 424,
+          "endFrame": 427
+        },
+        {
+          "index": 34,
+          "word": "quisesse",
+          "startSec": 14.25,
+          "endSec": 14.725,
+          "startFrame": 428,
+          "endFrame": 442
+        },
+        {
+          "index": 35,
+          "word": "exatamente",
+          "startSec": 14.7375,
+          "endSec": 15.3125,
+          "startFrame": 442,
+          "endFrame": 459
+        },
+        {
+          "index": 36,
+          "word": "o",
+          "startSec": 15.325,
+          "endSec": 15.35,
+          "startFrame": 460,
+          "endFrame": 461
+        },
+        {
+          "index": 37,
+          "word": "que",
+          "startSec": 15.3625,
+          "endSec": 15.4625,
+          "startFrame": 461,
+          "endFrame": 464
+        },
+        {
+          "index": 38,
+          "word": "você",
+          "startSec": 15.475,
+          "endSec": 15.7375,
+          "startFrame": 464,
+          "endFrame": 472
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.75,
+      "endSec": 17.9125,
+      "startFrame": 472,
+      "endFrame": 537,
+      "text": "tinha e aí inventaram a moeda",
+      "words": [
+        {
+          "index": 39,
+          "word": "tinha",
+          "startSec": 15.75,
+          "endSec": 16.1375,
+          "startFrame": 472,
+          "endFrame": 484
+        },
+        {
+          "index": 40,
+          "word": "e",
+          "startSec": 16.425,
+          "endSec": 16.5375,
+          "startFrame": 493,
+          "endFrame": 496
+        },
+        {
+          "index": 41,
+          "word": "aí",
+          "startSec": 16.55,
+          "endSec": 16.775,
+          "startFrame": 496,
+          "endFrame": 503
+        },
+        {
+          "index": 42,
+          "word": "inventaram",
+          "startSec": 16.7875,
+          "endSec": 17.425,
+          "startFrame": 504,
+          "endFrame": 523
+        },
+        {
+          "index": 43,
+          "word": "a",
+          "startSec": 17.4375,
+          "endSec": 17.4625,
+          "startFrame": 523,
+          "endFrame": 524
+        },
+        {
+          "index": 44,
+          "word": "moeda",
+          "startSec": 17.475,
+          "endSec": 17.9125,
+          "startFrame": 524,
+          "endFrame": 537
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.775,
+      "endSec": 20.6875,
+      "startFrame": 563,
+      "endFrame": 621,
+      "text": "Pois é essa história é falsa",
+      "words": [
+        {
+          "index": 45,
+          "word": "Pois",
+          "startSec": 18.775,
+          "endSec": 18.9625,
+          "startFrame": 563,
+          "endFrame": 569
+        },
+        {
+          "index": 46,
+          "word": "é",
+          "startSec": 18.975,
+          "endSec": 19.225,
+          "startFrame": 569,
+          "endFrame": 577
+        },
+        {
+          "index": 47,
+          "word": "essa",
+          "startSec": 19.45,
+          "endSec": 19.675,
+          "startFrame": 584,
+          "endFrame": 590
+        },
+        {
+          "index": 48,
+          "word": "história",
+          "startSec": 19.6875,
+          "endSec": 20.0875,
+          "startFrame": 591,
+          "endFrame": 603
+        },
+        {
+          "index": 49,
+          "word": "é",
+          "startSec": 20.1,
+          "endSec": 20.15,
+          "startFrame": 603,
+          "endFrame": 604
+        },
+        {
+          "index": 50,
+          "word": "falsa",
+          "startSec": 20.1625,
+          "endSec": 20.6875,
+          "startFrame": 605,
+          "endFrame": 621
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.55,
+      "endSec": 24.975,
+      "startFrame": 646,
+      "endFrame": 749,
+      "text": "Em mil setecentos e setenta e seis o economista Adam Smith",
+      "words": [
+        {
+          "index": 51,
+          "word": "Em",
+          "startSec": 21.55,
+          "endSec": 21.7125,
+          "startFrame": 646,
+          "endFrame": 651
+        },
+        {
+          "index": 52,
+          "word": "mil",
+          "startSec": 21.725,
+          "endSec": 21.9125,
+          "startFrame": 652,
+          "endFrame": 657
+        },
+        {
+          "index": 53,
+          "word": "setecentos",
+          "startSec": 21.925,
+          "endSec": 22.55,
+          "startFrame": 658,
+          "endFrame": 676
+        },
+        {
+          "index": 54,
+          "word": "e",
+          "startSec": 22.5625,
+          "endSec": 22.6625,
+          "startFrame": 677,
+          "endFrame": 680
+        },
+        {
+          "index": 55,
+          "word": "setenta",
+          "startSec": 22.675,
+          "endSec": 22.9875,
+          "startFrame": 680,
+          "endFrame": 690
+        },
+        {
+          "index": 56,
+          "word": "e",
+          "startSec": 23.0,
+          "endSec": 23.0375,
+          "startFrame": 690,
+          "endFrame": 691
+        },
+        {
+          "index": 57,
+          "word": "seis",
+          "startSec": 23.05,
+          "endSec": 23.3875,
+          "startFrame": 692,
+          "endFrame": 702
+        },
+        {
+          "index": 58,
+          "word": "o",
+          "startSec": 23.6375,
+          "endSec": 23.7375,
+          "startFrame": 709,
+          "endFrame": 712
+        },
+        {
+          "index": 59,
+          "word": "economista",
+          "startSec": 23.75,
+          "endSec": 24.3625,
+          "startFrame": 712,
+          "endFrame": 731
+        },
+        {
+          "index": 60,
+          "word": "Adam",
+          "startSec": 24.375,
+          "endSec": 24.575,
+          "startFrame": 731,
+          "endFrame": 737
+        },
+        {
+          "index": 61,
+          "word": "Smith",
+          "startSec": 24.5875,
+          "endSec": 24.975,
+          "startFrame": 738,
+          "endFrame": 749
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.9875,
+      "endSec": 28.35,
+      "startFrame": 750,
+      "endFrame": 850,
+      "text": "escreveu isso como um exercício de lógica não como um fato",
+      "words": [
+        {
+          "index": 62,
+          "word": "escreveu",
+          "startSec": 24.9875,
+          "endSec": 25.45,
+          "startFrame": 750,
+          "endFrame": 764
+        },
+        {
+          "index": 63,
+          "word": "isso",
+          "startSec": 25.4625,
+          "endSec": 25.7375,
+          "startFrame": 764,
+          "endFrame": 772
+        },
+        {
+          "index": 64,
+          "word": "como",
+          "startSec": 25.75,
+          "endSec": 25.9375,
+          "startFrame": 772,
+          "endFrame": 778
+        },
+        {
+          "index": 65,
+          "word": "um",
+          "startSec": 25.95,
+          "endSec": 26.0375,
+          "startFrame": 778,
+          "endFrame": 781
+        },
+        {
+          "index": 66,
+          "word": "exercício",
+          "startSec": 26.05,
+          "endSec": 26.5875,
+          "startFrame": 782,
+          "endFrame": 798
+        },
+        {
+          "index": 67,
+          "word": "de",
+          "startSec": 26.6,
+          "endSec": 26.7,
+          "startFrame": 798,
+          "endFrame": 801
+        },
+        {
+          "index": 68,
+          "word": "lógica",
+          "startSec": 26.7125,
+          "endSec": 27.175,
+          "startFrame": 801,
+          "endFrame": 815
+        },
+        {
+          "index": 69,
+          "word": "não",
+          "startSec": 27.45,
+          "endSec": 27.6875,
+          "startFrame": 824,
+          "endFrame": 831
+        },
+        {
+          "index": 70,
+          "word": "como",
+          "startSec": 27.7,
+          "endSec": 27.9125,
+          "startFrame": 831,
+          "endFrame": 837
+        },
+        {
+          "index": 71,
+          "word": "um",
+          "startSec": 27.925,
+          "endSec": 28.0125,
+          "startFrame": 838,
+          "endFrame": 840
+        },
+        {
+          "index": 72,
+          "word": "fato",
+          "startSec": 28.025,
+          "endSec": 28.35,
+          "startFrame": 841,
+          "endFrame": 850
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 28.3625,
+      "endSec": 28.8875,
+      "startFrame": 851,
+      "endFrame": 867,
+      "text": "histórico",
+      "words": [
+        {
+          "index": 73,
+          "word": "histórico",
+          "startSec": 28.3625,
+          "endSec": 28.8875,
+          "startFrame": 851,
+          "endFrame": 867
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 29.75,
+      "endSec": 33.925,
+      "startFrame": 892,
+      "endFrame": 1018,
+      "text": "Mas por duzentos e cinquenta anos professores e livros repetiram isso",
+      "words": [
+        {
+          "index": 74,
+          "word": "Mas",
+          "startSec": 29.75,
+          "endSec": 30.0625,
+          "startFrame": 892,
+          "endFrame": 902
+        },
+        {
+          "index": 75,
+          "word": "por",
+          "startSec": 30.075,
+          "endSec": 30.25,
+          "startFrame": 902,
+          "endFrame": 908
+        },
+        {
+          "index": 76,
+          "word": "duzentos",
+          "startSec": 30.2625,
+          "endSec": 30.7625,
+          "startFrame": 908,
+          "endFrame": 923
+        },
+        {
+          "index": 77,
+          "word": "e",
+          "startSec": 30.775,
+          "endSec": 30.8875,
+          "startFrame": 923,
+          "endFrame": 927
+        },
+        {
+          "index": 78,
+          "word": "cinquenta",
+          "startSec": 30.9,
+          "endSec": 31.3375,
+          "startFrame": 927,
+          "endFrame": 940
+        },
+        {
+          "index": 79,
+          "word": "anos",
+          "startSec": 31.35,
+          "endSec": 31.7375,
+          "startFrame": 940,
+          "endFrame": 952
+        },
+        {
+          "index": 80,
+          "word": "professores",
+          "startSec": 31.975,
+          "endSec": 32.5875,
+          "startFrame": 959,
+          "endFrame": 978
+        },
+        {
+          "index": 81,
+          "word": "e",
+          "startSec": 32.6,
+          "endSec": 32.725,
+          "startFrame": 978,
+          "endFrame": 982
+        },
+        {
+          "index": 82,
+          "word": "livros",
+          "startSec": 32.7375,
+          "endSec": 33.1375,
+          "startFrame": 982,
+          "endFrame": 994
+        },
+        {
+          "index": 83,
+          "word": "repetiram",
+          "startSec": 33.15,
+          "endSec": 33.6625,
+          "startFrame": 994,
+          "endFrame": 1010
+        },
+        {
+          "index": 84,
+          "word": "isso",
+          "startSec": 33.675,
+          "endSec": 33.925,
+          "startFrame": 1010,
+          "endFrame": 1018
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 33.9375,
+      "endSec": 36.275,
+      "startFrame": 1018,
+      "endFrame": 1088,
+      "text": "como verdade absoluta sem nunca checar",
+      "words": [
+        {
+          "index": 85,
+          "word": "como",
+          "startSec": 33.9375,
+          "endSec": 34.125,
+          "startFrame": 1018,
+          "endFrame": 1024
+        },
+        {
+          "index": 86,
+          "word": "verdade",
+          "startSec": 34.1375,
+          "endSec": 34.5875,
+          "startFrame": 1024,
+          "endFrame": 1038
+        },
+        {
+          "index": 87,
+          "word": "absoluta",
+          "startSec": 34.6,
+          "endSec": 35.2125,
+          "startFrame": 1038,
+          "endFrame": 1056
+        },
+        {
+          "index": 88,
+          "word": "sem",
+          "startSec": 35.225,
+          "endSec": 35.5,
+          "startFrame": 1057,
+          "endFrame": 1065
+        },
+        {
+          "index": 89,
+          "word": "nunca",
+          "startSec": 35.5125,
+          "endSec": 35.8375,
+          "startFrame": 1065,
+          "endFrame": 1075
+        },
+        {
+          "index": 90,
+          "word": "checar",
+          "startSec": 35.85,
+          "endSec": 36.275,
+          "startFrame": 1076,
+          "endFrame": 1088
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 37.1375,
+      "endSec": 41.9125,
+      "startFrame": 1114,
+      "endFrame": 1257,
+      "text": "Quando os antropólogos finalmente foram investigar não encontraram uma única sociedade",
+      "words": [
+        {
+          "index": 91,
+          "word": "Quando",
+          "startSec": 37.1375,
+          "endSec": 37.425,
+          "startFrame": 1114,
+          "endFrame": 1123
+        },
+        {
+          "index": 92,
+          "word": "os",
+          "startSec": 37.4375,
+          "endSec": 37.4625,
+          "startFrame": 1123,
+          "endFrame": 1124
+        },
+        {
+          "index": 93,
+          "word": "antropólogos",
+          "startSec": 37.475,
+          "endSec": 38.225,
+          "startFrame": 1124,
+          "endFrame": 1147
+        },
+        {
+          "index": 94,
+          "word": "finalmente",
+          "startSec": 38.2375,
+          "endSec": 38.825,
+          "startFrame": 1147,
+          "endFrame": 1165
+        },
+        {
+          "index": 95,
+          "word": "foram",
+          "startSec": 38.8375,
+          "endSec": 39.05,
+          "startFrame": 1165,
+          "endFrame": 1172
+        },
+        {
+          "index": 96,
+          "word": "investigar",
+          "startSec": 39.0625,
+          "endSec": 39.7125,
+          "startFrame": 1172,
+          "endFrame": 1191
+        },
+        {
+          "index": 97,
+          "word": "não",
+          "startSec": 39.9625,
+          "endSec": 40.1625,
+          "startFrame": 1199,
+          "endFrame": 1205
+        },
+        {
+          "index": 98,
+          "word": "encontraram",
+          "startSec": 40.175,
+          "endSec": 40.725,
+          "startFrame": 1205,
+          "endFrame": 1222
+        },
+        {
+          "index": 99,
+          "word": "uma",
+          "startSec": 40.7375,
+          "endSec": 40.8875,
+          "startFrame": 1222,
+          "endFrame": 1227
+        },
+        {
+          "index": 100,
+          "word": "única",
+          "startSec": 40.9,
+          "endSec": 41.25,
+          "startFrame": 1227,
+          "endFrame": 1238
+        },
+        {
+          "index": 101,
+          "word": "sociedade",
+          "startSec": 41.2625,
+          "endSec": 41.9125,
+          "startFrame": 1238,
+          "endFrame": 1257
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 41.925,
+      "endSec": 45.1,
+      "startFrame": 1258,
+      "endFrame": 1353,
+      "text": "na história da humanidade que tenha funcionado à base de escambo",
+      "words": [
+        {
+          "index": 102,
+          "word": "na",
+          "startSec": 41.925,
+          "endSec": 41.9875,
+          "startFrame": 1258,
+          "endFrame": 1260
+        },
+        {
+          "index": 103,
+          "word": "história",
+          "startSec": 42.0,
+          "endSec": 42.375,
+          "startFrame": 1260,
+          "endFrame": 1271
+        },
+        {
+          "index": 104,
+          "word": "da",
+          "startSec": 42.3875,
+          "endSec": 42.4875,
+          "startFrame": 1272,
+          "endFrame": 1275
+        },
+        {
+          "index": 105,
+          "word": "humanidade",
+          "startSec": 42.5,
+          "endSec": 43.075,
+          "startFrame": 1275,
+          "endFrame": 1292
+        },
+        {
+          "index": 106,
+          "word": "que",
+          "startSec": 43.0875,
+          "endSec": 43.2,
+          "startFrame": 1293,
+          "endFrame": 1296
+        },
+        {
+          "index": 107,
+          "word": "tenha",
+          "startSec": 43.2125,
+          "endSec": 43.4375,
+          "startFrame": 1296,
+          "endFrame": 1303
+        },
+        {
+          "index": 108,
+          "word": "funcionado",
+          "startSec": 43.45,
+          "endSec": 44.0625,
+          "startFrame": 1304,
+          "endFrame": 1322
+        },
+        {
+          "index": 109,
+          "word": "à",
+          "startSec": 44.075,
+          "endSec": 44.1375,
+          "startFrame": 1322,
+          "endFrame": 1324
+        },
+        {
+          "index": 110,
+          "word": "base",
+          "startSec": 44.15,
+          "endSec": 44.525,
+          "startFrame": 1324,
+          "endFrame": 1336
+        },
+        {
+          "index": 111,
+          "word": "de",
+          "startSec": 44.5375,
+          "endSec": 44.625,
+          "startFrame": 1336,
+          "endFrame": 1339
+        },
+        {
+          "index": 112,
+          "word": "escambo",
+          "startSec": 44.6375,
+          "endSec": 45.1,
+          "startFrame": 1339,
+          "endFrame": 1353
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 45.1125,
+      "endSec": 45.95,
+      "startFrame": 1353,
+      "endFrame": 1378,
+      "text": "antes do dinheiro",
+      "words": [
+        {
+          "index": 113,
+          "word": "antes",
+          "startSec": 45.1125,
+          "endSec": 45.3875,
+          "startFrame": 1353,
+          "endFrame": 1362
+        },
+        {
+          "index": 114,
+          "word": "do",
+          "startSec": 45.4,
+          "endSec": 45.5125,
+          "startFrame": 1362,
+          "endFrame": 1365
+        },
+        {
+          "index": 115,
+          "word": "dinheiro",
+          "startSec": 45.525,
+          "endSec": 45.95,
+          "startFrame": 1366,
+          "endFrame": 1378
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

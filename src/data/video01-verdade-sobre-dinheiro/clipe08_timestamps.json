@@ -1,0 +1,1914 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe08",
+  "slug": "clipe08",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe08.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 47.808,
+  "durationSeconds": 48.458,
+  "durationInFrames": 1454,
+  "text": "E funcionou. O comércio explodiu e a vida de todo mundo melhorou. Até o governo perceber o poder daquilo e assumir o controle, criando o primeiro papel-moeda oficial da história. No começo parecia ótimo: um único recibo padronizado no lugar de centenas. O desastre veio depois. Guerras custam caro. E imprimir papel é muito mais barato do que minerar metal. Então imprimiram um pouco a mais. Depois mais um pouco. Depois muito mais. A régua começou a encolher. Quando o povo percebeu que o papel comprava cada vez menos, a confiança evaporou de vez. Os chineses inventaram o papel-moeda — e foram os primeiros a serem destruídos por ele.",
+  "words": [
+    {
+      "index": 0,
+      "word": "E",
+      "startSec": 0.1,
+      "endSec": 0.225,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "index": 1,
+      "word": "funcionou",
+      "startSec": 0.2375,
+      "endSec": 0.95,
+      "startFrame": 7,
+      "endFrame": 28
+    },
+    {
+      "index": 2,
+      "word": "O",
+      "startSec": 1.8125,
+      "endSec": 1.9125,
+      "startFrame": 54,
+      "endFrame": 57
+    },
+    {
+      "index": 3,
+      "word": "comércio",
+      "startSec": 1.925,
+      "endSec": 2.4625,
+      "startFrame": 58,
+      "endFrame": 74
+    },
+    {
+      "index": 4,
+      "word": "explodiu",
+      "startSec": 2.475,
+      "endSec": 3.025,
+      "startFrame": 74,
+      "endFrame": 91
+    },
+    {
+      "index": 5,
+      "word": "e",
+      "startSec": 3.0375,
+      "endSec": 3.0875,
+      "startFrame": 91,
+      "endFrame": 93
+    },
+    {
+      "index": 6,
+      "word": "a",
+      "startSec": 3.1,
+      "endSec": 3.2,
+      "startFrame": 93,
+      "endFrame": 96
+    },
+    {
+      "index": 7,
+      "word": "vida",
+      "startSec": 3.2125,
+      "endSec": 3.5125,
+      "startFrame": 96,
+      "endFrame": 105
+    },
+    {
+      "index": 8,
+      "word": "de",
+      "startSec": 3.525,
+      "endSec": 3.6625,
+      "startFrame": 106,
+      "endFrame": 110
+    },
+    {
+      "index": 9,
+      "word": "todo",
+      "startSec": 3.675,
+      "endSec": 3.9375,
+      "startFrame": 110,
+      "endFrame": 118
+    },
+    {
+      "index": 10,
+      "word": "mundo",
+      "startSec": 3.95,
+      "endSec": 4.2625,
+      "startFrame": 118,
+      "endFrame": 128
+    },
+    {
+      "index": 11,
+      "word": "melhorou",
+      "startSec": 4.275,
+      "endSec": 4.7375,
+      "startFrame": 128,
+      "endFrame": 142
+    },
+    {
+      "index": 12,
+      "word": "Até",
+      "startSec": 5.6,
+      "endSec": 5.9,
+      "startFrame": 168,
+      "endFrame": 177
+    },
+    {
+      "index": 13,
+      "word": "o",
+      "startSec": 5.9125,
+      "endSec": 5.95,
+      "startFrame": 177,
+      "endFrame": 178
+    },
+    {
+      "index": 14,
+      "word": "governo",
+      "startSec": 5.9625,
+      "endSec": 6.4125,
+      "startFrame": 179,
+      "endFrame": 192
+    },
+    {
+      "index": 15,
+      "word": "perceber",
+      "startSec": 6.425,
+      "endSec": 6.875,
+      "startFrame": 193,
+      "endFrame": 206
+    },
+    {
+      "index": 16,
+      "word": "o",
+      "startSec": 6.8875,
+      "endSec": 6.9375,
+      "startFrame": 207,
+      "endFrame": 208
+    },
+    {
+      "index": 17,
+      "word": "poder",
+      "startSec": 6.95,
+      "endSec": 7.2,
+      "startFrame": 208,
+      "endFrame": 216
+    },
+    {
+      "index": 18,
+      "word": "daquilo",
+      "startSec": 7.2125,
+      "endSec": 7.675,
+      "startFrame": 216,
+      "endFrame": 230
+    },
+    {
+      "index": 19,
+      "word": "e",
+      "startSec": 7.6875,
+      "endSec": 7.7375,
+      "startFrame": 231,
+      "endFrame": 232
+    },
+    {
+      "index": 20,
+      "word": "assumir",
+      "startSec": 7.75,
+      "endSec": 8.1625,
+      "startFrame": 232,
+      "endFrame": 245
+    },
+    {
+      "index": 21,
+      "word": "o",
+      "startSec": 8.175,
+      "endSec": 8.2125,
+      "startFrame": 245,
+      "endFrame": 246
+    },
+    {
+      "index": 22,
+      "word": "controle",
+      "startSec": 8.225,
+      "endSec": 8.7375,
+      "startFrame": 247,
+      "endFrame": 262
+    },
+    {
+      "index": 23,
+      "word": "criando",
+      "startSec": 8.95,
+      "endSec": 9.35,
+      "startFrame": 268,
+      "endFrame": 280
+    },
+    {
+      "index": 24,
+      "word": "o",
+      "startSec": 9.3625,
+      "endSec": 9.3875,
+      "startFrame": 281,
+      "endFrame": 282
+    },
+    {
+      "index": 25,
+      "word": "primeiro",
+      "startSec": 9.4,
+      "endSec": 9.7625,
+      "startFrame": 282,
+      "endFrame": 293
+    },
+    {
+      "index": 26,
+      "word": "papel-moeda",
+      "startSec": 9.775,
+      "endSec": 10.4,
+      "startFrame": 293,
+      "endFrame": 312
+    },
+    {
+      "index": 27,
+      "word": "oficial",
+      "startSec": 10.4125,
+      "endSec": 10.8875,
+      "startFrame": 312,
+      "endFrame": 327
+    },
+    {
+      "index": 28,
+      "word": "da",
+      "startSec": 10.9,
+      "endSec": 10.9875,
+      "startFrame": 327,
+      "endFrame": 330
+    },
+    {
+      "index": 29,
+      "word": "história",
+      "startSec": 11.0,
+      "endSec": 11.45,
+      "startFrame": 330,
+      "endFrame": 344
+    },
+    {
+      "index": 30,
+      "word": "No",
+      "startSec": 12.3125,
+      "endSec": 12.475,
+      "startFrame": 369,
+      "endFrame": 374
+    },
+    {
+      "index": 31,
+      "word": "começo",
+      "startSec": 12.4875,
+      "endSec": 12.9625,
+      "startFrame": 375,
+      "endFrame": 389
+    },
+    {
+      "index": 32,
+      "word": "parecia",
+      "startSec": 12.975,
+      "endSec": 13.475,
+      "startFrame": 389,
+      "endFrame": 404
+    },
+    {
+      "index": 33,
+      "word": "ótimo",
+      "startSec": 13.4875,
+      "endSec": 13.9375,
+      "startFrame": 405,
+      "endFrame": 418
+    },
+    {
+      "index": 34,
+      "word": "um",
+      "startSec": 14.2625,
+      "endSec": 14.3875,
+      "startFrame": 428,
+      "endFrame": 432
+    },
+    {
+      "index": 35,
+      "word": "único",
+      "startSec": 14.4,
+      "endSec": 14.6875,
+      "startFrame": 432,
+      "endFrame": 441
+    },
+    {
+      "index": 36,
+      "word": "recibo",
+      "startSec": 14.7,
+      "endSec": 15.1375,
+      "startFrame": 441,
+      "endFrame": 454
+    },
+    {
+      "index": 37,
+      "word": "padronizado",
+      "startSec": 15.15,
+      "endSec": 15.875,
+      "startFrame": 454,
+      "endFrame": 476
+    },
+    {
+      "index": 38,
+      "word": "no",
+      "startSec": 15.8875,
+      "endSec": 15.9625,
+      "startFrame": 477,
+      "endFrame": 479
+    },
+    {
+      "index": 39,
+      "word": "lugar",
+      "startSec": 15.975,
+      "endSec": 16.325,
+      "startFrame": 479,
+      "endFrame": 490
+    },
+    {
+      "index": 40,
+      "word": "de",
+      "startSec": 16.3375,
+      "endSec": 16.425,
+      "startFrame": 490,
+      "endFrame": 493
+    },
+    {
+      "index": 41,
+      "word": "centenas",
+      "startSec": 16.4375,
+      "endSec": 17.125,
+      "startFrame": 493,
+      "endFrame": 514
+    },
+    {
+      "index": 42,
+      "word": "O",
+      "startSec": 17.9875,
+      "endSec": 18.1125,
+      "startFrame": 540,
+      "endFrame": 543
+    },
+    {
+      "index": 43,
+      "word": "desastre",
+      "startSec": 18.125,
+      "endSec": 18.7375,
+      "startFrame": 544,
+      "endFrame": 562
+    },
+    {
+      "index": 44,
+      "word": "veio",
+      "startSec": 18.75,
+      "endSec": 19.05,
+      "startFrame": 562,
+      "endFrame": 572
+    },
+    {
+      "index": 45,
+      "word": "depois",
+      "startSec": 19.0625,
+      "endSec": 19.65,
+      "startFrame": 572,
+      "endFrame": 590
+    },
+    {
+      "index": 46,
+      "word": "Guerras",
+      "startSec": 20.5125,
+      "endSec": 20.9375,
+      "startFrame": 615,
+      "endFrame": 628
+    },
+    {
+      "index": 47,
+      "word": "custam",
+      "startSec": 20.95,
+      "endSec": 21.3375,
+      "startFrame": 628,
+      "endFrame": 640
+    },
+    {
+      "index": 48,
+      "word": "caro",
+      "startSec": 21.35,
+      "endSec": 21.6875,
+      "startFrame": 640,
+      "endFrame": 651
+    },
+    {
+      "index": 49,
+      "word": "E",
+      "startSec": 22.55,
+      "endSec": 22.625,
+      "startFrame": 676,
+      "endFrame": 679
+    },
+    {
+      "index": 50,
+      "word": "imprimir",
+      "startSec": 22.6375,
+      "endSec": 23.0875,
+      "startFrame": 679,
+      "endFrame": 693
+    },
+    {
+      "index": 51,
+      "word": "papel",
+      "startSec": 23.1,
+      "endSec": 23.5375,
+      "startFrame": 693,
+      "endFrame": 706
+    },
+    {
+      "index": 52,
+      "word": "é",
+      "startSec": 23.55,
+      "endSec": 23.6,
+      "startFrame": 706,
+      "endFrame": 708
+    },
+    {
+      "index": 53,
+      "word": "muito",
+      "startSec": 23.6125,
+      "endSec": 24.0375,
+      "startFrame": 708,
+      "endFrame": 721
+    },
+    {
+      "index": 54,
+      "word": "mais",
+      "startSec": 24.05,
+      "endSec": 24.225,
+      "startFrame": 722,
+      "endFrame": 727
+    },
+    {
+      "index": 55,
+      "word": "barato",
+      "startSec": 24.2375,
+      "endSec": 24.7,
+      "startFrame": 727,
+      "endFrame": 741
+    },
+    {
+      "index": 56,
+      "word": "do",
+      "startSec": 24.7125,
+      "endSec": 24.8125,
+      "startFrame": 741,
+      "endFrame": 744
+    },
+    {
+      "index": 57,
+      "word": "que",
+      "startSec": 24.825,
+      "endSec": 24.925,
+      "startFrame": 745,
+      "endFrame": 748
+    },
+    {
+      "index": 58,
+      "word": "minerar",
+      "startSec": 24.9375,
+      "endSec": 25.325,
+      "startFrame": 748,
+      "endFrame": 760
+    },
+    {
+      "index": 59,
+      "word": "metal",
+      "startSec": 25.3375,
+      "endSec": 25.8,
+      "startFrame": 760,
+      "endFrame": 774
+    },
+    {
+      "index": 60,
+      "word": "Então",
+      "startSec": 26.6625,
+      "endSec": 27.1375,
+      "startFrame": 800,
+      "endFrame": 814
+    },
+    {
+      "index": 61,
+      "word": "imprimiram",
+      "startSec": 27.15,
+      "endSec": 27.675,
+      "startFrame": 814,
+      "endFrame": 830
+    },
+    {
+      "index": 62,
+      "word": "um",
+      "startSec": 27.6875,
+      "endSec": 27.8,
+      "startFrame": 831,
+      "endFrame": 834
+    },
+    {
+      "index": 63,
+      "word": "pouco",
+      "startSec": 27.8125,
+      "endSec": 28.1375,
+      "startFrame": 834,
+      "endFrame": 844
+    },
+    {
+      "index": 64,
+      "word": "a",
+      "startSec": 28.15,
+      "endSec": 28.2,
+      "startFrame": 844,
+      "endFrame": 846
+    },
+    {
+      "index": 65,
+      "word": "mais",
+      "startSec": 28.2125,
+      "endSec": 28.65,
+      "startFrame": 846,
+      "endFrame": 860
+    },
+    {
+      "index": 66,
+      "word": "Depois",
+      "startSec": 29.5125,
+      "endSec": 29.9875,
+      "startFrame": 885,
+      "endFrame": 900
+    },
+    {
+      "index": 67,
+      "word": "mais",
+      "startSec": 30.0,
+      "endSec": 30.2125,
+      "startFrame": 900,
+      "endFrame": 906
+    },
+    {
+      "index": 68,
+      "word": "um",
+      "startSec": 30.225,
+      "endSec": 30.4,
+      "startFrame": 907,
+      "endFrame": 912
+    },
+    {
+      "index": 69,
+      "word": "pouco",
+      "startSec": 30.4125,
+      "endSec": 30.8125,
+      "startFrame": 912,
+      "endFrame": 924
+    },
+    {
+      "index": 70,
+      "word": "Depois",
+      "startSec": 31.675,
+      "endSec": 32.1625,
+      "startFrame": 950,
+      "endFrame": 965
+    },
+    {
+      "index": 71,
+      "word": "muito",
+      "startSec": 32.175,
+      "endSec": 32.55,
+      "startFrame": 965,
+      "endFrame": 976
+    },
+    {
+      "index": 72,
+      "word": "mais",
+      "startSec": 32.5625,
+      "endSec": 32.9875,
+      "startFrame": 977,
+      "endFrame": 990
+    },
+    {
+      "index": 73,
+      "word": "A",
+      "startSec": 33.85,
+      "endSec": 33.9875,
+      "startFrame": 1016,
+      "endFrame": 1020
+    },
+    {
+      "index": 74,
+      "word": "régua",
+      "startSec": 34.0,
+      "endSec": 34.3375,
+      "startFrame": 1020,
+      "endFrame": 1030
+    },
+    {
+      "index": 75,
+      "word": "começou",
+      "startSec": 34.35,
+      "endSec": 34.8375,
+      "startFrame": 1030,
+      "endFrame": 1045
+    },
+    {
+      "index": 76,
+      "word": "a",
+      "startSec": 34.85,
+      "endSec": 34.8875,
+      "startFrame": 1046,
+      "endFrame": 1047
+    },
+    {
+      "index": 77,
+      "word": "encolher",
+      "startSec": 34.9,
+      "endSec": 35.3875,
+      "startFrame": 1047,
+      "endFrame": 1062
+    },
+    {
+      "index": 78,
+      "word": "Quando",
+      "startSec": 36.25,
+      "endSec": 36.525,
+      "startFrame": 1088,
+      "endFrame": 1096
+    },
+    {
+      "index": 79,
+      "word": "o",
+      "startSec": 36.5375,
+      "endSec": 36.575,
+      "startFrame": 1096,
+      "endFrame": 1097
+    },
+    {
+      "index": 80,
+      "word": "povo",
+      "startSec": 36.5875,
+      "endSec": 36.925,
+      "startFrame": 1098,
+      "endFrame": 1108
+    },
+    {
+      "index": 81,
+      "word": "percebeu",
+      "startSec": 36.9375,
+      "endSec": 37.425,
+      "startFrame": 1108,
+      "endFrame": 1123
+    },
+    {
+      "index": 82,
+      "word": "que",
+      "startSec": 37.4375,
+      "endSec": 37.5,
+      "startFrame": 1123,
+      "endFrame": 1125
+    },
+    {
+      "index": 83,
+      "word": "o",
+      "startSec": 37.5125,
+      "endSec": 37.55,
+      "startFrame": 1125,
+      "endFrame": 1126
+    },
+    {
+      "index": 84,
+      "word": "papel",
+      "startSec": 37.5625,
+      "endSec": 37.8875,
+      "startFrame": 1127,
+      "endFrame": 1137
+    },
+    {
+      "index": 85,
+      "word": "comprava",
+      "startSec": 37.9,
+      "endSec": 38.35,
+      "startFrame": 1137,
+      "endFrame": 1150
+    },
+    {
+      "index": 86,
+      "word": "cada",
+      "startSec": 38.3625,
+      "endSec": 38.5875,
+      "startFrame": 1151,
+      "endFrame": 1158
+    },
+    {
+      "index": 87,
+      "word": "vez",
+      "startSec": 38.6,
+      "endSec": 38.825,
+      "startFrame": 1158,
+      "endFrame": 1165
+    },
+    {
+      "index": 88,
+      "word": "menos",
+      "startSec": 38.8375,
+      "endSec": 39.25,
+      "startFrame": 1165,
+      "endFrame": 1178
+    },
+    {
+      "index": 89,
+      "word": "a",
+      "startSec": 39.5125,
+      "endSec": 39.575,
+      "startFrame": 1185,
+      "endFrame": 1187
+    },
+    {
+      "index": 90,
+      "word": "confiança",
+      "startSec": 39.5875,
+      "endSec": 40.1875,
+      "startFrame": 1188,
+      "endFrame": 1206
+    },
+    {
+      "index": 91,
+      "word": "evaporou",
+      "startSec": 40.2,
+      "endSec": 40.675,
+      "startFrame": 1206,
+      "endFrame": 1220
+    },
+    {
+      "index": 92,
+      "word": "de",
+      "startSec": 40.6875,
+      "endSec": 40.7875,
+      "startFrame": 1221,
+      "endFrame": 1224
+    },
+    {
+      "index": 93,
+      "word": "vez",
+      "startSec": 40.8,
+      "endSec": 41.225,
+      "startFrame": 1224,
+      "endFrame": 1237
+    },
+    {
+      "index": 94,
+      "word": "Os",
+      "startSec": 42.0875,
+      "endSec": 42.25,
+      "startFrame": 1263,
+      "endFrame": 1268
+    },
+    {
+      "index": 95,
+      "word": "chineses",
+      "startSec": 42.2625,
+      "endSec": 42.7125,
+      "startFrame": 1268,
+      "endFrame": 1281
+    },
+    {
+      "index": 96,
+      "word": "inventaram",
+      "startSec": 42.725,
+      "endSec": 43.3,
+      "startFrame": 1282,
+      "endFrame": 1299
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 43.3125,
+      "endSec": 43.35,
+      "startFrame": 1299,
+      "endFrame": 1300
+    },
+    {
+      "index": 98,
+      "word": "papel-moeda",
+      "startSec": 43.3625,
+      "endSec": 44.0875,
+      "startFrame": 1301,
+      "endFrame": 1323
+    },
+    {
+      "index": 99,
+      "word": "e",
+      "startSec": 44.4,
+      "endSec": 44.5,
+      "startFrame": 1332,
+      "endFrame": 1335
+    },
+    {
+      "index": 100,
+      "word": "foram",
+      "startSec": 44.5125,
+      "endSec": 44.8,
+      "startFrame": 1335,
+      "endFrame": 1344
+    },
+    {
+      "index": 101,
+      "word": "os",
+      "startSec": 44.8125,
+      "endSec": 44.9125,
+      "startFrame": 1344,
+      "endFrame": 1347
+    },
+    {
+      "index": 102,
+      "word": "primeiros",
+      "startSec": 44.925,
+      "endSec": 45.325,
+      "startFrame": 1348,
+      "endFrame": 1360
+    },
+    {
+      "index": 103,
+      "word": "a",
+      "startSec": 45.3375,
+      "endSec": 45.4625,
+      "startFrame": 1360,
+      "endFrame": 1364
+    },
+    {
+      "index": 104,
+      "word": "serem",
+      "startSec": 45.475,
+      "endSec": 45.7625,
+      "startFrame": 1364,
+      "endFrame": 1373
+    },
+    {
+      "index": 105,
+      "word": "destruídos",
+      "startSec": 45.775,
+      "endSec": 46.425,
+      "startFrame": 1373,
+      "endFrame": 1393
+    },
+    {
+      "index": 106,
+      "word": "por",
+      "startSec": 46.4375,
+      "endSec": 46.6125,
+      "startFrame": 1393,
+      "endFrame": 1398
+    },
+    {
+      "index": 107,
+      "word": "ele",
+      "startSec": 46.625,
+      "endSec": 46.9375,
+      "startFrame": 1399,
+      "endFrame": 1408
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 0.95,
+      "startFrame": 3,
+      "endFrame": 28,
+      "text": "E funcionou",
+      "words": [
+        {
+          "index": 0,
+          "word": "E",
+          "startSec": 0.1,
+          "endSec": 0.225,
+          "startFrame": 3,
+          "endFrame": 7
+        },
+        {
+          "index": 1,
+          "word": "funcionou",
+          "startSec": 0.2375,
+          "endSec": 0.95,
+          "startFrame": 7,
+          "endFrame": 28
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 1.8125,
+      "endSec": 4.7375,
+      "startFrame": 54,
+      "endFrame": 142,
+      "text": "O comércio explodiu e a vida de todo mundo melhorou",
+      "words": [
+        {
+          "index": 2,
+          "word": "O",
+          "startSec": 1.8125,
+          "endSec": 1.9125,
+          "startFrame": 54,
+          "endFrame": 57
+        },
+        {
+          "index": 3,
+          "word": "comércio",
+          "startSec": 1.925,
+          "endSec": 2.4625,
+          "startFrame": 58,
+          "endFrame": 74
+        },
+        {
+          "index": 4,
+          "word": "explodiu",
+          "startSec": 2.475,
+          "endSec": 3.025,
+          "startFrame": 74,
+          "endFrame": 91
+        },
+        {
+          "index": 5,
+          "word": "e",
+          "startSec": 3.0375,
+          "endSec": 3.0875,
+          "startFrame": 91,
+          "endFrame": 93
+        },
+        {
+          "index": 6,
+          "word": "a",
+          "startSec": 3.1,
+          "endSec": 3.2,
+          "startFrame": 93,
+          "endFrame": 96
+        },
+        {
+          "index": 7,
+          "word": "vida",
+          "startSec": 3.2125,
+          "endSec": 3.5125,
+          "startFrame": 96,
+          "endFrame": 105
+        },
+        {
+          "index": 8,
+          "word": "de",
+          "startSec": 3.525,
+          "endSec": 3.6625,
+          "startFrame": 106,
+          "endFrame": 110
+        },
+        {
+          "index": 9,
+          "word": "todo",
+          "startSec": 3.675,
+          "endSec": 3.9375,
+          "startFrame": 110,
+          "endFrame": 118
+        },
+        {
+          "index": 10,
+          "word": "mundo",
+          "startSec": 3.95,
+          "endSec": 4.2625,
+          "startFrame": 118,
+          "endFrame": 128
+        },
+        {
+          "index": 11,
+          "word": "melhorou",
+          "startSec": 4.275,
+          "endSec": 4.7375,
+          "startFrame": 128,
+          "endFrame": 142
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 5.6,
+      "endSec": 8.7375,
+      "startFrame": 168,
+      "endFrame": 262,
+      "text": "Até o governo perceber o poder daquilo e assumir o controle",
+      "words": [
+        {
+          "index": 12,
+          "word": "Até",
+          "startSec": 5.6,
+          "endSec": 5.9,
+          "startFrame": 168,
+          "endFrame": 177
+        },
+        {
+          "index": 13,
+          "word": "o",
+          "startSec": 5.9125,
+          "endSec": 5.95,
+          "startFrame": 177,
+          "endFrame": 178
+        },
+        {
+          "index": 14,
+          "word": "governo",
+          "startSec": 5.9625,
+          "endSec": 6.4125,
+          "startFrame": 179,
+          "endFrame": 192
+        },
+        {
+          "index": 15,
+          "word": "perceber",
+          "startSec": 6.425,
+          "endSec": 6.875,
+          "startFrame": 193,
+          "endFrame": 206
+        },
+        {
+          "index": 16,
+          "word": "o",
+          "startSec": 6.8875,
+          "endSec": 6.9375,
+          "startFrame": 207,
+          "endFrame": 208
+        },
+        {
+          "index": 17,
+          "word": "poder",
+          "startSec": 6.95,
+          "endSec": 7.2,
+          "startFrame": 208,
+          "endFrame": 216
+        },
+        {
+          "index": 18,
+          "word": "daquilo",
+          "startSec": 7.2125,
+          "endSec": 7.675,
+          "startFrame": 216,
+          "endFrame": 230
+        },
+        {
+          "index": 19,
+          "word": "e",
+          "startSec": 7.6875,
+          "endSec": 7.7375,
+          "startFrame": 231,
+          "endFrame": 232
+        },
+        {
+          "index": 20,
+          "word": "assumir",
+          "startSec": 7.75,
+          "endSec": 8.1625,
+          "startFrame": 232,
+          "endFrame": 245
+        },
+        {
+          "index": 21,
+          "word": "o",
+          "startSec": 8.175,
+          "endSec": 8.2125,
+          "startFrame": 245,
+          "endFrame": 246
+        },
+        {
+          "index": 22,
+          "word": "controle",
+          "startSec": 8.225,
+          "endSec": 8.7375,
+          "startFrame": 247,
+          "endFrame": 262
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.95,
+      "endSec": 11.45,
+      "startFrame": 268,
+      "endFrame": 344,
+      "text": "criando o primeiro papel-moeda oficial da história",
+      "words": [
+        {
+          "index": 23,
+          "word": "criando",
+          "startSec": 8.95,
+          "endSec": 9.35,
+          "startFrame": 268,
+          "endFrame": 280
+        },
+        {
+          "index": 24,
+          "word": "o",
+          "startSec": 9.3625,
+          "endSec": 9.3875,
+          "startFrame": 281,
+          "endFrame": 282
+        },
+        {
+          "index": 25,
+          "word": "primeiro",
+          "startSec": 9.4,
+          "endSec": 9.7625,
+          "startFrame": 282,
+          "endFrame": 293
+        },
+        {
+          "index": 26,
+          "word": "papel-moeda",
+          "startSec": 9.775,
+          "endSec": 10.4,
+          "startFrame": 293,
+          "endFrame": 312
+        },
+        {
+          "index": 27,
+          "word": "oficial",
+          "startSec": 10.4125,
+          "endSec": 10.8875,
+          "startFrame": 312,
+          "endFrame": 327
+        },
+        {
+          "index": 28,
+          "word": "da",
+          "startSec": 10.9,
+          "endSec": 10.9875,
+          "startFrame": 327,
+          "endFrame": 330
+        },
+        {
+          "index": 29,
+          "word": "história",
+          "startSec": 11.0,
+          "endSec": 11.45,
+          "startFrame": 330,
+          "endFrame": 344
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.3125,
+      "endSec": 16.425,
+      "startFrame": 369,
+      "endFrame": 493,
+      "text": "No começo parecia ótimo um único recibo padronizado no lugar de",
+      "words": [
+        {
+          "index": 30,
+          "word": "No",
+          "startSec": 12.3125,
+          "endSec": 12.475,
+          "startFrame": 369,
+          "endFrame": 374
+        },
+        {
+          "index": 31,
+          "word": "começo",
+          "startSec": 12.4875,
+          "endSec": 12.9625,
+          "startFrame": 375,
+          "endFrame": 389
+        },
+        {
+          "index": 32,
+          "word": "parecia",
+          "startSec": 12.975,
+          "endSec": 13.475,
+          "startFrame": 389,
+          "endFrame": 404
+        },
+        {
+          "index": 33,
+          "word": "ótimo",
+          "startSec": 13.4875,
+          "endSec": 13.9375,
+          "startFrame": 405,
+          "endFrame": 418
+        },
+        {
+          "index": 34,
+          "word": "um",
+          "startSec": 14.2625,
+          "endSec": 14.3875,
+          "startFrame": 428,
+          "endFrame": 432
+        },
+        {
+          "index": 35,
+          "word": "único",
+          "startSec": 14.4,
+          "endSec": 14.6875,
+          "startFrame": 432,
+          "endFrame": 441
+        },
+        {
+          "index": 36,
+          "word": "recibo",
+          "startSec": 14.7,
+          "endSec": 15.1375,
+          "startFrame": 441,
+          "endFrame": 454
+        },
+        {
+          "index": 37,
+          "word": "padronizado",
+          "startSec": 15.15,
+          "endSec": 15.875,
+          "startFrame": 454,
+          "endFrame": 476
+        },
+        {
+          "index": 38,
+          "word": "no",
+          "startSec": 15.8875,
+          "endSec": 15.9625,
+          "startFrame": 477,
+          "endFrame": 479
+        },
+        {
+          "index": 39,
+          "word": "lugar",
+          "startSec": 15.975,
+          "endSec": 16.325,
+          "startFrame": 479,
+          "endFrame": 490
+        },
+        {
+          "index": 40,
+          "word": "de",
+          "startSec": 16.3375,
+          "endSec": 16.425,
+          "startFrame": 490,
+          "endFrame": 493
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 16.4375,
+      "endSec": 17.125,
+      "startFrame": 493,
+      "endFrame": 514,
+      "text": "centenas",
+      "words": [
+        {
+          "index": 41,
+          "word": "centenas",
+          "startSec": 16.4375,
+          "endSec": 17.125,
+          "startFrame": 493,
+          "endFrame": 514
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 17.9875,
+      "endSec": 19.65,
+      "startFrame": 540,
+      "endFrame": 590,
+      "text": "O desastre veio depois",
+      "words": [
+        {
+          "index": 42,
+          "word": "O",
+          "startSec": 17.9875,
+          "endSec": 18.1125,
+          "startFrame": 540,
+          "endFrame": 543
+        },
+        {
+          "index": 43,
+          "word": "desastre",
+          "startSec": 18.125,
+          "endSec": 18.7375,
+          "startFrame": 544,
+          "endFrame": 562
+        },
+        {
+          "index": 44,
+          "word": "veio",
+          "startSec": 18.75,
+          "endSec": 19.05,
+          "startFrame": 562,
+          "endFrame": 572
+        },
+        {
+          "index": 45,
+          "word": "depois",
+          "startSec": 19.0625,
+          "endSec": 19.65,
+          "startFrame": 572,
+          "endFrame": 590
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 20.5125,
+      "endSec": 21.6875,
+      "startFrame": 615,
+      "endFrame": 651,
+      "text": "Guerras custam caro",
+      "words": [
+        {
+          "index": 46,
+          "word": "Guerras",
+          "startSec": 20.5125,
+          "endSec": 20.9375,
+          "startFrame": 615,
+          "endFrame": 628
+        },
+        {
+          "index": 47,
+          "word": "custam",
+          "startSec": 20.95,
+          "endSec": 21.3375,
+          "startFrame": 628,
+          "endFrame": 640
+        },
+        {
+          "index": 48,
+          "word": "caro",
+          "startSec": 21.35,
+          "endSec": 21.6875,
+          "startFrame": 640,
+          "endFrame": 651
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 22.55,
+      "endSec": 25.8,
+      "startFrame": 676,
+      "endFrame": 774,
+      "text": "E imprimir papel é muito mais barato do que minerar metal",
+      "words": [
+        {
+          "index": 49,
+          "word": "E",
+          "startSec": 22.55,
+          "endSec": 22.625,
+          "startFrame": 676,
+          "endFrame": 679
+        },
+        {
+          "index": 50,
+          "word": "imprimir",
+          "startSec": 22.6375,
+          "endSec": 23.0875,
+          "startFrame": 679,
+          "endFrame": 693
+        },
+        {
+          "index": 51,
+          "word": "papel",
+          "startSec": 23.1,
+          "endSec": 23.5375,
+          "startFrame": 693,
+          "endFrame": 706
+        },
+        {
+          "index": 52,
+          "word": "é",
+          "startSec": 23.55,
+          "endSec": 23.6,
+          "startFrame": 706,
+          "endFrame": 708
+        },
+        {
+          "index": 53,
+          "word": "muito",
+          "startSec": 23.6125,
+          "endSec": 24.0375,
+          "startFrame": 708,
+          "endFrame": 721
+        },
+        {
+          "index": 54,
+          "word": "mais",
+          "startSec": 24.05,
+          "endSec": 24.225,
+          "startFrame": 722,
+          "endFrame": 727
+        },
+        {
+          "index": 55,
+          "word": "barato",
+          "startSec": 24.2375,
+          "endSec": 24.7,
+          "startFrame": 727,
+          "endFrame": 741
+        },
+        {
+          "index": 56,
+          "word": "do",
+          "startSec": 24.7125,
+          "endSec": 24.8125,
+          "startFrame": 741,
+          "endFrame": 744
+        },
+        {
+          "index": 57,
+          "word": "que",
+          "startSec": 24.825,
+          "endSec": 24.925,
+          "startFrame": 745,
+          "endFrame": 748
+        },
+        {
+          "index": 58,
+          "word": "minerar",
+          "startSec": 24.9375,
+          "endSec": 25.325,
+          "startFrame": 748,
+          "endFrame": 760
+        },
+        {
+          "index": 59,
+          "word": "metal",
+          "startSec": 25.3375,
+          "endSec": 25.8,
+          "startFrame": 760,
+          "endFrame": 774
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 26.6625,
+      "endSec": 28.65,
+      "startFrame": 800,
+      "endFrame": 860,
+      "text": "Então imprimiram um pouco a mais",
+      "words": [
+        {
+          "index": 60,
+          "word": "Então",
+          "startSec": 26.6625,
+          "endSec": 27.1375,
+          "startFrame": 800,
+          "endFrame": 814
+        },
+        {
+          "index": 61,
+          "word": "imprimiram",
+          "startSec": 27.15,
+          "endSec": 27.675,
+          "startFrame": 814,
+          "endFrame": 830
+        },
+        {
+          "index": 62,
+          "word": "um",
+          "startSec": 27.6875,
+          "endSec": 27.8,
+          "startFrame": 831,
+          "endFrame": 834
+        },
+        {
+          "index": 63,
+          "word": "pouco",
+          "startSec": 27.8125,
+          "endSec": 28.1375,
+          "startFrame": 834,
+          "endFrame": 844
+        },
+        {
+          "index": 64,
+          "word": "a",
+          "startSec": 28.15,
+          "endSec": 28.2,
+          "startFrame": 844,
+          "endFrame": 846
+        },
+        {
+          "index": 65,
+          "word": "mais",
+          "startSec": 28.2125,
+          "endSec": 28.65,
+          "startFrame": 846,
+          "endFrame": 860
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 29.5125,
+      "endSec": 30.8125,
+      "startFrame": 885,
+      "endFrame": 924,
+      "text": "Depois mais um pouco",
+      "words": [
+        {
+          "index": 66,
+          "word": "Depois",
+          "startSec": 29.5125,
+          "endSec": 29.9875,
+          "startFrame": 885,
+          "endFrame": 900
+        },
+        {
+          "index": 67,
+          "word": "mais",
+          "startSec": 30.0,
+          "endSec": 30.2125,
+          "startFrame": 900,
+          "endFrame": 906
+        },
+        {
+          "index": 68,
+          "word": "um",
+          "startSec": 30.225,
+          "endSec": 30.4,
+          "startFrame": 907,
+          "endFrame": 912
+        },
+        {
+          "index": 69,
+          "word": "pouco",
+          "startSec": 30.4125,
+          "endSec": 30.8125,
+          "startFrame": 912,
+          "endFrame": 924
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 31.675,
+      "endSec": 32.9875,
+      "startFrame": 950,
+      "endFrame": 990,
+      "text": "Depois muito mais",
+      "words": [
+        {
+          "index": 70,
+          "word": "Depois",
+          "startSec": 31.675,
+          "endSec": 32.1625,
+          "startFrame": 950,
+          "endFrame": 965
+        },
+        {
+          "index": 71,
+          "word": "muito",
+          "startSec": 32.175,
+          "endSec": 32.55,
+          "startFrame": 965,
+          "endFrame": 976
+        },
+        {
+          "index": 72,
+          "word": "mais",
+          "startSec": 32.5625,
+          "endSec": 32.9875,
+          "startFrame": 977,
+          "endFrame": 990
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 33.85,
+      "endSec": 35.3875,
+      "startFrame": 1016,
+      "endFrame": 1062,
+      "text": "A régua começou a encolher",
+      "words": [
+        {
+          "index": 73,
+          "word": "A",
+          "startSec": 33.85,
+          "endSec": 33.9875,
+          "startFrame": 1016,
+          "endFrame": 1020
+        },
+        {
+          "index": 74,
+          "word": "régua",
+          "startSec": 34.0,
+          "endSec": 34.3375,
+          "startFrame": 1020,
+          "endFrame": 1030
+        },
+        {
+          "index": 75,
+          "word": "começou",
+          "startSec": 34.35,
+          "endSec": 34.8375,
+          "startFrame": 1030,
+          "endFrame": 1045
+        },
+        {
+          "index": 76,
+          "word": "a",
+          "startSec": 34.85,
+          "endSec": 34.8875,
+          "startFrame": 1046,
+          "endFrame": 1047
+        },
+        {
+          "index": 77,
+          "word": "encolher",
+          "startSec": 34.9,
+          "endSec": 35.3875,
+          "startFrame": 1047,
+          "endFrame": 1062
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 36.25,
+      "endSec": 39.25,
+      "startFrame": 1088,
+      "endFrame": 1178,
+      "text": "Quando o povo percebeu que o papel comprava cada vez menos",
+      "words": [
+        {
+          "index": 78,
+          "word": "Quando",
+          "startSec": 36.25,
+          "endSec": 36.525,
+          "startFrame": 1088,
+          "endFrame": 1096
+        },
+        {
+          "index": 79,
+          "word": "o",
+          "startSec": 36.5375,
+          "endSec": 36.575,
+          "startFrame": 1096,
+          "endFrame": 1097
+        },
+        {
+          "index": 80,
+          "word": "povo",
+          "startSec": 36.5875,
+          "endSec": 36.925,
+          "startFrame": 1098,
+          "endFrame": 1108
+        },
+        {
+          "index": 81,
+          "word": "percebeu",
+          "startSec": 36.9375,
+          "endSec": 37.425,
+          "startFrame": 1108,
+          "endFrame": 1123
+        },
+        {
+          "index": 82,
+          "word": "que",
+          "startSec": 37.4375,
+          "endSec": 37.5,
+          "startFrame": 1123,
+          "endFrame": 1125
+        },
+        {
+          "index": 83,
+          "word": "o",
+          "startSec": 37.5125,
+          "endSec": 37.55,
+          "startFrame": 1125,
+          "endFrame": 1126
+        },
+        {
+          "index": 84,
+          "word": "papel",
+          "startSec": 37.5625,
+          "endSec": 37.8875,
+          "startFrame": 1127,
+          "endFrame": 1137
+        },
+        {
+          "index": 85,
+          "word": "comprava",
+          "startSec": 37.9,
+          "endSec": 38.35,
+          "startFrame": 1137,
+          "endFrame": 1150
+        },
+        {
+          "index": 86,
+          "word": "cada",
+          "startSec": 38.3625,
+          "endSec": 38.5875,
+          "startFrame": 1151,
+          "endFrame": 1158
+        },
+        {
+          "index": 87,
+          "word": "vez",
+          "startSec": 38.6,
+          "endSec": 38.825,
+          "startFrame": 1158,
+          "endFrame": 1165
+        },
+        {
+          "index": 88,
+          "word": "menos",
+          "startSec": 38.8375,
+          "endSec": 39.25,
+          "startFrame": 1165,
+          "endFrame": 1178
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 39.5125,
+      "endSec": 41.225,
+      "startFrame": 1185,
+      "endFrame": 1237,
+      "text": "a confiança evaporou de vez",
+      "words": [
+        {
+          "index": 89,
+          "word": "a",
+          "startSec": 39.5125,
+          "endSec": 39.575,
+          "startFrame": 1185,
+          "endFrame": 1187
+        },
+        {
+          "index": 90,
+          "word": "confiança",
+          "startSec": 39.5875,
+          "endSec": 40.1875,
+          "startFrame": 1188,
+          "endFrame": 1206
+        },
+        {
+          "index": 91,
+          "word": "evaporou",
+          "startSec": 40.2,
+          "endSec": 40.675,
+          "startFrame": 1206,
+          "endFrame": 1220
+        },
+        {
+          "index": 92,
+          "word": "de",
+          "startSec": 40.6875,
+          "endSec": 40.7875,
+          "startFrame": 1221,
+          "endFrame": 1224
+        },
+        {
+          "index": 93,
+          "word": "vez",
+          "startSec": 40.8,
+          "endSec": 41.225,
+          "startFrame": 1224,
+          "endFrame": 1237
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 42.0875,
+      "endSec": 45.7625,
+      "startFrame": 1263,
+      "endFrame": 1373,
+      "text": "Os chineses inventaram o papel-moeda e foram os primeiros a serem",
+      "words": [
+        {
+          "index": 94,
+          "word": "Os",
+          "startSec": 42.0875,
+          "endSec": 42.25,
+          "startFrame": 1263,
+          "endFrame": 1268
+        },
+        {
+          "index": 95,
+          "word": "chineses",
+          "startSec": 42.2625,
+          "endSec": 42.7125,
+          "startFrame": 1268,
+          "endFrame": 1281
+        },
+        {
+          "index": 96,
+          "word": "inventaram",
+          "startSec": 42.725,
+          "endSec": 43.3,
+          "startFrame": 1282,
+          "endFrame": 1299
+        },
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 43.3125,
+          "endSec": 43.35,
+          "startFrame": 1299,
+          "endFrame": 1300
+        },
+        {
+          "index": 98,
+          "word": "papel-moeda",
+          "startSec": 43.3625,
+          "endSec": 44.0875,
+          "startFrame": 1301,
+          "endFrame": 1323
+        },
+        {
+          "index": 99,
+          "word": "e",
+          "startSec": 44.4,
+          "endSec": 44.5,
+          "startFrame": 1332,
+          "endFrame": 1335
+        },
+        {
+          "index": 100,
+          "word": "foram",
+          "startSec": 44.5125,
+          "endSec": 44.8,
+          "startFrame": 1335,
+          "endFrame": 1344
+        },
+        {
+          "index": 101,
+          "word": "os",
+          "startSec": 44.8125,
+          "endSec": 44.9125,
+          "startFrame": 1344,
+          "endFrame": 1347
+        },
+        {
+          "index": 102,
+          "word": "primeiros",
+          "startSec": 44.925,
+          "endSec": 45.325,
+          "startFrame": 1348,
+          "endFrame": 1360
+        },
+        {
+          "index": 103,
+          "word": "a",
+          "startSec": 45.3375,
+          "endSec": 45.4625,
+          "startFrame": 1360,
+          "endFrame": 1364
+        },
+        {
+          "index": 104,
+          "word": "serem",
+          "startSec": 45.475,
+          "endSec": 45.7625,
+          "startFrame": 1364,
+          "endFrame": 1373
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startSec": 45.775,
+      "endSec": 46.9375,
+      "startFrame": 1373,
+      "endFrame": 1408,
+      "text": "destruídos por ele",
+      "words": [
+        {
+          "index": 105,
+          "word": "destruídos",
+          "startSec": 45.775,
+          "endSec": 46.425,
+          "startFrame": 1373,
+          "endFrame": 1393
+        },
+        {
+          "index": 106,
+          "word": "por",
+          "startSec": 46.4375,
+          "endSec": 46.6125,
+          "startFrame": 1393,
+          "endFrame": 1398
+        },
+        {
+          "index": 107,
+          "word": "ele",
+          "startSec": 46.625,
+          "endSec": 46.9375,
+          "startFrame": 1399,
+          "endFrame": 1408
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

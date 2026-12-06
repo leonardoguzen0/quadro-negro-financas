@@ -1,0 +1,1978 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe06",
+  "slug": "clipe06",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe06.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 46.104,
+  "durationSeconds": 46.754,
+  "durationInFrames": 1403,
+  "text": "Junta essas duas peças: a pedra no fundo do mar e as tábuas de argila. O valor nunca esteve no objeto. Sempre esteve no acordo. Na teoria, o dinheiro deveria funcionar como uma régua — uma ferramenta de medida. Pense em um minuto. Um minuto tem sessenta segundos em São Paulo, em Tóquio ou em Nova York. Ninguém acorda amanhã e decreta que hoje um minuto tem cinquenta e cinco segundos. É essa estabilidade que permite você planejar a sua vida. Mas tem uma diferença brutal: o tempo existe na natureza; ninguém controla ele. Já o dinheiro é um acordo humano. E acordos humanos podem ser alterados em silêncio, sem ninguém te avisar.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Junta",
+      "startSec": 0.1,
+      "endSec": 0.5,
+      "startFrame": 3,
+      "endFrame": 15
+    },
+    {
+      "index": 1,
+      "word": "essas",
+      "startSec": 0.5125,
+      "endSec": 0.8625,
+      "startFrame": 15,
+      "endFrame": 26
+    },
+    {
+      "index": 2,
+      "word": "duas",
+      "startSec": 0.875,
+      "endSec": 1.2,
+      "startFrame": 26,
+      "endFrame": 36
+    },
+    {
+      "index": 3,
+      "word": "peças",
+      "startSec": 1.2125,
+      "endSec": 1.7,
+      "startFrame": 36,
+      "endFrame": 51
+    },
+    {
+      "index": 4,
+      "word": "a",
+      "startSec": 1.975,
+      "endSec": 2.0625,
+      "startFrame": 59,
+      "endFrame": 62
+    },
+    {
+      "index": 5,
+      "word": "pedra",
+      "startSec": 2.075,
+      "endSec": 2.425,
+      "startFrame": 62,
+      "endFrame": 73
+    },
+    {
+      "index": 6,
+      "word": "no",
+      "startSec": 2.4375,
+      "endSec": 2.5375,
+      "startFrame": 73,
+      "endFrame": 76
+    },
+    {
+      "index": 7,
+      "word": "fundo",
+      "startSec": 2.55,
+      "endSec": 2.8625,
+      "startFrame": 76,
+      "endFrame": 86
+    },
+    {
+      "index": 8,
+      "word": "do",
+      "startSec": 2.875,
+      "endSec": 2.975,
+      "startFrame": 86,
+      "endFrame": 89
+    },
+    {
+      "index": 9,
+      "word": "mar",
+      "startSec": 2.9875,
+      "endSec": 3.2375,
+      "startFrame": 90,
+      "endFrame": 97
+    },
+    {
+      "index": 10,
+      "word": "e",
+      "startSec": 3.25,
+      "endSec": 3.3,
+      "startFrame": 98,
+      "endFrame": 99
+    },
+    {
+      "index": 11,
+      "word": "as",
+      "startSec": 3.3125,
+      "endSec": 3.4625,
+      "startFrame": 99,
+      "endFrame": 104
+    },
+    {
+      "index": 12,
+      "word": "tábuas",
+      "startSec": 3.475,
+      "endSec": 3.85,
+      "startFrame": 104,
+      "endFrame": 116
+    },
+    {
+      "index": 13,
+      "word": "de",
+      "startSec": 3.8625,
+      "endSec": 3.925,
+      "startFrame": 116,
+      "endFrame": 118
+    },
+    {
+      "index": 14,
+      "word": "argila",
+      "startSec": 3.9375,
+      "endSec": 4.4125,
+      "startFrame": 118,
+      "endFrame": 132
+    },
+    {
+      "index": 15,
+      "word": "O",
+      "startSec": 5.275,
+      "endSec": 5.375,
+      "startFrame": 158,
+      "endFrame": 161
+    },
+    {
+      "index": 16,
+      "word": "valor",
+      "startSec": 5.3875,
+      "endSec": 5.825,
+      "startFrame": 162,
+      "endFrame": 175
+    },
+    {
+      "index": 17,
+      "word": "nunca",
+      "startSec": 5.8375,
+      "endSec": 6.15,
+      "startFrame": 175,
+      "endFrame": 184
+    },
+    {
+      "index": 18,
+      "word": "esteve",
+      "startSec": 6.1625,
+      "endSec": 6.5125,
+      "startFrame": 185,
+      "endFrame": 195
+    },
+    {
+      "index": 19,
+      "word": "no",
+      "startSec": 6.525,
+      "endSec": 6.5875,
+      "startFrame": 196,
+      "endFrame": 198
+    },
+    {
+      "index": 20,
+      "word": "objeto",
+      "startSec": 6.6,
+      "endSec": 7.15,
+      "startFrame": 198,
+      "endFrame": 214
+    },
+    {
+      "index": 21,
+      "word": "Sempre",
+      "startSec": 8.0125,
+      "endSec": 8.4625,
+      "startFrame": 240,
+      "endFrame": 254
+    },
+    {
+      "index": 22,
+      "word": "esteve",
+      "startSec": 8.475,
+      "endSec": 8.8375,
+      "startFrame": 254,
+      "endFrame": 265
+    },
+    {
+      "index": 23,
+      "word": "no",
+      "startSec": 8.85,
+      "endSec": 8.925,
+      "startFrame": 266,
+      "endFrame": 268
+    },
+    {
+      "index": 24,
+      "word": "acordo",
+      "startSec": 8.9375,
+      "endSec": 9.45,
+      "startFrame": 268,
+      "endFrame": 284
+    },
+    {
+      "index": 25,
+      "word": "Na",
+      "startSec": 10.3125,
+      "endSec": 10.5,
+      "startFrame": 309,
+      "endFrame": 315
+    },
+    {
+      "index": 26,
+      "word": "teoria",
+      "startSec": 10.5125,
+      "endSec": 10.975,
+      "startFrame": 315,
+      "endFrame": 329
+    },
+    {
+      "index": 27,
+      "word": "o",
+      "startSec": 11.275,
+      "endSec": 11.35,
+      "startFrame": 338,
+      "endFrame": 340
+    },
+    {
+      "index": 28,
+      "word": "dinheiro",
+      "startSec": 11.3625,
+      "endSec": 11.7375,
+      "startFrame": 341,
+      "endFrame": 352
+    },
+    {
+      "index": 29,
+      "word": "deveria",
+      "startSec": 11.75,
+      "endSec": 12.1375,
+      "startFrame": 352,
+      "endFrame": 364
+    },
+    {
+      "index": 30,
+      "word": "funcionar",
+      "startSec": 12.15,
+      "endSec": 12.6625,
+      "startFrame": 364,
+      "endFrame": 380
+    },
+    {
+      "index": 31,
+      "word": "como",
+      "startSec": 12.675,
+      "endSec": 12.925,
+      "startFrame": 380,
+      "endFrame": 388
+    },
+    {
+      "index": 32,
+      "word": "uma",
+      "startSec": 12.9375,
+      "endSec": 13.075,
+      "startFrame": 388,
+      "endFrame": 392
+    },
+    {
+      "index": 33,
+      "word": "régua",
+      "startSec": 13.0875,
+      "endSec": 13.5,
+      "startFrame": 393,
+      "endFrame": 405
+    },
+    {
+      "index": 34,
+      "word": "uma",
+      "startSec": 13.7875,
+      "endSec": 13.9875,
+      "startFrame": 414,
+      "endFrame": 420
+    },
+    {
+      "index": 35,
+      "word": "ferramenta",
+      "startSec": 14.0,
+      "endSec": 14.6375,
+      "startFrame": 420,
+      "endFrame": 439
+    },
+    {
+      "index": 36,
+      "word": "de",
+      "startSec": 14.65,
+      "endSec": 14.7375,
+      "startFrame": 440,
+      "endFrame": 442
+    },
+    {
+      "index": 37,
+      "word": "medida",
+      "startSec": 14.75,
+      "endSec": 15.225,
+      "startFrame": 442,
+      "endFrame": 457
+    },
+    {
+      "index": 38,
+      "word": "Pense",
+      "startSec": 16.0875,
+      "endSec": 16.45,
+      "startFrame": 483,
+      "endFrame": 494
+    },
+    {
+      "index": 39,
+      "word": "em",
+      "startSec": 16.4625,
+      "endSec": 16.5625,
+      "startFrame": 494,
+      "endFrame": 497
+    },
+    {
+      "index": 40,
+      "word": "um",
+      "startSec": 16.575,
+      "endSec": 16.675,
+      "startFrame": 497,
+      "endFrame": 500
+    },
+    {
+      "index": 41,
+      "word": "minuto",
+      "startSec": 16.6875,
+      "endSec": 17.1375,
+      "startFrame": 501,
+      "endFrame": 514
+    },
+    {
+      "index": 42,
+      "word": "Um",
+      "startSec": 18.0,
+      "endSec": 18.1125,
+      "startFrame": 540,
+      "endFrame": 543
+    },
+    {
+      "index": 43,
+      "word": "minuto",
+      "startSec": 18.125,
+      "endSec": 18.525,
+      "startFrame": 544,
+      "endFrame": 556
+    },
+    {
+      "index": 44,
+      "word": "tem",
+      "startSec": 18.5375,
+      "endSec": 18.6875,
+      "startFrame": 556,
+      "endFrame": 561
+    },
+    {
+      "index": 45,
+      "word": "sessenta",
+      "startSec": 18.7,
+      "endSec": 19.1625,
+      "startFrame": 561,
+      "endFrame": 575
+    },
+    {
+      "index": 46,
+      "word": "segundos",
+      "startSec": 19.175,
+      "endSec": 19.6375,
+      "startFrame": 575,
+      "endFrame": 589
+    },
+    {
+      "index": 47,
+      "word": "em",
+      "startSec": 19.65,
+      "endSec": 19.7875,
+      "startFrame": 590,
+      "endFrame": 594
+    },
+    {
+      "index": 48,
+      "word": "São",
+      "startSec": 19.8,
+      "endSec": 20.0125,
+      "startFrame": 594,
+      "endFrame": 600
+    },
+    {
+      "index": 49,
+      "word": "Paulo",
+      "startSec": 20.025,
+      "endSec": 20.4125,
+      "startFrame": 601,
+      "endFrame": 612
+    },
+    {
+      "index": 50,
+      "word": "em",
+      "startSec": 20.7,
+      "endSec": 20.8375,
+      "startFrame": 621,
+      "endFrame": 625
+    },
+    {
+      "index": 51,
+      "word": "Tóquio",
+      "startSec": 20.85,
+      "endSec": 21.2875,
+      "startFrame": 626,
+      "endFrame": 639
+    },
+    {
+      "index": 52,
+      "word": "ou",
+      "startSec": 21.3,
+      "endSec": 21.4625,
+      "startFrame": 639,
+      "endFrame": 644
+    },
+    {
+      "index": 53,
+      "word": "em",
+      "startSec": 21.475,
+      "endSec": 21.55,
+      "startFrame": 644,
+      "endFrame": 646
+    },
+    {
+      "index": 54,
+      "word": "Nova",
+      "startSec": 21.5625,
+      "endSec": 21.8375,
+      "startFrame": 647,
+      "endFrame": 655
+    },
+    {
+      "index": 55,
+      "word": "York",
+      "startSec": 21.85,
+      "endSec": 22.35,
+      "startFrame": 656,
+      "endFrame": 670
+    },
+    {
+      "index": 56,
+      "word": "Ninguém",
+      "startSec": 23.2125,
+      "endSec": 23.675,
+      "startFrame": 696,
+      "endFrame": 710
+    },
+    {
+      "index": 57,
+      "word": "acorda",
+      "startSec": 23.6875,
+      "endSec": 24.0875,
+      "startFrame": 711,
+      "endFrame": 723
+    },
+    {
+      "index": 58,
+      "word": "amanhã",
+      "startSec": 24.1,
+      "endSec": 24.45,
+      "startFrame": 723,
+      "endFrame": 734
+    },
+    {
+      "index": 59,
+      "word": "e",
+      "startSec": 24.4625,
+      "endSec": 24.4875,
+      "startFrame": 734,
+      "endFrame": 735
+    },
+    {
+      "index": 60,
+      "word": "decreta",
+      "startSec": 24.5,
+      "endSec": 25.025,
+      "startFrame": 735,
+      "endFrame": 751
+    },
+    {
+      "index": 61,
+      "word": "que",
+      "startSec": 25.0375,
+      "endSec": 25.1875,
+      "startFrame": 751,
+      "endFrame": 756
+    },
+    {
+      "index": 62,
+      "word": "hoje",
+      "startSec": 25.2,
+      "endSec": 25.475,
+      "startFrame": 756,
+      "endFrame": 764
+    },
+    {
+      "index": 63,
+      "word": "um",
+      "startSec": 25.4875,
+      "endSec": 25.55,
+      "startFrame": 765,
+      "endFrame": 766
+    },
+    {
+      "index": 64,
+      "word": "minuto",
+      "startSec": 25.5625,
+      "endSec": 25.9625,
+      "startFrame": 767,
+      "endFrame": 779
+    },
+    {
+      "index": 65,
+      "word": "tem",
+      "startSec": 25.975,
+      "endSec": 26.125,
+      "startFrame": 779,
+      "endFrame": 784
+    },
+    {
+      "index": 66,
+      "word": "cinquenta",
+      "startSec": 26.1375,
+      "endSec": 26.625,
+      "startFrame": 784,
+      "endFrame": 799
+    },
+    {
+      "index": 67,
+      "word": "e",
+      "startSec": 26.6375,
+      "endSec": 26.675,
+      "startFrame": 799,
+      "endFrame": 800
+    },
+    {
+      "index": 68,
+      "word": "cinco",
+      "startSec": 26.6875,
+      "endSec": 26.9875,
+      "startFrame": 801,
+      "endFrame": 810
+    },
+    {
+      "index": 69,
+      "word": "segundos",
+      "startSec": 27.0,
+      "endSec": 27.6625,
+      "startFrame": 810,
+      "endFrame": 830
+    },
+    {
+      "index": 70,
+      "word": "É",
+      "startSec": 28.525,
+      "endSec": 28.65,
+      "startFrame": 856,
+      "endFrame": 860
+    },
+    {
+      "index": 71,
+      "word": "essa",
+      "startSec": 28.6625,
+      "endSec": 28.9,
+      "startFrame": 860,
+      "endFrame": 867
+    },
+    {
+      "index": 72,
+      "word": "estabilidade",
+      "startSec": 28.9125,
+      "endSec": 29.675,
+      "startFrame": 867,
+      "endFrame": 890
+    },
+    {
+      "index": 73,
+      "word": "que",
+      "startSec": 29.6875,
+      "endSec": 29.8,
+      "startFrame": 891,
+      "endFrame": 894
+    },
+    {
+      "index": 74,
+      "word": "permite",
+      "startSec": 29.8125,
+      "endSec": 30.2875,
+      "startFrame": 894,
+      "endFrame": 909
+    },
+    {
+      "index": 75,
+      "word": "você",
+      "startSec": 30.3,
+      "endSec": 30.55,
+      "startFrame": 909,
+      "endFrame": 916
+    },
+    {
+      "index": 76,
+      "word": "planejar",
+      "startSec": 30.5625,
+      "endSec": 31.0625,
+      "startFrame": 917,
+      "endFrame": 932
+    },
+    {
+      "index": 77,
+      "word": "a",
+      "startSec": 31.075,
+      "endSec": 31.1125,
+      "startFrame": 932,
+      "endFrame": 933
+    },
+    {
+      "index": 78,
+      "word": "sua",
+      "startSec": 31.125,
+      "endSec": 31.4125,
+      "startFrame": 934,
+      "endFrame": 942
+    },
+    {
+      "index": 79,
+      "word": "vida",
+      "startSec": 31.425,
+      "endSec": 31.7625,
+      "startFrame": 943,
+      "endFrame": 953
+    },
+    {
+      "index": 80,
+      "word": "Mas",
+      "startSec": 32.625,
+      "endSec": 32.925,
+      "startFrame": 979,
+      "endFrame": 988
+    },
+    {
+      "index": 81,
+      "word": "tem",
+      "startSec": 32.9375,
+      "endSec": 33.0625,
+      "startFrame": 988,
+      "endFrame": 992
+    },
+    {
+      "index": 82,
+      "word": "uma",
+      "startSec": 33.075,
+      "endSec": 33.225,
+      "startFrame": 992,
+      "endFrame": 997
+    },
+    {
+      "index": 83,
+      "word": "diferença",
+      "startSec": 33.2375,
+      "endSec": 33.725,
+      "startFrame": 997,
+      "endFrame": 1012
+    },
+    {
+      "index": 84,
+      "word": "brutal",
+      "startSec": 33.7375,
+      "endSec": 34.1875,
+      "startFrame": 1012,
+      "endFrame": 1026
+    },
+    {
+      "index": 85,
+      "word": "o",
+      "startSec": 34.475,
+      "endSec": 34.6125,
+      "startFrame": 1034,
+      "endFrame": 1038
+    },
+    {
+      "index": 86,
+      "word": "tempo",
+      "startSec": 34.625,
+      "endSec": 34.95,
+      "startFrame": 1039,
+      "endFrame": 1048
+    },
+    {
+      "index": 87,
+      "word": "existe",
+      "startSec": 34.9625,
+      "endSec": 35.3625,
+      "startFrame": 1049,
+      "endFrame": 1061
+    },
+    {
+      "index": 88,
+      "word": "na",
+      "startSec": 35.375,
+      "endSec": 35.45,
+      "startFrame": 1061,
+      "endFrame": 1064
+    },
+    {
+      "index": 89,
+      "word": "natureza",
+      "startSec": 35.4625,
+      "endSec": 36.0375,
+      "startFrame": 1064,
+      "endFrame": 1081
+    },
+    {
+      "index": 90,
+      "word": "ninguém",
+      "startSec": 36.2375,
+      "endSec": 36.6375,
+      "startFrame": 1087,
+      "endFrame": 1099
+    },
+    {
+      "index": 91,
+      "word": "controla",
+      "startSec": 36.65,
+      "endSec": 37.1875,
+      "startFrame": 1100,
+      "endFrame": 1116
+    },
+    {
+      "index": 92,
+      "word": "ele",
+      "startSec": 37.2,
+      "endSec": 37.5,
+      "startFrame": 1116,
+      "endFrame": 1125
+    },
+    {
+      "index": 93,
+      "word": "Já",
+      "startSec": 38.3625,
+      "endSec": 38.6125,
+      "startFrame": 1151,
+      "endFrame": 1158
+    },
+    {
+      "index": 94,
+      "word": "o",
+      "startSec": 38.625,
+      "endSec": 38.6875,
+      "startFrame": 1159,
+      "endFrame": 1161
+    },
+    {
+      "index": 95,
+      "word": "dinheiro",
+      "startSec": 38.7,
+      "endSec": 39.1625,
+      "startFrame": 1161,
+      "endFrame": 1175
+    },
+    {
+      "index": 96,
+      "word": "é",
+      "startSec": 39.175,
+      "endSec": 39.225,
+      "startFrame": 1175,
+      "endFrame": 1177
+    },
+    {
+      "index": 97,
+      "word": "um",
+      "startSec": 39.2375,
+      "endSec": 39.3625,
+      "startFrame": 1177,
+      "endFrame": 1181
+    },
+    {
+      "index": 98,
+      "word": "acordo",
+      "startSec": 39.375,
+      "endSec": 39.8,
+      "startFrame": 1181,
+      "endFrame": 1194
+    },
+    {
+      "index": 99,
+      "word": "humano",
+      "startSec": 39.8125,
+      "endSec": 40.1875,
+      "startFrame": 1194,
+      "endFrame": 1206
+    },
+    {
+      "index": 100,
+      "word": "E",
+      "startSec": 41.05,
+      "endSec": 41.175,
+      "startFrame": 1232,
+      "endFrame": 1235
+    },
+    {
+      "index": 101,
+      "word": "acordos",
+      "startSec": 41.1875,
+      "endSec": 41.65,
+      "startFrame": 1236,
+      "endFrame": 1250
+    },
+    {
+      "index": 102,
+      "word": "humanos",
+      "startSec": 41.6625,
+      "endSec": 42.125,
+      "startFrame": 1250,
+      "endFrame": 1264
+    },
+    {
+      "index": 103,
+      "word": "podem",
+      "startSec": 42.1375,
+      "endSec": 42.4,
+      "startFrame": 1264,
+      "endFrame": 1272
+    },
+    {
+      "index": 104,
+      "word": "ser",
+      "startSec": 42.4125,
+      "endSec": 42.5625,
+      "startFrame": 1272,
+      "endFrame": 1277
+    },
+    {
+      "index": 105,
+      "word": "alterados",
+      "startSec": 42.575,
+      "endSec": 43.05,
+      "startFrame": 1277,
+      "endFrame": 1292
+    },
+    {
+      "index": 106,
+      "word": "em",
+      "startSec": 43.0625,
+      "endSec": 43.2125,
+      "startFrame": 1292,
+      "endFrame": 1296
+    },
+    {
+      "index": 107,
+      "word": "silêncio",
+      "startSec": 43.225,
+      "endSec": 43.8,
+      "startFrame": 1297,
+      "endFrame": 1314
+    },
+    {
+      "index": 108,
+      "word": "sem",
+      "startSec": 44.0875,
+      "endSec": 44.3,
+      "startFrame": 1323,
+      "endFrame": 1329
+    },
+    {
+      "index": 109,
+      "word": "ninguém",
+      "startSec": 44.3125,
+      "endSec": 44.7125,
+      "startFrame": 1329,
+      "endFrame": 1341
+    },
+    {
+      "index": 110,
+      "word": "te",
+      "startSec": 44.725,
+      "endSec": 44.8,
+      "startFrame": 1342,
+      "endFrame": 1344
+    },
+    {
+      "index": 111,
+      "word": "avisar",
+      "startSec": 44.8125,
+      "endSec": 45.2375,
+      "startFrame": 1344,
+      "endFrame": 1357
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.3,
+      "startFrame": 3,
+      "endFrame": 99,
+      "text": "Junta essas duas peças a pedra no fundo do mar e",
+      "words": [
+        {
+          "index": 0,
+          "word": "Junta",
+          "startSec": 0.1,
+          "endSec": 0.5,
+          "startFrame": 3,
+          "endFrame": 15
+        },
+        {
+          "index": 1,
+          "word": "essas",
+          "startSec": 0.5125,
+          "endSec": 0.8625,
+          "startFrame": 15,
+          "endFrame": 26
+        },
+        {
+          "index": 2,
+          "word": "duas",
+          "startSec": 0.875,
+          "endSec": 1.2,
+          "startFrame": 26,
+          "endFrame": 36
+        },
+        {
+          "index": 3,
+          "word": "peças",
+          "startSec": 1.2125,
+          "endSec": 1.7,
+          "startFrame": 36,
+          "endFrame": 51
+        },
+        {
+          "index": 4,
+          "word": "a",
+          "startSec": 1.975,
+          "endSec": 2.0625,
+          "startFrame": 59,
+          "endFrame": 62
+        },
+        {
+          "index": 5,
+          "word": "pedra",
+          "startSec": 2.075,
+          "endSec": 2.425,
+          "startFrame": 62,
+          "endFrame": 73
+        },
+        {
+          "index": 6,
+          "word": "no",
+          "startSec": 2.4375,
+          "endSec": 2.5375,
+          "startFrame": 73,
+          "endFrame": 76
+        },
+        {
+          "index": 7,
+          "word": "fundo",
+          "startSec": 2.55,
+          "endSec": 2.8625,
+          "startFrame": 76,
+          "endFrame": 86
+        },
+        {
+          "index": 8,
+          "word": "do",
+          "startSec": 2.875,
+          "endSec": 2.975,
+          "startFrame": 86,
+          "endFrame": 89
+        },
+        {
+          "index": 9,
+          "word": "mar",
+          "startSec": 2.9875,
+          "endSec": 3.2375,
+          "startFrame": 90,
+          "endFrame": 97
+        },
+        {
+          "index": 10,
+          "word": "e",
+          "startSec": 3.25,
+          "endSec": 3.3,
+          "startFrame": 98,
+          "endFrame": 99
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.3125,
+      "endSec": 4.4125,
+      "startFrame": 99,
+      "endFrame": 132,
+      "text": "as tábuas de argila",
+      "words": [
+        {
+          "index": 11,
+          "word": "as",
+          "startSec": 3.3125,
+          "endSec": 3.4625,
+          "startFrame": 99,
+          "endFrame": 104
+        },
+        {
+          "index": 12,
+          "word": "tábuas",
+          "startSec": 3.475,
+          "endSec": 3.85,
+          "startFrame": 104,
+          "endFrame": 116
+        },
+        {
+          "index": 13,
+          "word": "de",
+          "startSec": 3.8625,
+          "endSec": 3.925,
+          "startFrame": 116,
+          "endFrame": 118
+        },
+        {
+          "index": 14,
+          "word": "argila",
+          "startSec": 3.9375,
+          "endSec": 4.4125,
+          "startFrame": 118,
+          "endFrame": 132
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 5.275,
+      "endSec": 7.15,
+      "startFrame": 158,
+      "endFrame": 214,
+      "text": "O valor nunca esteve no objeto",
+      "words": [
+        {
+          "index": 15,
+          "word": "O",
+          "startSec": 5.275,
+          "endSec": 5.375,
+          "startFrame": 158,
+          "endFrame": 161
+        },
+        {
+          "index": 16,
+          "word": "valor",
+          "startSec": 5.3875,
+          "endSec": 5.825,
+          "startFrame": 162,
+          "endFrame": 175
+        },
+        {
+          "index": 17,
+          "word": "nunca",
+          "startSec": 5.8375,
+          "endSec": 6.15,
+          "startFrame": 175,
+          "endFrame": 184
+        },
+        {
+          "index": 18,
+          "word": "esteve",
+          "startSec": 6.1625,
+          "endSec": 6.5125,
+          "startFrame": 185,
+          "endFrame": 195
+        },
+        {
+          "index": 19,
+          "word": "no",
+          "startSec": 6.525,
+          "endSec": 6.5875,
+          "startFrame": 196,
+          "endFrame": 198
+        },
+        {
+          "index": 20,
+          "word": "objeto",
+          "startSec": 6.6,
+          "endSec": 7.15,
+          "startFrame": 198,
+          "endFrame": 214
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.0125,
+      "endSec": 9.45,
+      "startFrame": 240,
+      "endFrame": 284,
+      "text": "Sempre esteve no acordo",
+      "words": [
+        {
+          "index": 21,
+          "word": "Sempre",
+          "startSec": 8.0125,
+          "endSec": 8.4625,
+          "startFrame": 240,
+          "endFrame": 254
+        },
+        {
+          "index": 22,
+          "word": "esteve",
+          "startSec": 8.475,
+          "endSec": 8.8375,
+          "startFrame": 254,
+          "endFrame": 265
+        },
+        {
+          "index": 23,
+          "word": "no",
+          "startSec": 8.85,
+          "endSec": 8.925,
+          "startFrame": 266,
+          "endFrame": 268
+        },
+        {
+          "index": 24,
+          "word": "acordo",
+          "startSec": 8.9375,
+          "endSec": 9.45,
+          "startFrame": 268,
+          "endFrame": 284
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 10.3125,
+      "endSec": 14.6375,
+      "startFrame": 309,
+      "endFrame": 439,
+      "text": "Na teoria o dinheiro deveria funcionar como uma régua uma ferramenta",
+      "words": [
+        {
+          "index": 25,
+          "word": "Na",
+          "startSec": 10.3125,
+          "endSec": 10.5,
+          "startFrame": 309,
+          "endFrame": 315
+        },
+        {
+          "index": 26,
+          "word": "teoria",
+          "startSec": 10.5125,
+          "endSec": 10.975,
+          "startFrame": 315,
+          "endFrame": 329
+        },
+        {
+          "index": 27,
+          "word": "o",
+          "startSec": 11.275,
+          "endSec": 11.35,
+          "startFrame": 338,
+          "endFrame": 340
+        },
+        {
+          "index": 28,
+          "word": "dinheiro",
+          "startSec": 11.3625,
+          "endSec": 11.7375,
+          "startFrame": 341,
+          "endFrame": 352
+        },
+        {
+          "index": 29,
+          "word": "deveria",
+          "startSec": 11.75,
+          "endSec": 12.1375,
+          "startFrame": 352,
+          "endFrame": 364
+        },
+        {
+          "index": 30,
+          "word": "funcionar",
+          "startSec": 12.15,
+          "endSec": 12.6625,
+          "startFrame": 364,
+          "endFrame": 380
+        },
+        {
+          "index": 31,
+          "word": "como",
+          "startSec": 12.675,
+          "endSec": 12.925,
+          "startFrame": 380,
+          "endFrame": 388
+        },
+        {
+          "index": 32,
+          "word": "uma",
+          "startSec": 12.9375,
+          "endSec": 13.075,
+          "startFrame": 388,
+          "endFrame": 392
+        },
+        {
+          "index": 33,
+          "word": "régua",
+          "startSec": 13.0875,
+          "endSec": 13.5,
+          "startFrame": 393,
+          "endFrame": 405
+        },
+        {
+          "index": 34,
+          "word": "uma",
+          "startSec": 13.7875,
+          "endSec": 13.9875,
+          "startFrame": 414,
+          "endFrame": 420
+        },
+        {
+          "index": 35,
+          "word": "ferramenta",
+          "startSec": 14.0,
+          "endSec": 14.6375,
+          "startFrame": 420,
+          "endFrame": 439
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.65,
+      "endSec": 15.225,
+      "startFrame": 440,
+      "endFrame": 457,
+      "text": "de medida",
+      "words": [
+        {
+          "index": 36,
+          "word": "de",
+          "startSec": 14.65,
+          "endSec": 14.7375,
+          "startFrame": 440,
+          "endFrame": 442
+        },
+        {
+          "index": 37,
+          "word": "medida",
+          "startSec": 14.75,
+          "endSec": 15.225,
+          "startFrame": 442,
+          "endFrame": 457
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 16.0875,
+      "endSec": 17.1375,
+      "startFrame": 483,
+      "endFrame": 514,
+      "text": "Pense em um minuto",
+      "words": [
+        {
+          "index": 38,
+          "word": "Pense",
+          "startSec": 16.0875,
+          "endSec": 16.45,
+          "startFrame": 483,
+          "endFrame": 494
+        },
+        {
+          "index": 39,
+          "word": "em",
+          "startSec": 16.4625,
+          "endSec": 16.5625,
+          "startFrame": 494,
+          "endFrame": 497
+        },
+        {
+          "index": 40,
+          "word": "um",
+          "startSec": 16.575,
+          "endSec": 16.675,
+          "startFrame": 497,
+          "endFrame": 500
+        },
+        {
+          "index": 41,
+          "word": "minuto",
+          "startSec": 16.6875,
+          "endSec": 17.1375,
+          "startFrame": 501,
+          "endFrame": 514
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 18.0,
+      "endSec": 21.4625,
+      "startFrame": 540,
+      "endFrame": 644,
+      "text": "Um minuto tem sessenta segundos em São Paulo em Tóquio ou",
+      "words": [
+        {
+          "index": 42,
+          "word": "Um",
+          "startSec": 18.0,
+          "endSec": 18.1125,
+          "startFrame": 540,
+          "endFrame": 543
+        },
+        {
+          "index": 43,
+          "word": "minuto",
+          "startSec": 18.125,
+          "endSec": 18.525,
+          "startFrame": 544,
+          "endFrame": 556
+        },
+        {
+          "index": 44,
+          "word": "tem",
+          "startSec": 18.5375,
+          "endSec": 18.6875,
+          "startFrame": 556,
+          "endFrame": 561
+        },
+        {
+          "index": 45,
+          "word": "sessenta",
+          "startSec": 18.7,
+          "endSec": 19.1625,
+          "startFrame": 561,
+          "endFrame": 575
+        },
+        {
+          "index": 46,
+          "word": "segundos",
+          "startSec": 19.175,
+          "endSec": 19.6375,
+          "startFrame": 575,
+          "endFrame": 589
+        },
+        {
+          "index": 47,
+          "word": "em",
+          "startSec": 19.65,
+          "endSec": 19.7875,
+          "startFrame": 590,
+          "endFrame": 594
+        },
+        {
+          "index": 48,
+          "word": "São",
+          "startSec": 19.8,
+          "endSec": 20.0125,
+          "startFrame": 594,
+          "endFrame": 600
+        },
+        {
+          "index": 49,
+          "word": "Paulo",
+          "startSec": 20.025,
+          "endSec": 20.4125,
+          "startFrame": 601,
+          "endFrame": 612
+        },
+        {
+          "index": 50,
+          "word": "em",
+          "startSec": 20.7,
+          "endSec": 20.8375,
+          "startFrame": 621,
+          "endFrame": 625
+        },
+        {
+          "index": 51,
+          "word": "Tóquio",
+          "startSec": 20.85,
+          "endSec": 21.2875,
+          "startFrame": 626,
+          "endFrame": 639
+        },
+        {
+          "index": 52,
+          "word": "ou",
+          "startSec": 21.3,
+          "endSec": 21.4625,
+          "startFrame": 639,
+          "endFrame": 644
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 21.475,
+      "endSec": 22.35,
+      "startFrame": 644,
+      "endFrame": 670,
+      "text": "em Nova York",
+      "words": [
+        {
+          "index": 53,
+          "word": "em",
+          "startSec": 21.475,
+          "endSec": 21.55,
+          "startFrame": 644,
+          "endFrame": 646
+        },
+        {
+          "index": 54,
+          "word": "Nova",
+          "startSec": 21.5625,
+          "endSec": 21.8375,
+          "startFrame": 647,
+          "endFrame": 655
+        },
+        {
+          "index": 55,
+          "word": "York",
+          "startSec": 21.85,
+          "endSec": 22.35,
+          "startFrame": 656,
+          "endFrame": 670
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 23.2125,
+      "endSec": 26.625,
+      "startFrame": 696,
+      "endFrame": 799,
+      "text": "Ninguém acorda amanhã e decreta que hoje um minuto tem cinquenta",
+      "words": [
+        {
+          "index": 56,
+          "word": "Ninguém",
+          "startSec": 23.2125,
+          "endSec": 23.675,
+          "startFrame": 696,
+          "endFrame": 710
+        },
+        {
+          "index": 57,
+          "word": "acorda",
+          "startSec": 23.6875,
+          "endSec": 24.0875,
+          "startFrame": 711,
+          "endFrame": 723
+        },
+        {
+          "index": 58,
+          "word": "amanhã",
+          "startSec": 24.1,
+          "endSec": 24.45,
+          "startFrame": 723,
+          "endFrame": 734
+        },
+        {
+          "index": 59,
+          "word": "e",
+          "startSec": 24.4625,
+          "endSec": 24.4875,
+          "startFrame": 734,
+          "endFrame": 735
+        },
+        {
+          "index": 60,
+          "word": "decreta",
+          "startSec": 24.5,
+          "endSec": 25.025,
+          "startFrame": 735,
+          "endFrame": 751
+        },
+        {
+          "index": 61,
+          "word": "que",
+          "startSec": 25.0375,
+          "endSec": 25.1875,
+          "startFrame": 751,
+          "endFrame": 756
+        },
+        {
+          "index": 62,
+          "word": "hoje",
+          "startSec": 25.2,
+          "endSec": 25.475,
+          "startFrame": 756,
+          "endFrame": 764
+        },
+        {
+          "index": 63,
+          "word": "um",
+          "startSec": 25.4875,
+          "endSec": 25.55,
+          "startFrame": 765,
+          "endFrame": 766
+        },
+        {
+          "index": 64,
+          "word": "minuto",
+          "startSec": 25.5625,
+          "endSec": 25.9625,
+          "startFrame": 767,
+          "endFrame": 779
+        },
+        {
+          "index": 65,
+          "word": "tem",
+          "startSec": 25.975,
+          "endSec": 26.125,
+          "startFrame": 779,
+          "endFrame": 784
+        },
+        {
+          "index": 66,
+          "word": "cinquenta",
+          "startSec": 26.1375,
+          "endSec": 26.625,
+          "startFrame": 784,
+          "endFrame": 799
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 26.6375,
+      "endSec": 27.6625,
+      "startFrame": 799,
+      "endFrame": 830,
+      "text": "e cinco segundos",
+      "words": [
+        {
+          "index": 67,
+          "word": "e",
+          "startSec": 26.6375,
+          "endSec": 26.675,
+          "startFrame": 799,
+          "endFrame": 800
+        },
+        {
+          "index": 68,
+          "word": "cinco",
+          "startSec": 26.6875,
+          "endSec": 26.9875,
+          "startFrame": 801,
+          "endFrame": 810
+        },
+        {
+          "index": 69,
+          "word": "segundos",
+          "startSec": 27.0,
+          "endSec": 27.6625,
+          "startFrame": 810,
+          "endFrame": 830
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 28.525,
+      "endSec": 31.7625,
+      "startFrame": 856,
+      "endFrame": 953,
+      "text": "É essa estabilidade que permite você planejar a sua vida",
+      "words": [
+        {
+          "index": 70,
+          "word": "É",
+          "startSec": 28.525,
+          "endSec": 28.65,
+          "startFrame": 856,
+          "endFrame": 860
+        },
+        {
+          "index": 71,
+          "word": "essa",
+          "startSec": 28.6625,
+          "endSec": 28.9,
+          "startFrame": 860,
+          "endFrame": 867
+        },
+        {
+          "index": 72,
+          "word": "estabilidade",
+          "startSec": 28.9125,
+          "endSec": 29.675,
+          "startFrame": 867,
+          "endFrame": 890
+        },
+        {
+          "index": 73,
+          "word": "que",
+          "startSec": 29.6875,
+          "endSec": 29.8,
+          "startFrame": 891,
+          "endFrame": 894
+        },
+        {
+          "index": 74,
+          "word": "permite",
+          "startSec": 29.8125,
+          "endSec": 30.2875,
+          "startFrame": 894,
+          "endFrame": 909
+        },
+        {
+          "index": 75,
+          "word": "você",
+          "startSec": 30.3,
+          "endSec": 30.55,
+          "startFrame": 909,
+          "endFrame": 916
+        },
+        {
+          "index": 76,
+          "word": "planejar",
+          "startSec": 30.5625,
+          "endSec": 31.0625,
+          "startFrame": 917,
+          "endFrame": 932
+        },
+        {
+          "index": 77,
+          "word": "a",
+          "startSec": 31.075,
+          "endSec": 31.1125,
+          "startFrame": 932,
+          "endFrame": 933
+        },
+        {
+          "index": 78,
+          "word": "sua",
+          "startSec": 31.125,
+          "endSec": 31.4125,
+          "startFrame": 934,
+          "endFrame": 942
+        },
+        {
+          "index": 79,
+          "word": "vida",
+          "startSec": 31.425,
+          "endSec": 31.7625,
+          "startFrame": 943,
+          "endFrame": 953
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 32.625,
+      "endSec": 36.6375,
+      "startFrame": 979,
+      "endFrame": 1099,
+      "text": "Mas tem uma diferença brutal o tempo existe na natureza ninguém",
+      "words": [
+        {
+          "index": 80,
+          "word": "Mas",
+          "startSec": 32.625,
+          "endSec": 32.925,
+          "startFrame": 979,
+          "endFrame": 988
+        },
+        {
+          "index": 81,
+          "word": "tem",
+          "startSec": 32.9375,
+          "endSec": 33.0625,
+          "startFrame": 988,
+          "endFrame": 992
+        },
+        {
+          "index": 82,
+          "word": "uma",
+          "startSec": 33.075,
+          "endSec": 33.225,
+          "startFrame": 992,
+          "endFrame": 997
+        },
+        {
+          "index": 83,
+          "word": "diferença",
+          "startSec": 33.2375,
+          "endSec": 33.725,
+          "startFrame": 997,
+          "endFrame": 1012
+        },
+        {
+          "index": 84,
+          "word": "brutal",
+          "startSec": 33.7375,
+          "endSec": 34.1875,
+          "startFrame": 1012,
+          "endFrame": 1026
+        },
+        {
+          "index": 85,
+          "word": "o",
+          "startSec": 34.475,
+          "endSec": 34.6125,
+          "startFrame": 1034,
+          "endFrame": 1038
+        },
+        {
+          "index": 86,
+          "word": "tempo",
+          "startSec": 34.625,
+          "endSec": 34.95,
+          "startFrame": 1039,
+          "endFrame": 1048
+        },
+        {
+          "index": 87,
+          "word": "existe",
+          "startSec": 34.9625,
+          "endSec": 35.3625,
+          "startFrame": 1049,
+          "endFrame": 1061
+        },
+        {
+          "index": 88,
+          "word": "na",
+          "startSec": 35.375,
+          "endSec": 35.45,
+          "startFrame": 1061,
+          "endFrame": 1064
+        },
+        {
+          "index": 89,
+          "word": "natureza",
+          "startSec": 35.4625,
+          "endSec": 36.0375,
+          "startFrame": 1064,
+          "endFrame": 1081
+        },
+        {
+          "index": 90,
+          "word": "ninguém",
+          "startSec": 36.2375,
+          "endSec": 36.6375,
+          "startFrame": 1087,
+          "endFrame": 1099
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 36.65,
+      "endSec": 37.5,
+      "startFrame": 1100,
+      "endFrame": 1125,
+      "text": "controla ele",
+      "words": [
+        {
+          "index": 91,
+          "word": "controla",
+          "startSec": 36.65,
+          "endSec": 37.1875,
+          "startFrame": 1100,
+          "endFrame": 1116
+        },
+        {
+          "index": 92,
+          "word": "ele",
+          "startSec": 37.2,
+          "endSec": 37.5,
+          "startFrame": 1116,
+          "endFrame": 1125
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 38.3625,
+      "endSec": 40.1875,
+      "startFrame": 1151,
+      "endFrame": 1206,
+      "text": "Já o dinheiro é um acordo humano",
+      "words": [
+        {
+          "index": 93,
+          "word": "Já",
+          "startSec": 38.3625,
+          "endSec": 38.6125,
+          "startFrame": 1151,
+          "endFrame": 1158
+        },
+        {
+          "index": 94,
+          "word": "o",
+          "startSec": 38.625,
+          "endSec": 38.6875,
+          "startFrame": 1159,
+          "endFrame": 1161
+        },
+        {
+          "index": 95,
+          "word": "dinheiro",
+          "startSec": 38.7,
+          "endSec": 39.1625,
+          "startFrame": 1161,
+          "endFrame": 1175
+        },
+        {
+          "index": 96,
+          "word": "é",
+          "startSec": 39.175,
+          "endSec": 39.225,
+          "startFrame": 1175,
+          "endFrame": 1177
+        },
+        {
+          "index": 97,
+          "word": "um",
+          "startSec": 39.2375,
+          "endSec": 39.3625,
+          "startFrame": 1177,
+          "endFrame": 1181
+        },
+        {
+          "index": 98,
+          "word": "acordo",
+          "startSec": 39.375,
+          "endSec": 39.8,
+          "startFrame": 1181,
+          "endFrame": 1194
+        },
+        {
+          "index": 99,
+          "word": "humano",
+          "startSec": 39.8125,
+          "endSec": 40.1875,
+          "startFrame": 1194,
+          "endFrame": 1206
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 41.05,
+      "endSec": 44.8,
+      "startFrame": 1232,
+      "endFrame": 1344,
+      "text": "E acordos humanos podem ser alterados em silêncio sem ninguém te",
+      "words": [
+        {
+          "index": 100,
+          "word": "E",
+          "startSec": 41.05,
+          "endSec": 41.175,
+          "startFrame": 1232,
+          "endFrame": 1235
+        },
+        {
+          "index": 101,
+          "word": "acordos",
+          "startSec": 41.1875,
+          "endSec": 41.65,
+          "startFrame": 1236,
+          "endFrame": 1250
+        },
+        {
+          "index": 102,
+          "word": "humanos",
+          "startSec": 41.6625,
+          "endSec": 42.125,
+          "startFrame": 1250,
+          "endFrame": 1264
+        },
+        {
+          "index": 103,
+          "word": "podem",
+          "startSec": 42.1375,
+          "endSec": 42.4,
+          "startFrame": 1264,
+          "endFrame": 1272
+        },
+        {
+          "index": 104,
+          "word": "ser",
+          "startSec": 42.4125,
+          "endSec": 42.5625,
+          "startFrame": 1272,
+          "endFrame": 1277
+        },
+        {
+          "index": 105,
+          "word": "alterados",
+          "startSec": 42.575,
+          "endSec": 43.05,
+          "startFrame": 1277,
+          "endFrame": 1292
+        },
+        {
+          "index": 106,
+          "word": "em",
+          "startSec": 43.0625,
+          "endSec": 43.2125,
+          "startFrame": 1292,
+          "endFrame": 1296
+        },
+        {
+          "index": 107,
+          "word": "silêncio",
+          "startSec": 43.225,
+          "endSec": 43.8,
+          "startFrame": 1297,
+          "endFrame": 1314
+        },
+        {
+          "index": 108,
+          "word": "sem",
+          "startSec": 44.0875,
+          "endSec": 44.3,
+          "startFrame": 1323,
+          "endFrame": 1329
+        },
+        {
+          "index": 109,
+          "word": "ninguém",
+          "startSec": 44.3125,
+          "endSec": 44.7125,
+          "startFrame": 1329,
+          "endFrame": 1341
+        },
+        {
+          "index": 110,
+          "word": "te",
+          "startSec": 44.725,
+          "endSec": 44.8,
+          "startFrame": 1342,
+          "endFrame": 1344
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startSec": 44.8125,
+      "endSec": 45.2375,
+      "startFrame": 1344,
+      "endFrame": 1357,
+      "text": "avisar",
+      "words": [
+        {
+          "index": 111,
+          "word": "avisar",
+          "startSec": 44.8125,
+          "endSec": 45.2375,
+          "startFrame": 1344,
+          "endFrame": 1357
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}

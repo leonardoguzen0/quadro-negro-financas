@@ -1,0 +1,2198 @@
+{
+  "clipId": "video01-verdade-sobre-dinheiro-Clipe17",
+  "slug": "clipe17",
+  "audioFile": "audio/video01-verdade-sobre-dinheiro/clipe17.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 46.296,
+  "durationSeconds": 46.946,
+  "durationInFrames": 1408,
+  "text": "Mais dinheiro sendo criado o tempo todo, correndo atrás de uma quantidade limitada de bens e serviços. O resultado é inevitável: cada real na sua conta compra menos hoje do que comprava ontem. E o mais difícil de engolir é que isso não é um acidente. É uma meta oficial. Nos Estados Unidos e na Europa, os bancos centrais perseguem dois por cento de inflação ao ano — o que já corta suas economias pela metade a cada trinta e cinco anos. No Brasil, com uma inflação oficial facilmente acima de quatro ou cinco por cento ao ano, o seu dinheiro parado perde metade do poder de compra em menos de quinze anos. A régua não está encolhendo por acaso. Estão serrando ela de propósito, todos os anos.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Mais",
+      "startSec": 0.1,
+      "endSec": 0.425,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "index": 1,
+      "word": "dinheiro",
+      "startSec": 0.4375,
+      "endSec": 0.825,
+      "startFrame": 13,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "sendo",
+      "startSec": 0.8375,
+      "endSec": 1.1125,
+      "startFrame": 25,
+      "endFrame": 33
+    },
+    {
+      "index": 3,
+      "word": "criado",
+      "startSec": 1.125,
+      "endSec": 1.525,
+      "startFrame": 34,
+      "endFrame": 46
+    },
+    {
+      "index": 4,
+      "word": "o",
+      "startSec": 1.5375,
+      "endSec": 1.575,
+      "startFrame": 46,
+      "endFrame": 47
+    },
+    {
+      "index": 5,
+      "word": "tempo",
+      "startSec": 1.5875,
+      "endSec": 1.9125,
+      "startFrame": 48,
+      "endFrame": 57
+    },
+    {
+      "index": 6,
+      "word": "todo",
+      "startSec": 1.925,
+      "endSec": 2.25,
+      "startFrame": 58,
+      "endFrame": 68
+    },
+    {
+      "index": 7,
+      "word": "correndo",
+      "startSec": 2.5375,
+      "endSec": 2.8875,
+      "startFrame": 76,
+      "endFrame": 87
+    },
+    {
+      "index": 8,
+      "word": "atrás",
+      "startSec": 2.9,
+      "endSec": 3.2625,
+      "startFrame": 87,
+      "endFrame": 98
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "startSec": 3.275,
+      "endSec": 3.3375,
+      "startFrame": 98,
+      "endFrame": 100
+    },
+    {
+      "index": 10,
+      "word": "uma",
+      "startSec": 3.35,
+      "endSec": 3.4875,
+      "startFrame": 100,
+      "endFrame": 105
+    },
+    {
+      "index": 11,
+      "word": "quantidade",
+      "startSec": 3.5,
+      "endSec": 4.0875,
+      "startFrame": 105,
+      "endFrame": 123
+    },
+    {
+      "index": 12,
+      "word": "limitada",
+      "startSec": 4.1,
+      "endSec": 4.6375,
+      "startFrame": 123,
+      "endFrame": 139
+    },
+    {
+      "index": 13,
+      "word": "de",
+      "startSec": 4.65,
+      "endSec": 4.75,
+      "startFrame": 140,
+      "endFrame": 142
+    },
+    {
+      "index": 14,
+      "word": "bens",
+      "startSec": 4.7625,
+      "endSec": 5.05,
+      "startFrame": 143,
+      "endFrame": 152
+    },
+    {
+      "index": 15,
+      "word": "e",
+      "startSec": 5.0625,
+      "endSec": 5.1875,
+      "startFrame": 152,
+      "endFrame": 156
+    },
+    {
+      "index": 16,
+      "word": "serviços",
+      "startSec": 5.2,
+      "endSec": 5.9,
+      "startFrame": 156,
+      "endFrame": 177
+    },
+    {
+      "index": 17,
+      "word": "O",
+      "startSec": 6.7625,
+      "endSec": 6.8625,
+      "startFrame": 203,
+      "endFrame": 206
+    },
+    {
+      "index": 18,
+      "word": "resultado",
+      "startSec": 6.875,
+      "endSec": 7.5,
+      "startFrame": 206,
+      "endFrame": 225
+    },
+    {
+      "index": 19,
+      "word": "é",
+      "startSec": 7.5125,
+      "endSec": 7.5625,
+      "startFrame": 225,
+      "endFrame": 227
+    },
+    {
+      "index": 20,
+      "word": "inevitável",
+      "startSec": 7.575,
+      "endSec": 8.2875,
+      "startFrame": 227,
+      "endFrame": 249
+    },
+    {
+      "index": 21,
+      "word": "cada",
+      "startSec": 8.5875,
+      "endSec": 8.8625,
+      "startFrame": 258,
+      "endFrame": 266
+    },
+    {
+      "index": 22,
+      "word": "real",
+      "startSec": 8.875,
+      "endSec": 9.2375,
+      "startFrame": 266,
+      "endFrame": 277
+    },
+    {
+      "index": 23,
+      "word": "na",
+      "startSec": 9.25,
+      "endSec": 9.35,
+      "startFrame": 278,
+      "endFrame": 280
+    },
+    {
+      "index": 24,
+      "word": "sua",
+      "startSec": 9.3625,
+      "endSec": 9.5875,
+      "startFrame": 281,
+      "endFrame": 288
+    },
+    {
+      "index": 25,
+      "word": "conta",
+      "startSec": 9.6,
+      "endSec": 9.9375,
+      "startFrame": 288,
+      "endFrame": 298
+    },
+    {
+      "index": 26,
+      "word": "compra",
+      "startSec": 9.95,
+      "endSec": 10.2625,
+      "startFrame": 298,
+      "endFrame": 308
+    },
+    {
+      "index": 27,
+      "word": "menos",
+      "startSec": 10.275,
+      "endSec": 10.5875,
+      "startFrame": 308,
+      "endFrame": 318
+    },
+    {
+      "index": 28,
+      "word": "hoje",
+      "startSec": 10.6,
+      "endSec": 10.9625,
+      "startFrame": 318,
+      "endFrame": 329
+    },
+    {
+      "index": 29,
+      "word": "do",
+      "startSec": 10.975,
+      "endSec": 11.0625,
+      "startFrame": 329,
+      "endFrame": 332
+    },
+    {
+      "index": 30,
+      "word": "que",
+      "startSec": 11.075,
+      "endSec": 11.1875,
+      "startFrame": 332,
+      "endFrame": 336
+    },
+    {
+      "index": 31,
+      "word": "comprava",
+      "startSec": 11.2,
+      "endSec": 11.675,
+      "startFrame": 336,
+      "endFrame": 350
+    },
+    {
+      "index": 32,
+      "word": "ontem",
+      "startSec": 11.6875,
+      "endSec": 12.075,
+      "startFrame": 351,
+      "endFrame": 362
+    },
+    {
+      "index": 33,
+      "word": "E",
+      "startSec": 12.9375,
+      "endSec": 13.0625,
+      "startFrame": 388,
+      "endFrame": 392
+    },
+    {
+      "index": 34,
+      "word": "o",
+      "startSec": 13.075,
+      "endSec": 13.1375,
+      "startFrame": 392,
+      "endFrame": 394
+    },
+    {
+      "index": 35,
+      "word": "mais",
+      "startSec": 13.15,
+      "endSec": 13.425,
+      "startFrame": 394,
+      "endFrame": 403
+    },
+    {
+      "index": 36,
+      "word": "difícil",
+      "startSec": 13.4375,
+      "endSec": 13.875,
+      "startFrame": 403,
+      "endFrame": 416
+    },
+    {
+      "index": 37,
+      "word": "de",
+      "startSec": 13.8875,
+      "endSec": 13.975,
+      "startFrame": 417,
+      "endFrame": 419
+    },
+    {
+      "index": 38,
+      "word": "engolir",
+      "startSec": 13.9875,
+      "endSec": 14.4,
+      "startFrame": 420,
+      "endFrame": 432
+    },
+    {
+      "index": 39,
+      "word": "é",
+      "startSec": 14.4125,
+      "endSec": 14.4625,
+      "startFrame": 432,
+      "endFrame": 434
+    },
+    {
+      "index": 40,
+      "word": "que",
+      "startSec": 14.475,
+      "endSec": 14.675,
+      "startFrame": 434,
+      "endFrame": 440
+    },
+    {
+      "index": 41,
+      "word": "isso",
+      "startSec": 14.6875,
+      "endSec": 14.95,
+      "startFrame": 441,
+      "endFrame": 448
+    },
+    {
+      "index": 42,
+      "word": "não",
+      "startSec": 14.9625,
+      "endSec": 15.1875,
+      "startFrame": 449,
+      "endFrame": 456
+    },
+    {
+      "index": 43,
+      "word": "é",
+      "startSec": 15.2,
+      "endSec": 15.275,
+      "startFrame": 456,
+      "endFrame": 458
+    },
+    {
+      "index": 44,
+      "word": "um",
+      "startSec": 15.2875,
+      "endSec": 15.425,
+      "startFrame": 459,
+      "endFrame": 463
+    },
+    {
+      "index": 45,
+      "word": "acidente",
+      "startSec": 15.4375,
+      "endSec": 16.075,
+      "startFrame": 463,
+      "endFrame": 482
+    },
+    {
+      "index": 46,
+      "word": "É",
+      "startSec": 16.9375,
+      "endSec": 17.05,
+      "startFrame": 508,
+      "endFrame": 512
+    },
+    {
+      "index": 47,
+      "word": "uma",
+      "startSec": 17.0625,
+      "endSec": 17.2625,
+      "startFrame": 512,
+      "endFrame": 518
+    },
+    {
+      "index": 48,
+      "word": "meta",
+      "startSec": 17.275,
+      "endSec": 17.5625,
+      "startFrame": 518,
+      "endFrame": 527
+    },
+    {
+      "index": 49,
+      "word": "oficial",
+      "startSec": 17.575,
+      "endSec": 18.175,
+      "startFrame": 527,
+      "endFrame": 545
+    },
+    {
+      "index": 50,
+      "word": "Nos",
+      "startSec": 19.0375,
+      "endSec": 19.2,
+      "startFrame": 571,
+      "endFrame": 576
+    },
+    {
+      "index": 51,
+      "word": "Estados",
+      "startSec": 19.2125,
+      "endSec": 19.6625,
+      "startFrame": 576,
+      "endFrame": 590
+    },
+    {
+      "index": 52,
+      "word": "Unidos",
+      "startSec": 19.675,
+      "endSec": 20.05,
+      "startFrame": 590,
+      "endFrame": 602
+    },
+    {
+      "index": 53,
+      "word": "e",
+      "startSec": 20.0625,
+      "endSec": 20.175,
+      "startFrame": 602,
+      "endFrame": 605
+    },
+    {
+      "index": 54,
+      "word": "na",
+      "startSec": 20.1875,
+      "endSec": 20.25,
+      "startFrame": 606,
+      "endFrame": 608
+    },
+    {
+      "index": 55,
+      "word": "Europa",
+      "startSec": 20.2625,
+      "endSec": 20.7,
+      "startFrame": 608,
+      "endFrame": 621
+    },
+    {
+      "index": 56,
+      "word": "os",
+      "startSec": 20.9875,
+      "endSec": 21.1,
+      "startFrame": 630,
+      "endFrame": 633
+    },
+    {
+      "index": 57,
+      "word": "bancos",
+      "startSec": 21.1125,
+      "endSec": 21.525,
+      "startFrame": 633,
+      "endFrame": 646
+    },
+    {
+      "index": 58,
+      "word": "centrais",
+      "startSec": 21.5375,
+      "endSec": 21.925,
+      "startFrame": 646,
+      "endFrame": 658
+    },
+    {
+      "index": 59,
+      "word": "perseguem",
+      "startSec": 21.9375,
+      "endSec": 22.475,
+      "startFrame": 658,
+      "endFrame": 674
+    },
+    {
+      "index": 60,
+      "word": "dois",
+      "startSec": 22.4875,
+      "endSec": 22.7625,
+      "startFrame": 675,
+      "endFrame": 683
+    },
+    {
+      "index": 61,
+      "word": "por",
+      "startSec": 22.775,
+      "endSec": 22.9125,
+      "startFrame": 683,
+      "endFrame": 687
+    },
+    {
+      "index": 62,
+      "word": "cento",
+      "startSec": 22.925,
+      "endSec": 23.275,
+      "startFrame": 688,
+      "endFrame": 698
+    },
+    {
+      "index": 63,
+      "word": "de",
+      "startSec": 23.2875,
+      "endSec": 23.3625,
+      "startFrame": 699,
+      "endFrame": 701
+    },
+    {
+      "index": 64,
+      "word": "inflação",
+      "startSec": 23.375,
+      "endSec": 23.875,
+      "startFrame": 701,
+      "endFrame": 716
+    },
+    {
+      "index": 65,
+      "word": "ao",
+      "startSec": 23.8875,
+      "endSec": 24.05,
+      "startFrame": 717,
+      "endFrame": 722
+    },
+    {
+      "index": 66,
+      "word": "ano",
+      "startSec": 24.0625,
+      "endSec": 24.2875,
+      "startFrame": 722,
+      "endFrame": 729
+    },
+    {
+      "index": 67,
+      "word": "o",
+      "startSec": 24.6375,
+      "endSec": 24.7125,
+      "startFrame": 739,
+      "endFrame": 741
+    },
+    {
+      "index": 68,
+      "word": "que",
+      "startSec": 24.725,
+      "endSec": 24.8375,
+      "startFrame": 742,
+      "endFrame": 745
+    },
+    {
+      "index": 69,
+      "word": "já",
+      "startSec": 24.85,
+      "endSec": 25.025,
+      "startFrame": 746,
+      "endFrame": 751
+    },
+    {
+      "index": 70,
+      "word": "corta",
+      "startSec": 25.0375,
+      "endSec": 25.375,
+      "startFrame": 751,
+      "endFrame": 761
+    },
+    {
+      "index": 71,
+      "word": "suas",
+      "startSec": 25.3875,
+      "endSec": 25.5625,
+      "startFrame": 762,
+      "endFrame": 767
+    },
+    {
+      "index": 72,
+      "word": "economias",
+      "startSec": 25.575,
+      "endSec": 26.225,
+      "startFrame": 767,
+      "endFrame": 787
+    },
+    {
+      "index": 73,
+      "word": "pela",
+      "startSec": 26.2375,
+      "endSec": 26.4125,
+      "startFrame": 787,
+      "endFrame": 792
+    },
+    {
+      "index": 74,
+      "word": "metade",
+      "startSec": 26.425,
+      "endSec": 26.8625,
+      "startFrame": 793,
+      "endFrame": 806
+    },
+    {
+      "index": 75,
+      "word": "a",
+      "startSec": 26.875,
+      "endSec": 26.9125,
+      "startFrame": 806,
+      "endFrame": 807
+    },
+    {
+      "index": 76,
+      "word": "cada",
+      "startSec": 26.925,
+      "endSec": 27.175,
+      "startFrame": 808,
+      "endFrame": 815
+    },
+    {
+      "index": 77,
+      "word": "trinta",
+      "startSec": 27.1875,
+      "endSec": 27.45,
+      "startFrame": 816,
+      "endFrame": 824
+    },
+    {
+      "index": 78,
+      "word": "e",
+      "startSec": 27.4625,
+      "endSec": 27.5,
+      "startFrame": 824,
+      "endFrame": 825
+    },
+    {
+      "index": 79,
+      "word": "cinco",
+      "startSec": 27.5125,
+      "endSec": 27.85,
+      "startFrame": 825,
+      "endFrame": 836
+    },
+    {
+      "index": 80,
+      "word": "anos",
+      "startSec": 27.8625,
+      "endSec": 28.2625,
+      "startFrame": 836,
+      "endFrame": 848
+    },
+    {
+      "index": 81,
+      "word": "No",
+      "startSec": 29.125,
+      "endSec": 29.2875,
+      "startFrame": 874,
+      "endFrame": 879
+    },
+    {
+      "index": 82,
+      "word": "Brasil",
+      "startSec": 29.3,
+      "endSec": 29.8,
+      "startFrame": 879,
+      "endFrame": 894
+    },
+    {
+      "index": 83,
+      "word": "com",
+      "startSec": 30.075,
+      "endSec": 30.2125,
+      "startFrame": 902,
+      "endFrame": 906
+    },
+    {
+      "index": 84,
+      "word": "uma",
+      "startSec": 30.225,
+      "endSec": 30.3125,
+      "startFrame": 907,
+      "endFrame": 909
+    },
+    {
+      "index": 85,
+      "word": "inflação",
+      "startSec": 30.325,
+      "endSec": 30.8125,
+      "startFrame": 910,
+      "endFrame": 924
+    },
+    {
+      "index": 86,
+      "word": "oficial",
+      "startSec": 30.825,
+      "endSec": 31.3375,
+      "startFrame": 925,
+      "endFrame": 940
+    },
+    {
+      "index": 87,
+      "word": "facilmente",
+      "startSec": 31.35,
+      "endSec": 31.9375,
+      "startFrame": 940,
+      "endFrame": 958
+    },
+    {
+      "index": 88,
+      "word": "acima",
+      "startSec": 31.95,
+      "endSec": 32.3125,
+      "startFrame": 958,
+      "endFrame": 969
+    },
+    {
+      "index": 89,
+      "word": "de",
+      "startSec": 32.325,
+      "endSec": 32.4375,
+      "startFrame": 970,
+      "endFrame": 973
+    },
+    {
+      "index": 90,
+      "word": "quatro",
+      "startSec": 32.45,
+      "endSec": 32.8375,
+      "startFrame": 974,
+      "endFrame": 985
+    },
+    {
+      "index": 91,
+      "word": "ou",
+      "startSec": 32.85,
+      "endSec": 32.925,
+      "startFrame": 986,
+      "endFrame": 988
+    },
+    {
+      "index": 92,
+      "word": "cinco",
+      "startSec": 32.9375,
+      "endSec": 33.275,
+      "startFrame": 988,
+      "endFrame": 998
+    },
+    {
+      "index": 93,
+      "word": "por",
+      "startSec": 33.2875,
+      "endSec": 33.45,
+      "startFrame": 999,
+      "endFrame": 1004
+    },
+    {
+      "index": 94,
+      "word": "cento",
+      "startSec": 33.4625,
+      "endSec": 33.7625,
+      "startFrame": 1004,
+      "endFrame": 1013
+    },
+    {
+      "index": 95,
+      "word": "ao",
+      "startSec": 33.775,
+      "endSec": 33.95,
+      "startFrame": 1013,
+      "endFrame": 1019
+    },
+    {
+      "index": 96,
+      "word": "ano",
+      "startSec": 33.9625,
+      "endSec": 34.2125,
+      "startFrame": 1019,
+      "endFrame": 1026
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 34.5375,
+      "endSec": 34.6,
+      "startFrame": 1036,
+      "endFrame": 1038
+    },
+    {
+      "index": 98,
+      "word": "seu",
+      "startSec": 34.6125,
+      "endSec": 34.8125,
+      "startFrame": 1038,
+      "endFrame": 1044
+    },
+    {
+      "index": 99,
+      "word": "dinheiro",
+      "startSec": 34.825,
+      "endSec": 35.1625,
+      "startFrame": 1045,
+      "endFrame": 1055
+    },
+    {
+      "index": 100,
+      "word": "parado",
+      "startSec": 35.175,
+      "endSec": 35.575,
+      "startFrame": 1055,
+      "endFrame": 1067
+    },
+    {
+      "index": 101,
+      "word": "perde",
+      "startSec": 35.5875,
+      "endSec": 35.8875,
+      "startFrame": 1068,
+      "endFrame": 1077
+    },
+    {
+      "index": 102,
+      "word": "metade",
+      "startSec": 35.9,
+      "endSec": 36.35,
+      "startFrame": 1077,
+      "endFrame": 1090
+    },
+    {
+      "index": 103,
+      "word": "do",
+      "startSec": 36.3625,
+      "endSec": 36.4625,
+      "startFrame": 1091,
+      "endFrame": 1094
+    },
+    {
+      "index": 104,
+      "word": "poder",
+      "startSec": 36.475,
+      "endSec": 36.7625,
+      "startFrame": 1094,
+      "endFrame": 1103
+    },
+    {
+      "index": 105,
+      "word": "de",
+      "startSec": 36.775,
+      "endSec": 36.8875,
+      "startFrame": 1103,
+      "endFrame": 1107
+    },
+    {
+      "index": 106,
+      "word": "compra",
+      "startSec": 36.9,
+      "endSec": 37.2375,
+      "startFrame": 1107,
+      "endFrame": 1117
+    },
+    {
+      "index": 107,
+      "word": "em",
+      "startSec": 37.25,
+      "endSec": 37.3375,
+      "startFrame": 1118,
+      "endFrame": 1120
+    },
+    {
+      "index": 108,
+      "word": "menos",
+      "startSec": 37.35,
+      "endSec": 37.675,
+      "startFrame": 1120,
+      "endFrame": 1130
+    },
+    {
+      "index": 109,
+      "word": "de",
+      "startSec": 37.6875,
+      "endSec": 37.825,
+      "startFrame": 1131,
+      "endFrame": 1135
+    },
+    {
+      "index": 110,
+      "word": "quinze",
+      "startSec": 37.8375,
+      "endSec": 38.2625,
+      "startFrame": 1135,
+      "endFrame": 1148
+    },
+    {
+      "index": 111,
+      "word": "anos",
+      "startSec": 38.275,
+      "endSec": 38.675,
+      "startFrame": 1148,
+      "endFrame": 1160
+    },
+    {
+      "index": 112,
+      "word": "A",
+      "startSec": 39.5375,
+      "endSec": 39.6625,
+      "startFrame": 1186,
+      "endFrame": 1190
+    },
+    {
+      "index": 113,
+      "word": "régua",
+      "startSec": 39.675,
+      "endSec": 40.0125,
+      "startFrame": 1190,
+      "endFrame": 1200
+    },
+    {
+      "index": 114,
+      "word": "não",
+      "startSec": 40.025,
+      "endSec": 40.1625,
+      "startFrame": 1201,
+      "endFrame": 1205
+    },
+    {
+      "index": 115,
+      "word": "está",
+      "startSec": 40.175,
+      "endSec": 40.3625,
+      "startFrame": 1205,
+      "endFrame": 1211
+    },
+    {
+      "index": 116,
+      "word": "encolhendo",
+      "startSec": 40.375,
+      "endSec": 40.9,
+      "startFrame": 1211,
+      "endFrame": 1227
+    },
+    {
+      "index": 117,
+      "word": "por",
+      "startSec": 40.9125,
+      "endSec": 41.0375,
+      "startFrame": 1227,
+      "endFrame": 1231
+    },
+    {
+      "index": 118,
+      "word": "acaso",
+      "startSec": 41.05,
+      "endSec": 41.5375,
+      "startFrame": 1232,
+      "endFrame": 1246
+    },
+    {
+      "index": 119,
+      "word": "Estão",
+      "startSec": 42.4,
+      "endSec": 42.7375,
+      "startFrame": 1272,
+      "endFrame": 1282
+    },
+    {
+      "index": 120,
+      "word": "serrando",
+      "startSec": 42.75,
+      "endSec": 43.2375,
+      "startFrame": 1282,
+      "endFrame": 1297
+    },
+    {
+      "index": 121,
+      "word": "ela",
+      "startSec": 43.25,
+      "endSec": 43.4125,
+      "startFrame": 1298,
+      "endFrame": 1302
+    },
+    {
+      "index": 122,
+      "word": "de",
+      "startSec": 43.425,
+      "endSec": 43.525,
+      "startFrame": 1303,
+      "endFrame": 1306
+    },
+    {
+      "index": 123,
+      "word": "propósito",
+      "startSec": 43.5375,
+      "endSec": 44.2625,
+      "startFrame": 1306,
+      "endFrame": 1328
+    },
+    {
+      "index": 124,
+      "word": "todos",
+      "startSec": 44.4625,
+      "endSec": 44.7875,
+      "startFrame": 1334,
+      "endFrame": 1344
+    },
+    {
+      "index": 125,
+      "word": "os",
+      "startSec": 44.8,
+      "endSec": 44.9125,
+      "startFrame": 1344,
+      "endFrame": 1347
+    },
+    {
+      "index": 126,
+      "word": "anos",
+      "startSec": 44.925,
+      "endSec": 45.425,
+      "startFrame": 1348,
+      "endFrame": 1363
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.4875,
+      "startFrame": 3,
+      "endFrame": 105,
+      "text": "Mais dinheiro sendo criado o tempo todo correndo atrás de uma",
+      "words": [
+        {
+          "index": 0,
+          "word": "Mais",
+          "startSec": 0.1,
+          "endSec": 0.425,
+          "startFrame": 3,
+          "endFrame": 13
+        },
+        {
+          "index": 1,
+          "word": "dinheiro",
+          "startSec": 0.4375,
+          "endSec": 0.825,
+          "startFrame": 13,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "sendo",
+          "startSec": 0.8375,
+          "endSec": 1.1125,
+          "startFrame": 25,
+          "endFrame": 33
+        },
+        {
+          "index": 3,
+          "word": "criado",
+          "startSec": 1.125,
+          "endSec": 1.525,
+          "startFrame": 34,
+          "endFrame": 46
+        },
+        {
+          "index": 4,
+          "word": "o",
+          "startSec": 1.5375,
+          "endSec": 1.575,
+          "startFrame": 46,
+          "endFrame": 47
+        },
+        {
+          "index": 5,
+          "word": "tempo",
+          "startSec": 1.5875,
+          "endSec": 1.9125,
+          "startFrame": 48,
+          "endFrame": 57
+        },
+        {
+          "index": 6,
+          "word": "todo",
+          "startSec": 1.925,
+          "endSec": 2.25,
+          "startFrame": 58,
+          "endFrame": 68
+        },
+        {
+          "index": 7,
+          "word": "correndo",
+          "startSec": 2.5375,
+          "endSec": 2.8875,
+          "startFrame": 76,
+          "endFrame": 87
+        },
+        {
+          "index": 8,
+          "word": "atrás",
+          "startSec": 2.9,
+          "endSec": 3.2625,
+          "startFrame": 87,
+          "endFrame": 98
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "startSec": 3.275,
+          "endSec": 3.3375,
+          "startFrame": 98,
+          "endFrame": 100
+        },
+        {
+          "index": 10,
+          "word": "uma",
+          "startSec": 3.35,
+          "endSec": 3.4875,
+          "startFrame": 100,
+          "endFrame": 105
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.5,
+      "endSec": 5.9,
+      "startFrame": 105,
+      "endFrame": 177,
+      "text": "quantidade limitada de bens e serviços",
+      "words": [
+        {
+          "index": 11,
+          "word": "quantidade",
+          "startSec": 3.5,
+          "endSec": 4.0875,
+          "startFrame": 105,
+          "endFrame": 123
+        },
+        {
+          "index": 12,
+          "word": "limitada",
+          "startSec": 4.1,
+          "endSec": 4.6375,
+          "startFrame": 123,
+          "endFrame": 139
+        },
+        {
+          "index": 13,
+          "word": "de",
+          "startSec": 4.65,
+          "endSec": 4.75,
+          "startFrame": 140,
+          "endFrame": 142
+        },
+        {
+          "index": 14,
+          "word": "bens",
+          "startSec": 4.7625,
+          "endSec": 5.05,
+          "startFrame": 143,
+          "endFrame": 152
+        },
+        {
+          "index": 15,
+          "word": "e",
+          "startSec": 5.0625,
+          "endSec": 5.1875,
+          "startFrame": 152,
+          "endFrame": 156
+        },
+        {
+          "index": 16,
+          "word": "serviços",
+          "startSec": 5.2,
+          "endSec": 5.9,
+          "startFrame": 156,
+          "endFrame": 177
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.7625,
+      "endSec": 10.5875,
+      "startFrame": 203,
+      "endFrame": 318,
+      "text": "O resultado é inevitável cada real na sua conta compra menos",
+      "words": [
+        {
+          "index": 17,
+          "word": "O",
+          "startSec": 6.7625,
+          "endSec": 6.8625,
+          "startFrame": 203,
+          "endFrame": 206
+        },
+        {
+          "index": 18,
+          "word": "resultado",
+          "startSec": 6.875,
+          "endSec": 7.5,
+          "startFrame": 206,
+          "endFrame": 225
+        },
+        {
+          "index": 19,
+          "word": "é",
+          "startSec": 7.5125,
+          "endSec": 7.5625,
+          "startFrame": 225,
+          "endFrame": 227
+        },
+        {
+          "index": 20,
+          "word": "inevitável",
+          "startSec": 7.575,
+          "endSec": 8.2875,
+          "startFrame": 227,
+          "endFrame": 249
+        },
+        {
+          "index": 21,
+          "word": "cada",
+          "startSec": 8.5875,
+          "endSec": 8.8625,
+          "startFrame": 258,
+          "endFrame": 266
+        },
+        {
+          "index": 22,
+          "word": "real",
+          "startSec": 8.875,
+          "endSec": 9.2375,
+          "startFrame": 266,
+          "endFrame": 277
+        },
+        {
+          "index": 23,
+          "word": "na",
+          "startSec": 9.25,
+          "endSec": 9.35,
+          "startFrame": 278,
+          "endFrame": 280
+        },
+        {
+          "index": 24,
+          "word": "sua",
+          "startSec": 9.3625,
+          "endSec": 9.5875,
+          "startFrame": 281,
+          "endFrame": 288
+        },
+        {
+          "index": 25,
+          "word": "conta",
+          "startSec": 9.6,
+          "endSec": 9.9375,
+          "startFrame": 288,
+          "endFrame": 298
+        },
+        {
+          "index": 26,
+          "word": "compra",
+          "startSec": 9.95,
+          "endSec": 10.2625,
+          "startFrame": 298,
+          "endFrame": 308
+        },
+        {
+          "index": 27,
+          "word": "menos",
+          "startSec": 10.275,
+          "endSec": 10.5875,
+          "startFrame": 308,
+          "endFrame": 318
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.6,
+      "endSec": 12.075,
+      "startFrame": 318,
+      "endFrame": 362,
+      "text": "hoje do que comprava ontem",
+      "words": [
+        {
+          "index": 28,
+          "word": "hoje",
+          "startSec": 10.6,
+          "endSec": 10.9625,
+          "startFrame": 318,
+          "endFrame": 329
+        },
+        {
+          "index": 29,
+          "word": "do",
+          "startSec": 10.975,
+          "endSec": 11.0625,
+          "startFrame": 329,
+          "endFrame": 332
+        },
+        {
+          "index": 30,
+          "word": "que",
+          "startSec": 11.075,
+          "endSec": 11.1875,
+          "startFrame": 332,
+          "endFrame": 336
+        },
+        {
+          "index": 31,
+          "word": "comprava",
+          "startSec": 11.2,
+          "endSec": 11.675,
+          "startFrame": 336,
+          "endFrame": 350
+        },
+        {
+          "index": 32,
+          "word": "ontem",
+          "startSec": 11.6875,
+          "endSec": 12.075,
+          "startFrame": 351,
+          "endFrame": 362
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.9375,
+      "endSec": 15.275,
+      "startFrame": 388,
+      "endFrame": 458,
+      "text": "E o mais difícil de engolir é que isso não é",
+      "words": [
+        {
+          "index": 33,
+          "word": "E",
+          "startSec": 12.9375,
+          "endSec": 13.0625,
+          "startFrame": 388,
+          "endFrame": 392
+        },
+        {
+          "index": 34,
+          "word": "o",
+          "startSec": 13.075,
+          "endSec": 13.1375,
+          "startFrame": 392,
+          "endFrame": 394
+        },
+        {
+          "index": 35,
+          "word": "mais",
+          "startSec": 13.15,
+          "endSec": 13.425,
+          "startFrame": 394,
+          "endFrame": 403
+        },
+        {
+          "index": 36,
+          "word": "difícil",
+          "startSec": 13.4375,
+          "endSec": 13.875,
+          "startFrame": 403,
+          "endFrame": 416
+        },
+        {
+          "index": 37,
+          "word": "de",
+          "startSec": 13.8875,
+          "endSec": 13.975,
+          "startFrame": 417,
+          "endFrame": 419
+        },
+        {
+          "index": 38,
+          "word": "engolir",
+          "startSec": 13.9875,
+          "endSec": 14.4,
+          "startFrame": 420,
+          "endFrame": 432
+        },
+        {
+          "index": 39,
+          "word": "é",
+          "startSec": 14.4125,
+          "endSec": 14.4625,
+          "startFrame": 432,
+          "endFrame": 434
+        },
+        {
+          "index": 40,
+          "word": "que",
+          "startSec": 14.475,
+          "endSec": 14.675,
+          "startFrame": 434,
+          "endFrame": 440
+        },
+        {
+          "index": 41,
+          "word": "isso",
+          "startSec": 14.6875,
+          "endSec": 14.95,
+          "startFrame": 441,
+          "endFrame": 448
+        },
+        {
+          "index": 42,
+          "word": "não",
+          "startSec": 14.9625,
+          "endSec": 15.1875,
+          "startFrame": 449,
+          "endFrame": 456
+        },
+        {
+          "index": 43,
+          "word": "é",
+          "startSec": 15.2,
+          "endSec": 15.275,
+          "startFrame": 456,
+          "endFrame": 458
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.2875,
+      "endSec": 16.075,
+      "startFrame": 459,
+      "endFrame": 482,
+      "text": "um acidente",
+      "words": [
+        {
+          "index": 44,
+          "word": "um",
+          "startSec": 15.2875,
+          "endSec": 15.425,
+          "startFrame": 459,
+          "endFrame": 463
+        },
+        {
+          "index": 45,
+          "word": "acidente",
+          "startSec": 15.4375,
+          "endSec": 16.075,
+          "startFrame": 463,
+          "endFrame": 482
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 16.9375,
+      "endSec": 18.175,
+      "startFrame": 508,
+      "endFrame": 545,
+      "text": "É uma meta oficial",
+      "words": [
+        {
+          "index": 46,
+          "word": "É",
+          "startSec": 16.9375,
+          "endSec": 17.05,
+          "startFrame": 508,
+          "endFrame": 512
+        },
+        {
+          "index": 47,
+          "word": "uma",
+          "startSec": 17.0625,
+          "endSec": 17.2625,
+          "startFrame": 512,
+          "endFrame": 518
+        },
+        {
+          "index": 48,
+          "word": "meta",
+          "startSec": 17.275,
+          "endSec": 17.5625,
+          "startFrame": 518,
+          "endFrame": 527
+        },
+        {
+          "index": 49,
+          "word": "oficial",
+          "startSec": 17.575,
+          "endSec": 18.175,
+          "startFrame": 527,
+          "endFrame": 545
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 19.0375,
+      "endSec": 22.7625,
+      "startFrame": 571,
+      "endFrame": 683,
+      "text": "Nos Estados Unidos e na Europa os bancos centrais perseguem dois",
+      "words": [
+        {
+          "index": 50,
+          "word": "Nos",
+          "startSec": 19.0375,
+          "endSec": 19.2,
+          "startFrame": 571,
+          "endFrame": 576
+        },
+        {
+          "index": 51,
+          "word": "Estados",
+          "startSec": 19.2125,
+          "endSec": 19.6625,
+          "startFrame": 576,
+          "endFrame": 590
+        },
+        {
+          "index": 52,
+          "word": "Unidos",
+          "startSec": 19.675,
+          "endSec": 20.05,
+          "startFrame": 590,
+          "endFrame": 602
+        },
+        {
+          "index": 53,
+          "word": "e",
+          "startSec": 20.0625,
+          "endSec": 20.175,
+          "startFrame": 602,
+          "endFrame": 605
+        },
+        {
+          "index": 54,
+          "word": "na",
+          "startSec": 20.1875,
+          "endSec": 20.25,
+          "startFrame": 606,
+          "endFrame": 608
+        },
+        {
+          "index": 55,
+          "word": "Europa",
+          "startSec": 20.2625,
+          "endSec": 20.7,
+          "startFrame": 608,
+          "endFrame": 621
+        },
+        {
+          "index": 56,
+          "word": "os",
+          "startSec": 20.9875,
+          "endSec": 21.1,
+          "startFrame": 630,
+          "endFrame": 633
+        },
+        {
+          "index": 57,
+          "word": "bancos",
+          "startSec": 21.1125,
+          "endSec": 21.525,
+          "startFrame": 633,
+          "endFrame": 646
+        },
+        {
+          "index": 58,
+          "word": "centrais",
+          "startSec": 21.5375,
+          "endSec": 21.925,
+          "startFrame": 646,
+          "endFrame": 658
+        },
+        {
+          "index": 59,
+          "word": "perseguem",
+          "startSec": 21.9375,
+          "endSec": 22.475,
+          "startFrame": 658,
+          "endFrame": 674
+        },
+        {
+          "index": 60,
+          "word": "dois",
+          "startSec": 22.4875,
+          "endSec": 22.7625,
+          "startFrame": 675,
+          "endFrame": 683
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 22.775,
+      "endSec": 25.5625,
+      "startFrame": 683,
+      "endFrame": 767,
+      "text": "por cento de inflação ao ano o que já corta suas",
+      "words": [
+        {
+          "index": 61,
+          "word": "por",
+          "startSec": 22.775,
+          "endSec": 22.9125,
+          "startFrame": 683,
+          "endFrame": 687
+        },
+        {
+          "index": 62,
+          "word": "cento",
+          "startSec": 22.925,
+          "endSec": 23.275,
+          "startFrame": 688,
+          "endFrame": 698
+        },
+        {
+          "index": 63,
+          "word": "de",
+          "startSec": 23.2875,
+          "endSec": 23.3625,
+          "startFrame": 699,
+          "endFrame": 701
+        },
+        {
+          "index": 64,
+          "word": "inflação",
+          "startSec": 23.375,
+          "endSec": 23.875,
+          "startFrame": 701,
+          "endFrame": 716
+        },
+        {
+          "index": 65,
+          "word": "ao",
+          "startSec": 23.8875,
+          "endSec": 24.05,
+          "startFrame": 717,
+          "endFrame": 722
+        },
+        {
+          "index": 66,
+          "word": "ano",
+          "startSec": 24.0625,
+          "endSec": 24.2875,
+          "startFrame": 722,
+          "endFrame": 729
+        },
+        {
+          "index": 67,
+          "word": "o",
+          "startSec": 24.6375,
+          "endSec": 24.7125,
+          "startFrame": 739,
+          "endFrame": 741
+        },
+        {
+          "index": 68,
+          "word": "que",
+          "startSec": 24.725,
+          "endSec": 24.8375,
+          "startFrame": 742,
+          "endFrame": 745
+        },
+        {
+          "index": 69,
+          "word": "já",
+          "startSec": 24.85,
+          "endSec": 25.025,
+          "startFrame": 746,
+          "endFrame": 751
+        },
+        {
+          "index": 70,
+          "word": "corta",
+          "startSec": 25.0375,
+          "endSec": 25.375,
+          "startFrame": 751,
+          "endFrame": 761
+        },
+        {
+          "index": 71,
+          "word": "suas",
+          "startSec": 25.3875,
+          "endSec": 25.5625,
+          "startFrame": 762,
+          "endFrame": 767
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 25.575,
+      "endSec": 28.2625,
+      "startFrame": 767,
+      "endFrame": 848,
+      "text": "economias pela metade a cada trinta e cinco anos",
+      "words": [
+        {
+          "index": 72,
+          "word": "economias",
+          "startSec": 25.575,
+          "endSec": 26.225,
+          "startFrame": 767,
+          "endFrame": 787
+        },
+        {
+          "index": 73,
+          "word": "pela",
+          "startSec": 26.2375,
+          "endSec": 26.4125,
+          "startFrame": 787,
+          "endFrame": 792
+        },
+        {
+          "index": 74,
+          "word": "metade",
+          "startSec": 26.425,
+          "endSec": 26.8625,
+          "startFrame": 793,
+          "endFrame": 806
+        },
+        {
+          "index": 75,
+          "word": "a",
+          "startSec": 26.875,
+          "endSec": 26.9125,
+          "startFrame": 806,
+          "endFrame": 807
+        },
+        {
+          "index": 76,
+          "word": "cada",
+          "startSec": 26.925,
+          "endSec": 27.175,
+          "startFrame": 808,
+          "endFrame": 815
+        },
+        {
+          "index": 77,
+          "word": "trinta",
+          "startSec": 27.1875,
+          "endSec": 27.45,
+          "startFrame": 816,
+          "endFrame": 824
+        },
+        {
+          "index": 78,
+          "word": "e",
+          "startSec": 27.4625,
+          "endSec": 27.5,
+          "startFrame": 824,
+          "endFrame": 825
+        },
+        {
+          "index": 79,
+          "word": "cinco",
+          "startSec": 27.5125,
+          "endSec": 27.85,
+          "startFrame": 825,
+          "endFrame": 836
+        },
+        {
+          "index": 80,
+          "word": "anos",
+          "startSec": 27.8625,
+          "endSec": 28.2625,
+          "startFrame": 836,
+          "endFrame": 848
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 29.125,
+      "endSec": 32.925,
+      "startFrame": 874,
+      "endFrame": 988,
+      "text": "No Brasil com uma inflação oficial facilmente acima de quatro ou",
+      "words": [
+        {
+          "index": 81,
+          "word": "No",
+          "startSec": 29.125,
+          "endSec": 29.2875,
+          "startFrame": 874,
+          "endFrame": 879
+        },
+        {
+          "index": 82,
+          "word": "Brasil",
+          "startSec": 29.3,
+          "endSec": 29.8,
+          "startFrame": 879,
+          "endFrame": 894
+        },
+        {
+          "index": 83,
+          "word": "com",
+          "startSec": 30.075,
+          "endSec": 30.2125,
+          "startFrame": 902,
+          "endFrame": 906
+        },
+        {
+          "index": 84,
+          "word": "uma",
+          "startSec": 30.225,
+          "endSec": 30.3125,
+          "startFrame": 907,
+          "endFrame": 909
+        },
+        {
+          "index": 85,
+          "word": "inflação",
+          "startSec": 30.325,
+          "endSec": 30.8125,
+          "startFrame": 910,
+          "endFrame": 924
+        },
+        {
+          "index": 86,
+          "word": "oficial",
+          "startSec": 30.825,
+          "endSec": 31.3375,
+          "startFrame": 925,
+          "endFrame": 940
+        },
+        {
+          "index": 87,
+          "word": "facilmente",
+          "startSec": 31.35,
+          "endSec": 31.9375,
+          "startFrame": 940,
+          "endFrame": 958
+        },
+        {
+          "index": 88,
+          "word": "acima",
+          "startSec": 31.95,
+          "endSec": 32.3125,
+          "startFrame": 958,
+          "endFrame": 969
+        },
+        {
+          "index": 89,
+          "word": "de",
+          "startSec": 32.325,
+          "endSec": 32.4375,
+          "startFrame": 970,
+          "endFrame": 973
+        },
+        {
+          "index": 90,
+          "word": "quatro",
+          "startSec": 32.45,
+          "endSec": 32.8375,
+          "startFrame": 974,
+          "endFrame": 985
+        },
+        {
+          "index": 91,
+          "word": "ou",
+          "startSec": 32.85,
+          "endSec": 32.925,
+          "startFrame": 986,
+          "endFrame": 988
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 32.9375,
+      "endSec": 36.35,
+      "startFrame": 988,
+      "endFrame": 1090,
+      "text": "cinco por cento ao ano o seu dinheiro parado perde metade",
+      "words": [
+        {
+          "index": 92,
+          "word": "cinco",
+          "startSec": 32.9375,
+          "endSec": 33.275,
+          "startFrame": 988,
+          "endFrame": 998
+        },
+        {
+          "index": 93,
+          "word": "por",
+          "startSec": 33.2875,
+          "endSec": 33.45,
+          "startFrame": 999,
+          "endFrame": 1004
+        },
+        {
+          "index": 94,
+          "word": "cento",
+          "startSec": 33.4625,
+          "endSec": 33.7625,
+          "startFrame": 1004,
+          "endFrame": 1013
+        },
+        {
+          "index": 95,
+          "word": "ao",
+          "startSec": 33.775,
+          "endSec": 33.95,
+          "startFrame": 1013,
+          "endFrame": 1019
+        },
+        {
+          "index": 96,
+          "word": "ano",
+          "startSec": 33.9625,
+          "endSec": 34.2125,
+          "startFrame": 1019,
+          "endFrame": 1026
+        },
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 34.5375,
+          "endSec": 34.6,
+          "startFrame": 1036,
+          "endFrame": 1038
+        },
+        {
+          "index": 98,
+          "word": "seu",
+          "startSec": 34.6125,
+          "endSec": 34.8125,
+          "startFrame": 1038,
+          "endFrame": 1044
+        },
+        {
+          "index": 99,
+          "word": "dinheiro",
+          "startSec": 34.825,
+          "endSec": 35.1625,
+          "startFrame": 1045,
+          "endFrame": 1055
+        },
+        {
+          "index": 100,
+          "word": "parado",
+          "startSec": 35.175,
+          "endSec": 35.575,
+          "startFrame": 1055,
+          "endFrame": 1067
+        },
+        {
+          "index": 101,
+          "word": "perde",
+          "startSec": 35.5875,
+          "endSec": 35.8875,
+          "startFrame": 1068,
+          "endFrame": 1077
+        },
+        {
+          "index": 102,
+          "word": "metade",
+          "startSec": 35.9,
+          "endSec": 36.35,
+          "startFrame": 1077,
+          "endFrame": 1090
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 36.3625,
+      "endSec": 38.675,
+      "startFrame": 1091,
+      "endFrame": 1160,
+      "text": "do poder de compra em menos de quinze anos",
+      "words": [
+        {
+          "index": 103,
+          "word": "do",
+          "startSec": 36.3625,
+          "endSec": 36.4625,
+          "startFrame": 1091,
+          "endFrame": 1094
+        },
+        {
+          "index": 104,
+          "word": "poder",
+          "startSec": 36.475,
+          "endSec": 36.7625,
+          "startFrame": 1094,
+          "endFrame": 1103
+        },
+        {
+          "index": 105,
+          "word": "de",
+          "startSec": 36.775,
+          "endSec": 36.8875,
+          "startFrame": 1103,
+          "endFrame": 1107
+        },
+        {
+          "index": 106,
+          "word": "compra",
+          "startSec": 36.9,
+          "endSec": 37.2375,
+          "startFrame": 1107,
+          "endFrame": 1117
+        },
+        {
+          "index": 107,
+          "word": "em",
+          "startSec": 37.25,
+          "endSec": 37.3375,
+          "startFrame": 1118,
+          "endFrame": 1120
+        },
+        {
+          "index": 108,
+          "word": "menos",
+          "startSec": 37.35,
+          "endSec": 37.675,
+          "startFrame": 1120,
+          "endFrame": 1130
+        },
+        {
+          "index": 109,
+          "word": "de",
+          "startSec": 37.6875,
+          "endSec": 37.825,
+          "startFrame": 1131,
+          "endFrame": 1135
+        },
+        {
+          "index": 110,
+          "word": "quinze",
+          "startSec": 37.8375,
+          "endSec": 38.2625,
+          "startFrame": 1135,
+          "endFrame": 1148
+        },
+        {
+          "index": 111,
+          "word": "anos",
+          "startSec": 38.275,
+          "endSec": 38.675,
+          "startFrame": 1148,
+          "endFrame": 1160
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 39.5375,
+      "endSec": 41.5375,
+      "startFrame": 1186,
+      "endFrame": 1246,
+      "text": "A régua não está encolhendo por acaso",
+      "words": [
+        {
+          "index": 112,
+          "word": "A",
+          "startSec": 39.5375,
+          "endSec": 39.6625,
+          "startFrame": 1186,
+          "endFrame": 1190
+        },
+        {
+          "index": 113,
+          "word": "régua",
+          "startSec": 39.675,
+          "endSec": 40.0125,
+          "startFrame": 1190,
+          "endFrame": 1200
+        },
+        {
+          "index": 114,
+          "word": "não",
+          "startSec": 40.025,
+          "endSec": 40.1625,
+          "startFrame": 1201,
+          "endFrame": 1205
+        },
+        {
+          "index": 115,
+          "word": "está",
+          "startSec": 40.175,
+          "endSec": 40.3625,
+          "startFrame": 1205,
+          "endFrame": 1211
+        },
+        {
+          "index": 116,
+          "word": "encolhendo",
+          "startSec": 40.375,
+          "endSec": 40.9,
+          "startFrame": 1211,
+          "endFrame": 1227
+        },
+        {
+          "index": 117,
+          "word": "por",
+          "startSec": 40.9125,
+          "endSec": 41.0375,
+          "startFrame": 1227,
+          "endFrame": 1231
+        },
+        {
+          "index": 118,
+          "word": "acaso",
+          "startSec": 41.05,
+          "endSec": 41.5375,
+          "startFrame": 1232,
+          "endFrame": 1246
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 42.4,
+      "endSec": 45.425,
+      "startFrame": 1272,
+      "endFrame": 1363,
+      "text": "Estão serrando ela de propósito todos os anos",
+      "words": [
+        {
+          "index": 119,
+          "word": "Estão",
+          "startSec": 42.4,
+          "endSec": 42.7375,
+          "startFrame": 1272,
+          "endFrame": 1282
+        },
+        {
+          "index": 120,
+          "word": "serrando",
+          "startSec": 42.75,
+          "endSec": 43.2375,
+          "startFrame": 1282,
+          "endFrame": 1297
+        },
+        {
+          "index": 121,
+          "word": "ela",
+          "startSec": 43.25,
+          "endSec": 43.4125,
+          "startFrame": 1298,
+          "endFrame": 1302
+        },
+        {
+          "index": 122,
+          "word": "de",
+          "startSec": 43.425,
+          "endSec": 43.525,
+          "startFrame": 1303,
+          "endFrame": 1306
+        },
+        {
+          "index": 123,
+          "word": "propósito",
+          "startSec": 43.5375,
+          "endSec": 44.2625,
+          "startFrame": 1306,
+          "endFrame": 1328
+        },
+        {
+          "index": 124,
+          "word": "todos",
+          "startSec": 44.4625,
+          "endSec": 44.7875,
+          "startFrame": 1334,
+          "endFrame": 1344
+        },
+        {
+          "index": 125,
+          "word": "os",
+          "startSec": 44.8,
+          "endSec": 44.9125,
+          "startFrame": 1344,
+          "endFrame": 1347
+        },
+        {
+          "index": 126,
+          "word": "anos",
+          "startSec": 44.925,
+          "endSec": 45.425,
+          "startFrame": 1348,
+          "endFrame": 1363
+        }
+      ]
+    }
+  ],
+  "videoId": "video01-verdade-sobre-dinheiro"
+}
