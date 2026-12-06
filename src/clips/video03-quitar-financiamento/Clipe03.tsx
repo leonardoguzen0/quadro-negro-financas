@@ -15,7 +15,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe03_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -31,8 +30,8 @@ export const Clipe03: React.FC = () => {
   const barsProg = useDrawProgress(F_PRICE + 20, 38);
 
   const crossPaths = useMemo(() => {
-    const l1 = roughGen.line(26, 26, 680, 355, { stroke: '#FF5C5C', strokeWidth: 11, roughness: 1.7, seed: 3301 });
-    const l2 = roughGen.line(680, 26, 26, 355, { stroke: '#FF5C5C', strokeWidth: 11, roughness: 1.7, seed: 3302 });
+    const l1 = roughGen.line(32, 32, 748, 358, { stroke: '#FF5C5C', strokeWidth: 11, roughness: 1.7, seed: 3301 });
+    const l2 = roughGen.line(748, 32, 32, 358, { stroke: '#FF5C5C', strokeWidth: 11, roughness: 1.7, seed: 3302 });
     return [...roughGen.toPaths(l1), ...roughGen.toPaths(l2)];
   }, []);
 
@@ -45,17 +44,6 @@ export const Clipe03: React.FC = () => {
       <SfxEvent sfx="whoosh" from={F_ACHA} />
       <SfxEvent sfx="crack" from={F_NAO} />
       <SfxEvent sfx="chalk_write" from={F_PRICE} />
-
-      {/* Tubarão: 11_professor_lousa -> 17_duvida_tanto_faz */}
-      <SharkSwap
-        poseA="professor_lousa"
-        poseB="duvida_tanto_faz"
-        switchFrame={F_NAO}
-        x={1485}
-        y={505}
-        size={260}
-        delay={8}
-      />
 
       <div style={{ marginTop: 22, textAlign: 'center' }}>
         <ChalkText
@@ -70,34 +58,33 @@ export const Clipe03: React.FC = () => {
         />
       </div>
 
-      {/* Comparativo lado a lado */}
+      {/* Comparativo perfeitamente simétrico e centralizado */}
       <div
         style={{
-          marginTop: 34,
+          marginTop: 32,
           display: 'flex',
-          justifyContent: 'space-between',
-          gap: 36,
-          paddingRight: 230,
+          justifyContent: 'center',
+          gap: 52,
         }}
       >
         {/* Esquerda: O que você acha (riscada com X vermelho gigante) */}
-        <div style={{ position: 'relative', width: 710, height: 390 }}>
+        <div style={{ position: 'relative', width: 780, height: 390 }}>
           <ChalkBox
-            width={710}
+            width={780}
             height={390}
             startFrame={F_ACHA - 20}
             color={CHALK_COLORS.blue}
             seed={3310}
-            padding="26px 32px"
+            padding="28px 36px"
           >
             <div style={{ filter: 'url(#chalk-text-texture)' }}>
               <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 26, color: CHALK_COLORS.muted }}>
                 ILUSÃO COMUM
               </div>
-              <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 54, fontWeight: 700, color: CHALK_COLORS.blue }}>
+              <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 56, fontWeight: 700, color: CHALK_COLORS.blue }}>
                 O QUE VOCÊ ACHA
               </div>
-              <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 48, color: CHALK_COLORS.white, marginTop: 18 }}>
+              <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 50, color: CHALK_COLORS.white, marginTop: 18 }}>
                 R$ 40.000 ÷ 60 meses
               </div>
               <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 32, color: CHALK_COLORS.cream, marginTop: 10 }}>
@@ -109,11 +96,10 @@ export const Clipe03: React.FC = () => {
             </div>
           </ChalkBox>
 
-          {/* X vermelho gigante riscando a ilusão */}
           <svg
-            width={710}
+            width={780}
             height={390}
-            viewBox="0 0 710 390"
+            viewBox="0 0 780 390"
             style={{ position: 'absolute', inset: 0, pointerEvents: 'none', zIndex: 10 }}
           >
             <RoughPaths paths={crossPaths} progress={crossProg} />
@@ -122,13 +108,13 @@ export const Clipe03: React.FC = () => {
 
         {/* Direita: O que realmente acontece: TABELA PRICE */}
         <ChalkBox
-          width={740}
+          width={780}
           height={390}
           startFrame={F_PRICE - 10}
           color="#FF7B7B"
           fillHachure
           seed={3320}
-          padding="26px 32px"
+          padding="28px 36px"
         >
           <div style={{ filter: 'url(#chalk-text-texture)' }}>
             <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 26, color: CHALK_COLORS.yellow }}>
@@ -138,18 +124,17 @@ export const Clipe03: React.FC = () => {
               TABELA PRICE
             </div>
 
-            {/* Barras ilustrativas de juros na frente */}
-            <div style={{ marginTop: 20, display: 'flex', flexDirection: 'column', gap: 14, opacity: barsProg }}>
+            <div style={{ marginTop: 22, display: 'flex', flexDirection: 'column', gap: 16, opacity: barsProg }}>
               {[
                 { lbl: 'Início (Mês 1)', jurosW: 70, carroW: 30 },
                 { lbl: 'Meio (Mês 30)', jurosW: 48, carroW: 52 },
-                { lbl: 'Fim (Mês 60)', jurosW: 6, carroW: 94 },
+                { lbl: 'Fim (Mês 60)', jurosW: 12, carroW: 88 },
               ].map((b) => (
-                <div key={b.lbl} style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-                  <span style={{ width: 170, fontFamily: CHALK_FONTS.patrick, fontSize: 24, color: CHALK_COLORS.white }}>
+                <div key={b.lbl} style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+                  <span style={{ width: 175, fontFamily: CHALK_FONTS.patrick, fontSize: 25, color: CHALK_COLORS.white }}>
                     {b.lbl}
                   </span>
-                  <div style={{ flex: 1, height: 34, display: 'flex', borderRadius: 8, overflow: 'hidden', border: '1.5px solid #F4F3EE55' }}>
+                  <div style={{ flex: 1, height: 36, display: 'flex', borderRadius: 8, overflow: 'hidden', border: '1.5px solid #F4F3EE55' }}>
                     <div
                       style={{
                         width: `${b.jurosW * barsProg}%`,
@@ -188,14 +173,14 @@ export const Clipe03: React.FC = () => {
         </ChalkBox>
       </div>
 
-      {/* Caixa de conclusão */}
-      <div style={{ marginTop: 34 }}>
+      {/* Caixa de conclusão centralizada */}
+      <div style={{ marginTop: 34, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="red"
           icon="alert"
           startFrame={F_MISSAO}
-          width={1420}
-          height={132}
+          width={1612}
+          height={140}
           title="O BANCO COBRA O MÁXIMO DE JUROS LOGO NOS PRIMEIROS MESES"
           subtitle="Enquanto isso, o seu saldo devedor real quase não sai do lugar."
           seed={3330}

@@ -10,7 +10,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe07_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -58,18 +57,7 @@ export const Clipe07: React.FC = () => {
       <SfxEvent sfx="crack" from={F_MES3} />
       <SfxEvent sfx="cash_ding" from={F_MAGICA} />
 
-      {/* Tubarão: 18_anotando_estudando -> 06_positivo_joinha */}
-      <SharkSwap
-        poseA="anotando_estudando"
-        poseB="positivo_joinha"
-        switchFrame={F_MAGICA - 10}
-        x={1485}
-        y={505}
-        size={265}
-        delay={8}
-      />
-
-      <div style={{ marginTop: 14 }}>
+      <div style={{ marginTop: 16, textAlign: 'center' }}>
         <ChalkText
           text="O EFEITO DOMINÓ REVERSO (+R$ 380 EXTRAS/MÊS)"
           startFrame={6}
@@ -78,23 +66,35 @@ export const Clipe07: React.FC = () => {
           size={72}
           weight={700}
           color={CHALK_COLORS.yellow}
+          align="center"
         />
       </div>
 
-      {/* Grade de 60 meses riscando ao vivo 1ª+60ª, 2ª+59ª, 3ª+58ª */}
-      <div style={{ marginTop: 18 }}>
+      {/* Grade de 60 meses compacta e centralizada */}
+      <div style={{ marginTop: 14, display: 'flex', justifyContent: 'center' }}>
         <TimelineSlashBar
           startFrame={20}
           totalMonths={60}
           frontPaidCount={stepLevel}
           manualBackSlashedCount={stepLevel}
-          width={1420}
+          width={1600}
+          compact
           seed={3710}
         />
       </div>
 
       {/* Simulação Mês 1, Mês 2, Mês 3 */}
-      <div style={{ marginTop: 20, display: 'flex', flexDirection: 'column', gap: 10, maxWidth: 1420 }}>
+      <div
+        style={{
+          marginTop: 14,
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 8,
+          width: 1600,
+          marginLeft: 'auto',
+          marginRight: 'auto',
+        }}
+      >
         {STEPS.map((st) => {
           const visible = frame >= st.start;
           return (
@@ -104,11 +104,11 @@ export const Clipe07: React.FC = () => {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                padding: '10px 22px',
+                padding: '9px 26px',
                 borderRadius: 10,
-                backgroundColor: visible ? 'rgba(18, 36, 30, 0.68)' : 'rgba(20, 26, 24, 0.25)',
+                backgroundColor: visible ? 'rgba(18, 36, 30, 0.72)' : 'rgba(20, 26, 24, 0.28)',
                 border: `2px solid ${visible ? CHALK_COLORS.green : `${CHALK_COLORS.muted}33`}`,
-                opacity: visible ? 1 : 0.25,
+                opacity: visible ? 1 : 0.26,
                 filter: 'url(#chalk-text-texture)',
               }}
             >
@@ -125,9 +125,10 @@ export const Clipe07: React.FC = () => {
                   fontFamily: CHALK_FONTS.patrick,
                   fontSize: 25,
                   color: CHALK_COLORS.green,
-                  padding: '3px 14px',
+                  padding: '4px 16px',
                   borderRadius: 8,
                   backgroundColor: 'rgba(140, 224, 176, 0.14)',
+                  whiteSpace: 'nowrap',
                 }}
               >
                 {st.badge}
@@ -137,15 +138,17 @@ export const Clipe07: React.FC = () => {
         })}
       </div>
 
-      {/* ChalkInteractiveBox verde */}
-      <div style={{ marginTop: 18 }}>
+      {/* ChalkInteractiveBox verde centralizada com altura confortável */}
+      <div style={{ marginTop: 14, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="green"
           icon="check"
           explode
           startFrame={F_MAGICA}
-          width={1360}
-          height={116}
+          width={1600}
+          height={132}
+          titleSize={46}
+          subtitleSize={27}
           title="A CADA 1 MÊS DE VIDA, VOCÊ MATA 2 MESES DE DÍVIDA!"
           subtitle="E ainda acumula um colchão de troco para as parcelas seguintes."
           seed={3720}

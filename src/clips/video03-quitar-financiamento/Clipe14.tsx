@@ -15,7 +15,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe14_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -37,72 +36,67 @@ export const Clipe14: React.FC = () => {
   const arrowProg = useDrawProgress(F_INVESTIR - 15, 28);
 
   const geo = useMemo(() => {
-    // Pedra/Peso de 60 meses rachando
     const leftHalf = roughGen.polygon(
       [
-        [45, 235],
-        [75, 110],
-        [175, 70],
-        [240, 145],
-        [218, 235],
+        [80, 240],
+        [110, 106],
+        [218, 66],
+        [285, 145],
+        [262, 240],
       ],
-      { stroke: '#FF7B7B', strokeWidth: 4.5, fill: '#FF7B7B', fillStyle: 'hachure', hachureGap: 14, seed: 4401 },
+      { stroke: '#FF7B7B', strokeWidth: 4.5, roughness: 1.5, seed: 4401 },
     );
     const rightHalf = roughGen.polygon(
       [
-        [258, 76],
-        [368, 115],
-        [395, 235],
-        [238, 235],
-        [262, 145],
+        [305, 72],
+        [418, 112],
+        [446, 240],
+        [284, 240],
+        [308, 145],
       ],
-      { stroke: '#FF7B7B', strokeWidth: 4.5, fill: '#FF7B7B', fillStyle: 'hachure', hachureGap: 14, seed: 4402 },
+      { stroke: '#FF7B7B', strokeWidth: 4.5, roughness: 1.5, seed: 4402 },
     );
     const crack = roughGen.linearPath(
       [
-        [226, 60],
-        [250, 136],
-        [220, 186],
-        [244, 248],
+        [272, 58],
+        [296, 136],
+        [266, 188],
+        [290, 252],
       ],
       { stroke: CHALK_COLORS.yellow, strokeWidth: 7, seed: 4403 },
     );
-    const chain = roughGen.line(225, 240, 225, 315, { stroke: CHALK_COLORS.muted, strokeWidth: 5, seed: 4404 });
     const flowArrow = roughGen.curve(
       [
-        [460, 175],
-        [635, 135],
-        [810, 175],
+        [520, 168],
+        [720, 128],
+        [910, 168],
       ],
       { stroke: CHALK_COLORS.green, strokeWidth: 8, roughness: 1.5, seed: 4405 },
     );
     const flowHead = roughGen.linearPath(
       [
-        [778, 148],
-        [816, 176],
-        [776, 200],
+        [876, 142],
+        [916, 169],
+        [874, 194],
       ],
       { stroke: CHALK_COLORS.green, strokeWidth: 8, seed: 4406 },
     );
-    const wealthBox = roughGen.rectangle(845, 74, 480, 210, {
+    const wealthBox = roughGen.rectangle(956, 60, 520, 224, {
       stroke: CHALK_COLORS.green,
       strokeWidth: 4.5,
-      fill: CHALK_COLORS.green,
-      fillStyle: 'hachure',
-      hachureGap: 15,
+      roughness: 1.5,
       seed: 4407,
     });
     return {
       leftHalf: roughGen.toPaths(leftHalf),
       rightHalf: roughGen.toPaths(rightHalf),
       crack: roughGen.toPaths(crack),
-      chain: roughGen.toPaths(chain),
       arrow: [...roughGen.toPaths(flowArrow), ...roughGen.toPaths(flowHead)],
       wealth: roughGen.toPaths(wealthBox),
     };
   }, []);
 
-  const splitOffset = interpolate(breakProg, [0, 1], [0, 28]);
+  const splitOffset = interpolate(breakProg, [0, 1], [0, 30]);
 
   return (
     <ChalkClipShell
@@ -113,130 +107,78 @@ export const Clipe14: React.FC = () => {
       <SfxEvent sfx="crack" from={F_VIRA - 6} />
       <SfxEvent sfx="cash_ding" from={F_INVESTIR} />
 
-      {/* Tubarão: 14_entediado_sono -> corta para 07_feliz_rindo */}
-      <SharkSwap
-        poseA="entediado_sono"
-        poseB="feliz_rindo"
-        switchFrame={F_VIRA}
-        x={1475}
-        y={490}
-        size={270}
-        delay={6}
-      />
-
       <div style={{ marginTop: 22, textAlign: 'center' }}>
         <ChalkText
           text="O GANHO QUE NENHUMA CALCULADORA MOSTRA: PAZ MENTAL"
           startFrame={8}
           durationFrames={30}
           font="caveat"
-          size={72}
+          size={74}
           weight={700}
           color={CHALK_COLORS.yellow}
           align="center"
         />
       </div>
 
-      {/* Ilustração: Pedra 60 MESES quebrando -> Seta -> R$ 1.151/mês investidos para você */}
-      <div style={{ position: 'relative', width: 1380, height: 360, marginTop: 36, marginLeft: 40 }}>
-        <svg width={1380} height={360} viewBox="0 0 1380 360" style={{ overflow: 'visible' }}>
-          {/* Pedra 60 MESES se partindo ao meio */}
-          <g transform={`translate(${-splitOffset} ${splitOffset * 0.35}) rotate(${-splitOffset * 0.25} 180 180)`}>
-            <RoughPaths paths={geo.leftHalf} progress={stoneProg} fillOpacity={0.22} />
+      {/* Ilustração centralizada: Pedra 60 MESES quebrando -> Seta -> R$ 1.151/mês investidos */}
+      <div style={{ position: 'relative', width: 1540, height: 370, margin: '34px auto 0' }}>
+        <svg width={1540} height={370} viewBox="0 0 1540 370" style={{ overflow: 'visible' }}>
+          <g transform={`translate(${-splitOffset} ${splitOffset * 0.3}) rotate(${-splitOffset * 0.2} 220 180)`}>
+            <RoughPaths paths={geo.leftHalf} progress={stoneProg} />
           </g>
-          <g transform={`translate(${splitOffset} ${splitOffset * 0.35}) rotate(${splitOffset * 0.25} 300 180)`}>
-            <RoughPaths paths={geo.rightHalf} progress={stoneProg} fillOpacity={0.22} />
+          <g transform={`translate(${splitOffset} ${splitOffset * 0.3}) rotate(${splitOffset * 0.2} 340 180)`}>
+            <RoughPaths paths={geo.rightHalf} progress={stoneProg} />
           </g>
           <RoughPaths paths={geo.crack} progress={breakProg} />
-          <g opacity={1 - breakProg * 0.8}>
-            <RoughPaths paths={geo.chain} progress={stoneProg} />
+
+          {/* Rótulo legível com fundo escuro suave sobre a pedra */}
+          <g opacity={stoneProg}>
+            <rect x={144} y={136} width={240} height={64} rx={10} fill="rgba(22, 16, 18, 0.84)" />
+            <text x={264} y={184} textAnchor="middle" fill={CHALK_COLORS.white} fontFamily={CHALK_FONTS.caveat} fontSize={54} fontWeight={700}>
+              60 MESES
+            </text>
+            <text x={264} y={306} textAnchor="middle" fill={breakProg > 0.5 ? CHALK_COLORS.green : '#FF9E9E'} fontFamily={CHALK_FONTS.patrick} fontSize={28}>
+              {breakProg > 0.5 ? '✓ CORRENTE QUEBRADA!' : 'CORRENTE NO TORNOZELO'}
+            </text>
           </g>
 
-          <text
-            x={222}
-            y={178}
-            textAnchor="middle"
-            fill={CHALK_COLORS.white}
-            fontFamily={CHALK_FONTS.caveat}
-            fontSize={52}
-            fontWeight={700}
-            opacity={stoneProg}
-          >
-            60 MESES
-          </text>
-          <text
-            x={222}
-            y={216}
-            textAnchor="middle"
-            fill="#FF9E9E"
-            fontFamily={CHALK_FONTS.patrick}
-            fontSize={24}
-            opacity={stoneProg}
-          >
-            {breakProg > 0.5 ? 'CORRENTE QUEBRADA!' : 'CORRENTE NO TORNOZELO'}
-          </text>
-
-          {/* Seta verde transformando parcela em patrimônio */}
+          {/* Seta verde */}
           <RoughPaths paths={geo.arrow} progress={arrowProg} />
           <text
-            x={640}
-            y={120}
+            x={716}
+            y={108}
             textAnchor="middle"
             fill={CHALK_COLORS.yellow}
             fontFamily={CHALK_FONTS.patrick}
-            fontSize={28}
+            fontSize={29}
             opacity={arrowProg}
           >
             3 ANOS ANTES DO PREVISTO
           </text>
 
-          {/* Caixa de patrimônio */}
-          <RoughPaths paths={geo.wealth} progress={arrowProg} fillOpacity={0.2} />
-          <text
-            x={1085}
-            y={146}
-            textAnchor="middle"
-            fill={CHALK_COLORS.yellow}
-            fontFamily={CHALK_FONTS.patrick}
-            fontSize={28}
-            opacity={arrowProg}
-          >
+          {/* Caixa de patrimônio com fundo limpo */}
+          <rect x={958} y={62} width={516} height={220} rx={12} fill="rgba(14, 44, 32, 0.68)" opacity={arrowProg} />
+          <RoughPaths paths={geo.wealth} progress={arrowProg} />
+          <text x={1216} y={128} textAnchor="middle" fill={CHALK_COLORS.yellow} fontFamily={CHALK_FONTS.patrick} fontSize={28} opacity={arrowProg}>
             AGORA SOBRA LIMPO PRA VOCÊ:
           </text>
-          <text
-            x={1085}
-            y={218}
-            textAnchor="middle"
-            fill={CHALK_COLORS.green}
-            fontFamily={CHALK_FONTS.caveat}
-            fontSize={78}
-            fontWeight={700}
-            opacity={arrowProg}
-          >
+          <text x={1216} y={204} textAnchor="middle" fill={CHALK_COLORS.green} fontFamily={CHALK_FONTS.caveat} fontSize={82} fontWeight={700} opacity={arrowProg}>
             +R$ 1.151 / mês
           </text>
-          <text
-            x={1085}
-            y={260}
-            textAnchor="middle"
-            fill={CHALK_COLORS.white}
-            fontFamily={CHALK_FONTS.patrick}
-            fontSize={26}
-            opacity={arrowProg}
-          >
+          <text x={1216} y={252} textAnchor="middle" fill={CHALK_COLORS.white} fontFamily={CHALK_FONTS.patrick} fontSize={26} opacity={arrowProg}>
             INVESTIDOS NO SEU PATRIMÔNIO
           </text>
         </svg>
       </div>
 
-      <div style={{ marginTop: 22 }}>
+      <div style={{ marginTop: 24, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="green"
           icon="spark"
           explode
           startFrame={F_PATRIMONIO - 30}
-          width={1380}
-          height={132}
+          width={1580}
+          height={142}
           title="DE DEVEDOR DO BANCO A CONSTRUTOR DE PATRIMÔNIO"
           subtitle="Você usa o mesmo hábito mensal que pagava juros para multiplicar o seu próprio dinheiro."
           seed={4420}

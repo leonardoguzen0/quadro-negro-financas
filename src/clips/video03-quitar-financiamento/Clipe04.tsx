@@ -8,7 +8,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe04_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -16,7 +15,6 @@ export const VIDEO03_CLIPE04_FRAMES = ts.durationInFrames;
 
 const F_JUROS800 = getWordFrame(ts.words, '800', { fallback: 220 });
 const F_MES2 = getWordFrame(ts.words, '793', { fallback: 620 });
-const F_METADE = getWordFrame(ts.words, 'metade', { fallback: 860 });
 
 export const Clipe04: React.FC = () => {
   return (
@@ -29,26 +27,16 @@ export const Clipe04: React.FC = () => {
       <SfxEvent sfx="alert_drop" from={F_JUROS800} />
       <SfxEvent sfx="chalk_write" from={F_MES2 - 20} />
 
-      {/* Tubarão: 05_panico -> 10_bravo */}
-      <SharkSwap
-        poseA="panico"
-        poseB="bravo"
-        switchFrame={F_METADE - 40}
-        x={1500}
-        y={10}
-        size={235}
-        delay={12}
-      />
-
-      <div style={{ marginTop: 22 }}>
+      <div style={{ marginTop: 22, textAlign: 'center' }}>
         <ChalkText
           text="O RAIO-X BRUTAL DA SUA 1ª PARCELA"
           startFrame={8}
           durationFrames={28}
           font="caveat"
-          size={78}
+          size={80}
           weight={700}
           color="#FF7B7B"
+          align="center"
         />
         <ChalkText
           text="Financiamento de R$ 40.000 em 60x de R$ 1.151 (taxa de 2% ao mês)"
@@ -57,16 +45,17 @@ export const Clipe04: React.FC = () => {
           font="patrick"
           size={32}
           color={CHALK_COLORS.cream}
+          align="center"
         />
       </div>
 
-      {/* InstallmentXRayBar gigante ocupando o centro da tela + mini tabela Mês 1, 2 e 3 */}
-      <div style={{ marginTop: 34 }}>
+      {/* InstallmentXRayBar centralizado ocupando toda a largura limpa */}
+      <div style={{ marginTop: 32 }}>
         <InstallmentXRayBar
           startFrame={26}
           splitFrame={F_JUROS800 - 8}
           tableStartFrame={F_MES2 - 40}
-          width={1540}
+          width={1600}
           totalValue={1151}
           interestValue={800}
           principalValue={351}

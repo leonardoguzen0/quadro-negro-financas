@@ -15,7 +15,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe05_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -48,29 +47,26 @@ export const Clipe05: React.FC = () => {
       strokeWidth: 2,
       seed: 3502,
     });
-    const smallBill = roughGen.rectangle(10, 34, 340, 162, {
+    const smallBill = roughGen.rectangle(10, 24, 380, 182, {
       stroke: CHALK_COLORS.green,
       strokeWidth: 4.8,
-      fill: CHALK_COLORS.green,
-      fillStyle: 'hachure',
-      hachureGap: 15,
       roughness: 1.6,
       seed: 3503,
     });
-    const arrow = roughGen.line(600, 115, 760, 115, {
+    const arrow = roughGen.line(20, 115, 190, 115, {
       stroke: CHALK_COLORS.yellow,
-      strokeWidth: 7,
+      strokeWidth: 7.5,
       seed: 3504,
     });
     const head = roughGen.linearPath(
       [
-        [734, 92],
-        [764, 115],
-        [734, 138],
+        [162, 90],
+        [194, 115],
+        [162, 140],
       ],
-      { stroke: CHALK_COLORS.yellow, strokeWidth: 7, seed: 3505 },
+      { stroke: CHALK_COLORS.yellow, strokeWidth: 7.5, seed: 3505 },
     );
-    const strike = roughGen.line(48, 152, 520, 74, {
+    const strike = roughGen.line(110, 170, 470, 96, {
       stroke: '#FF6B6B',
       strokeWidth: 8,
       seed: 3506,
@@ -95,18 +91,7 @@ export const Clipe05: React.FC = () => {
       <SfxEvent sfx="pop" from={F_PARCELA60} />
       <SfxEvent sfx="cash_ding" from={F_ARRANCAR} />
 
-      {/* Tubarão: 16_espantado_exclamacao -> 19_olhos_dinheiro */}
-      <SharkSwap
-        poseA="espantado_exclamacao"
-        poseB="olhos_dinheiro"
-        switchFrame={F_ARRANCAR - 10}
-        x={1485}
-        y={505}
-        size={265}
-        delay={8}
-      />
-
-      <div style={{ marginTop: 22 }}>
+      <div style={{ marginTop: 22, textAlign: 'center' }}>
         <ChalkText
           text="A LEI FEDERAL QUE OBRIGA O BANCO A CORTAR OS JUROS"
           startFrame={8}
@@ -115,38 +100,50 @@ export const Clipe05: React.FC = () => {
           size={74}
           weight={700}
           color={CHALK_COLORS.yellow}
+          align="center"
         />
       </div>
 
-      {/* ChalkInteractiveBox dourada/verde com ícone de balança/lei */}
-      <div style={{ marginTop: 30 }}>
+      {/* ChalkInteractiveBox centralizada com espaço folgado */}
+      <div style={{ marginTop: 28, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="yellow"
           icon="law"
           explode
           startFrame={F_LEI - 8}
-          width={1440}
-          height={186}
+          width={1580}
+          height={196}
+          titleSize={50}
+          subtitleSize={29}
           badge="DIREITO GARANTIDO POR LEI FEDERAL NO BRASIL"
           title="ART. 52, §2º DO CÓDIGO DE DEFESA DO CONSUMIDOR"
-          subtitle="Liquidação antecipada do débito, total ou parcialmente, mediante redução proporcional dos juros e demais acréscimos."
+          subtitle="Antecipação de parcelas futuras com redução proporcional obrigatória de todos os juros."
           seed={3510}
         />
       </div>
 
-      {/* Ilustração da nota de R$ 1.151 encolhendo para R$ 351 */}
+      {/* Ilustração centralizada: Nota R$ 1.151 -> Seta -> Nota R$ 351 */}
       <div
         style={{
-          marginTop: 56,
+          marginTop: 52,
           display: 'flex',
           alignItems: 'center',
-          paddingLeft: 46,
-          position: 'relative',
-          height: 245,
+          justifyContent: 'center',
+          gap: 36,
+          height: 236,
         }}
       >
         {/* Nota Original R$ 1.151 */}
-        <div style={{ position: 'relative', width: 580, height: 230, opacity: billProg }}>
+        <div
+          style={{
+            position: 'relative',
+            width: 580,
+            height: 230,
+            borderRadius: 12,
+            backgroundColor: 'rgba(16, 24, 22, 0.5)',
+            opacity: billProg,
+          }}
+        >
           <svg width={580} height={230} viewBox="0 0 580 230" style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
             <RoughPaths paths={billGeo.big} progress={billProg} />
             <RoughPaths paths={billGeo.strike} progress={shrinkProg} />
@@ -163,17 +160,17 @@ export const Clipe05: React.FC = () => {
               filter: 'url(#chalk-text-texture)',
             }}
           >
-            <span style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 28, color: CHALK_COLORS.muted }}>
+            <span style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 26, color: CHALK_COLORS.muted }}>
               PARCELA 60 NO FUTURO (5 ANOS DE JUROS)
             </span>
-            <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 96, fontWeight: 700, color: CHALK_COLORS.white, lineHeight: 1 }}>
+            <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 96, fontWeight: 700, color: CHALK_COLORS.white, lineHeight: 1, marginTop: 4 }}>
               R$ 1.151
             </span>
           </div>
         </div>
 
         {/* Seta amarela */}
-        <svg width={200} height={230} viewBox="580 0 200 230" style={{ overflow: 'visible' }}>
+        <svg width={215} height={230} viewBox="0 0 215 230" style={{ overflow: 'visible', flexShrink: 0 }}>
           <RoughPaths paths={billGeo.arrow} progress={shrinkProg} />
         </svg>
 
@@ -181,14 +178,16 @@ export const Clipe05: React.FC = () => {
         <div
           style={{
             position: 'relative',
-            width: 360,
+            width: 400,
             height: 230,
+            borderRadius: 14,
+            backgroundColor: 'rgba(14, 48, 34, 0.55)',
             opacity: interpolate(shrinkProg, [0, 0.25, 1], [0, 1, 1]),
-            transform: `scale(${interpolate(shrinkProg, [0, 1], [0.86, 1.06])})`,
+            transform: `scale(${interpolate(shrinkProg, [0, 1], [0.88, 1.04])})`,
           }}
         >
-          <svg width={360} height={230} viewBox="0 0 360 230" style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
-            <RoughPaths paths={billGeo.small} progress={shrinkProg} fillOpacity={0.22} />
+          <svg width={400} height={230} viewBox="0 0 400 230" style={{ position: 'absolute', inset: 0, overflow: 'visible' }}>
+            <RoughPaths paths={billGeo.small} progress={shrinkProg} />
           </svg>
           <div
             style={{
@@ -205,15 +204,15 @@ export const Clipe05: React.FC = () => {
             <span style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 26, color: CHALK_COLORS.yellow }}>
               HOJE (SEM JUROS)
             </span>
-            <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 96, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1 }}>
+            <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 98, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1, marginTop: 4 }}>
               R$ {currentPrice.toLocaleString('pt-BR')}
             </span>
           </div>
         </div>
       </div>
 
-      {/* Nota de reforço */}
-      <div style={{ marginTop: 18, paddingLeft: 48 }}>
+      {/* Nota de reforço centralizada */}
+      <div style={{ marginTop: 28, textAlign: 'center' }}>
         <ChalkText
           text="5 anos de juros compostos simplesmente deixam de existir quando você antecipa."
           startFrame={F_ANTECIPAR}
@@ -221,6 +220,7 @@ export const Clipe05: React.FC = () => {
           font="patrick"
           size={34}
           color={CHALK_COLORS.green}
+          align="center"
         />
       </div>
     </ChalkClipShell>

@@ -8,7 +8,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe02_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -31,73 +30,74 @@ export const Clipe02: React.FC = () => {
       <SfxEvent sfx="pop" from={F_GOLPE} />
       <SfxEvent sfx="pop" from={F_BOTAO} />
 
-      {/* Tubarão: 04_apontando -> 08_desconfiado_oculos */}
-      <SharkSwap
-        poseA="apontando"
-        poseB="desconfiado_oculos"
-        switchFrame={F_BOTAO - 15}
-        x={1480}
-        y={500}
-        size={265}
-        delay={10}
-      />
+      {/* Cabeçalho em flex sem colisão entre título e selo de alerta */}
+      <div
+        style={{
+          marginTop: 22,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          gap: 32,
+          maxWidth: 1620,
+          marginLeft: 'auto',
+          marginRight: 'auto',
+        }}
+      >
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <ChalkText
+            text="DE 60 MESES PARA APENAS 15 MESES"
+            startFrame={8}
+            durationFrames={30}
+            font="caveat"
+            size={68}
+            weight={700}
+            color={CHALK_COLORS.yellow}
+          />
+          <ChalkText
+            text="Economize entre R$ 10.000 e R$ 22.434 em juros usando a lei brasileira."
+            startFrame={F_LEI}
+            durationFrames={30}
+            font="patrick"
+            size={32}
+            color={CHALK_COLORS.cream}
+          />
+        </div>
 
-      {/* Selo de curiosidade no canto superior direito */}
-      <div style={{ position: 'absolute', right: 16, top: 10, zIndex: 26 }}>
-        <ChalkStamp
-          text="⚠️ ERRO NO BOTÃO DO APP (Clipe 09)"
-          startFrame={F_BOTAO}
-          color="#FF7B7B"
-          rotate={3}
-          size={32}
-          width={490}
-          height={76}
-          seed={3210}
-        />
+        <div style={{ flexShrink: 0 }}>
+          <ChalkStamp
+            text="⚠️ ERRO NO BOTÃO DO APP (Clipe 09)"
+            startFrame={F_BOTAO}
+            color="#FF7B7B"
+            rotate={2}
+            size={30}
+            width={480}
+            height={78}
+            seed={3210}
+          />
+        </div>
       </div>
 
-      {/* Título principal */}
-      <div style={{ marginTop: 22 }}>
-        <ChalkText
-          text="DE 60 MESES PARA APENAS 15 MESES"
-          startFrame={8}
-          durationFrames={30}
-          font="caveat"
-          size={80}
-          weight={700}
-          color={CHALK_COLORS.yellow}
-        />
-        <ChalkText
-          text="Economize entre R$ 10.000 e R$ 22.434 em juros usando a lei brasileira."
-          startFrame={F_LEI}
-          durationFrames={30}
-          font="patrick"
-          size={34}
-          color={CHALK_COLORS.cream}
-        />
-      </div>
-
-      {/* TimelineSlashBar encolhendo de 60 meses para 15 meses */}
-      <div style={{ marginTop: 28 }}>
+      {/* TimelineSlashBar centralizada */}
+      <div style={{ marginTop: 26, display: 'flex', justifyContent: 'center' }}>
         <TimelineSlashBar
           startFrame={F_LEI + 10}
           slashStartFrame={F_ESMAGAR}
           slashDurationFrames={75}
           totalMonths={60}
           targetRemainingMonths={15}
-          width={1420}
+          width={1620}
           seed={3220}
         />
       </div>
 
-      {/* ChalkInteractiveBox amarela */}
-      <div style={{ marginTop: 32 }}>
+      {/* ChalkInteractiveBox amarela centralizada */}
+      <div style={{ marginTop: 32, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="yellow"
           icon="law"
           startFrame={F_GOLPE}
-          width={1320}
-          height={142}
+          width={1620}
+          height={146}
           badge="ZERO GOLPE • ZERO NEGOCIAÇÃO MILAGROSA"
           title="NÃO É MÁGICA. É LEI + MATEMÁTICA."
           subtitle="Você usa as próprias regras do banco contra os juros compostos dele."

@@ -159,6 +159,8 @@ export interface ChalkInteractiveBoxProps {
   startFrame: number;
   width?: number;
   height?: number;
+  titleSize?: number;
+  subtitleSize?: number;
   explode?: boolean;
   seed?: number;
   style?: React.CSSProperties;
@@ -178,6 +180,8 @@ export const ChalkInteractiveBox: React.FC<ChalkInteractiveBoxProps> = ({
   startFrame,
   width = 860,
   height = 148,
+  titleSize = 48,
+  subtitleSize = 28,
   explode = false,
   seed = 710,
   style,
@@ -245,9 +249,10 @@ export const ChalkInteractiveBox: React.FC<ChalkInteractiveBoxProps> = ({
       }}
     >
       <svg
-        width={width}
-        height={height}
+        width="100%"
+        height="100%"
         viewBox={`0 0 ${width} ${height}`}
+        preserveAspectRatio="none"
         style={{ position: 'absolute', inset: 0, pointerEvents: 'none', overflow: 'visible' }}
       >
         <RoughPaths paths={paths} progress={Math.max(0.15, drawProg)} />
@@ -277,9 +282,9 @@ export const ChalkInteractiveBox: React.FC<ChalkInteractiveBoxProps> = ({
           <div
             style={{
               fontFamily: CHALK_FONTS.caveat,
-              fontSize: 52,
+              fontSize: titleSize,
               fontWeight: 700,
-              lineHeight: 1.05,
+              lineHeight: 1.04,
               color: palette.stroke,
               filter: 'url(#chalk-text-texture)',
             }}
@@ -291,8 +296,8 @@ export const ChalkInteractiveBox: React.FC<ChalkInteractiveBoxProps> = ({
           <div
             style={{
               fontFamily: CHALK_FONTS.patrick,
-              fontSize: 30,
-              lineHeight: 1.22,
+              fontSize: subtitleSize,
+              lineHeight: 1.2,
               color: CHALK_COLORS.white,
               marginTop: 4,
               filter: 'url(#chalk-text-texture)',

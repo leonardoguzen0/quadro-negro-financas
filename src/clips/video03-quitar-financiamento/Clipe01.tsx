@@ -15,13 +15,12 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { ChalkCarIllustration, SharkSwap } from './shared';
+import { ChalkCarIllustration } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe01_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
 export const VIDEO03_CLIPE01_FRAMES = ts.durationInFrames;
 
-// Marcos exatos da narração
 const F_CARRO = getWordFrame(ts.words, 'concessionaria', { fallback: 45 });
 const F_ENTRADA = getWordFrame(ts.words, 'entrada', { fallback: 220 });
 const F_CALC = getWordFrame(ts.words, 'calculadora', { fallback: 520 });
@@ -40,19 +39,19 @@ export const Clipe01: React.FC = () => {
   const jurosProg = useDrawProgress(F_JUROS, 22);
 
   const calcPaths = useMemo(() => {
-    const body = roughGen.rectangle(8, 8, 720, 396, {
+    const body = roughGen.rectangle(8, 8, 764, 396, {
       stroke: CHALK_COLORS.white,
       strokeWidth: 4,
       roughness: 1.7,
       seed: 3110,
     });
-    const screen = roughGen.rectangle(30, 30, 676, 86, {
+    const screen = roughGen.rectangle(30, 30, 720, 86, {
       stroke: CHALK_COLORS.yellow,
       strokeWidth: 3,
       roughness: 1.4,
       seed: 3111,
     });
-    const divider = roughGen.line(34, 286, 702, 286, {
+    const divider = roughGen.line(34, 286, 746, 286, {
       stroke: '#FF6B6B',
       strokeWidth: 3.4,
       seed: 3112,
@@ -79,22 +78,10 @@ export const Clipe01: React.FC = () => {
       switchBackgroundAt={F_CALC}
       backgroundTransitionFrames={8}
     >
-      {/* SFX sincronizados */}
       <SfxEvent sfx="pop" from={F_CARRO} />
       <SfxEvent sfx="chalk_write" from={F_ENTRADA} />
       <SfxEvent sfx="alert_drop" from={F_CALC} />
       <SfxEvent sfx="crack" from={F_DOIS_CARROS} />
-
-      {/* Tubarão: 07_feliz_rindo -> troca brusca para 03_chocado */}
-      <SharkSwap
-        poseA="feliz_rindo"
-        poseB="chocado"
-        switchFrame={F_CALC}
-        x={1480}
-        y={505}
-        size={265}
-        delay={8}
-      />
 
       {/* Título superior */}
       <div style={{ marginTop: 26, textAlign: 'center' }}>
@@ -110,39 +97,32 @@ export const Clipe01: React.FC = () => {
         />
       </div>
 
-      {/* Área central: Carro à esquerda + Calculadora à direita */}
+      {/* Área central simétrica: Carro à esquerda + Calculadora à direita */}
       <div
         style={{
           marginTop: 28,
           display: 'flex',
           alignItems: 'center',
-          justifyContent: 'space-between',
-          padding: '0 40px',
-          gap: 44,
+          justifyContent: 'center',
+          gap: 92,
         }}
       >
         {/* Carro em giz + preço anunciado */}
         <div
           style={{
-            width: 560,
+            width: 580,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
             gap: 14,
           }}
         >
-          <ChalkCarIllustration width={470} height={235} color={CHALK_COLORS.white} progress={carProg} seed={3101} />
-          <div
-            style={{
-              opacity: carProg,
-              textAlign: 'center',
-              filter: 'url(#chalk-text-texture)',
-            }}
-          >
+          <ChalkCarIllustration width={480} height={240} color={CHALK_COLORS.white} progress={carProg} seed={3101} />
+          <div style={{ opacity: carProg, textAlign: 'center', filter: 'url(#chalk-text-texture)' }}>
             <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 30, color: CHALK_COLORS.muted }}>
               PREÇO NA VITRINE
             </div>
-            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 82, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1 }}>
+            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 84, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1 }}>
               R$ 50.000
             </div>
             <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 28, color: CHALK_COLORS.cream, marginTop: 4 }}>
@@ -155,27 +135,25 @@ export const Clipe01: React.FC = () => {
         <div
           style={{
             position: 'relative',
-            width: 736,
+            width: 780,
             height: 412,
-            marginRight: 230,
             backgroundColor: 'rgba(14, 20, 18, 0.58)',
             borderRadius: 16,
-            padding: '38px 46px',
+            padding: '38px 48px',
             boxSizing: 'border-box',
             opacity: calcBoxProg,
           }}
         >
           <svg
-            width={736}
+            width={780}
             height={412}
-            viewBox="0 0 736 412"
+            viewBox="0 0 780 412"
             style={{ position: 'absolute', inset: 0, pointerEvents: 'none', overflow: 'visible' }}
           >
             <RoughPaths paths={calcPaths} progress={calcBoxProg} />
           </svg>
 
           <div style={{ position: 'relative', zIndex: 2, filter: 'url(#chalk-text-texture)' }}>
-            {/* Visor superior */}
             <div
               style={{
                 display: 'flex',
@@ -188,12 +166,11 @@ export const Clipe01: React.FC = () => {
               <span style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 28, color: CHALK_COLORS.muted }}>
                 CALCULADORA REAL
               </span>
-              <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 54, fontWeight: 700, color: CHALK_COLORS.yellow }}>
+              <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 56, fontWeight: 700, color: CHALK_COLORS.yellow }}>
                 {frame >= F_TOTAL ? 'R$ 79.043' : '60x R$ 1.151'}
               </span>
             </div>
 
-            {/* Linhas da conta */}
             <div style={{ marginTop: 26, display: 'flex', flexDirection: 'column', gap: 14 }}>
               <div
                 style={{
@@ -257,7 +234,7 @@ export const Clipe01: React.FC = () => {
         </div>
       </div>
 
-      {/* ChalkInteractiveBox vermelha explode na tela */}
+      {/* ChalkInteractiveBox vermelha centralizada */}
       <div
         style={{
           marginTop: 34,
@@ -271,8 +248,8 @@ export const Clipe01: React.FC = () => {
           icon="alert"
           explode
           startFrame={F_DOIS_CARROS}
-          width={1180}
-          height={138}
+          width={1450}
+          height={144}
           badge="A CONTA REAL DO FINANCIAMENTO"
           title="VOCÊ PAGOU 2 CARROS E LEVOU 1"
           subtitle="Quase R$ 30.000 entregues de presente para o banco só em juros."

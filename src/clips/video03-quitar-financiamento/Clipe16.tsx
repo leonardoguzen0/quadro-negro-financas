@@ -9,7 +9,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe16_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -30,18 +29,18 @@ export const Clipe16: React.FC = () => {
       <SfxEvent sfx="pop" from={F_WHATS} />
       <SfxEvent sfx="cash_ding" from={F_PROXIMO} />
 
-      {/* Tubarão: 06_positivo_joinha -> 19_olhos_dinheiro */}
-      <SharkSwap
-        poseA="positivo_joinha"
-        poseB="olhos_dinheiro"
-        switchFrame={F_PROXIMO - 10}
-        x={1480}
-        y={495}
-        size={270}
-        delay={8}
-      />
-
-      <div style={{ marginTop: 18 }}>
+      {/* Topo em flex sem colisão: título à esquerda + selo INSCREVA-SE à direita */}
+      <div
+        style={{
+          marginTop: 18,
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          width: 1600,
+          marginLeft: 'auto',
+          marginRight: 'auto',
+        }}
+      >
         <ChalkText
           text="DESAFIO DO MÁQUINA DE CASH"
           startFrame={6}
@@ -51,32 +50,57 @@ export const Clipe16: React.FC = () => {
           weight={700}
           color={CHALK_COLORS.yellow}
         />
+
+        <ChalkStamp
+          text="INSCREVA-SE!"
+          startFrame={F_PROXIMO}
+          color={CHALK_COLORS.green}
+          rotate={3}
+          size={42}
+          width={320}
+          height={80}
+          seed={4640}
+        />
       </div>
 
-      {/* ChalkInteractiveBox amarela com ícone de comentário */}
-      <div style={{ marginTop: 26 }}>
+      {/* ChalkInteractiveBox amarela centralizada com altura confortável */}
+      <div style={{ marginTop: 26, display: 'flex', justifyContent: 'center' }}>
         <ChalkInteractiveBox
           variant="yellow"
           icon="comment"
           explode
           startFrame={F_DESAFIO + 8}
-          width={1420}
-          height={212}
+          width={1600}
+          height={216}
+          titleSize={46}
+          subtitleSize={29}
           badge="ABRA O APP DO BANCO E CONTE AQUI EMBAIXO"
-          title="COMENTE: Qual financiamento você vai destruir e quanto caiu a última parcela no seu app?"
+          title="COMENTE: Qual financiamento você vai destruir e quanto caiu a última parcela no app?"
           subtitle="Valor cheio vs. valor com desconto — o seu comentário vai abrir os olhos de muita gente!"
           seed={4610}
         />
       </div>
 
-      {/* Linha inferior: Compartilhe no WhatsApp + Card Próximo Vídeo */}
-      <div style={{ marginTop: 34, display: 'flex', gap: 30, maxWidth: 1420 }}>
+      {/* Linha inferior perfeitamente simétrica: WhatsApp + Próximo Vídeo */}
+      <div
+        style={{
+          marginTop: 34,
+          display: 'flex',
+          justifyContent: 'center',
+          gap: 40,
+          width: 1600,
+          marginLeft: 'auto',
+          marginRight: 'auto',
+        }}
+      >
         <ChalkInteractiveBox
           variant="green"
           icon="spark"
           startFrame={F_WHATS - 10}
-          width={640}
-          height={265}
+          width={760}
+          height={272}
+          titleSize={48}
+          subtitleSize={28}
           badge="AJUDE QUEM TÁ SUFOCADO"
           title="ENVIE NO WHATSAPP"
           subtitle="Você pode devolver R$ 10 mil ou R$ 20 mil para o bolso de um amigo ou familiar hoje."
@@ -87,35 +111,22 @@ export const Clipe16: React.FC = () => {
           variant="blue"
           icon="target"
           startFrame={F_PROXIMO - 10}
-          width={750}
-          height={265}
+          width={800}
+          height={272}
+          titleSize={46}
           badge="ASSISTA A SEGUIR NO MÁQUINA DE CASH ➔"
           title="PRÓXIMO VÍDEO RECOMENDADO"
           seed={4630}
         >
-          <div style={{ marginTop: 8, filter: 'url(#chalk-text-texture)' }}>
-            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 40, fontWeight: 700, color: CHALK_COLORS.yellow, lineHeight: 1.08 }}>
+          <div style={{ marginTop: 10, filter: 'url(#chalk-text-texture)' }}>
+            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 42, fontWeight: 700, color: CHALK_COLORS.yellow, lineHeight: 1.1 }}>
               • Como o Dinheiro Realmente Funciona
             </div>
-            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 40, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1.08, marginTop: 4 }}>
+            <div style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 42, fontWeight: 700, color: CHALK_COLORS.green, lineHeight: 1.1, marginTop: 6 }}>
               • Como os Ricos Jogam o Jogo (Parte 2)
             </div>
           </div>
         </ChalkInteractiveBox>
-      </div>
-
-      {/* Selo de inscrição */}
-      <div style={{ position: 'absolute', right: 32, top: 18 }}>
-        <ChalkStamp
-          text="INSCREVA-SE!"
-          startFrame={F_PROXIMO}
-          color={CHALK_COLORS.green}
-          rotate={4}
-          size={44}
-          width={310}
-          height={82}
-          seed={4640}
-        />
       </div>
     </ChalkClipShell>
   );

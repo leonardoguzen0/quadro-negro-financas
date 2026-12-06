@@ -16,6 +16,7 @@ export interface TimelineSlashBarProps {
   /** Opcional: número exato de parcelas eliminadas de trás pra frente (sobrescreve a interpolação contínua quando fornecido) */
   manualBackSlashedCount?: number;
   width?: number;
+  compact?: boolean;
   seed?: number;
 }
 
@@ -32,6 +33,7 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
   frontPaidCount = 0,
   manualBackSlashedCount,
   width = 1320,
+  compact = false,
   seed = 840,
 }) => {
   const frame = useCurrentFrame();
@@ -49,7 +51,8 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
     },
   );
 
-  const height = 344;
+  const height = compact ? 320 : 376;
+  const cellHeight = compact ? 38 : 45;
   const framePaths = useMemo(() => {
     const rect = roughGen.rectangle(5, 5, width - 10, height - 10, {
       stroke: CHALK_COLORS.white,
@@ -78,7 +81,7 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
         position: 'relative',
         width,
         height,
-        padding: '18px 26px',
+        padding: '14px 24px',
         boxSizing: 'border-box',
         backgroundColor: 'rgba(14, 22, 20, 0.56)',
         borderRadius: 14,
@@ -102,7 +105,7 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
           display: 'flex',
           justifyContent: 'space-between',
           alignItems: 'baseline',
-          marginBottom: 14,
+          marginBottom: 10,
           filter: 'url(#chalk-text-texture)',
         }}
       >
@@ -157,7 +160,7 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
               key={monthNum}
               style={{
                 position: 'relative',
-                height: 44,
+                height: cellHeight,
                 borderRadius: 7,
                 backgroundColor: bg,
                 border: `1.5px solid ${borderColor}`,
@@ -165,7 +168,7 @@ export const TimelineSlashBar: React.FC<TimelineSlashBarProps> = ({
                 alignItems: 'center',
                 justifyContent: 'center',
                 fontFamily: CHALK_FONTS.patrick,
-                fontSize: 23,
+                fontSize: compact ? 20 : 23,
                 color: textColor,
                 opacity: isBackSlashed ? 0.52 : 1,
                 overflow: 'hidden',

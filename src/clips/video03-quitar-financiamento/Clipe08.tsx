@@ -10,7 +10,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe08_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -66,27 +65,23 @@ export const Clipe08: React.FC = () => {
       <SfxEvent sfx="pop" from={F_P3} />
       <SfxEvent sfx="cash_ding" from={F_P4} />
 
-      {/* Tubarão: 04_apontando -> 02_pensando (à esquerda embaixo sem colidir com o celular) */}
-      <SharkSwap
-        poseA="apontando"
-        poseB="pensando"
-        switchFrame={F_P2 + 40}
-        x={12}
-        y={525}
-        size={240}
-        flipX
-        delay={8}
-      />
-
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 48, marginTop: 18 }}>
-        {/* Coluna Esquerda: Título + 4 Etapas destacadas */}
-        <div style={{ flex: 1, paddingLeft: 18 }}>
+      <div
+        style={{
+          display: 'flex',
+          justifyContent: 'center',
+          alignItems: 'flex-start',
+          gap: 56,
+          marginTop: 22,
+        }}
+      >
+        {/* Coluna Esquerda ampla: Título + 4 Etapas sem aperto */}
+        <div style={{ width: 1020 }}>
           <ChalkText
             text="COMO FAZER NO APP EM 5 MINUTOS"
             startFrame={6}
             durationFrames={28}
             font="caveat"
-            size={76}
+            size={68}
             weight={700}
             color={CHALK_COLORS.yellow}
           />
@@ -99,10 +94,10 @@ export const Clipe08: React.FC = () => {
             color={CHALK_COLORS.cream}
           />
 
-          <div style={{ marginTop: 30, display: 'flex', flexDirection: 'column', gap: 18, paddingLeft: 210 }}>
+          <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', gap: 20 }}>
             {APP_STEPS.map((st) => {
               const active = frame >= st.start;
-              const fade = interpolate(frame, [st.start - 6, st.start + 14], [0.22, 1], {
+              const fade = interpolate(frame, [st.start - 6, st.start + 14], [0.24, 1], {
                 extrapolateLeft: 'clamp',
                 extrapolateRight: 'clamp',
               });
@@ -110,7 +105,7 @@ export const Clipe08: React.FC = () => {
                 <div
                   key={st.num}
                   style={{
-                    padding: '14px 22px',
+                    padding: '16px 26px',
                     borderRadius: 12,
                     backgroundColor: active ? 'rgba(18, 32, 28, 0.72)' : 'rgba(16, 22, 20, 0.3)',
                     border: `2.5px solid ${active ? st.color : `${CHALK_COLORS.muted}44`}`,
@@ -122,7 +117,7 @@ export const Clipe08: React.FC = () => {
                     <span
                       style={{
                         fontFamily: CHALK_FONTS.caveat,
-                        fontSize: 40,
+                        fontSize: 42,
                         fontWeight: 700,
                         color: st.color,
                         lineHeight: 1,
@@ -132,11 +127,11 @@ export const Clipe08: React.FC = () => {
                     >
                       PASSO {st.num} →
                     </span>
-                    <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 38, fontWeight: 700, color: CHALK_COLORS.white, lineHeight: 1.05 }}>
+                    <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 42, fontWeight: 700, color: CHALK_COLORS.white, lineHeight: 1.04 }}>
                       {st.title}
                     </span>
                   </div>
-                  <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 24, color: CHALK_COLORS.cream, marginTop: 4 }}>
+                  <div style={{ fontFamily: CHALK_FONTS.patrick, fontSize: 26, color: CHALK_COLORS.cream, marginTop: 5 }}>
                     {st.note}
                   </div>
                 </div>
@@ -146,11 +141,11 @@ export const Clipe08: React.FC = () => {
         </div>
 
         {/* Coluna Direita: ChalkBankAppMockup */}
-        <div style={{ flexShrink: 0, marginTop: 8, marginRight: 18 }}>
+        <div style={{ flexShrink: 0, marginTop: 8 }}>
           <ChalkBankAppMockup
             startFrame={20}
             stepFrames={[F_P1, F_P2, F_P3, F_P4]}
-            width={560}
+            width={580}
             height={750}
             seed={3810}
           />

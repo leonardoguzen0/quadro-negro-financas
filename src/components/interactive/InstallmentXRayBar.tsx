@@ -134,7 +134,6 @@ export const InstallmentXRayBar: React.FC<InstallmentXRayBarProps> = ({
               fontFamily: CHALK_FONTS.patrick,
               fontSize: 28,
               color: CHALK_COLORS.cream,
-              marginRight: 230,
             }}
           >
             Raio-X da Tabela Price

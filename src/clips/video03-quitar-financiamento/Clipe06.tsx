@@ -15,7 +15,6 @@ import {
   ClipAudioTimestamps,
   getWordFrame,
 } from '../../components/chalkTheme';
-import { SharkSwap } from './shared';
 import rawTs from '../../data/video03-quitar-financiamento/clipe06_timestamps.json';
 
 const ts = rawTs as ClipAudioTimestamps;
@@ -47,7 +46,7 @@ const DiscountRowCard: React.FC<{
     config: { damping: 13, stiffness: 170 },
   });
 
-  const w = 1360;
+  const w = 1580;
   const h = 128;
 
   const geo = useMemo(() => {
@@ -57,7 +56,7 @@ const DiscountRowCard: React.FC<{
       roughness: 1.6,
       seed: item.seed,
     });
-    const strike = roughGen.line(540, 68, 760, 56, {
+    const strike = roughGen.line(2, 42, 224, 24, {
       stroke: '#FF5C5C',
       strokeWidth: 7.5,
       roughness: 1.5,
@@ -84,7 +83,7 @@ const DiscountRowCard: React.FC<{
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
-        padding: '0 40px',
+        padding: '0 48px',
         boxSizing: 'border-box',
         opacity: interpolate(pop, [0, 0.35, 1], [0, 1, 1]),
         transform: `translateX(${interpolate(pop, [0, 1], [-36, 0])}px)`,
@@ -92,19 +91,30 @@ const DiscountRowCard: React.FC<{
     >
       <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
         <RoughPaths paths={geo.box} progress={drawProg} />
-        <RoughPaths paths={geo.strike} progress={strikeProg} />
       </svg>
 
-      <div style={{ position: 'relative', zIndex: 2, width: 460, fontFamily: CHALK_FONTS.caveat, fontSize: 54, fontWeight: 700, color: CHALK_COLORS.yellow, filter: 'url(#chalk-text-texture)' }}>
+      <div style={{ position: 'relative', zIndex: 2, width: 520, fontFamily: CHALK_FONTS.caveat, fontSize: 54, fontWeight: 700, color: CHALK_COLORS.yellow, filter: 'url(#chalk-text-texture)' }}>
         {item.label}
       </div>
 
-      <div style={{ position: 'relative', zIndex: 2, display: 'flex', alignItems: 'baseline', gap: 34, filter: 'url(#chalk-text-texture)' }}>
-        <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 58, color: CHALK_COLORS.cream, opacity: 0.78 }}>
-          de {item.full}
+      <div style={{ position: 'relative', zIndex: 2, display: 'flex', alignItems: 'baseline', gap: 36, filter: 'url(#chalk-text-texture)' }}>
+        {/* Risco vermelho alinhado exatamente sobre "de R$ 1.151" */}
+        <span style={{ position: 'relative', display: 'inline-block', padding: '0 6px' }}>
+          <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 58, color: CHALK_COLORS.cream, opacity: 0.78 }}>
+            de {item.full}
+          </span>
+          <svg
+            width={230}
+            height={68}
+            viewBox="0 0 230 68"
+            style={{ position: 'absolute', left: -2, top: 2, pointerEvents: 'none', overflow: 'visible' }}
+          >
+            <RoughPaths paths={geo.strike} progress={strikeProg} />
+          </svg>
         </span>
+
         <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 58, color: CHALK_COLORS.yellow }}>→</span>
-        <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 72, fontWeight: 700, color: CHALK_COLORS.green }}>
+        <span style={{ fontFamily: CHALK_FONTS.caveat, fontSize: 74, fontWeight: 700, color: CHALK_COLORS.green }}>
           {item.now}
         </span>
       </div>
@@ -113,7 +123,7 @@ const DiscountRowCard: React.FC<{
         style={{
           position: 'relative',
           zIndex: 2,
-          padding: '6px 20px',
+          padding: '8px 24px',
           borderRadius: 10,
           border: `2px solid ${CHALK_COLORS.green}`,
           backgroundColor: 'rgba(140, 224, 176, 0.18)',
@@ -140,38 +150,28 @@ export const Clipe06: React.FC = () => {
       <SfxEvent sfx="crack" from={F_P59 + 14} />
       <SfxEvent sfx="cash_ding" from={F_ECONOMIA} />
 
-      {/* Tubarão: 12_gritando_surpreso -> 13_comemorando */}
-      <SharkSwap
-        poseA="gritando_surpreso"
-        poseB="comemorando"
-        switchFrame={F_ECONOMIA - 10}
-        x={1480}
-        y={250}
-        size={270}
-        delay={10}
-      />
-
-      <div style={{ marginTop: 18 }}>
+      <div style={{ marginTop: 18, textAlign: 'center' }}>
         <ChalkText
           text="ANTECIPANDO AS 3 ÚLTIMAS PARCELAS HOJE:"
           startFrame={6}
           durationFrames={28}
           font="caveat"
-          size={76}
+          size={78}
           weight={700}
           color={CHALK_COLORS.yellow}
+          align="center"
         />
       </div>
 
-      {/* 3 cartões empilhados em giz */}
-      <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', gap: 22 }}>
+      {/* 3 cartões empilhados centralizados */}
+      <div style={{ marginTop: 28, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22 }}>
         {CARDS.map((card) => (
           <DiscountRowCard key={card.label} item={card} />
         ))}
       </div>
 
-      {/* SavingsLiveCounter explode no rodapé */}
-      <div style={{ marginTop: 38 }}>
+      {/* SavingsLiveCounter centralizado */}
+      <div style={{ marginTop: 38, display: 'flex', justifyContent: 'center' }}>
         <SavingsLiveCounter
           startFrame={F_SOMA - 15}
           durationFrames={44}
@@ -179,7 +179,7 @@ export const Clipe06: React.FC = () => {
           eliminatedAmount={3452}
           targetSavings={2378}
           label="ECONOMIA IMEDIATA COM 3 PARCELAS"
-          width={1480}
+          width={1580}
           seed={3620}
         />
       </div>
