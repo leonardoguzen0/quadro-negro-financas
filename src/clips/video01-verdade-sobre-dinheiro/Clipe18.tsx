@@ -31,14 +31,19 @@ export const Clipe18: React.FC = () => {
 
   const scaleProg = useDrawProgress(30, 38);
   const governosProg = useDrawProgress(F_GOVERNOS, 24);
-  const tilt = interpolate(frame, [F_QUEM_DEVE, F_ATIVOS + 40], [0, -14], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-    easing: Easing.inOut(Easing.cubic),
-  });
-
-  const leftDrop = interpolate(tilt, [0, -14], [0, 88]);
-  const rightLift = interpolate(tilt, [0, -14], [0, -88]);
+  const tiltProg = interpolate(
+    frame,
+    [F_QUEM_DEVE, Math.max(F_QUEM_DEVE + 1, F_ATIVOS + 40)],
+    [0, 1],
+    {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+      easing: Easing.inOut(Easing.cubic),
+    },
+  );
+  const tilt = interpolate(tiltProg, [0, 1], [0, -14]);
+  const leftDrop = interpolate(tiltProg, [0, 1], [0, 88]);
+  const rightLift = interpolate(tiltProg, [0, 1], [0, -88]);
 
   const geo = useMemo(() => {
     // Base triangular da balança
