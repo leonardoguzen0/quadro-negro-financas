@@ -1,0 +1,2080 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe14",
+  "slug": "clipe14",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe14.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 49.104,
+  "durationSeconds": 49.754,
+  "durationInFrames": 1493,
+  "text": "Para sair da teoria e ir para a prática hoje mesmo, organiza a sua vida financeira no mapa dos três baldes. Balde número um: Segurança. Aqui fica a sua reserva de emergência — de seis a doze meses do seu custo de vida em renda fixa segura e de resgate imediato. Esse balde existe para você nunca precisar vender seus investimentos no prejuízo quando surgir um imprevisto. Balde número dois: Proteção. Dinheiro para blindar seu poder de compra contra a inflação e o risco local, usando títulos atrelados ao IPCA e exposição ao dólar. Balde número três: Multiplicação. Onde o dinheiro trabalha pesado no longo prazo em boas empresas, imóveis e ativos escassos. Simples, visual e à prova de pânico.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Para",
+      "startSec": 0.1,
+      "endSec": 0.3375,
+      "startFrame": 3,
+      "endFrame": 10
+    },
+    {
+      "index": 1,
+      "word": "sair",
+      "startSec": 0.35,
+      "endSec": 0.6875,
+      "startFrame": 10,
+      "endFrame": 21
+    },
+    {
+      "index": 2,
+      "word": "da",
+      "startSec": 0.7,
+      "endSec": 0.825,
+      "startFrame": 21,
+      "endFrame": 25
+    },
+    {
+      "index": 3,
+      "word": "teoria",
+      "startSec": 0.8375,
+      "endSec": 1.1875,
+      "startFrame": 25,
+      "endFrame": 36
+    },
+    {
+      "index": 4,
+      "word": "e",
+      "startSec": 1.2,
+      "endSec": 1.2875,
+      "startFrame": 36,
+      "endFrame": 39
+    },
+    {
+      "index": 5,
+      "word": "ir",
+      "startSec": 1.3,
+      "endSec": 1.4125,
+      "startFrame": 39,
+      "endFrame": 42
+    },
+    {
+      "index": 6,
+      "word": "para",
+      "startSec": 1.425,
+      "endSec": 1.6,
+      "startFrame": 43,
+      "endFrame": 48
+    },
+    {
+      "index": 7,
+      "word": "a",
+      "startSec": 1.6125,
+      "endSec": 1.65,
+      "startFrame": 48,
+      "endFrame": 50
+    },
+    {
+      "index": 8,
+      "word": "prática",
+      "startSec": 1.6625,
+      "endSec": 2.1,
+      "startFrame": 50,
+      "endFrame": 63
+    },
+    {
+      "index": 9,
+      "word": "hoje",
+      "startSec": 2.1125,
+      "endSec": 2.35,
+      "startFrame": 63,
+      "endFrame": 70
+    },
+    {
+      "index": 10,
+      "word": "mesmo",
+      "startSec": 2.3625,
+      "endSec": 2.7375,
+      "startFrame": 71,
+      "endFrame": 82
+    },
+    {
+      "index": 11,
+      "word": "organiza",
+      "startSec": 3.0375,
+      "endSec": 3.5625,
+      "startFrame": 91,
+      "endFrame": 107
+    },
+    {
+      "index": 12,
+      "word": "a",
+      "startSec": 3.575,
+      "endSec": 3.6,
+      "startFrame": 107,
+      "endFrame": 108
+    },
+    {
+      "index": 13,
+      "word": "sua",
+      "startSec": 3.6125,
+      "endSec": 3.825,
+      "startFrame": 108,
+      "endFrame": 115
+    },
+    {
+      "index": 14,
+      "word": "vida",
+      "startSec": 3.8375,
+      "endSec": 4.1125,
+      "startFrame": 115,
+      "endFrame": 123
+    },
+    {
+      "index": 15,
+      "word": "financeira",
+      "startSec": 4.125,
+      "endSec": 4.7125,
+      "startFrame": 124,
+      "endFrame": 141
+    },
+    {
+      "index": 16,
+      "word": "no",
+      "startSec": 4.725,
+      "endSec": 4.8125,
+      "startFrame": 142,
+      "endFrame": 144
+    },
+    {
+      "index": 17,
+      "word": "mapa",
+      "startSec": 4.825,
+      "endSec": 5.1375,
+      "startFrame": 145,
+      "endFrame": 154
+    },
+    {
+      "index": 18,
+      "word": "dos",
+      "startSec": 5.15,
+      "endSec": 5.375,
+      "startFrame": 154,
+      "endFrame": 161
+    },
+    {
+      "index": 19,
+      "word": "três",
+      "startSec": 5.3875,
+      "endSec": 5.6875,
+      "startFrame": 162,
+      "endFrame": 171
+    },
+    {
+      "index": 20,
+      "word": "baldes",
+      "startSec": 5.7,
+      "endSec": 6.2625,
+      "startFrame": 171,
+      "endFrame": 188
+    },
+    {
+      "index": 21,
+      "word": "Balde",
+      "startSec": 7.125,
+      "endSec": 7.5625,
+      "startFrame": 214,
+      "endFrame": 227
+    },
+    {
+      "index": 22,
+      "word": "número",
+      "startSec": 7.575,
+      "endSec": 7.875,
+      "startFrame": 227,
+      "endFrame": 236
+    },
+    {
+      "index": 23,
+      "word": "um",
+      "startSec": 7.8875,
+      "endSec": 8.1,
+      "startFrame": 237,
+      "endFrame": 243
+    },
+    {
+      "index": 24,
+      "word": "Segurança",
+      "startSec": 8.3875,
+      "endSec": 9.0875,
+      "startFrame": 252,
+      "endFrame": 273
+    },
+    {
+      "index": 25,
+      "word": "Aqui",
+      "startSec": 9.95,
+      "endSec": 10.2625,
+      "startFrame": 298,
+      "endFrame": 308
+    },
+    {
+      "index": 26,
+      "word": "fica",
+      "startSec": 10.275,
+      "endSec": 10.575,
+      "startFrame": 308,
+      "endFrame": 317
+    },
+    {
+      "index": 27,
+      "word": "a",
+      "startSec": 10.5875,
+      "endSec": 10.6125,
+      "startFrame": 318,
+      "endFrame": 319
+    },
+    {
+      "index": 28,
+      "word": "sua",
+      "startSec": 10.625,
+      "endSec": 10.8125,
+      "startFrame": 319,
+      "endFrame": 324
+    },
+    {
+      "index": 29,
+      "word": "reserva",
+      "startSec": 10.825,
+      "endSec": 11.3375,
+      "startFrame": 325,
+      "endFrame": 340
+    },
+    {
+      "index": 30,
+      "word": "de",
+      "startSec": 11.35,
+      "endSec": 11.425,
+      "startFrame": 340,
+      "endFrame": 343
+    },
+    {
+      "index": 31,
+      "word": "emergência",
+      "startSec": 11.4375,
+      "endSec": 12.0625,
+      "startFrame": 343,
+      "endFrame": 362
+    },
+    {
+      "index": 32,
+      "word": "de",
+      "startSec": 12.2625,
+      "endSec": 12.3875,
+      "startFrame": 368,
+      "endFrame": 372
+    },
+    {
+      "index": 33,
+      "word": "seis",
+      "startSec": 12.4,
+      "endSec": 12.6375,
+      "startFrame": 372,
+      "endFrame": 379
+    },
+    {
+      "index": 34,
+      "word": "a",
+      "startSec": 12.65,
+      "endSec": 12.775,
+      "startFrame": 380,
+      "endFrame": 383
+    },
+    {
+      "index": 35,
+      "word": "doze",
+      "startSec": 12.7875,
+      "endSec": 13.1375,
+      "startFrame": 384,
+      "endFrame": 394
+    },
+    {
+      "index": 36,
+      "word": "meses",
+      "startSec": 13.15,
+      "endSec": 13.55,
+      "startFrame": 394,
+      "endFrame": 406
+    },
+    {
+      "index": 37,
+      "word": "do",
+      "startSec": 13.5625,
+      "endSec": 13.6625,
+      "startFrame": 407,
+      "endFrame": 410
+    },
+    {
+      "index": 38,
+      "word": "seu",
+      "startSec": 13.675,
+      "endSec": 13.8625,
+      "startFrame": 410,
+      "endFrame": 416
+    },
+    {
+      "index": 39,
+      "word": "custo",
+      "startSec": 13.875,
+      "endSec": 14.25,
+      "startFrame": 416,
+      "endFrame": 428
+    },
+    {
+      "index": 40,
+      "word": "de",
+      "startSec": 14.2625,
+      "endSec": 14.3625,
+      "startFrame": 428,
+      "endFrame": 431
+    },
+    {
+      "index": 41,
+      "word": "vida",
+      "startSec": 14.375,
+      "endSec": 14.6,
+      "startFrame": 431,
+      "endFrame": 438
+    },
+    {
+      "index": 42,
+      "word": "em",
+      "startSec": 14.6125,
+      "endSec": 14.675,
+      "startFrame": 438,
+      "endFrame": 440
+    },
+    {
+      "index": 43,
+      "word": "renda",
+      "startSec": 14.6875,
+      "endSec": 15.0125,
+      "startFrame": 441,
+      "endFrame": 450
+    },
+    {
+      "index": 44,
+      "word": "fixa",
+      "startSec": 15.025,
+      "endSec": 15.45,
+      "startFrame": 451,
+      "endFrame": 464
+    },
+    {
+      "index": 45,
+      "word": "segura",
+      "startSec": 15.4625,
+      "endSec": 16.0125,
+      "startFrame": 464,
+      "endFrame": 480
+    },
+    {
+      "index": 46,
+      "word": "e",
+      "startSec": 16.025,
+      "endSec": 16.1,
+      "startFrame": 481,
+      "endFrame": 483
+    },
+    {
+      "index": 47,
+      "word": "de",
+      "startSec": 16.1125,
+      "endSec": 16.225,
+      "startFrame": 483,
+      "endFrame": 487
+    },
+    {
+      "index": 48,
+      "word": "resgate",
+      "startSec": 16.2375,
+      "endSec": 16.75,
+      "startFrame": 487,
+      "endFrame": 502
+    },
+    {
+      "index": 49,
+      "word": "imediato",
+      "startSec": 16.7625,
+      "endSec": 17.375,
+      "startFrame": 503,
+      "endFrame": 521
+    },
+    {
+      "index": 50,
+      "word": "Esse",
+      "startSec": 18.2375,
+      "endSec": 18.525,
+      "startFrame": 547,
+      "endFrame": 556
+    },
+    {
+      "index": 51,
+      "word": "balde",
+      "startSec": 18.5375,
+      "endSec": 18.85,
+      "startFrame": 556,
+      "endFrame": 566
+    },
+    {
+      "index": 52,
+      "word": "existe",
+      "startSec": 18.8625,
+      "endSec": 19.25,
+      "startFrame": 566,
+      "endFrame": 578
+    },
+    {
+      "index": 53,
+      "word": "para",
+      "startSec": 19.2625,
+      "endSec": 19.425,
+      "startFrame": 578,
+      "endFrame": 583
+    },
+    {
+      "index": 54,
+      "word": "você",
+      "startSec": 19.4375,
+      "endSec": 19.6875,
+      "startFrame": 583,
+      "endFrame": 591
+    },
+    {
+      "index": 55,
+      "word": "nunca",
+      "startSec": 19.7,
+      "endSec": 20.05,
+      "startFrame": 591,
+      "endFrame": 602
+    },
+    {
+      "index": 56,
+      "word": "precisar",
+      "startSec": 20.0625,
+      "endSec": 20.55,
+      "startFrame": 602,
+      "endFrame": 616
+    },
+    {
+      "index": 57,
+      "word": "vender",
+      "startSec": 20.5625,
+      "endSec": 20.9,
+      "startFrame": 617,
+      "endFrame": 627
+    },
+    {
+      "index": 58,
+      "word": "seus",
+      "startSec": 20.9125,
+      "endSec": 21.0625,
+      "startFrame": 627,
+      "endFrame": 632
+    },
+    {
+      "index": 59,
+      "word": "investimentos",
+      "startSec": 21.075,
+      "endSec": 21.8875,
+      "startFrame": 632,
+      "endFrame": 657
+    },
+    {
+      "index": 60,
+      "word": "no",
+      "startSec": 21.9,
+      "endSec": 22.0,
+      "startFrame": 657,
+      "endFrame": 660
+    },
+    {
+      "index": 61,
+      "word": "prejuízo",
+      "startSec": 22.0125,
+      "endSec": 22.625,
+      "startFrame": 660,
+      "endFrame": 679
+    },
+    {
+      "index": 62,
+      "word": "quando",
+      "startSec": 22.6375,
+      "endSec": 22.85,
+      "startFrame": 679,
+      "endFrame": 686
+    },
+    {
+      "index": 63,
+      "word": "surgir",
+      "startSec": 22.8625,
+      "endSec": 23.2875,
+      "startFrame": 686,
+      "endFrame": 699
+    },
+    {
+      "index": 64,
+      "word": "um",
+      "startSec": 23.3,
+      "endSec": 23.375,
+      "startFrame": 699,
+      "endFrame": 701
+    },
+    {
+      "index": 65,
+      "word": "imprevisto",
+      "startSec": 23.3875,
+      "endSec": 24.0375,
+      "startFrame": 702,
+      "endFrame": 721
+    },
+    {
+      "index": 66,
+      "word": "Balde",
+      "startSec": 24.9,
+      "endSec": 25.3,
+      "startFrame": 747,
+      "endFrame": 759
+    },
+    {
+      "index": 67,
+      "word": "número",
+      "startSec": 25.3125,
+      "endSec": 25.65,
+      "startFrame": 759,
+      "endFrame": 770
+    },
+    {
+      "index": 68,
+      "word": "dois",
+      "startSec": 25.6625,
+      "endSec": 26.1,
+      "startFrame": 770,
+      "endFrame": 783
+    },
+    {
+      "index": 69,
+      "word": "Proteção",
+      "startSec": 26.3125,
+      "endSec": 26.9875,
+      "startFrame": 789,
+      "endFrame": 810
+    },
+    {
+      "index": 70,
+      "word": "Dinheiro",
+      "startSec": 27.85,
+      "endSec": 28.3375,
+      "startFrame": 836,
+      "endFrame": 850
+    },
+    {
+      "index": 71,
+      "word": "para",
+      "startSec": 28.35,
+      "endSec": 28.525,
+      "startFrame": 850,
+      "endFrame": 856
+    },
+    {
+      "index": 72,
+      "word": "blindar",
+      "startSec": 28.5375,
+      "endSec": 28.925,
+      "startFrame": 856,
+      "endFrame": 868
+    },
+    {
+      "index": 73,
+      "word": "seu",
+      "startSec": 28.9375,
+      "endSec": 29.0875,
+      "startFrame": 868,
+      "endFrame": 873
+    },
+    {
+      "index": 74,
+      "word": "poder",
+      "startSec": 29.1,
+      "endSec": 29.3875,
+      "startFrame": 873,
+      "endFrame": 882
+    },
+    {
+      "index": 75,
+      "word": "de",
+      "startSec": 29.4,
+      "endSec": 29.525,
+      "startFrame": 882,
+      "endFrame": 886
+    },
+    {
+      "index": 76,
+      "word": "compra",
+      "startSec": 29.5375,
+      "endSec": 29.9125,
+      "startFrame": 886,
+      "endFrame": 897
+    },
+    {
+      "index": 77,
+      "word": "contra",
+      "startSec": 29.925,
+      "endSec": 30.2375,
+      "startFrame": 898,
+      "endFrame": 907
+    },
+    {
+      "index": 78,
+      "word": "a",
+      "startSec": 30.25,
+      "endSec": 30.2625,
+      "startFrame": 908,
+      "endFrame": 909
+    },
+    {
+      "index": 79,
+      "word": "inflação",
+      "startSec": 30.275,
+      "endSec": 30.875,
+      "startFrame": 908,
+      "endFrame": 926
+    },
+    {
+      "index": 80,
+      "word": "e",
+      "startSec": 30.8875,
+      "endSec": 30.9625,
+      "startFrame": 927,
+      "endFrame": 929
+    },
+    {
+      "index": 81,
+      "word": "o",
+      "startSec": 30.975,
+      "endSec": 31.0375,
+      "startFrame": 929,
+      "endFrame": 931
+    },
+    {
+      "index": 82,
+      "word": "risco",
+      "startSec": 31.05,
+      "endSec": 31.3625,
+      "startFrame": 932,
+      "endFrame": 941
+    },
+    {
+      "index": 83,
+      "word": "local",
+      "startSec": 31.375,
+      "endSec": 31.7875,
+      "startFrame": 941,
+      "endFrame": 954
+    },
+    {
+      "index": 84,
+      "word": "usando",
+      "startSec": 32.1375,
+      "endSec": 32.525,
+      "startFrame": 964,
+      "endFrame": 976
+    },
+    {
+      "index": 85,
+      "word": "títulos",
+      "startSec": 32.5375,
+      "endSec": 32.8625,
+      "startFrame": 976,
+      "endFrame": 986
+    },
+    {
+      "index": 86,
+      "word": "atrelados",
+      "startSec": 32.875,
+      "endSec": 33.4625,
+      "startFrame": 986,
+      "endFrame": 1004
+    },
+    {
+      "index": 87,
+      "word": "ao",
+      "startSec": 33.475,
+      "endSec": 33.675,
+      "startFrame": 1004,
+      "endFrame": 1010
+    },
+    {
+      "index": 88,
+      "word": "IPCA",
+      "startSec": 33.6875,
+      "endSec": 34.2125,
+      "startFrame": 1011,
+      "endFrame": 1026
+    },
+    {
+      "index": 89,
+      "word": "e",
+      "startSec": 34.225,
+      "endSec": 34.275,
+      "startFrame": 1027,
+      "endFrame": 1028
+    },
+    {
+      "index": 90,
+      "word": "exposição",
+      "startSec": 34.2875,
+      "endSec": 34.9375,
+      "startFrame": 1029,
+      "endFrame": 1048
+    },
+    {
+      "index": 91,
+      "word": "ao",
+      "startSec": 34.95,
+      "endSec": 35.0625,
+      "startFrame": 1048,
+      "endFrame": 1052
+    },
+    {
+      "index": 92,
+      "word": "dólar",
+      "startSec": 35.075,
+      "endSec": 35.4125,
+      "startFrame": 1052,
+      "endFrame": 1062
+    },
+    {
+      "index": 93,
+      "word": "Balde",
+      "startSec": 36.275,
+      "endSec": 36.675,
+      "startFrame": 1088,
+      "endFrame": 1100
+    },
+    {
+      "index": 94,
+      "word": "número",
+      "startSec": 36.6875,
+      "endSec": 37.025,
+      "startFrame": 1101,
+      "endFrame": 1111
+    },
+    {
+      "index": 95,
+      "word": "três",
+      "startSec": 37.0375,
+      "endSec": 37.45,
+      "startFrame": 1111,
+      "endFrame": 1124
+    },
+    {
+      "index": 96,
+      "word": "Multiplicação",
+      "startSec": 37.6875,
+      "endSec": 38.625,
+      "startFrame": 1131,
+      "endFrame": 1159
+    },
+    {
+      "index": 97,
+      "word": "Onde",
+      "startSec": 39.4875,
+      "endSec": 39.775,
+      "startFrame": 1185,
+      "endFrame": 1193
+    },
+    {
+      "index": 98,
+      "word": "o",
+      "startSec": 39.7875,
+      "endSec": 39.825,
+      "startFrame": 1194,
+      "endFrame": 1195
+    },
+    {
+      "index": 99,
+      "word": "dinheiro",
+      "startSec": 39.8375,
+      "endSec": 40.2125,
+      "startFrame": 1195,
+      "endFrame": 1206
+    },
+    {
+      "index": 100,
+      "word": "trabalha",
+      "startSec": 40.225,
+      "endSec": 40.65,
+      "startFrame": 1207,
+      "endFrame": 1220
+    },
+    {
+      "index": 101,
+      "word": "pesado",
+      "startSec": 40.6625,
+      "endSec": 41.0875,
+      "startFrame": 1220,
+      "endFrame": 1233
+    },
+    {
+      "index": 102,
+      "word": "no",
+      "startSec": 41.1,
+      "endSec": 41.175,
+      "startFrame": 1233,
+      "endFrame": 1235
+    },
+    {
+      "index": 103,
+      "word": "longo",
+      "startSec": 41.1875,
+      "endSec": 41.5375,
+      "startFrame": 1236,
+      "endFrame": 1246
+    },
+    {
+      "index": 104,
+      "word": "prazo",
+      "startSec": 41.55,
+      "endSec": 41.9,
+      "startFrame": 1246,
+      "endFrame": 1257
+    },
+    {
+      "index": 105,
+      "word": "em",
+      "startSec": 41.9125,
+      "endSec": 42.0,
+      "startFrame": 1257,
+      "endFrame": 1260
+    },
+    {
+      "index": 106,
+      "word": "boas",
+      "startSec": 42.0125,
+      "endSec": 42.25,
+      "startFrame": 1260,
+      "endFrame": 1268
+    },
+    {
+      "index": 107,
+      "word": "empresas",
+      "startSec": 42.2625,
+      "endSec": 42.875,
+      "startFrame": 1268,
+      "endFrame": 1286
+    },
+    {
+      "index": 108,
+      "word": "imóveis",
+      "startSec": 43.125,
+      "endSec": 43.6,
+      "startFrame": 1294,
+      "endFrame": 1308
+    },
+    {
+      "index": 109,
+      "word": "e",
+      "startSec": 43.6125,
+      "endSec": 43.7125,
+      "startFrame": 1308,
+      "endFrame": 1311
+    },
+    {
+      "index": 110,
+      "word": "ativos",
+      "startSec": 43.725,
+      "endSec": 44.1125,
+      "startFrame": 1312,
+      "endFrame": 1323
+    },
+    {
+      "index": 111,
+      "word": "escassos",
+      "startSec": 44.125,
+      "endSec": 44.85,
+      "startFrame": 1324,
+      "endFrame": 1346
+    },
+    {
+      "index": 112,
+      "word": "Simples",
+      "startSec": 45.7125,
+      "endSec": 46.3875,
+      "startFrame": 1371,
+      "endFrame": 1392
+    },
+    {
+      "index": 113,
+      "word": "visual",
+      "startSec": 46.5625,
+      "endSec": 47.1375,
+      "startFrame": 1397,
+      "endFrame": 1414
+    },
+    {
+      "index": 114,
+      "word": "e",
+      "startSec": 47.15,
+      "endSec": 47.2125,
+      "startFrame": 1414,
+      "endFrame": 1416
+    },
+    {
+      "index": 115,
+      "word": "à",
+      "startSec": 47.225,
+      "endSec": 47.2875,
+      "startFrame": 1417,
+      "endFrame": 1419
+    },
+    {
+      "index": 116,
+      "word": "prova",
+      "startSec": 47.3,
+      "endSec": 47.65,
+      "startFrame": 1419,
+      "endFrame": 1430
+    },
+    {
+      "index": 117,
+      "word": "de",
+      "startSec": 47.6625,
+      "endSec": 47.775,
+      "startFrame": 1430,
+      "endFrame": 1433
+    },
+    {
+      "index": 118,
+      "word": "pânico",
+      "startSec": 47.7875,
+      "endSec": 48.2375,
+      "startFrame": 1434,
+      "endFrame": 1447
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.7375,
+      "startFrame": 3,
+      "endFrame": 82,
+      "text": "Para sair da teoria e ir para a prática hoje mesmo",
+      "words": [
+        {
+          "index": 0,
+          "word": "Para",
+          "startSec": 0.1,
+          "endSec": 0.3375,
+          "startFrame": 3,
+          "endFrame": 10
+        },
+        {
+          "index": 1,
+          "word": "sair",
+          "startSec": 0.35,
+          "endSec": 0.6875,
+          "startFrame": 10,
+          "endFrame": 21
+        },
+        {
+          "index": 2,
+          "word": "da",
+          "startSec": 0.7,
+          "endSec": 0.825,
+          "startFrame": 21,
+          "endFrame": 25
+        },
+        {
+          "index": 3,
+          "word": "teoria",
+          "startSec": 0.8375,
+          "endSec": 1.1875,
+          "startFrame": 25,
+          "endFrame": 36
+        },
+        {
+          "index": 4,
+          "word": "e",
+          "startSec": 1.2,
+          "endSec": 1.2875,
+          "startFrame": 36,
+          "endFrame": 39
+        },
+        {
+          "index": 5,
+          "word": "ir",
+          "startSec": 1.3,
+          "endSec": 1.4125,
+          "startFrame": 39,
+          "endFrame": 42
+        },
+        {
+          "index": 6,
+          "word": "para",
+          "startSec": 1.425,
+          "endSec": 1.6,
+          "startFrame": 43,
+          "endFrame": 48
+        },
+        {
+          "index": 7,
+          "word": "a",
+          "startSec": 1.6125,
+          "endSec": 1.65,
+          "startFrame": 48,
+          "endFrame": 50
+        },
+        {
+          "index": 8,
+          "word": "prática",
+          "startSec": 1.6625,
+          "endSec": 2.1,
+          "startFrame": 50,
+          "endFrame": 63
+        },
+        {
+          "index": 9,
+          "word": "hoje",
+          "startSec": 2.1125,
+          "endSec": 2.35,
+          "startFrame": 63,
+          "endFrame": 70
+        },
+        {
+          "index": 10,
+          "word": "mesmo",
+          "startSec": 2.3625,
+          "endSec": 2.7375,
+          "startFrame": 71,
+          "endFrame": 82
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.0375,
+      "endSec": 6.2625,
+      "startFrame": 91,
+      "endFrame": 188,
+      "text": "organiza a sua vida financeira no mapa dos três baldes",
+      "words": [
+        {
+          "index": 11,
+          "word": "organiza",
+          "startSec": 3.0375,
+          "endSec": 3.5625,
+          "startFrame": 91,
+          "endFrame": 107
+        },
+        {
+          "index": 12,
+          "word": "a",
+          "startSec": 3.575,
+          "endSec": 3.6,
+          "startFrame": 107,
+          "endFrame": 108
+        },
+        {
+          "index": 13,
+          "word": "sua",
+          "startSec": 3.6125,
+          "endSec": 3.825,
+          "startFrame": 108,
+          "endFrame": 115
+        },
+        {
+          "index": 14,
+          "word": "vida",
+          "startSec": 3.8375,
+          "endSec": 4.1125,
+          "startFrame": 115,
+          "endFrame": 123
+        },
+        {
+          "index": 15,
+          "word": "financeira",
+          "startSec": 4.125,
+          "endSec": 4.7125,
+          "startFrame": 124,
+          "endFrame": 141
+        },
+        {
+          "index": 16,
+          "word": "no",
+          "startSec": 4.725,
+          "endSec": 4.8125,
+          "startFrame": 142,
+          "endFrame": 144
+        },
+        {
+          "index": 17,
+          "word": "mapa",
+          "startSec": 4.825,
+          "endSec": 5.1375,
+          "startFrame": 145,
+          "endFrame": 154
+        },
+        {
+          "index": 18,
+          "word": "dos",
+          "startSec": 5.15,
+          "endSec": 5.375,
+          "startFrame": 154,
+          "endFrame": 161
+        },
+        {
+          "index": 19,
+          "word": "três",
+          "startSec": 5.3875,
+          "endSec": 5.6875,
+          "startFrame": 162,
+          "endFrame": 171
+        },
+        {
+          "index": 20,
+          "word": "baldes",
+          "startSec": 5.7,
+          "endSec": 6.2625,
+          "startFrame": 171,
+          "endFrame": 188
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.125,
+      "endSec": 9.0875,
+      "startFrame": 214,
+      "endFrame": 273,
+      "text": "Balde número um Segurança",
+      "words": [
+        {
+          "index": 21,
+          "word": "Balde",
+          "startSec": 7.125,
+          "endSec": 7.5625,
+          "startFrame": 214,
+          "endFrame": 227
+        },
+        {
+          "index": 22,
+          "word": "número",
+          "startSec": 7.575,
+          "endSec": 7.875,
+          "startFrame": 227,
+          "endFrame": 236
+        },
+        {
+          "index": 23,
+          "word": "um",
+          "startSec": 7.8875,
+          "endSec": 8.1,
+          "startFrame": 237,
+          "endFrame": 243
+        },
+        {
+          "index": 24,
+          "word": "Segurança",
+          "startSec": 8.3875,
+          "endSec": 9.0875,
+          "startFrame": 252,
+          "endFrame": 273
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 9.95,
+      "endSec": 13.1375,
+      "startFrame": 298,
+      "endFrame": 394,
+      "text": "Aqui fica a sua reserva de emergência de seis a doze",
+      "words": [
+        {
+          "index": 25,
+          "word": "Aqui",
+          "startSec": 9.95,
+          "endSec": 10.2625,
+          "startFrame": 298,
+          "endFrame": 308
+        },
+        {
+          "index": 26,
+          "word": "fica",
+          "startSec": 10.275,
+          "endSec": 10.575,
+          "startFrame": 308,
+          "endFrame": 317
+        },
+        {
+          "index": 27,
+          "word": "a",
+          "startSec": 10.5875,
+          "endSec": 10.6125,
+          "startFrame": 318,
+          "endFrame": 319
+        },
+        {
+          "index": 28,
+          "word": "sua",
+          "startSec": 10.625,
+          "endSec": 10.8125,
+          "startFrame": 319,
+          "endFrame": 324
+        },
+        {
+          "index": 29,
+          "word": "reserva",
+          "startSec": 10.825,
+          "endSec": 11.3375,
+          "startFrame": 325,
+          "endFrame": 340
+        },
+        {
+          "index": 30,
+          "word": "de",
+          "startSec": 11.35,
+          "endSec": 11.425,
+          "startFrame": 340,
+          "endFrame": 343
+        },
+        {
+          "index": 31,
+          "word": "emergência",
+          "startSec": 11.4375,
+          "endSec": 12.0625,
+          "startFrame": 343,
+          "endFrame": 362
+        },
+        {
+          "index": 32,
+          "word": "de",
+          "startSec": 12.2625,
+          "endSec": 12.3875,
+          "startFrame": 368,
+          "endFrame": 372
+        },
+        {
+          "index": 33,
+          "word": "seis",
+          "startSec": 12.4,
+          "endSec": 12.6375,
+          "startFrame": 372,
+          "endFrame": 379
+        },
+        {
+          "index": 34,
+          "word": "a",
+          "startSec": 12.65,
+          "endSec": 12.775,
+          "startFrame": 380,
+          "endFrame": 383
+        },
+        {
+          "index": 35,
+          "word": "doze",
+          "startSec": 12.7875,
+          "endSec": 13.1375,
+          "startFrame": 384,
+          "endFrame": 394
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.15,
+      "endSec": 16.1,
+      "startFrame": 394,
+      "endFrame": 483,
+      "text": "meses do seu custo de vida em renda fixa segura e",
+      "words": [
+        {
+          "index": 36,
+          "word": "meses",
+          "startSec": 13.15,
+          "endSec": 13.55,
+          "startFrame": 394,
+          "endFrame": 406
+        },
+        {
+          "index": 37,
+          "word": "do",
+          "startSec": 13.5625,
+          "endSec": 13.6625,
+          "startFrame": 407,
+          "endFrame": 410
+        },
+        {
+          "index": 38,
+          "word": "seu",
+          "startSec": 13.675,
+          "endSec": 13.8625,
+          "startFrame": 410,
+          "endFrame": 416
+        },
+        {
+          "index": 39,
+          "word": "custo",
+          "startSec": 13.875,
+          "endSec": 14.25,
+          "startFrame": 416,
+          "endFrame": 428
+        },
+        {
+          "index": 40,
+          "word": "de",
+          "startSec": 14.2625,
+          "endSec": 14.3625,
+          "startFrame": 428,
+          "endFrame": 431
+        },
+        {
+          "index": 41,
+          "word": "vida",
+          "startSec": 14.375,
+          "endSec": 14.6,
+          "startFrame": 431,
+          "endFrame": 438
+        },
+        {
+          "index": 42,
+          "word": "em",
+          "startSec": 14.6125,
+          "endSec": 14.675,
+          "startFrame": 438,
+          "endFrame": 440
+        },
+        {
+          "index": 43,
+          "word": "renda",
+          "startSec": 14.6875,
+          "endSec": 15.0125,
+          "startFrame": 441,
+          "endFrame": 450
+        },
+        {
+          "index": 44,
+          "word": "fixa",
+          "startSec": 15.025,
+          "endSec": 15.45,
+          "startFrame": 451,
+          "endFrame": 464
+        },
+        {
+          "index": 45,
+          "word": "segura",
+          "startSec": 15.4625,
+          "endSec": 16.0125,
+          "startFrame": 464,
+          "endFrame": 480
+        },
+        {
+          "index": 46,
+          "word": "e",
+          "startSec": 16.025,
+          "endSec": 16.1,
+          "startFrame": 481,
+          "endFrame": 483
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 16.1125,
+      "endSec": 17.375,
+      "startFrame": 483,
+      "endFrame": 521,
+      "text": "de resgate imediato",
+      "words": [
+        {
+          "index": 47,
+          "word": "de",
+          "startSec": 16.1125,
+          "endSec": 16.225,
+          "startFrame": 483,
+          "endFrame": 487
+        },
+        {
+          "index": 48,
+          "word": "resgate",
+          "startSec": 16.2375,
+          "endSec": 16.75,
+          "startFrame": 487,
+          "endFrame": 502
+        },
+        {
+          "index": 49,
+          "word": "imediato",
+          "startSec": 16.7625,
+          "endSec": 17.375,
+          "startFrame": 503,
+          "endFrame": 521
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.2375,
+      "endSec": 22.0,
+      "startFrame": 547,
+      "endFrame": 660,
+      "text": "Esse balde existe para você nunca precisar vender seus investimentos no",
+      "words": [
+        {
+          "index": 50,
+          "word": "Esse",
+          "startSec": 18.2375,
+          "endSec": 18.525,
+          "startFrame": 547,
+          "endFrame": 556
+        },
+        {
+          "index": 51,
+          "word": "balde",
+          "startSec": 18.5375,
+          "endSec": 18.85,
+          "startFrame": 556,
+          "endFrame": 566
+        },
+        {
+          "index": 52,
+          "word": "existe",
+          "startSec": 18.8625,
+          "endSec": 19.25,
+          "startFrame": 566,
+          "endFrame": 578
+        },
+        {
+          "index": 53,
+          "word": "para",
+          "startSec": 19.2625,
+          "endSec": 19.425,
+          "startFrame": 578,
+          "endFrame": 583
+        },
+        {
+          "index": 54,
+          "word": "você",
+          "startSec": 19.4375,
+          "endSec": 19.6875,
+          "startFrame": 583,
+          "endFrame": 591
+        },
+        {
+          "index": 55,
+          "word": "nunca",
+          "startSec": 19.7,
+          "endSec": 20.05,
+          "startFrame": 591,
+          "endFrame": 602
+        },
+        {
+          "index": 56,
+          "word": "precisar",
+          "startSec": 20.0625,
+          "endSec": 20.55,
+          "startFrame": 602,
+          "endFrame": 616
+        },
+        {
+          "index": 57,
+          "word": "vender",
+          "startSec": 20.5625,
+          "endSec": 20.9,
+          "startFrame": 617,
+          "endFrame": 627
+        },
+        {
+          "index": 58,
+          "word": "seus",
+          "startSec": 20.9125,
+          "endSec": 21.0625,
+          "startFrame": 627,
+          "endFrame": 632
+        },
+        {
+          "index": 59,
+          "word": "investimentos",
+          "startSec": 21.075,
+          "endSec": 21.8875,
+          "startFrame": 632,
+          "endFrame": 657
+        },
+        {
+          "index": 60,
+          "word": "no",
+          "startSec": 21.9,
+          "endSec": 22.0,
+          "startFrame": 657,
+          "endFrame": 660
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 22.0125,
+      "endSec": 24.0375,
+      "startFrame": 660,
+      "endFrame": 721,
+      "text": "prejuízo quando surgir um imprevisto",
+      "words": [
+        {
+          "index": 61,
+          "word": "prejuízo",
+          "startSec": 22.0125,
+          "endSec": 22.625,
+          "startFrame": 660,
+          "endFrame": 679
+        },
+        {
+          "index": 62,
+          "word": "quando",
+          "startSec": 22.6375,
+          "endSec": 22.85,
+          "startFrame": 679,
+          "endFrame": 686
+        },
+        {
+          "index": 63,
+          "word": "surgir",
+          "startSec": 22.8625,
+          "endSec": 23.2875,
+          "startFrame": 686,
+          "endFrame": 699
+        },
+        {
+          "index": 64,
+          "word": "um",
+          "startSec": 23.3,
+          "endSec": 23.375,
+          "startFrame": 699,
+          "endFrame": 701
+        },
+        {
+          "index": 65,
+          "word": "imprevisto",
+          "startSec": 23.3875,
+          "endSec": 24.0375,
+          "startFrame": 702,
+          "endFrame": 721
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.9,
+      "endSec": 26.9875,
+      "startFrame": 747,
+      "endFrame": 810,
+      "text": "Balde número dois Proteção",
+      "words": [
+        {
+          "index": 66,
+          "word": "Balde",
+          "startSec": 24.9,
+          "endSec": 25.3,
+          "startFrame": 747,
+          "endFrame": 759
+        },
+        {
+          "index": 67,
+          "word": "número",
+          "startSec": 25.3125,
+          "endSec": 25.65,
+          "startFrame": 759,
+          "endFrame": 770
+        },
+        {
+          "index": 68,
+          "word": "dois",
+          "startSec": 25.6625,
+          "endSec": 26.1,
+          "startFrame": 770,
+          "endFrame": 783
+        },
+        {
+          "index": 69,
+          "word": "Proteção",
+          "startSec": 26.3125,
+          "endSec": 26.9875,
+          "startFrame": 789,
+          "endFrame": 810
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 27.85,
+      "endSec": 30.9625,
+      "startFrame": 836,
+      "endFrame": 929,
+      "text": "Dinheiro para blindar seu poder de compra contra a inflação e",
+      "words": [
+        {
+          "index": 70,
+          "word": "Dinheiro",
+          "startSec": 27.85,
+          "endSec": 28.3375,
+          "startFrame": 836,
+          "endFrame": 850
+        },
+        {
+          "index": 71,
+          "word": "para",
+          "startSec": 28.35,
+          "endSec": 28.525,
+          "startFrame": 850,
+          "endFrame": 856
+        },
+        {
+          "index": 72,
+          "word": "blindar",
+          "startSec": 28.5375,
+          "endSec": 28.925,
+          "startFrame": 856,
+          "endFrame": 868
+        },
+        {
+          "index": 73,
+          "word": "seu",
+          "startSec": 28.9375,
+          "endSec": 29.0875,
+          "startFrame": 868,
+          "endFrame": 873
+        },
+        {
+          "index": 74,
+          "word": "poder",
+          "startSec": 29.1,
+          "endSec": 29.3875,
+          "startFrame": 873,
+          "endFrame": 882
+        },
+        {
+          "index": 75,
+          "word": "de",
+          "startSec": 29.4,
+          "endSec": 29.525,
+          "startFrame": 882,
+          "endFrame": 886
+        },
+        {
+          "index": 76,
+          "word": "compra",
+          "startSec": 29.5375,
+          "endSec": 29.9125,
+          "startFrame": 886,
+          "endFrame": 897
+        },
+        {
+          "index": 77,
+          "word": "contra",
+          "startSec": 29.925,
+          "endSec": 30.2375,
+          "startFrame": 898,
+          "endFrame": 907
+        },
+        {
+          "index": 78,
+          "word": "a",
+          "startSec": 30.25,
+          "endSec": 30.2625,
+          "startFrame": 908,
+          "endFrame": 909
+        },
+        {
+          "index": 79,
+          "word": "inflação",
+          "startSec": 30.275,
+          "endSec": 30.875,
+          "startFrame": 908,
+          "endFrame": 926
+        },
+        {
+          "index": 80,
+          "word": "e",
+          "startSec": 30.8875,
+          "endSec": 30.9625,
+          "startFrame": 927,
+          "endFrame": 929
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 30.975,
+      "endSec": 31.7875,
+      "startFrame": 929,
+      "endFrame": 954,
+      "text": "o risco local",
+      "words": [
+        {
+          "index": 81,
+          "word": "o",
+          "startSec": 30.975,
+          "endSec": 31.0375,
+          "startFrame": 929,
+          "endFrame": 931
+        },
+        {
+          "index": 82,
+          "word": "risco",
+          "startSec": 31.05,
+          "endSec": 31.3625,
+          "startFrame": 932,
+          "endFrame": 941
+        },
+        {
+          "index": 83,
+          "word": "local",
+          "startSec": 31.375,
+          "endSec": 31.7875,
+          "startFrame": 941,
+          "endFrame": 954
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 32.1375,
+      "endSec": 35.4125,
+      "startFrame": 964,
+      "endFrame": 1062,
+      "text": "usando títulos atrelados ao IPCA e exposição ao dólar",
+      "words": [
+        {
+          "index": 84,
+          "word": "usando",
+          "startSec": 32.1375,
+          "endSec": 32.525,
+          "startFrame": 964,
+          "endFrame": 976
+        },
+        {
+          "index": 85,
+          "word": "títulos",
+          "startSec": 32.5375,
+          "endSec": 32.8625,
+          "startFrame": 976,
+          "endFrame": 986
+        },
+        {
+          "index": 86,
+          "word": "atrelados",
+          "startSec": 32.875,
+          "endSec": 33.4625,
+          "startFrame": 986,
+          "endFrame": 1004
+        },
+        {
+          "index": 87,
+          "word": "ao",
+          "startSec": 33.475,
+          "endSec": 33.675,
+          "startFrame": 1004,
+          "endFrame": 1010
+        },
+        {
+          "index": 88,
+          "word": "IPCA",
+          "startSec": 33.6875,
+          "endSec": 34.2125,
+          "startFrame": 1011,
+          "endFrame": 1026
+        },
+        {
+          "index": 89,
+          "word": "e",
+          "startSec": 34.225,
+          "endSec": 34.275,
+          "startFrame": 1027,
+          "endFrame": 1028
+        },
+        {
+          "index": 90,
+          "word": "exposição",
+          "startSec": 34.2875,
+          "endSec": 34.9375,
+          "startFrame": 1029,
+          "endFrame": 1048
+        },
+        {
+          "index": 91,
+          "word": "ao",
+          "startSec": 34.95,
+          "endSec": 35.0625,
+          "startFrame": 1048,
+          "endFrame": 1052
+        },
+        {
+          "index": 92,
+          "word": "dólar",
+          "startSec": 35.075,
+          "endSec": 35.4125,
+          "startFrame": 1052,
+          "endFrame": 1062
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 36.275,
+      "endSec": 38.625,
+      "startFrame": 1088,
+      "endFrame": 1159,
+      "text": "Balde número três Multiplicação",
+      "words": [
+        {
+          "index": 93,
+          "word": "Balde",
+          "startSec": 36.275,
+          "endSec": 36.675,
+          "startFrame": 1088,
+          "endFrame": 1100
+        },
+        {
+          "index": 94,
+          "word": "número",
+          "startSec": 36.6875,
+          "endSec": 37.025,
+          "startFrame": 1101,
+          "endFrame": 1111
+        },
+        {
+          "index": 95,
+          "word": "três",
+          "startSec": 37.0375,
+          "endSec": 37.45,
+          "startFrame": 1111,
+          "endFrame": 1124
+        },
+        {
+          "index": 96,
+          "word": "Multiplicação",
+          "startSec": 37.6875,
+          "endSec": 38.625,
+          "startFrame": 1131,
+          "endFrame": 1159
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 39.4875,
+      "endSec": 42.875,
+      "startFrame": 1185,
+      "endFrame": 1286,
+      "text": "Onde o dinheiro trabalha pesado no longo prazo em boas empresas",
+      "words": [
+        {
+          "index": 97,
+          "word": "Onde",
+          "startSec": 39.4875,
+          "endSec": 39.775,
+          "startFrame": 1185,
+          "endFrame": 1193
+        },
+        {
+          "index": 98,
+          "word": "o",
+          "startSec": 39.7875,
+          "endSec": 39.825,
+          "startFrame": 1194,
+          "endFrame": 1195
+        },
+        {
+          "index": 99,
+          "word": "dinheiro",
+          "startSec": 39.8375,
+          "endSec": 40.2125,
+          "startFrame": 1195,
+          "endFrame": 1206
+        },
+        {
+          "index": 100,
+          "word": "trabalha",
+          "startSec": 40.225,
+          "endSec": 40.65,
+          "startFrame": 1207,
+          "endFrame": 1220
+        },
+        {
+          "index": 101,
+          "word": "pesado",
+          "startSec": 40.6625,
+          "endSec": 41.0875,
+          "startFrame": 1220,
+          "endFrame": 1233
+        },
+        {
+          "index": 102,
+          "word": "no",
+          "startSec": 41.1,
+          "endSec": 41.175,
+          "startFrame": 1233,
+          "endFrame": 1235
+        },
+        {
+          "index": 103,
+          "word": "longo",
+          "startSec": 41.1875,
+          "endSec": 41.5375,
+          "startFrame": 1236,
+          "endFrame": 1246
+        },
+        {
+          "index": 104,
+          "word": "prazo",
+          "startSec": 41.55,
+          "endSec": 41.9,
+          "startFrame": 1246,
+          "endFrame": 1257
+        },
+        {
+          "index": 105,
+          "word": "em",
+          "startSec": 41.9125,
+          "endSec": 42.0,
+          "startFrame": 1257,
+          "endFrame": 1260
+        },
+        {
+          "index": 106,
+          "word": "boas",
+          "startSec": 42.0125,
+          "endSec": 42.25,
+          "startFrame": 1260,
+          "endFrame": 1268
+        },
+        {
+          "index": 107,
+          "word": "empresas",
+          "startSec": 42.2625,
+          "endSec": 42.875,
+          "startFrame": 1268,
+          "endFrame": 1286
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 43.125,
+      "endSec": 44.85,
+      "startFrame": 1294,
+      "endFrame": 1346,
+      "text": "imóveis e ativos escassos",
+      "words": [
+        {
+          "index": 108,
+          "word": "imóveis",
+          "startSec": 43.125,
+          "endSec": 43.6,
+          "startFrame": 1294,
+          "endFrame": 1308
+        },
+        {
+          "index": 109,
+          "word": "e",
+          "startSec": 43.6125,
+          "endSec": 43.7125,
+          "startFrame": 1308,
+          "endFrame": 1311
+        },
+        {
+          "index": 110,
+          "word": "ativos",
+          "startSec": 43.725,
+          "endSec": 44.1125,
+          "startFrame": 1312,
+          "endFrame": 1323
+        },
+        {
+          "index": 111,
+          "word": "escassos",
+          "startSec": 44.125,
+          "endSec": 44.85,
+          "startFrame": 1324,
+          "endFrame": 1346
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 45.7125,
+      "endSec": 48.2375,
+      "startFrame": 1371,
+      "endFrame": 1447,
+      "text": "Simples visual e à prova de pânico",
+      "words": [
+        {
+          "index": 112,
+          "word": "Simples",
+          "startSec": 45.7125,
+          "endSec": 46.3875,
+          "startFrame": 1371,
+          "endFrame": 1392
+        },
+        {
+          "index": 113,
+          "word": "visual",
+          "startSec": 46.5625,
+          "endSec": 47.1375,
+          "startFrame": 1397,
+          "endFrame": 1414
+        },
+        {
+          "index": 114,
+          "word": "e",
+          "startSec": 47.15,
+          "endSec": 47.2125,
+          "startFrame": 1414,
+          "endFrame": 1416
+        },
+        {
+          "index": 115,
+          "word": "à",
+          "startSec": 47.225,
+          "endSec": 47.2875,
+          "startFrame": 1417,
+          "endFrame": 1419
+        },
+        {
+          "index": 116,
+          "word": "prova",
+          "startSec": 47.3,
+          "endSec": 47.65,
+          "startFrame": 1419,
+          "endFrame": 1430
+        },
+        {
+          "index": 117,
+          "word": "de",
+          "startSec": 47.6625,
+          "endSec": 47.775,
+          "startFrame": 1430,
+          "endFrame": 1433
+        },
+        {
+          "index": 118,
+          "word": "pânico",
+          "startSec": 47.7875,
+          "endSec": 48.2375,
+          "startFrame": 1434,
+          "endFrame": 1447
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

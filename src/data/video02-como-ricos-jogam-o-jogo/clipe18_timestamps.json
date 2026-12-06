@@ -1,0 +1,2092 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe18",
+  "slug": "clipe18",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe18.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 44.832,
+  "durationSeconds": 45.482,
+  "durationInFrames": 1364,
+  "text": "Agora você tem o mapa completo nas mãos. Na Parte Um, você descobriu como o dinheiro é criado e por que guardar papel parado te empobrece em silêncio. Aqui na Parte Dois, você viu como mudar de lado: estancar o sangramento, montar seus três baldes, acumular ativos escassos e deixar o tempo trabalhar por você. Não lute contra a máquina — use a máquina. Me conta aqui nos comentários: em qual dos três baldes você está hoje — Segurança, Proteção ou Multiplicação? E se esse vídeo abriu a sua mente, já se inscreve no canal porque no próximo vídeo eu vou desenhar no quadro o guia prático de como montar sua primeira carteira do zero com menos de mil reais. Te vejo lá.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.55,
+      "startFrame": 3,
+      "endFrame": 16
+    },
+    {
+      "index": 1,
+      "word": "você",
+      "startSec": 0.5625,
+      "endSec": 0.8125,
+      "startFrame": 17,
+      "endFrame": 24
+    },
+    {
+      "index": 2,
+      "word": "tem",
+      "startSec": 0.825,
+      "endSec": 0.975,
+      "startFrame": 25,
+      "endFrame": 29
+    },
+    {
+      "index": 3,
+      "word": "o",
+      "startSec": 0.9875,
+      "endSec": 1.0375,
+      "startFrame": 30,
+      "endFrame": 31
+    },
+    {
+      "index": 4,
+      "word": "mapa",
+      "startSec": 1.05,
+      "endSec": 1.325,
+      "startFrame": 32,
+      "endFrame": 40
+    },
+    {
+      "index": 5,
+      "word": "completo",
+      "startSec": 1.3375,
+      "endSec": 1.9,
+      "startFrame": 40,
+      "endFrame": 57
+    },
+    {
+      "index": 6,
+      "word": "nas",
+      "startSec": 1.9125,
+      "endSec": 2.0875,
+      "startFrame": 57,
+      "endFrame": 63
+    },
+    {
+      "index": 7,
+      "word": "mãos",
+      "startSec": 2.1,
+      "endSec": 2.5125,
+      "startFrame": 63,
+      "endFrame": 75
+    },
+    {
+      "index": 8,
+      "word": "Na",
+      "startSec": 3.375,
+      "endSec": 3.5875,
+      "startFrame": 101,
+      "endFrame": 108
+    },
+    {
+      "index": 9,
+      "word": "Parte",
+      "startSec": 3.6,
+      "endSec": 3.975,
+      "startFrame": 108,
+      "endFrame": 119
+    },
+    {
+      "index": 10,
+      "word": "Um",
+      "startSec": 3.9875,
+      "endSec": 4.1625,
+      "startFrame": 120,
+      "endFrame": 125
+    },
+    {
+      "index": 11,
+      "word": "você",
+      "startSec": 4.5,
+      "endSec": 4.7625,
+      "startFrame": 135,
+      "endFrame": 143
+    },
+    {
+      "index": 12,
+      "word": "descobriu",
+      "startSec": 4.775,
+      "endSec": 5.325,
+      "startFrame": 143,
+      "endFrame": 160
+    },
+    {
+      "index": 13,
+      "word": "como",
+      "startSec": 5.3375,
+      "endSec": 5.55,
+      "startFrame": 160,
+      "endFrame": 166
+    },
+    {
+      "index": 14,
+      "word": "o",
+      "startSec": 5.5625,
+      "endSec": 5.5875,
+      "startFrame": 167,
+      "endFrame": 168
+    },
+    {
+      "index": 15,
+      "word": "dinheiro",
+      "startSec": 5.6,
+      "endSec": 5.95,
+      "startFrame": 168,
+      "endFrame": 178
+    },
+    {
+      "index": 16,
+      "word": "é",
+      "startSec": 5.9625,
+      "endSec": 6.0375,
+      "startFrame": 179,
+      "endFrame": 181
+    },
+    {
+      "index": 17,
+      "word": "criado",
+      "startSec": 6.05,
+      "endSec": 6.5125,
+      "startFrame": 182,
+      "endFrame": 195
+    },
+    {
+      "index": 18,
+      "word": "e",
+      "startSec": 6.525,
+      "endSec": 6.5625,
+      "startFrame": 196,
+      "endFrame": 197
+    },
+    {
+      "index": 19,
+      "word": "por",
+      "startSec": 6.575,
+      "endSec": 6.7375,
+      "startFrame": 197,
+      "endFrame": 202
+    },
+    {
+      "index": 20,
+      "word": "que",
+      "startSec": 6.75,
+      "endSec": 6.9125,
+      "startFrame": 202,
+      "endFrame": 207
+    },
+    {
+      "index": 21,
+      "word": "guardar",
+      "startSec": 6.925,
+      "endSec": 7.325,
+      "startFrame": 208,
+      "endFrame": 220
+    },
+    {
+      "index": 22,
+      "word": "papel",
+      "startSec": 7.3375,
+      "endSec": 7.6875,
+      "startFrame": 220,
+      "endFrame": 231
+    },
+    {
+      "index": 23,
+      "word": "parado",
+      "startSec": 7.7,
+      "endSec": 8.1,
+      "startFrame": 231,
+      "endFrame": 243
+    },
+    {
+      "index": 24,
+      "word": "te",
+      "startSec": 8.1125,
+      "endSec": 8.2,
+      "startFrame": 243,
+      "endFrame": 246
+    },
+    {
+      "index": 25,
+      "word": "empobrece",
+      "startSec": 8.2125,
+      "endSec": 8.775,
+      "startFrame": 246,
+      "endFrame": 263
+    },
+    {
+      "index": 26,
+      "word": "em",
+      "startSec": 8.7875,
+      "endSec": 8.8375,
+      "startFrame": 264,
+      "endFrame": 265
+    },
+    {
+      "index": 27,
+      "word": "silêncio",
+      "startSec": 8.85,
+      "endSec": 9.4125,
+      "startFrame": 266,
+      "endFrame": 282
+    },
+    {
+      "index": 28,
+      "word": "Aqui",
+      "startSec": 10.275,
+      "endSec": 10.575,
+      "startFrame": 308,
+      "endFrame": 317
+    },
+    {
+      "index": 29,
+      "word": "na",
+      "startSec": 10.5875,
+      "endSec": 10.725,
+      "startFrame": 318,
+      "endFrame": 322
+    },
+    {
+      "index": 30,
+      "word": "Parte",
+      "startSec": 10.7375,
+      "endSec": 11.0625,
+      "startFrame": 322,
+      "endFrame": 332
+    },
+    {
+      "index": 31,
+      "word": "Dois",
+      "startSec": 11.075,
+      "endSec": 11.425,
+      "startFrame": 332,
+      "endFrame": 343
+    },
+    {
+      "index": 32,
+      "word": "você",
+      "startSec": 11.675,
+      "endSec": 11.9625,
+      "startFrame": 350,
+      "endFrame": 359
+    },
+    {
+      "index": 33,
+      "word": "viu",
+      "startSec": 11.975,
+      "endSec": 12.15,
+      "startFrame": 359,
+      "endFrame": 364
+    },
+    {
+      "index": 34,
+      "word": "como",
+      "startSec": 12.1625,
+      "endSec": 12.3875,
+      "startFrame": 365,
+      "endFrame": 372
+    },
+    {
+      "index": 35,
+      "word": "mudar",
+      "startSec": 12.4,
+      "endSec": 12.7125,
+      "startFrame": 372,
+      "endFrame": 381
+    },
+    {
+      "index": 36,
+      "word": "de",
+      "startSec": 12.725,
+      "endSec": 12.825,
+      "startFrame": 382,
+      "endFrame": 385
+    },
+    {
+      "index": 37,
+      "word": "lado",
+      "startSec": 12.8375,
+      "endSec": 13.2,
+      "startFrame": 385,
+      "endFrame": 396
+    },
+    {
+      "index": 38,
+      "word": "estancar",
+      "startSec": 13.45,
+      "endSec": 13.925,
+      "startFrame": 404,
+      "endFrame": 418
+    },
+    {
+      "index": 39,
+      "word": "o",
+      "startSec": 13.9375,
+      "endSec": 13.975,
+      "startFrame": 418,
+      "endFrame": 419
+    },
+    {
+      "index": 40,
+      "word": "sangramento",
+      "startSec": 13.9875,
+      "endSec": 14.6875,
+      "startFrame": 420,
+      "endFrame": 441
+    },
+    {
+      "index": 41,
+      "word": "montar",
+      "startSec": 14.975,
+      "endSec": 15.35,
+      "startFrame": 449,
+      "endFrame": 460
+    },
+    {
+      "index": 42,
+      "word": "seus",
+      "startSec": 15.3625,
+      "endSec": 15.575,
+      "startFrame": 461,
+      "endFrame": 467
+    },
+    {
+      "index": 43,
+      "word": "três",
+      "startSec": 15.5875,
+      "endSec": 15.8625,
+      "startFrame": 468,
+      "endFrame": 476
+    },
+    {
+      "index": 44,
+      "word": "baldes",
+      "startSec": 15.875,
+      "endSec": 16.3875,
+      "startFrame": 476,
+      "endFrame": 492
+    },
+    {
+      "index": 45,
+      "word": "acumular",
+      "startSec": 16.6625,
+      "endSec": 17.175,
+      "startFrame": 500,
+      "endFrame": 515
+    },
+    {
+      "index": 46,
+      "word": "ativos",
+      "startSec": 17.1875,
+      "endSec": 17.55,
+      "startFrame": 516,
+      "endFrame": 526
+    },
+    {
+      "index": 47,
+      "word": "escassos",
+      "startSec": 17.5625,
+      "endSec": 18.125,
+      "startFrame": 527,
+      "endFrame": 544
+    },
+    {
+      "index": 48,
+      "word": "e",
+      "startSec": 18.1375,
+      "endSec": 18.2375,
+      "startFrame": 544,
+      "endFrame": 547
+    },
+    {
+      "index": 49,
+      "word": "deixar",
+      "startSec": 18.25,
+      "endSec": 18.6375,
+      "startFrame": 548,
+      "endFrame": 559
+    },
+    {
+      "index": 50,
+      "word": "o",
+      "startSec": 18.65,
+      "endSec": 18.7125,
+      "startFrame": 560,
+      "endFrame": 561
+    },
+    {
+      "index": 51,
+      "word": "tempo",
+      "startSec": 18.725,
+      "endSec": 19.0625,
+      "startFrame": 562,
+      "endFrame": 572
+    },
+    {
+      "index": 52,
+      "word": "trabalhar",
+      "startSec": 19.075,
+      "endSec": 19.525,
+      "startFrame": 572,
+      "endFrame": 586
+    },
+    {
+      "index": 53,
+      "word": "por",
+      "startSec": 19.5375,
+      "endSec": 19.7125,
+      "startFrame": 586,
+      "endFrame": 591
+    },
+    {
+      "index": 54,
+      "word": "você",
+      "startSec": 19.725,
+      "endSec": 20.1375,
+      "startFrame": 592,
+      "endFrame": 604
+    },
+    {
+      "index": 55,
+      "word": "Não",
+      "startSec": 21.0,
+      "endSec": 21.3,
+      "startFrame": 630,
+      "endFrame": 639
+    },
+    {
+      "index": 56,
+      "word": "lute",
+      "startSec": 21.3125,
+      "endSec": 21.6125,
+      "startFrame": 639,
+      "endFrame": 648
+    },
+    {
+      "index": 57,
+      "word": "contra",
+      "startSec": 21.625,
+      "endSec": 21.9375,
+      "startFrame": 649,
+      "endFrame": 658
+    },
+    {
+      "index": 58,
+      "word": "a",
+      "startSec": 21.95,
+      "endSec": 21.975,
+      "startFrame": 658,
+      "endFrame": 659
+    },
+    {
+      "index": 59,
+      "word": "máquina",
+      "startSec": 21.9875,
+      "endSec": 22.45,
+      "startFrame": 660,
+      "endFrame": 674
+    },
+    {
+      "index": 60,
+      "word": "use",
+      "startSec": 22.7,
+      "endSec": 22.975,
+      "startFrame": 681,
+      "endFrame": 689
+    },
+    {
+      "index": 61,
+      "word": "a",
+      "startSec": 22.9875,
+      "endSec": 23.05,
+      "startFrame": 690,
+      "endFrame": 692
+    },
+    {
+      "index": 62,
+      "word": "máquina",
+      "startSec": 23.0625,
+      "endSec": 23.55,
+      "startFrame": 692,
+      "endFrame": 706
+    },
+    {
+      "index": 63,
+      "word": "Me",
+      "startSec": 24.4125,
+      "endSec": 24.6,
+      "startFrame": 732,
+      "endFrame": 738
+    },
+    {
+      "index": 64,
+      "word": "conta",
+      "startSec": 24.6125,
+      "endSec": 24.95,
+      "startFrame": 738,
+      "endFrame": 748
+    },
+    {
+      "index": 65,
+      "word": "aqui",
+      "startSec": 24.9625,
+      "endSec": 25.175,
+      "startFrame": 749,
+      "endFrame": 755
+    },
+    {
+      "index": 66,
+      "word": "nos",
+      "startSec": 25.1875,
+      "endSec": 25.325,
+      "startFrame": 756,
+      "endFrame": 760
+    },
+    {
+      "index": 67,
+      "word": "comentários",
+      "startSec": 25.3375,
+      "endSec": 26.075,
+      "startFrame": 760,
+      "endFrame": 782
+    },
+    {
+      "index": 68,
+      "word": "em",
+      "startSec": 26.375,
+      "endSec": 26.5,
+      "startFrame": 791,
+      "endFrame": 795
+    },
+    {
+      "index": 69,
+      "word": "qual",
+      "startSec": 26.5125,
+      "endSec": 26.725,
+      "startFrame": 795,
+      "endFrame": 802
+    },
+    {
+      "index": 70,
+      "word": "dos",
+      "startSec": 26.7375,
+      "endSec": 26.925,
+      "startFrame": 802,
+      "endFrame": 808
+    },
+    {
+      "index": 71,
+      "word": "três",
+      "startSec": 26.9375,
+      "endSec": 27.2,
+      "startFrame": 808,
+      "endFrame": 816
+    },
+    {
+      "index": 72,
+      "word": "baldes",
+      "startSec": 27.2125,
+      "endSec": 27.5875,
+      "startFrame": 816,
+      "endFrame": 828
+    },
+    {
+      "index": 73,
+      "word": "você",
+      "startSec": 27.6,
+      "endSec": 27.875,
+      "startFrame": 828,
+      "endFrame": 836
+    },
+    {
+      "index": 74,
+      "word": "está",
+      "startSec": 27.8875,
+      "endSec": 28.1125,
+      "startFrame": 837,
+      "endFrame": 843
+    },
+    {
+      "index": 75,
+      "word": "hoje",
+      "startSec": 28.125,
+      "endSec": 28.475,
+      "startFrame": 844,
+      "endFrame": 854
+    },
+    {
+      "index": 76,
+      "word": "Segurança",
+      "startSec": 28.75,
+      "endSec": 29.4,
+      "startFrame": 862,
+      "endFrame": 882
+    },
+    {
+      "index": 77,
+      "word": "Proteção",
+      "startSec": 29.6375,
+      "endSec": 30.2875,
+      "startFrame": 889,
+      "endFrame": 909
+    },
+    {
+      "index": 78,
+      "word": "ou",
+      "startSec": 30.3,
+      "endSec": 30.4,
+      "startFrame": 909,
+      "endFrame": 912
+    },
+    {
+      "index": 79,
+      "word": "Multiplicação",
+      "startSec": 30.4125,
+      "endSec": 31.275,
+      "startFrame": 912,
+      "endFrame": 938
+    },
+    {
+      "index": 80,
+      "word": "E",
+      "startSec": 32.1375,
+      "endSec": 32.25,
+      "startFrame": 964,
+      "endFrame": 968
+    },
+    {
+      "index": 81,
+      "word": "se",
+      "startSec": 32.2625,
+      "endSec": 32.425,
+      "startFrame": 968,
+      "endFrame": 973
+    },
+    {
+      "index": 82,
+      "word": "esse",
+      "startSec": 32.4375,
+      "endSec": 32.6625,
+      "startFrame": 973,
+      "endFrame": 980
+    },
+    {
+      "index": 83,
+      "word": "vídeo",
+      "startSec": 32.675,
+      "endSec": 32.9375,
+      "startFrame": 980,
+      "endFrame": 988
+    },
+    {
+      "index": 84,
+      "word": "abriu",
+      "startSec": 32.95,
+      "endSec": 33.2625,
+      "startFrame": 989,
+      "endFrame": 998
+    },
+    {
+      "index": 85,
+      "word": "a",
+      "startSec": 33.275,
+      "endSec": 33.3125,
+      "startFrame": 998,
+      "endFrame": 999
+    },
+    {
+      "index": 86,
+      "word": "sua",
+      "startSec": 33.325,
+      "endSec": 33.5625,
+      "startFrame": 1000,
+      "endFrame": 1007
+    },
+    {
+      "index": 87,
+      "word": "mente",
+      "startSec": 33.575,
+      "endSec": 33.925,
+      "startFrame": 1007,
+      "endFrame": 1018
+    },
+    {
+      "index": 88,
+      "word": "já",
+      "startSec": 34.3125,
+      "endSec": 34.4625,
+      "startFrame": 1029,
+      "endFrame": 1034
+    },
+    {
+      "index": 89,
+      "word": "se",
+      "startSec": 34.475,
+      "endSec": 34.5875,
+      "startFrame": 1034,
+      "endFrame": 1038
+    },
+    {
+      "index": 90,
+      "word": "inscreve",
+      "startSec": 34.6,
+      "endSec": 35.05,
+      "startFrame": 1038,
+      "endFrame": 1052
+    },
+    {
+      "index": 91,
+      "word": "no",
+      "startSec": 35.0625,
+      "endSec": 35.15,
+      "startFrame": 1052,
+      "endFrame": 1054
+    },
+    {
+      "index": 92,
+      "word": "canal",
+      "startSec": 35.1625,
+      "endSec": 35.525,
+      "startFrame": 1055,
+      "endFrame": 1066
+    },
+    {
+      "index": 93,
+      "word": "porque",
+      "startSec": 35.5375,
+      "endSec": 35.825,
+      "startFrame": 1066,
+      "endFrame": 1075
+    },
+    {
+      "index": 94,
+      "word": "no",
+      "startSec": 35.8375,
+      "endSec": 35.9625,
+      "startFrame": 1075,
+      "endFrame": 1079
+    },
+    {
+      "index": 95,
+      "word": "próximo",
+      "startSec": 35.975,
+      "endSec": 36.425,
+      "startFrame": 1079,
+      "endFrame": 1093
+    },
+    {
+      "index": 96,
+      "word": "vídeo",
+      "startSec": 36.4375,
+      "endSec": 36.725,
+      "startFrame": 1093,
+      "endFrame": 1102
+    },
+    {
+      "index": 97,
+      "word": "eu",
+      "startSec": 36.7375,
+      "endSec": 36.7875,
+      "startFrame": 1102,
+      "endFrame": 1104
+    },
+    {
+      "index": 98,
+      "word": "vou",
+      "startSec": 36.8,
+      "endSec": 36.9375,
+      "startFrame": 1104,
+      "endFrame": 1108
+    },
+    {
+      "index": 99,
+      "word": "desenhar",
+      "startSec": 36.95,
+      "endSec": 37.4375,
+      "startFrame": 1108,
+      "endFrame": 1123
+    },
+    {
+      "index": 100,
+      "word": "no",
+      "startSec": 37.45,
+      "endSec": 37.575,
+      "startFrame": 1124,
+      "endFrame": 1127
+    },
+    {
+      "index": 101,
+      "word": "quadro",
+      "startSec": 37.5875,
+      "endSec": 37.925,
+      "startFrame": 1128,
+      "endFrame": 1138
+    },
+    {
+      "index": 102,
+      "word": "o",
+      "startSec": 37.9375,
+      "endSec": 37.9625,
+      "startFrame": 1138,
+      "endFrame": 1139
+    },
+    {
+      "index": 103,
+      "word": "guia",
+      "startSec": 37.975,
+      "endSec": 38.2,
+      "startFrame": 1139,
+      "endFrame": 1146
+    },
+    {
+      "index": 104,
+      "word": "prático",
+      "startSec": 38.2125,
+      "endSec": 38.675,
+      "startFrame": 1146,
+      "endFrame": 1160
+    },
+    {
+      "index": 105,
+      "word": "de",
+      "startSec": 38.6875,
+      "endSec": 38.7625,
+      "startFrame": 1161,
+      "endFrame": 1163
+    },
+    {
+      "index": 106,
+      "word": "como",
+      "startSec": 38.775,
+      "endSec": 39.0,
+      "startFrame": 1163,
+      "endFrame": 1170
+    },
+    {
+      "index": 107,
+      "word": "montar",
+      "startSec": 39.0125,
+      "endSec": 39.425,
+      "startFrame": 1170,
+      "endFrame": 1183
+    },
+    {
+      "index": 108,
+      "word": "sua",
+      "startSec": 39.4375,
+      "endSec": 39.5875,
+      "startFrame": 1183,
+      "endFrame": 1188
+    },
+    {
+      "index": 109,
+      "word": "primeira",
+      "startSec": 39.6,
+      "endSec": 39.9,
+      "startFrame": 1188,
+      "endFrame": 1197
+    },
+    {
+      "index": 110,
+      "word": "carteira",
+      "startSec": 39.9125,
+      "endSec": 40.3875,
+      "startFrame": 1197,
+      "endFrame": 1212
+    },
+    {
+      "index": 111,
+      "word": "do",
+      "startSec": 40.4,
+      "endSec": 40.525,
+      "startFrame": 1212,
+      "endFrame": 1216
+    },
+    {
+      "index": 112,
+      "word": "zero",
+      "startSec": 40.5375,
+      "endSec": 40.8625,
+      "startFrame": 1216,
+      "endFrame": 1226
+    },
+    {
+      "index": 113,
+      "word": "com",
+      "startSec": 40.875,
+      "endSec": 41.0375,
+      "startFrame": 1226,
+      "endFrame": 1231
+    },
+    {
+      "index": 114,
+      "word": "menos",
+      "startSec": 41.05,
+      "endSec": 41.3875,
+      "startFrame": 1232,
+      "endFrame": 1242
+    },
+    {
+      "index": 115,
+      "word": "de",
+      "startSec": 41.4,
+      "endSec": 41.4875,
+      "startFrame": 1242,
+      "endFrame": 1245
+    },
+    {
+      "index": 116,
+      "word": "mil",
+      "startSec": 41.5,
+      "endSec": 41.675,
+      "startFrame": 1245,
+      "endFrame": 1250
+    },
+    {
+      "index": 117,
+      "word": "reais",
+      "startSec": 41.6875,
+      "endSec": 42.2,
+      "startFrame": 1251,
+      "endFrame": 1266
+    },
+    {
+      "index": 118,
+      "word": "Te",
+      "startSec": 43.0625,
+      "endSec": 43.2625,
+      "startFrame": 1292,
+      "endFrame": 1298
+    },
+    {
+      "index": 119,
+      "word": "vejo",
+      "startSec": 43.275,
+      "endSec": 43.6625,
+      "startFrame": 1298,
+      "endFrame": 1310
+    },
+    {
+      "index": 120,
+      "word": "lá",
+      "startSec": 43.675,
+      "endSec": 43.9625,
+      "startFrame": 1310,
+      "endFrame": 1319
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.5125,
+      "startFrame": 3,
+      "endFrame": 75,
+      "text": "Agora você tem o mapa completo nas mãos",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.55,
+          "startFrame": 3,
+          "endFrame": 16
+        },
+        {
+          "index": 1,
+          "word": "você",
+          "startSec": 0.5625,
+          "endSec": 0.8125,
+          "startFrame": 17,
+          "endFrame": 24
+        },
+        {
+          "index": 2,
+          "word": "tem",
+          "startSec": 0.825,
+          "endSec": 0.975,
+          "startFrame": 25,
+          "endFrame": 29
+        },
+        {
+          "index": 3,
+          "word": "o",
+          "startSec": 0.9875,
+          "endSec": 1.0375,
+          "startFrame": 30,
+          "endFrame": 31
+        },
+        {
+          "index": 4,
+          "word": "mapa",
+          "startSec": 1.05,
+          "endSec": 1.325,
+          "startFrame": 32,
+          "endFrame": 40
+        },
+        {
+          "index": 5,
+          "word": "completo",
+          "startSec": 1.3375,
+          "endSec": 1.9,
+          "startFrame": 40,
+          "endFrame": 57
+        },
+        {
+          "index": 6,
+          "word": "nas",
+          "startSec": 1.9125,
+          "endSec": 2.0875,
+          "startFrame": 57,
+          "endFrame": 63
+        },
+        {
+          "index": 7,
+          "word": "mãos",
+          "startSec": 2.1,
+          "endSec": 2.5125,
+          "startFrame": 63,
+          "endFrame": 75
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.375,
+      "endSec": 6.5625,
+      "startFrame": 101,
+      "endFrame": 197,
+      "text": "Na Parte Um você descobriu como o dinheiro é criado e",
+      "words": [
+        {
+          "index": 8,
+          "word": "Na",
+          "startSec": 3.375,
+          "endSec": 3.5875,
+          "startFrame": 101,
+          "endFrame": 108
+        },
+        {
+          "index": 9,
+          "word": "Parte",
+          "startSec": 3.6,
+          "endSec": 3.975,
+          "startFrame": 108,
+          "endFrame": 119
+        },
+        {
+          "index": 10,
+          "word": "Um",
+          "startSec": 3.9875,
+          "endSec": 4.1625,
+          "startFrame": 120,
+          "endFrame": 125
+        },
+        {
+          "index": 11,
+          "word": "você",
+          "startSec": 4.5,
+          "endSec": 4.7625,
+          "startFrame": 135,
+          "endFrame": 143
+        },
+        {
+          "index": 12,
+          "word": "descobriu",
+          "startSec": 4.775,
+          "endSec": 5.325,
+          "startFrame": 143,
+          "endFrame": 160
+        },
+        {
+          "index": 13,
+          "word": "como",
+          "startSec": 5.3375,
+          "endSec": 5.55,
+          "startFrame": 160,
+          "endFrame": 166
+        },
+        {
+          "index": 14,
+          "word": "o",
+          "startSec": 5.5625,
+          "endSec": 5.5875,
+          "startFrame": 167,
+          "endFrame": 168
+        },
+        {
+          "index": 15,
+          "word": "dinheiro",
+          "startSec": 5.6,
+          "endSec": 5.95,
+          "startFrame": 168,
+          "endFrame": 178
+        },
+        {
+          "index": 16,
+          "word": "é",
+          "startSec": 5.9625,
+          "endSec": 6.0375,
+          "startFrame": 179,
+          "endFrame": 181
+        },
+        {
+          "index": 17,
+          "word": "criado",
+          "startSec": 6.05,
+          "endSec": 6.5125,
+          "startFrame": 182,
+          "endFrame": 195
+        },
+        {
+          "index": 18,
+          "word": "e",
+          "startSec": 6.525,
+          "endSec": 6.5625,
+          "startFrame": 196,
+          "endFrame": 197
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.575,
+      "endSec": 9.4125,
+      "startFrame": 197,
+      "endFrame": 282,
+      "text": "por que guardar papel parado te empobrece em silêncio",
+      "words": [
+        {
+          "index": 19,
+          "word": "por",
+          "startSec": 6.575,
+          "endSec": 6.7375,
+          "startFrame": 197,
+          "endFrame": 202
+        },
+        {
+          "index": 20,
+          "word": "que",
+          "startSec": 6.75,
+          "endSec": 6.9125,
+          "startFrame": 202,
+          "endFrame": 207
+        },
+        {
+          "index": 21,
+          "word": "guardar",
+          "startSec": 6.925,
+          "endSec": 7.325,
+          "startFrame": 208,
+          "endFrame": 220
+        },
+        {
+          "index": 22,
+          "word": "papel",
+          "startSec": 7.3375,
+          "endSec": 7.6875,
+          "startFrame": 220,
+          "endFrame": 231
+        },
+        {
+          "index": 23,
+          "word": "parado",
+          "startSec": 7.7,
+          "endSec": 8.1,
+          "startFrame": 231,
+          "endFrame": 243
+        },
+        {
+          "index": 24,
+          "word": "te",
+          "startSec": 8.1125,
+          "endSec": 8.2,
+          "startFrame": 243,
+          "endFrame": 246
+        },
+        {
+          "index": 25,
+          "word": "empobrece",
+          "startSec": 8.2125,
+          "endSec": 8.775,
+          "startFrame": 246,
+          "endFrame": 263
+        },
+        {
+          "index": 26,
+          "word": "em",
+          "startSec": 8.7875,
+          "endSec": 8.8375,
+          "startFrame": 264,
+          "endFrame": 265
+        },
+        {
+          "index": 27,
+          "word": "silêncio",
+          "startSec": 8.85,
+          "endSec": 9.4125,
+          "startFrame": 266,
+          "endFrame": 282
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.275,
+      "endSec": 13.925,
+      "startFrame": 308,
+      "endFrame": 418,
+      "text": "Aqui na Parte Dois você viu como mudar de lado estancar",
+      "words": [
+        {
+          "index": 28,
+          "word": "Aqui",
+          "startSec": 10.275,
+          "endSec": 10.575,
+          "startFrame": 308,
+          "endFrame": 317
+        },
+        {
+          "index": 29,
+          "word": "na",
+          "startSec": 10.5875,
+          "endSec": 10.725,
+          "startFrame": 318,
+          "endFrame": 322
+        },
+        {
+          "index": 30,
+          "word": "Parte",
+          "startSec": 10.7375,
+          "endSec": 11.0625,
+          "startFrame": 322,
+          "endFrame": 332
+        },
+        {
+          "index": 31,
+          "word": "Dois",
+          "startSec": 11.075,
+          "endSec": 11.425,
+          "startFrame": 332,
+          "endFrame": 343
+        },
+        {
+          "index": 32,
+          "word": "você",
+          "startSec": 11.675,
+          "endSec": 11.9625,
+          "startFrame": 350,
+          "endFrame": 359
+        },
+        {
+          "index": 33,
+          "word": "viu",
+          "startSec": 11.975,
+          "endSec": 12.15,
+          "startFrame": 359,
+          "endFrame": 364
+        },
+        {
+          "index": 34,
+          "word": "como",
+          "startSec": 12.1625,
+          "endSec": 12.3875,
+          "startFrame": 365,
+          "endFrame": 372
+        },
+        {
+          "index": 35,
+          "word": "mudar",
+          "startSec": 12.4,
+          "endSec": 12.7125,
+          "startFrame": 372,
+          "endFrame": 381
+        },
+        {
+          "index": 36,
+          "word": "de",
+          "startSec": 12.725,
+          "endSec": 12.825,
+          "startFrame": 382,
+          "endFrame": 385
+        },
+        {
+          "index": 37,
+          "word": "lado",
+          "startSec": 12.8375,
+          "endSec": 13.2,
+          "startFrame": 385,
+          "endFrame": 396
+        },
+        {
+          "index": 38,
+          "word": "estancar",
+          "startSec": 13.45,
+          "endSec": 13.925,
+          "startFrame": 404,
+          "endFrame": 418
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.9375,
+      "endSec": 18.6375,
+      "startFrame": 418,
+      "endFrame": 559,
+      "text": "o sangramento montar seus três baldes acumular ativos escassos e deixar",
+      "words": [
+        {
+          "index": 39,
+          "word": "o",
+          "startSec": 13.9375,
+          "endSec": 13.975,
+          "startFrame": 418,
+          "endFrame": 419
+        },
+        {
+          "index": 40,
+          "word": "sangramento",
+          "startSec": 13.9875,
+          "endSec": 14.6875,
+          "startFrame": 420,
+          "endFrame": 441
+        },
+        {
+          "index": 41,
+          "word": "montar",
+          "startSec": 14.975,
+          "endSec": 15.35,
+          "startFrame": 449,
+          "endFrame": 460
+        },
+        {
+          "index": 42,
+          "word": "seus",
+          "startSec": 15.3625,
+          "endSec": 15.575,
+          "startFrame": 461,
+          "endFrame": 467
+        },
+        {
+          "index": 43,
+          "word": "três",
+          "startSec": 15.5875,
+          "endSec": 15.8625,
+          "startFrame": 468,
+          "endFrame": 476
+        },
+        {
+          "index": 44,
+          "word": "baldes",
+          "startSec": 15.875,
+          "endSec": 16.3875,
+          "startFrame": 476,
+          "endFrame": 492
+        },
+        {
+          "index": 45,
+          "word": "acumular",
+          "startSec": 16.6625,
+          "endSec": 17.175,
+          "startFrame": 500,
+          "endFrame": 515
+        },
+        {
+          "index": 46,
+          "word": "ativos",
+          "startSec": 17.1875,
+          "endSec": 17.55,
+          "startFrame": 516,
+          "endFrame": 526
+        },
+        {
+          "index": 47,
+          "word": "escassos",
+          "startSec": 17.5625,
+          "endSec": 18.125,
+          "startFrame": 527,
+          "endFrame": 544
+        },
+        {
+          "index": 48,
+          "word": "e",
+          "startSec": 18.1375,
+          "endSec": 18.2375,
+          "startFrame": 544,
+          "endFrame": 547
+        },
+        {
+          "index": 49,
+          "word": "deixar",
+          "startSec": 18.25,
+          "endSec": 18.6375,
+          "startFrame": 548,
+          "endFrame": 559
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 18.65,
+      "endSec": 20.1375,
+      "startFrame": 560,
+      "endFrame": 604,
+      "text": "o tempo trabalhar por você",
+      "words": [
+        {
+          "index": 50,
+          "word": "o",
+          "startSec": 18.65,
+          "endSec": 18.7125,
+          "startFrame": 560,
+          "endFrame": 561
+        },
+        {
+          "index": 51,
+          "word": "tempo",
+          "startSec": 18.725,
+          "endSec": 19.0625,
+          "startFrame": 562,
+          "endFrame": 572
+        },
+        {
+          "index": 52,
+          "word": "trabalhar",
+          "startSec": 19.075,
+          "endSec": 19.525,
+          "startFrame": 572,
+          "endFrame": 586
+        },
+        {
+          "index": 53,
+          "word": "por",
+          "startSec": 19.5375,
+          "endSec": 19.7125,
+          "startFrame": 586,
+          "endFrame": 591
+        },
+        {
+          "index": 54,
+          "word": "você",
+          "startSec": 19.725,
+          "endSec": 20.1375,
+          "startFrame": 592,
+          "endFrame": 604
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 21.0,
+      "endSec": 23.55,
+      "startFrame": 630,
+      "endFrame": 706,
+      "text": "Não lute contra a máquina use a máquina",
+      "words": [
+        {
+          "index": 55,
+          "word": "Não",
+          "startSec": 21.0,
+          "endSec": 21.3,
+          "startFrame": 630,
+          "endFrame": 639
+        },
+        {
+          "index": 56,
+          "word": "lute",
+          "startSec": 21.3125,
+          "endSec": 21.6125,
+          "startFrame": 639,
+          "endFrame": 648
+        },
+        {
+          "index": 57,
+          "word": "contra",
+          "startSec": 21.625,
+          "endSec": 21.9375,
+          "startFrame": 649,
+          "endFrame": 658
+        },
+        {
+          "index": 58,
+          "word": "a",
+          "startSec": 21.95,
+          "endSec": 21.975,
+          "startFrame": 658,
+          "endFrame": 659
+        },
+        {
+          "index": 59,
+          "word": "máquina",
+          "startSec": 21.9875,
+          "endSec": 22.45,
+          "startFrame": 660,
+          "endFrame": 674
+        },
+        {
+          "index": 60,
+          "word": "use",
+          "startSec": 22.7,
+          "endSec": 22.975,
+          "startFrame": 681,
+          "endFrame": 689
+        },
+        {
+          "index": 61,
+          "word": "a",
+          "startSec": 22.9875,
+          "endSec": 23.05,
+          "startFrame": 690,
+          "endFrame": 692
+        },
+        {
+          "index": 62,
+          "word": "máquina",
+          "startSec": 23.0625,
+          "endSec": 23.55,
+          "startFrame": 692,
+          "endFrame": 706
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 24.4125,
+      "endSec": 27.875,
+      "startFrame": 732,
+      "endFrame": 836,
+      "text": "Me conta aqui nos comentários em qual dos três baldes você",
+      "words": [
+        {
+          "index": 63,
+          "word": "Me",
+          "startSec": 24.4125,
+          "endSec": 24.6,
+          "startFrame": 732,
+          "endFrame": 738
+        },
+        {
+          "index": 64,
+          "word": "conta",
+          "startSec": 24.6125,
+          "endSec": 24.95,
+          "startFrame": 738,
+          "endFrame": 748
+        },
+        {
+          "index": 65,
+          "word": "aqui",
+          "startSec": 24.9625,
+          "endSec": 25.175,
+          "startFrame": 749,
+          "endFrame": 755
+        },
+        {
+          "index": 66,
+          "word": "nos",
+          "startSec": 25.1875,
+          "endSec": 25.325,
+          "startFrame": 756,
+          "endFrame": 760
+        },
+        {
+          "index": 67,
+          "word": "comentários",
+          "startSec": 25.3375,
+          "endSec": 26.075,
+          "startFrame": 760,
+          "endFrame": 782
+        },
+        {
+          "index": 68,
+          "word": "em",
+          "startSec": 26.375,
+          "endSec": 26.5,
+          "startFrame": 791,
+          "endFrame": 795
+        },
+        {
+          "index": 69,
+          "word": "qual",
+          "startSec": 26.5125,
+          "endSec": 26.725,
+          "startFrame": 795,
+          "endFrame": 802
+        },
+        {
+          "index": 70,
+          "word": "dos",
+          "startSec": 26.7375,
+          "endSec": 26.925,
+          "startFrame": 802,
+          "endFrame": 808
+        },
+        {
+          "index": 71,
+          "word": "três",
+          "startSec": 26.9375,
+          "endSec": 27.2,
+          "startFrame": 808,
+          "endFrame": 816
+        },
+        {
+          "index": 72,
+          "word": "baldes",
+          "startSec": 27.2125,
+          "endSec": 27.5875,
+          "startFrame": 816,
+          "endFrame": 828
+        },
+        {
+          "index": 73,
+          "word": "você",
+          "startSec": 27.6,
+          "endSec": 27.875,
+          "startFrame": 828,
+          "endFrame": 836
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 27.8875,
+      "endSec": 31.275,
+      "startFrame": 837,
+      "endFrame": 938,
+      "text": "está hoje Segurança Proteção ou Multiplicação",
+      "words": [
+        {
+          "index": 74,
+          "word": "está",
+          "startSec": 27.8875,
+          "endSec": 28.1125,
+          "startFrame": 837,
+          "endFrame": 843
+        },
+        {
+          "index": 75,
+          "word": "hoje",
+          "startSec": 28.125,
+          "endSec": 28.475,
+          "startFrame": 844,
+          "endFrame": 854
+        },
+        {
+          "index": 76,
+          "word": "Segurança",
+          "startSec": 28.75,
+          "endSec": 29.4,
+          "startFrame": 862,
+          "endFrame": 882
+        },
+        {
+          "index": 77,
+          "word": "Proteção",
+          "startSec": 29.6375,
+          "endSec": 30.2875,
+          "startFrame": 889,
+          "endFrame": 909
+        },
+        {
+          "index": 78,
+          "word": "ou",
+          "startSec": 30.3,
+          "endSec": 30.4,
+          "startFrame": 909,
+          "endFrame": 912
+        },
+        {
+          "index": 79,
+          "word": "Multiplicação",
+          "startSec": 30.4125,
+          "endSec": 31.275,
+          "startFrame": 912,
+          "endFrame": 938
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 32.1375,
+      "endSec": 33.925,
+      "startFrame": 964,
+      "endFrame": 1018,
+      "text": "E se esse vídeo abriu a sua mente",
+      "words": [
+        {
+          "index": 80,
+          "word": "E",
+          "startSec": 32.1375,
+          "endSec": 32.25,
+          "startFrame": 964,
+          "endFrame": 968
+        },
+        {
+          "index": 81,
+          "word": "se",
+          "startSec": 32.2625,
+          "endSec": 32.425,
+          "startFrame": 968,
+          "endFrame": 973
+        },
+        {
+          "index": 82,
+          "word": "esse",
+          "startSec": 32.4375,
+          "endSec": 32.6625,
+          "startFrame": 973,
+          "endFrame": 980
+        },
+        {
+          "index": 83,
+          "word": "vídeo",
+          "startSec": 32.675,
+          "endSec": 32.9375,
+          "startFrame": 980,
+          "endFrame": 988
+        },
+        {
+          "index": 84,
+          "word": "abriu",
+          "startSec": 32.95,
+          "endSec": 33.2625,
+          "startFrame": 989,
+          "endFrame": 998
+        },
+        {
+          "index": 85,
+          "word": "a",
+          "startSec": 33.275,
+          "endSec": 33.3125,
+          "startFrame": 998,
+          "endFrame": 999
+        },
+        {
+          "index": 86,
+          "word": "sua",
+          "startSec": 33.325,
+          "endSec": 33.5625,
+          "startFrame": 1000,
+          "endFrame": 1007
+        },
+        {
+          "index": 87,
+          "word": "mente",
+          "startSec": 33.575,
+          "endSec": 33.925,
+          "startFrame": 1007,
+          "endFrame": 1018
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 34.3125,
+      "endSec": 36.9375,
+      "startFrame": 1029,
+      "endFrame": 1108,
+      "text": "já se inscreve no canal porque no próximo vídeo eu vou",
+      "words": [
+        {
+          "index": 88,
+          "word": "já",
+          "startSec": 34.3125,
+          "endSec": 34.4625,
+          "startFrame": 1029,
+          "endFrame": 1034
+        },
+        {
+          "index": 89,
+          "word": "se",
+          "startSec": 34.475,
+          "endSec": 34.5875,
+          "startFrame": 1034,
+          "endFrame": 1038
+        },
+        {
+          "index": 90,
+          "word": "inscreve",
+          "startSec": 34.6,
+          "endSec": 35.05,
+          "startFrame": 1038,
+          "endFrame": 1052
+        },
+        {
+          "index": 91,
+          "word": "no",
+          "startSec": 35.0625,
+          "endSec": 35.15,
+          "startFrame": 1052,
+          "endFrame": 1054
+        },
+        {
+          "index": 92,
+          "word": "canal",
+          "startSec": 35.1625,
+          "endSec": 35.525,
+          "startFrame": 1055,
+          "endFrame": 1066
+        },
+        {
+          "index": 93,
+          "word": "porque",
+          "startSec": 35.5375,
+          "endSec": 35.825,
+          "startFrame": 1066,
+          "endFrame": 1075
+        },
+        {
+          "index": 94,
+          "word": "no",
+          "startSec": 35.8375,
+          "endSec": 35.9625,
+          "startFrame": 1075,
+          "endFrame": 1079
+        },
+        {
+          "index": 95,
+          "word": "próximo",
+          "startSec": 35.975,
+          "endSec": 36.425,
+          "startFrame": 1079,
+          "endFrame": 1093
+        },
+        {
+          "index": 96,
+          "word": "vídeo",
+          "startSec": 36.4375,
+          "endSec": 36.725,
+          "startFrame": 1093,
+          "endFrame": 1102
+        },
+        {
+          "index": 97,
+          "word": "eu",
+          "startSec": 36.7375,
+          "endSec": 36.7875,
+          "startFrame": 1102,
+          "endFrame": 1104
+        },
+        {
+          "index": 98,
+          "word": "vou",
+          "startSec": 36.8,
+          "endSec": 36.9375,
+          "startFrame": 1104,
+          "endFrame": 1108
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 36.95,
+      "endSec": 39.9,
+      "startFrame": 1108,
+      "endFrame": 1197,
+      "text": "desenhar no quadro o guia prático de como montar sua primeira",
+      "words": [
+        {
+          "index": 99,
+          "word": "desenhar",
+          "startSec": 36.95,
+          "endSec": 37.4375,
+          "startFrame": 1108,
+          "endFrame": 1123
+        },
+        {
+          "index": 100,
+          "word": "no",
+          "startSec": 37.45,
+          "endSec": 37.575,
+          "startFrame": 1124,
+          "endFrame": 1127
+        },
+        {
+          "index": 101,
+          "word": "quadro",
+          "startSec": 37.5875,
+          "endSec": 37.925,
+          "startFrame": 1128,
+          "endFrame": 1138
+        },
+        {
+          "index": 102,
+          "word": "o",
+          "startSec": 37.9375,
+          "endSec": 37.9625,
+          "startFrame": 1138,
+          "endFrame": 1139
+        },
+        {
+          "index": 103,
+          "word": "guia",
+          "startSec": 37.975,
+          "endSec": 38.2,
+          "startFrame": 1139,
+          "endFrame": 1146
+        },
+        {
+          "index": 104,
+          "word": "prático",
+          "startSec": 38.2125,
+          "endSec": 38.675,
+          "startFrame": 1146,
+          "endFrame": 1160
+        },
+        {
+          "index": 105,
+          "word": "de",
+          "startSec": 38.6875,
+          "endSec": 38.7625,
+          "startFrame": 1161,
+          "endFrame": 1163
+        },
+        {
+          "index": 106,
+          "word": "como",
+          "startSec": 38.775,
+          "endSec": 39.0,
+          "startFrame": 1163,
+          "endFrame": 1170
+        },
+        {
+          "index": 107,
+          "word": "montar",
+          "startSec": 39.0125,
+          "endSec": 39.425,
+          "startFrame": 1170,
+          "endFrame": 1183
+        },
+        {
+          "index": 108,
+          "word": "sua",
+          "startSec": 39.4375,
+          "endSec": 39.5875,
+          "startFrame": 1183,
+          "endFrame": 1188
+        },
+        {
+          "index": 109,
+          "word": "primeira",
+          "startSec": 39.6,
+          "endSec": 39.9,
+          "startFrame": 1188,
+          "endFrame": 1197
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 39.9125,
+      "endSec": 42.2,
+      "startFrame": 1197,
+      "endFrame": 1266,
+      "text": "carteira do zero com menos de mil reais",
+      "words": [
+        {
+          "index": 110,
+          "word": "carteira",
+          "startSec": 39.9125,
+          "endSec": 40.3875,
+          "startFrame": 1197,
+          "endFrame": 1212
+        },
+        {
+          "index": 111,
+          "word": "do",
+          "startSec": 40.4,
+          "endSec": 40.525,
+          "startFrame": 1212,
+          "endFrame": 1216
+        },
+        {
+          "index": 112,
+          "word": "zero",
+          "startSec": 40.5375,
+          "endSec": 40.8625,
+          "startFrame": 1216,
+          "endFrame": 1226
+        },
+        {
+          "index": 113,
+          "word": "com",
+          "startSec": 40.875,
+          "endSec": 41.0375,
+          "startFrame": 1226,
+          "endFrame": 1231
+        },
+        {
+          "index": 114,
+          "word": "menos",
+          "startSec": 41.05,
+          "endSec": 41.3875,
+          "startFrame": 1232,
+          "endFrame": 1242
+        },
+        {
+          "index": 115,
+          "word": "de",
+          "startSec": 41.4,
+          "endSec": 41.4875,
+          "startFrame": 1242,
+          "endFrame": 1245
+        },
+        {
+          "index": 116,
+          "word": "mil",
+          "startSec": 41.5,
+          "endSec": 41.675,
+          "startFrame": 1245,
+          "endFrame": 1250
+        },
+        {
+          "index": 117,
+          "word": "reais",
+          "startSec": 41.6875,
+          "endSec": 42.2,
+          "startFrame": 1251,
+          "endFrame": 1266
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 43.0625,
+      "endSec": 43.9625,
+      "startFrame": 1292,
+      "endFrame": 1319,
+      "text": "Te vejo lá",
+      "words": [
+        {
+          "index": 118,
+          "word": "Te",
+          "startSec": 43.0625,
+          "endSec": 43.2625,
+          "startFrame": 1292,
+          "endFrame": 1298
+        },
+        {
+          "index": 119,
+          "word": "vejo",
+          "startSec": 43.275,
+          "endSec": 43.6625,
+          "startFrame": 1298,
+          "endFrame": 1310
+        },
+        {
+          "index": 120,
+          "word": "lá",
+          "startSec": 43.675,
+          "endSec": 43.9625,
+          "startFrame": 1310,
+          "endFrame": 1319
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

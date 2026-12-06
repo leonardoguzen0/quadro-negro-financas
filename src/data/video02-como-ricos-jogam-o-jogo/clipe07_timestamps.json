@@ -1,0 +1,1922 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe07",
+  "slug": "clipe07",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe07.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 42.384,
+  "durationSeconds": 43.034,
+  "durationInFrames": 1291,
+  "text": "E quais são os ativos que realmente vencem a máquina no longo prazo? O primeiro grande pilar são negócios produtivos — seja a sua própria empresa ou ações de empresas sólidas na bolsa. Pensa comigo: se a inflação sobe dez por cento este ano, o que acontece com o preço da energia elétrica, do banco, do supermercado ou do remédio? As empresas simplesmente repassam o aumento para o preço final. O consumidor reclama, mas continua comprando. O lucro da empresa acompanha a inflação naturalmente. Quando você é dono de uma fatia dessas empresas, você deixa de ser apenas quem paga o aumento e passa a ser quem recebe os dividendos desse repasse.",
+  "words": [
+    {
+      "index": 0,
+      "word": "E",
+      "startSec": 0.1,
+      "endSec": 0.2125,
+      "startFrame": 3,
+      "endFrame": 6
+    },
+    {
+      "index": 1,
+      "word": "quais",
+      "startSec": 0.225,
+      "endSec": 0.5375,
+      "startFrame": 7,
+      "endFrame": 16
+    },
+    {
+      "index": 2,
+      "word": "são",
+      "startSec": 0.55,
+      "endSec": 0.725,
+      "startFrame": 16,
+      "endFrame": 22
+    },
+    {
+      "index": 3,
+      "word": "os",
+      "startSec": 0.7375,
+      "endSec": 0.7875,
+      "startFrame": 22,
+      "endFrame": 24
+    },
+    {
+      "index": 4,
+      "word": "ativos",
+      "startSec": 0.8,
+      "endSec": 1.3625,
+      "startFrame": 24,
+      "endFrame": 41
+    },
+    {
+      "index": 5,
+      "word": "que",
+      "startSec": 1.375,
+      "endSec": 1.4875,
+      "startFrame": 41,
+      "endFrame": 45
+    },
+    {
+      "index": 6,
+      "word": "realmente",
+      "startSec": 1.5,
+      "endSec": 2.1,
+      "startFrame": 45,
+      "endFrame": 63
+    },
+    {
+      "index": 7,
+      "word": "vencem",
+      "startSec": 2.1125,
+      "endSec": 2.55,
+      "startFrame": 63,
+      "endFrame": 76
+    },
+    {
+      "index": 8,
+      "word": "a",
+      "startSec": 2.5625,
+      "endSec": 2.625,
+      "startFrame": 77,
+      "endFrame": 79
+    },
+    {
+      "index": 9,
+      "word": "máquina",
+      "startSec": 2.6375,
+      "endSec": 3.025,
+      "startFrame": 79,
+      "endFrame": 91
+    },
+    {
+      "index": 10,
+      "word": "no",
+      "startSec": 3.0375,
+      "endSec": 3.125,
+      "startFrame": 91,
+      "endFrame": 94
+    },
+    {
+      "index": 11,
+      "word": "longo",
+      "startSec": 3.1375,
+      "endSec": 3.45,
+      "startFrame": 94,
+      "endFrame": 104
+    },
+    {
+      "index": 12,
+      "word": "prazo",
+      "startSec": 3.4625,
+      "endSec": 3.8625,
+      "startFrame": 104,
+      "endFrame": 116
+    },
+    {
+      "index": 13,
+      "word": "O",
+      "startSec": 4.725,
+      "endSec": 4.85,
+      "startFrame": 142,
+      "endFrame": 146
+    },
+    {
+      "index": 14,
+      "word": "primeiro",
+      "startSec": 4.8625,
+      "endSec": 5.1875,
+      "startFrame": 146,
+      "endFrame": 156
+    },
+    {
+      "index": 15,
+      "word": "grande",
+      "startSec": 5.2,
+      "endSec": 5.55,
+      "startFrame": 156,
+      "endFrame": 166
+    },
+    {
+      "index": 16,
+      "word": "pilar",
+      "startSec": 5.5625,
+      "endSec": 5.9125,
+      "startFrame": 167,
+      "endFrame": 177
+    },
+    {
+      "index": 17,
+      "word": "são",
+      "startSec": 5.925,
+      "endSec": 6.0625,
+      "startFrame": 178,
+      "endFrame": 182
+    },
+    {
+      "index": 18,
+      "word": "negócios",
+      "startSec": 6.075,
+      "endSec": 6.5875,
+      "startFrame": 182,
+      "endFrame": 198
+    },
+    {
+      "index": 19,
+      "word": "produtivos",
+      "startSec": 6.6,
+      "endSec": 7.35,
+      "startFrame": 198,
+      "endFrame": 220
+    },
+    {
+      "index": 20,
+      "word": "seja",
+      "startSec": 7.65,
+      "endSec": 7.9125,
+      "startFrame": 230,
+      "endFrame": 237
+    },
+    {
+      "index": 21,
+      "word": "a",
+      "startSec": 7.925,
+      "endSec": 7.95,
+      "startFrame": 238,
+      "endFrame": 239
+    },
+    {
+      "index": 22,
+      "word": "sua",
+      "startSec": 7.9625,
+      "endSec": 8.175,
+      "startFrame": 239,
+      "endFrame": 245
+    },
+    {
+      "index": 23,
+      "word": "própria",
+      "startSec": 8.1875,
+      "endSec": 8.5125,
+      "startFrame": 246,
+      "endFrame": 255
+    },
+    {
+      "index": 24,
+      "word": "empresa",
+      "startSec": 8.525,
+      "endSec": 8.95,
+      "startFrame": 256,
+      "endFrame": 268
+    },
+    {
+      "index": 25,
+      "word": "ou",
+      "startSec": 8.9625,
+      "endSec": 9.0625,
+      "startFrame": 269,
+      "endFrame": 272
+    },
+    {
+      "index": 26,
+      "word": "ações",
+      "startSec": 9.075,
+      "endSec": 9.4375,
+      "startFrame": 272,
+      "endFrame": 283
+    },
+    {
+      "index": 27,
+      "word": "de",
+      "startSec": 9.45,
+      "endSec": 9.5125,
+      "startFrame": 284,
+      "endFrame": 285
+    },
+    {
+      "index": 28,
+      "word": "empresas",
+      "startSec": 9.525,
+      "endSec": 10.0125,
+      "startFrame": 286,
+      "endFrame": 300
+    },
+    {
+      "index": 29,
+      "word": "sólidas",
+      "startSec": 10.025,
+      "endSec": 10.4625,
+      "startFrame": 301,
+      "endFrame": 314
+    },
+    {
+      "index": 30,
+      "word": "na",
+      "startSec": 10.475,
+      "endSec": 10.575,
+      "startFrame": 314,
+      "endFrame": 317
+    },
+    {
+      "index": 31,
+      "word": "bolsa",
+      "startSec": 10.5875,
+      "endSec": 11.025,
+      "startFrame": 318,
+      "endFrame": 331
+    },
+    {
+      "index": 32,
+      "word": "Pensa",
+      "startSec": 11.8875,
+      "endSec": 12.2375,
+      "startFrame": 357,
+      "endFrame": 367
+    },
+    {
+      "index": 33,
+      "word": "comigo",
+      "startSec": 12.25,
+      "endSec": 12.65,
+      "startFrame": 368,
+      "endFrame": 380
+    },
+    {
+      "index": 34,
+      "word": "se",
+      "startSec": 13.0,
+      "endSec": 13.125,
+      "startFrame": 390,
+      "endFrame": 394
+    },
+    {
+      "index": 35,
+      "word": "a",
+      "startSec": 13.1375,
+      "endSec": 13.1625,
+      "startFrame": 394,
+      "endFrame": 395
+    },
+    {
+      "index": 36,
+      "word": "inflação",
+      "startSec": 13.175,
+      "endSec": 13.7375,
+      "startFrame": 395,
+      "endFrame": 412
+    },
+    {
+      "index": 37,
+      "word": "sobe",
+      "startSec": 13.75,
+      "endSec": 14.0875,
+      "startFrame": 412,
+      "endFrame": 423
+    },
+    {
+      "index": 38,
+      "word": "dez",
+      "startSec": 14.1,
+      "endSec": 14.325,
+      "startFrame": 423,
+      "endFrame": 430
+    },
+    {
+      "index": 39,
+      "word": "por",
+      "startSec": 14.3375,
+      "endSec": 14.4875,
+      "startFrame": 430,
+      "endFrame": 435
+    },
+    {
+      "index": 40,
+      "word": "cento",
+      "startSec": 14.5,
+      "endSec": 14.8375,
+      "startFrame": 435,
+      "endFrame": 445
+    },
+    {
+      "index": 41,
+      "word": "este",
+      "startSec": 14.85,
+      "endSec": 15.0625,
+      "startFrame": 446,
+      "endFrame": 452
+    },
+    {
+      "index": 42,
+      "word": "ano",
+      "startSec": 15.075,
+      "endSec": 15.3375,
+      "startFrame": 452,
+      "endFrame": 460
+    },
+    {
+      "index": 43,
+      "word": "o",
+      "startSec": 15.6375,
+      "endSec": 15.725,
+      "startFrame": 469,
+      "endFrame": 472
+    },
+    {
+      "index": 44,
+      "word": "que",
+      "startSec": 15.7375,
+      "endSec": 15.8625,
+      "startFrame": 472,
+      "endFrame": 476
+    },
+    {
+      "index": 45,
+      "word": "acontece",
+      "startSec": 15.875,
+      "endSec": 16.525,
+      "startFrame": 476,
+      "endFrame": 496
+    },
+    {
+      "index": 46,
+      "word": "com",
+      "startSec": 16.5375,
+      "endSec": 16.675,
+      "startFrame": 496,
+      "endFrame": 500
+    },
+    {
+      "index": 47,
+      "word": "o",
+      "startSec": 16.6875,
+      "endSec": 16.7375,
+      "startFrame": 501,
+      "endFrame": 502
+    },
+    {
+      "index": 48,
+      "word": "preço",
+      "startSec": 16.75,
+      "endSec": 17.0875,
+      "startFrame": 502,
+      "endFrame": 513
+    },
+    {
+      "index": 49,
+      "word": "da",
+      "startSec": 17.1,
+      "endSec": 17.175,
+      "startFrame": 513,
+      "endFrame": 515
+    },
+    {
+      "index": 50,
+      "word": "energia",
+      "startSec": 17.1875,
+      "endSec": 17.5625,
+      "startFrame": 516,
+      "endFrame": 527
+    },
+    {
+      "index": 51,
+      "word": "elétrica",
+      "startSec": 17.575,
+      "endSec": 18.0875,
+      "startFrame": 527,
+      "endFrame": 543
+    },
+    {
+      "index": 52,
+      "word": "do",
+      "startSec": 18.35,
+      "endSec": 18.525,
+      "startFrame": 550,
+      "endFrame": 556
+    },
+    {
+      "index": 53,
+      "word": "banco",
+      "startSec": 18.5375,
+      "endSec": 18.9375,
+      "startFrame": 556,
+      "endFrame": 568
+    },
+    {
+      "index": 54,
+      "word": "do",
+      "startSec": 19.2375,
+      "endSec": 19.3875,
+      "startFrame": 577,
+      "endFrame": 582
+    },
+    {
+      "index": 55,
+      "word": "supermercado",
+      "startSec": 19.4,
+      "endSec": 20.225,
+      "startFrame": 582,
+      "endFrame": 607
+    },
+    {
+      "index": 56,
+      "word": "ou",
+      "startSec": 20.2375,
+      "endSec": 20.35,
+      "startFrame": 607,
+      "endFrame": 610
+    },
+    {
+      "index": 57,
+      "word": "do",
+      "startSec": 20.3625,
+      "endSec": 20.4625,
+      "startFrame": 611,
+      "endFrame": 614
+    },
+    {
+      "index": 58,
+      "word": "remédio",
+      "startSec": 20.475,
+      "endSec": 20.9875,
+      "startFrame": 614,
+      "endFrame": 630
+    },
+    {
+      "index": 59,
+      "word": "As",
+      "startSec": 21.85,
+      "endSec": 21.9875,
+      "startFrame": 656,
+      "endFrame": 660
+    },
+    {
+      "index": 60,
+      "word": "empresas",
+      "startSec": 22.0,
+      "endSec": 22.6,
+      "startFrame": 660,
+      "endFrame": 678
+    },
+    {
+      "index": 61,
+      "word": "simplesmente",
+      "startSec": 22.6125,
+      "endSec": 23.35,
+      "startFrame": 678,
+      "endFrame": 700
+    },
+    {
+      "index": 62,
+      "word": "repassam",
+      "startSec": 23.3625,
+      "endSec": 23.9,
+      "startFrame": 701,
+      "endFrame": 717
+    },
+    {
+      "index": 63,
+      "word": "o",
+      "startSec": 23.9125,
+      "endSec": 23.95,
+      "startFrame": 717,
+      "endFrame": 718
+    },
+    {
+      "index": 64,
+      "word": "aumento",
+      "startSec": 23.9625,
+      "endSec": 24.4,
+      "startFrame": 719,
+      "endFrame": 732
+    },
+    {
+      "index": 65,
+      "word": "para",
+      "startSec": 24.4125,
+      "endSec": 24.575,
+      "startFrame": 732,
+      "endFrame": 737
+    },
+    {
+      "index": 66,
+      "word": "o",
+      "startSec": 24.5875,
+      "endSec": 24.625,
+      "startFrame": 738,
+      "endFrame": 739
+    },
+    {
+      "index": 67,
+      "word": "preço",
+      "startSec": 24.6375,
+      "endSec": 25.0,
+      "startFrame": 739,
+      "endFrame": 750
+    },
+    {
+      "index": 68,
+      "word": "final",
+      "startSec": 25.0125,
+      "endSec": 25.3875,
+      "startFrame": 750,
+      "endFrame": 762
+    },
+    {
+      "index": 69,
+      "word": "O",
+      "startSec": 26.25,
+      "endSec": 26.3625,
+      "startFrame": 788,
+      "endFrame": 791
+    },
+    {
+      "index": 70,
+      "word": "consumidor",
+      "startSec": 26.375,
+      "endSec": 26.975,
+      "startFrame": 791,
+      "endFrame": 809
+    },
+    {
+      "index": 71,
+      "word": "reclama",
+      "startSec": 26.9875,
+      "endSec": 27.4875,
+      "startFrame": 810,
+      "endFrame": 825
+    },
+    {
+      "index": 72,
+      "word": "mas",
+      "startSec": 27.75,
+      "endSec": 27.9125,
+      "startFrame": 832,
+      "endFrame": 837
+    },
+    {
+      "index": 73,
+      "word": "continua",
+      "startSec": 27.925,
+      "endSec": 28.4875,
+      "startFrame": 838,
+      "endFrame": 855
+    },
+    {
+      "index": 74,
+      "word": "comprando",
+      "startSec": 28.5,
+      "endSec": 29.0875,
+      "startFrame": 855,
+      "endFrame": 873
+    },
+    {
+      "index": 75,
+      "word": "O",
+      "startSec": 29.95,
+      "endSec": 30.0625,
+      "startFrame": 898,
+      "endFrame": 902
+    },
+    {
+      "index": 76,
+      "word": "lucro",
+      "startSec": 30.075,
+      "endSec": 30.4625,
+      "startFrame": 902,
+      "endFrame": 914
+    },
+    {
+      "index": 77,
+      "word": "da",
+      "startSec": 30.475,
+      "endSec": 30.55,
+      "startFrame": 914,
+      "endFrame": 916
+    },
+    {
+      "index": 78,
+      "word": "empresa",
+      "startSec": 30.5625,
+      "endSec": 31.0125,
+      "startFrame": 917,
+      "endFrame": 930
+    },
+    {
+      "index": 79,
+      "word": "acompanha",
+      "startSec": 31.025,
+      "endSec": 31.55,
+      "startFrame": 931,
+      "endFrame": 946
+    },
+    {
+      "index": 80,
+      "word": "a",
+      "startSec": 31.5625,
+      "endSec": 31.5875,
+      "startFrame": 947,
+      "endFrame": 948
+    },
+    {
+      "index": 81,
+      "word": "inflação",
+      "startSec": 31.6,
+      "endSec": 32.1,
+      "startFrame": 948,
+      "endFrame": 963
+    },
+    {
+      "index": 82,
+      "word": "naturalmente",
+      "startSec": 32.1125,
+      "endSec": 32.85,
+      "startFrame": 963,
+      "endFrame": 986
+    },
+    {
+      "index": 83,
+      "word": "Quando",
+      "startSec": 33.7125,
+      "endSec": 34.0,
+      "startFrame": 1011,
+      "endFrame": 1020
+    },
+    {
+      "index": 84,
+      "word": "você",
+      "startSec": 34.0125,
+      "endSec": 34.2625,
+      "startFrame": 1020,
+      "endFrame": 1028
+    },
+    {
+      "index": 85,
+      "word": "é",
+      "startSec": 34.275,
+      "endSec": 34.35,
+      "startFrame": 1028,
+      "endFrame": 1030
+    },
+    {
+      "index": 86,
+      "word": "dono",
+      "startSec": 34.3625,
+      "endSec": 34.5875,
+      "startFrame": 1031,
+      "endFrame": 1038
+    },
+    {
+      "index": 87,
+      "word": "de",
+      "startSec": 34.6,
+      "endSec": 34.675,
+      "startFrame": 1038,
+      "endFrame": 1040
+    },
+    {
+      "index": 88,
+      "word": "uma",
+      "startSec": 34.6875,
+      "endSec": 34.825,
+      "startFrame": 1041,
+      "endFrame": 1045
+    },
+    {
+      "index": 89,
+      "word": "fatia",
+      "startSec": 34.8375,
+      "endSec": 35.2,
+      "startFrame": 1045,
+      "endFrame": 1056
+    },
+    {
+      "index": 90,
+      "word": "dessas",
+      "startSec": 35.2125,
+      "endSec": 35.4375,
+      "startFrame": 1056,
+      "endFrame": 1063
+    },
+    {
+      "index": 91,
+      "word": "empresas",
+      "startSec": 35.45,
+      "endSec": 36.1125,
+      "startFrame": 1064,
+      "endFrame": 1083
+    },
+    {
+      "index": 92,
+      "word": "você",
+      "startSec": 36.35,
+      "endSec": 36.65,
+      "startFrame": 1090,
+      "endFrame": 1100
+    },
+    {
+      "index": 93,
+      "word": "deixa",
+      "startSec": 36.6625,
+      "endSec": 36.975,
+      "startFrame": 1100,
+      "endFrame": 1109
+    },
+    {
+      "index": 94,
+      "word": "de",
+      "startSec": 36.9875,
+      "endSec": 37.075,
+      "startFrame": 1110,
+      "endFrame": 1112
+    },
+    {
+      "index": 95,
+      "word": "ser",
+      "startSec": 37.0875,
+      "endSec": 37.2375,
+      "startFrame": 1113,
+      "endFrame": 1117
+    },
+    {
+      "index": 96,
+      "word": "apenas",
+      "startSec": 37.25,
+      "endSec": 37.7,
+      "startFrame": 1118,
+      "endFrame": 1131
+    },
+    {
+      "index": 97,
+      "word": "quem",
+      "startSec": 37.7125,
+      "endSec": 37.95,
+      "startFrame": 1131,
+      "endFrame": 1138
+    },
+    {
+      "index": 98,
+      "word": "paga",
+      "startSec": 37.9625,
+      "endSec": 38.2125,
+      "startFrame": 1139,
+      "endFrame": 1146
+    },
+    {
+      "index": 99,
+      "word": "o",
+      "startSec": 38.225,
+      "endSec": 38.25,
+      "startFrame": 1147,
+      "endFrame": 1148
+    },
+    {
+      "index": 100,
+      "word": "aumento",
+      "startSec": 38.2625,
+      "endSec": 38.6875,
+      "startFrame": 1148,
+      "endFrame": 1161
+    },
+    {
+      "index": 101,
+      "word": "e",
+      "startSec": 38.7,
+      "endSec": 38.75,
+      "startFrame": 1161,
+      "endFrame": 1162
+    },
+    {
+      "index": 102,
+      "word": "passa",
+      "startSec": 38.7625,
+      "endSec": 39.0375,
+      "startFrame": 1163,
+      "endFrame": 1171
+    },
+    {
+      "index": 103,
+      "word": "a",
+      "startSec": 39.05,
+      "endSec": 39.075,
+      "startFrame": 1172,
+      "endFrame": 1173
+    },
+    {
+      "index": 104,
+      "word": "ser",
+      "startSec": 39.0875,
+      "endSec": 39.3,
+      "startFrame": 1173,
+      "endFrame": 1179
+    },
+    {
+      "index": 105,
+      "word": "quem",
+      "startSec": 39.3125,
+      "endSec": 39.5,
+      "startFrame": 1179,
+      "endFrame": 1185
+    },
+    {
+      "index": 106,
+      "word": "recebe",
+      "startSec": 39.5125,
+      "endSec": 39.9375,
+      "startFrame": 1185,
+      "endFrame": 1198
+    },
+    {
+      "index": 107,
+      "word": "os",
+      "startSec": 39.95,
+      "endSec": 40.025,
+      "startFrame": 1198,
+      "endFrame": 1201
+    },
+    {
+      "index": 108,
+      "word": "dividendos",
+      "startSec": 40.0375,
+      "endSec": 40.6,
+      "startFrame": 1201,
+      "endFrame": 1218
+    },
+    {
+      "index": 109,
+      "word": "desse",
+      "startSec": 40.6125,
+      "endSec": 40.9375,
+      "startFrame": 1218,
+      "endFrame": 1228
+    },
+    {
+      "index": 110,
+      "word": "repasse",
+      "startSec": 40.95,
+      "endSec": 41.5125,
+      "startFrame": 1228,
+      "endFrame": 1245
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.125,
+      "startFrame": 3,
+      "endFrame": 94,
+      "text": "E quais são os ativos que realmente vencem a máquina no",
+      "words": [
+        {
+          "index": 0,
+          "word": "E",
+          "startSec": 0.1,
+          "endSec": 0.2125,
+          "startFrame": 3,
+          "endFrame": 6
+        },
+        {
+          "index": 1,
+          "word": "quais",
+          "startSec": 0.225,
+          "endSec": 0.5375,
+          "startFrame": 7,
+          "endFrame": 16
+        },
+        {
+          "index": 2,
+          "word": "são",
+          "startSec": 0.55,
+          "endSec": 0.725,
+          "startFrame": 16,
+          "endFrame": 22
+        },
+        {
+          "index": 3,
+          "word": "os",
+          "startSec": 0.7375,
+          "endSec": 0.7875,
+          "startFrame": 22,
+          "endFrame": 24
+        },
+        {
+          "index": 4,
+          "word": "ativos",
+          "startSec": 0.8,
+          "endSec": 1.3625,
+          "startFrame": 24,
+          "endFrame": 41
+        },
+        {
+          "index": 5,
+          "word": "que",
+          "startSec": 1.375,
+          "endSec": 1.4875,
+          "startFrame": 41,
+          "endFrame": 45
+        },
+        {
+          "index": 6,
+          "word": "realmente",
+          "startSec": 1.5,
+          "endSec": 2.1,
+          "startFrame": 45,
+          "endFrame": 63
+        },
+        {
+          "index": 7,
+          "word": "vencem",
+          "startSec": 2.1125,
+          "endSec": 2.55,
+          "startFrame": 63,
+          "endFrame": 76
+        },
+        {
+          "index": 8,
+          "word": "a",
+          "startSec": 2.5625,
+          "endSec": 2.625,
+          "startFrame": 77,
+          "endFrame": 79
+        },
+        {
+          "index": 9,
+          "word": "máquina",
+          "startSec": 2.6375,
+          "endSec": 3.025,
+          "startFrame": 79,
+          "endFrame": 91
+        },
+        {
+          "index": 10,
+          "word": "no",
+          "startSec": 3.0375,
+          "endSec": 3.125,
+          "startFrame": 91,
+          "endFrame": 94
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.1375,
+      "endSec": 3.8625,
+      "startFrame": 94,
+      "endFrame": 116,
+      "text": "longo prazo",
+      "words": [
+        {
+          "index": 11,
+          "word": "longo",
+          "startSec": 3.1375,
+          "endSec": 3.45,
+          "startFrame": 94,
+          "endFrame": 104
+        },
+        {
+          "index": 12,
+          "word": "prazo",
+          "startSec": 3.4625,
+          "endSec": 3.8625,
+          "startFrame": 104,
+          "endFrame": 116
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 4.725,
+      "endSec": 8.5125,
+      "startFrame": 142,
+      "endFrame": 255,
+      "text": "O primeiro grande pilar são negócios produtivos seja a sua própria",
+      "words": [
+        {
+          "index": 13,
+          "word": "O",
+          "startSec": 4.725,
+          "endSec": 4.85,
+          "startFrame": 142,
+          "endFrame": 146
+        },
+        {
+          "index": 14,
+          "word": "primeiro",
+          "startSec": 4.8625,
+          "endSec": 5.1875,
+          "startFrame": 146,
+          "endFrame": 156
+        },
+        {
+          "index": 15,
+          "word": "grande",
+          "startSec": 5.2,
+          "endSec": 5.55,
+          "startFrame": 156,
+          "endFrame": 166
+        },
+        {
+          "index": 16,
+          "word": "pilar",
+          "startSec": 5.5625,
+          "endSec": 5.9125,
+          "startFrame": 167,
+          "endFrame": 177
+        },
+        {
+          "index": 17,
+          "word": "são",
+          "startSec": 5.925,
+          "endSec": 6.0625,
+          "startFrame": 178,
+          "endFrame": 182
+        },
+        {
+          "index": 18,
+          "word": "negócios",
+          "startSec": 6.075,
+          "endSec": 6.5875,
+          "startFrame": 182,
+          "endFrame": 198
+        },
+        {
+          "index": 19,
+          "word": "produtivos",
+          "startSec": 6.6,
+          "endSec": 7.35,
+          "startFrame": 198,
+          "endFrame": 220
+        },
+        {
+          "index": 20,
+          "word": "seja",
+          "startSec": 7.65,
+          "endSec": 7.9125,
+          "startFrame": 230,
+          "endFrame": 237
+        },
+        {
+          "index": 21,
+          "word": "a",
+          "startSec": 7.925,
+          "endSec": 7.95,
+          "startFrame": 238,
+          "endFrame": 239
+        },
+        {
+          "index": 22,
+          "word": "sua",
+          "startSec": 7.9625,
+          "endSec": 8.175,
+          "startFrame": 239,
+          "endFrame": 245
+        },
+        {
+          "index": 23,
+          "word": "própria",
+          "startSec": 8.1875,
+          "endSec": 8.5125,
+          "startFrame": 246,
+          "endFrame": 255
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.525,
+      "endSec": 11.025,
+      "startFrame": 256,
+      "endFrame": 331,
+      "text": "empresa ou ações de empresas sólidas na bolsa",
+      "words": [
+        {
+          "index": 24,
+          "word": "empresa",
+          "startSec": 8.525,
+          "endSec": 8.95,
+          "startFrame": 256,
+          "endFrame": 268
+        },
+        {
+          "index": 25,
+          "word": "ou",
+          "startSec": 8.9625,
+          "endSec": 9.0625,
+          "startFrame": 269,
+          "endFrame": 272
+        },
+        {
+          "index": 26,
+          "word": "ações",
+          "startSec": 9.075,
+          "endSec": 9.4375,
+          "startFrame": 272,
+          "endFrame": 283
+        },
+        {
+          "index": 27,
+          "word": "de",
+          "startSec": 9.45,
+          "endSec": 9.5125,
+          "startFrame": 284,
+          "endFrame": 285
+        },
+        {
+          "index": 28,
+          "word": "empresas",
+          "startSec": 9.525,
+          "endSec": 10.0125,
+          "startFrame": 286,
+          "endFrame": 300
+        },
+        {
+          "index": 29,
+          "word": "sólidas",
+          "startSec": 10.025,
+          "endSec": 10.4625,
+          "startFrame": 301,
+          "endFrame": 314
+        },
+        {
+          "index": 30,
+          "word": "na",
+          "startSec": 10.475,
+          "endSec": 10.575,
+          "startFrame": 314,
+          "endFrame": 317
+        },
+        {
+          "index": 31,
+          "word": "bolsa",
+          "startSec": 10.5875,
+          "endSec": 11.025,
+          "startFrame": 318,
+          "endFrame": 331
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.8875,
+      "endSec": 15.3375,
+      "startFrame": 357,
+      "endFrame": 460,
+      "text": "Pensa comigo se a inflação sobe dez por cento este ano",
+      "words": [
+        {
+          "index": 32,
+          "word": "Pensa",
+          "startSec": 11.8875,
+          "endSec": 12.2375,
+          "startFrame": 357,
+          "endFrame": 367
+        },
+        {
+          "index": 33,
+          "word": "comigo",
+          "startSec": 12.25,
+          "endSec": 12.65,
+          "startFrame": 368,
+          "endFrame": 380
+        },
+        {
+          "index": 34,
+          "word": "se",
+          "startSec": 13.0,
+          "endSec": 13.125,
+          "startFrame": 390,
+          "endFrame": 394
+        },
+        {
+          "index": 35,
+          "word": "a",
+          "startSec": 13.1375,
+          "endSec": 13.1625,
+          "startFrame": 394,
+          "endFrame": 395
+        },
+        {
+          "index": 36,
+          "word": "inflação",
+          "startSec": 13.175,
+          "endSec": 13.7375,
+          "startFrame": 395,
+          "endFrame": 412
+        },
+        {
+          "index": 37,
+          "word": "sobe",
+          "startSec": 13.75,
+          "endSec": 14.0875,
+          "startFrame": 412,
+          "endFrame": 423
+        },
+        {
+          "index": 38,
+          "word": "dez",
+          "startSec": 14.1,
+          "endSec": 14.325,
+          "startFrame": 423,
+          "endFrame": 430
+        },
+        {
+          "index": 39,
+          "word": "por",
+          "startSec": 14.3375,
+          "endSec": 14.4875,
+          "startFrame": 430,
+          "endFrame": 435
+        },
+        {
+          "index": 40,
+          "word": "cento",
+          "startSec": 14.5,
+          "endSec": 14.8375,
+          "startFrame": 435,
+          "endFrame": 445
+        },
+        {
+          "index": 41,
+          "word": "este",
+          "startSec": 14.85,
+          "endSec": 15.0625,
+          "startFrame": 446,
+          "endFrame": 452
+        },
+        {
+          "index": 42,
+          "word": "ano",
+          "startSec": 15.075,
+          "endSec": 15.3375,
+          "startFrame": 452,
+          "endFrame": 460
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.6375,
+      "endSec": 18.9375,
+      "startFrame": 469,
+      "endFrame": 568,
+      "text": "o que acontece com o preço da energia elétrica do banco",
+      "words": [
+        {
+          "index": 43,
+          "word": "o",
+          "startSec": 15.6375,
+          "endSec": 15.725,
+          "startFrame": 469,
+          "endFrame": 472
+        },
+        {
+          "index": 44,
+          "word": "que",
+          "startSec": 15.7375,
+          "endSec": 15.8625,
+          "startFrame": 472,
+          "endFrame": 476
+        },
+        {
+          "index": 45,
+          "word": "acontece",
+          "startSec": 15.875,
+          "endSec": 16.525,
+          "startFrame": 476,
+          "endFrame": 496
+        },
+        {
+          "index": 46,
+          "word": "com",
+          "startSec": 16.5375,
+          "endSec": 16.675,
+          "startFrame": 496,
+          "endFrame": 500
+        },
+        {
+          "index": 47,
+          "word": "o",
+          "startSec": 16.6875,
+          "endSec": 16.7375,
+          "startFrame": 501,
+          "endFrame": 502
+        },
+        {
+          "index": 48,
+          "word": "preço",
+          "startSec": 16.75,
+          "endSec": 17.0875,
+          "startFrame": 502,
+          "endFrame": 513
+        },
+        {
+          "index": 49,
+          "word": "da",
+          "startSec": 17.1,
+          "endSec": 17.175,
+          "startFrame": 513,
+          "endFrame": 515
+        },
+        {
+          "index": 50,
+          "word": "energia",
+          "startSec": 17.1875,
+          "endSec": 17.5625,
+          "startFrame": 516,
+          "endFrame": 527
+        },
+        {
+          "index": 51,
+          "word": "elétrica",
+          "startSec": 17.575,
+          "endSec": 18.0875,
+          "startFrame": 527,
+          "endFrame": 543
+        },
+        {
+          "index": 52,
+          "word": "do",
+          "startSec": 18.35,
+          "endSec": 18.525,
+          "startFrame": 550,
+          "endFrame": 556
+        },
+        {
+          "index": 53,
+          "word": "banco",
+          "startSec": 18.5375,
+          "endSec": 18.9375,
+          "startFrame": 556,
+          "endFrame": 568
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.2375,
+      "endSec": 20.9875,
+      "startFrame": 577,
+      "endFrame": 630,
+      "text": "do supermercado ou do remédio",
+      "words": [
+        {
+          "index": 54,
+          "word": "do",
+          "startSec": 19.2375,
+          "endSec": 19.3875,
+          "startFrame": 577,
+          "endFrame": 582
+        },
+        {
+          "index": 55,
+          "word": "supermercado",
+          "startSec": 19.4,
+          "endSec": 20.225,
+          "startFrame": 582,
+          "endFrame": 607
+        },
+        {
+          "index": 56,
+          "word": "ou",
+          "startSec": 20.2375,
+          "endSec": 20.35,
+          "startFrame": 607,
+          "endFrame": 610
+        },
+        {
+          "index": 57,
+          "word": "do",
+          "startSec": 20.3625,
+          "endSec": 20.4625,
+          "startFrame": 611,
+          "endFrame": 614
+        },
+        {
+          "index": 58,
+          "word": "remédio",
+          "startSec": 20.475,
+          "endSec": 20.9875,
+          "startFrame": 614,
+          "endFrame": 630
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.85,
+      "endSec": 25.3875,
+      "startFrame": 656,
+      "endFrame": 762,
+      "text": "As empresas simplesmente repassam o aumento para o preço final",
+      "words": [
+        {
+          "index": 59,
+          "word": "As",
+          "startSec": 21.85,
+          "endSec": 21.9875,
+          "startFrame": 656,
+          "endFrame": 660
+        },
+        {
+          "index": 60,
+          "word": "empresas",
+          "startSec": 22.0,
+          "endSec": 22.6,
+          "startFrame": 660,
+          "endFrame": 678
+        },
+        {
+          "index": 61,
+          "word": "simplesmente",
+          "startSec": 22.6125,
+          "endSec": 23.35,
+          "startFrame": 678,
+          "endFrame": 700
+        },
+        {
+          "index": 62,
+          "word": "repassam",
+          "startSec": 23.3625,
+          "endSec": 23.9,
+          "startFrame": 701,
+          "endFrame": 717
+        },
+        {
+          "index": 63,
+          "word": "o",
+          "startSec": 23.9125,
+          "endSec": 23.95,
+          "startFrame": 717,
+          "endFrame": 718
+        },
+        {
+          "index": 64,
+          "word": "aumento",
+          "startSec": 23.9625,
+          "endSec": 24.4,
+          "startFrame": 719,
+          "endFrame": 732
+        },
+        {
+          "index": 65,
+          "word": "para",
+          "startSec": 24.4125,
+          "endSec": 24.575,
+          "startFrame": 732,
+          "endFrame": 737
+        },
+        {
+          "index": 66,
+          "word": "o",
+          "startSec": 24.5875,
+          "endSec": 24.625,
+          "startFrame": 738,
+          "endFrame": 739
+        },
+        {
+          "index": 67,
+          "word": "preço",
+          "startSec": 24.6375,
+          "endSec": 25.0,
+          "startFrame": 739,
+          "endFrame": 750
+        },
+        {
+          "index": 68,
+          "word": "final",
+          "startSec": 25.0125,
+          "endSec": 25.3875,
+          "startFrame": 750,
+          "endFrame": 762
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 26.25,
+      "endSec": 29.0875,
+      "startFrame": 788,
+      "endFrame": 873,
+      "text": "O consumidor reclama mas continua comprando",
+      "words": [
+        {
+          "index": 69,
+          "word": "O",
+          "startSec": 26.25,
+          "endSec": 26.3625,
+          "startFrame": 788,
+          "endFrame": 791
+        },
+        {
+          "index": 70,
+          "word": "consumidor",
+          "startSec": 26.375,
+          "endSec": 26.975,
+          "startFrame": 791,
+          "endFrame": 809
+        },
+        {
+          "index": 71,
+          "word": "reclama",
+          "startSec": 26.9875,
+          "endSec": 27.4875,
+          "startFrame": 810,
+          "endFrame": 825
+        },
+        {
+          "index": 72,
+          "word": "mas",
+          "startSec": 27.75,
+          "endSec": 27.9125,
+          "startFrame": 832,
+          "endFrame": 837
+        },
+        {
+          "index": 73,
+          "word": "continua",
+          "startSec": 27.925,
+          "endSec": 28.4875,
+          "startFrame": 838,
+          "endFrame": 855
+        },
+        {
+          "index": 74,
+          "word": "comprando",
+          "startSec": 28.5,
+          "endSec": 29.0875,
+          "startFrame": 855,
+          "endFrame": 873
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.95,
+      "endSec": 32.85,
+      "startFrame": 898,
+      "endFrame": 986,
+      "text": "O lucro da empresa acompanha a inflação naturalmente",
+      "words": [
+        {
+          "index": 75,
+          "word": "O",
+          "startSec": 29.95,
+          "endSec": 30.0625,
+          "startFrame": 898,
+          "endFrame": 902
+        },
+        {
+          "index": 76,
+          "word": "lucro",
+          "startSec": 30.075,
+          "endSec": 30.4625,
+          "startFrame": 902,
+          "endFrame": 914
+        },
+        {
+          "index": 77,
+          "word": "da",
+          "startSec": 30.475,
+          "endSec": 30.55,
+          "startFrame": 914,
+          "endFrame": 916
+        },
+        {
+          "index": 78,
+          "word": "empresa",
+          "startSec": 30.5625,
+          "endSec": 31.0125,
+          "startFrame": 917,
+          "endFrame": 930
+        },
+        {
+          "index": 79,
+          "word": "acompanha",
+          "startSec": 31.025,
+          "endSec": 31.55,
+          "startFrame": 931,
+          "endFrame": 946
+        },
+        {
+          "index": 80,
+          "word": "a",
+          "startSec": 31.5625,
+          "endSec": 31.5875,
+          "startFrame": 947,
+          "endFrame": 948
+        },
+        {
+          "index": 81,
+          "word": "inflação",
+          "startSec": 31.6,
+          "endSec": 32.1,
+          "startFrame": 948,
+          "endFrame": 963
+        },
+        {
+          "index": 82,
+          "word": "naturalmente",
+          "startSec": 32.1125,
+          "endSec": 32.85,
+          "startFrame": 963,
+          "endFrame": 986
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 33.7125,
+      "endSec": 36.975,
+      "startFrame": 1011,
+      "endFrame": 1109,
+      "text": "Quando você é dono de uma fatia dessas empresas você deixa",
+      "words": [
+        {
+          "index": 83,
+          "word": "Quando",
+          "startSec": 33.7125,
+          "endSec": 34.0,
+          "startFrame": 1011,
+          "endFrame": 1020
+        },
+        {
+          "index": 84,
+          "word": "você",
+          "startSec": 34.0125,
+          "endSec": 34.2625,
+          "startFrame": 1020,
+          "endFrame": 1028
+        },
+        {
+          "index": 85,
+          "word": "é",
+          "startSec": 34.275,
+          "endSec": 34.35,
+          "startFrame": 1028,
+          "endFrame": 1030
+        },
+        {
+          "index": 86,
+          "word": "dono",
+          "startSec": 34.3625,
+          "endSec": 34.5875,
+          "startFrame": 1031,
+          "endFrame": 1038
+        },
+        {
+          "index": 87,
+          "word": "de",
+          "startSec": 34.6,
+          "endSec": 34.675,
+          "startFrame": 1038,
+          "endFrame": 1040
+        },
+        {
+          "index": 88,
+          "word": "uma",
+          "startSec": 34.6875,
+          "endSec": 34.825,
+          "startFrame": 1041,
+          "endFrame": 1045
+        },
+        {
+          "index": 89,
+          "word": "fatia",
+          "startSec": 34.8375,
+          "endSec": 35.2,
+          "startFrame": 1045,
+          "endFrame": 1056
+        },
+        {
+          "index": 90,
+          "word": "dessas",
+          "startSec": 35.2125,
+          "endSec": 35.4375,
+          "startFrame": 1056,
+          "endFrame": 1063
+        },
+        {
+          "index": 91,
+          "word": "empresas",
+          "startSec": 35.45,
+          "endSec": 36.1125,
+          "startFrame": 1064,
+          "endFrame": 1083
+        },
+        {
+          "index": 92,
+          "word": "você",
+          "startSec": 36.35,
+          "endSec": 36.65,
+          "startFrame": 1090,
+          "endFrame": 1100
+        },
+        {
+          "index": 93,
+          "word": "deixa",
+          "startSec": 36.6625,
+          "endSec": 36.975,
+          "startFrame": 1100,
+          "endFrame": 1109
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 36.9875,
+      "endSec": 39.3,
+      "startFrame": 1110,
+      "endFrame": 1179,
+      "text": "de ser apenas quem paga o aumento e passa a ser",
+      "words": [
+        {
+          "index": 94,
+          "word": "de",
+          "startSec": 36.9875,
+          "endSec": 37.075,
+          "startFrame": 1110,
+          "endFrame": 1112
+        },
+        {
+          "index": 95,
+          "word": "ser",
+          "startSec": 37.0875,
+          "endSec": 37.2375,
+          "startFrame": 1113,
+          "endFrame": 1117
+        },
+        {
+          "index": 96,
+          "word": "apenas",
+          "startSec": 37.25,
+          "endSec": 37.7,
+          "startFrame": 1118,
+          "endFrame": 1131
+        },
+        {
+          "index": 97,
+          "word": "quem",
+          "startSec": 37.7125,
+          "endSec": 37.95,
+          "startFrame": 1131,
+          "endFrame": 1138
+        },
+        {
+          "index": 98,
+          "word": "paga",
+          "startSec": 37.9625,
+          "endSec": 38.2125,
+          "startFrame": 1139,
+          "endFrame": 1146
+        },
+        {
+          "index": 99,
+          "word": "o",
+          "startSec": 38.225,
+          "endSec": 38.25,
+          "startFrame": 1147,
+          "endFrame": 1148
+        },
+        {
+          "index": 100,
+          "word": "aumento",
+          "startSec": 38.2625,
+          "endSec": 38.6875,
+          "startFrame": 1148,
+          "endFrame": 1161
+        },
+        {
+          "index": 101,
+          "word": "e",
+          "startSec": 38.7,
+          "endSec": 38.75,
+          "startFrame": 1161,
+          "endFrame": 1162
+        },
+        {
+          "index": 102,
+          "word": "passa",
+          "startSec": 38.7625,
+          "endSec": 39.0375,
+          "startFrame": 1163,
+          "endFrame": 1171
+        },
+        {
+          "index": 103,
+          "word": "a",
+          "startSec": 39.05,
+          "endSec": 39.075,
+          "startFrame": 1172,
+          "endFrame": 1173
+        },
+        {
+          "index": 104,
+          "word": "ser",
+          "startSec": 39.0875,
+          "endSec": 39.3,
+          "startFrame": 1173,
+          "endFrame": 1179
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 39.3125,
+      "endSec": 41.5125,
+      "startFrame": 1179,
+      "endFrame": 1245,
+      "text": "quem recebe os dividendos desse repasse",
+      "words": [
+        {
+          "index": 105,
+          "word": "quem",
+          "startSec": 39.3125,
+          "endSec": 39.5,
+          "startFrame": 1179,
+          "endFrame": 1185
+        },
+        {
+          "index": 106,
+          "word": "recebe",
+          "startSec": 39.5125,
+          "endSec": 39.9375,
+          "startFrame": 1185,
+          "endFrame": 1198
+        },
+        {
+          "index": 107,
+          "word": "os",
+          "startSec": 39.95,
+          "endSec": 40.025,
+          "startFrame": 1198,
+          "endFrame": 1201
+        },
+        {
+          "index": 108,
+          "word": "dividendos",
+          "startSec": 40.0375,
+          "endSec": 40.6,
+          "startFrame": 1201,
+          "endFrame": 1218
+        },
+        {
+          "index": 109,
+          "word": "desse",
+          "startSec": 40.6125,
+          "endSec": 40.9375,
+          "startFrame": 1218,
+          "endFrame": 1228
+        },
+        {
+          "index": 110,
+          "word": "repasse",
+          "startSec": 40.95,
+          "endSec": 41.5125,
+          "startFrame": 1228,
+          "endFrame": 1245
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

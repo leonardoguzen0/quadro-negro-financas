@@ -1,0 +1,1810 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe10",
+  "slug": "clipe10",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe10.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 39.744,
+  "durationSeconds": 40.394,
+  "durationInFrames": 1212,
+  "text": "Existe uma lei invisível da economia chamada Efeito Cantillon, e ela explica por que a desigualdade explode toda vez que imprimem dinheiro. Quando dinheiro novo entra na economia, ele não cai do céu igualmente para todo mundo. Ele entra primeiro pelos bancos, governos e grandes investidores. Essas pessoas usam o dinheiro novo para comprar ações, imóveis e empresas enquanto os preços ainda estão velhos. Quando esse dinheiro finalmente circula e chega no salário do trabalhador comum meses depois, os preços no mercado e nos imóveis já subiram. Quem está perto da torneira fica mais rico; quem está no fim da fila paga a conta.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Existe",
+      "startSec": 0.1,
+      "endSec": 0.5625,
+      "startFrame": 3,
+      "endFrame": 17
+    },
+    {
+      "index": 1,
+      "word": "uma",
+      "startSec": 0.575,
+      "endSec": 0.7,
+      "startFrame": 17,
+      "endFrame": 21
+    },
+    {
+      "index": 2,
+      "word": "lei",
+      "startSec": 0.7125,
+      "endSec": 0.875,
+      "startFrame": 21,
+      "endFrame": 26
+    },
+    {
+      "index": 3,
+      "word": "invisível",
+      "startSec": 0.8875,
+      "endSec": 1.5,
+      "startFrame": 27,
+      "endFrame": 45
+    },
+    {
+      "index": 4,
+      "word": "da",
+      "startSec": 1.5125,
+      "endSec": 1.5875,
+      "startFrame": 45,
+      "endFrame": 48
+    },
+    {
+      "index": 5,
+      "word": "economia",
+      "startSec": 1.6,
+      "endSec": 2.0625,
+      "startFrame": 48,
+      "endFrame": 62
+    },
+    {
+      "index": 6,
+      "word": "chamada",
+      "startSec": 2.075,
+      "endSec": 2.4625,
+      "startFrame": 62,
+      "endFrame": 74
+    },
+    {
+      "index": 7,
+      "word": "Efeito",
+      "startSec": 2.475,
+      "endSec": 2.8125,
+      "startFrame": 74,
+      "endFrame": 84
+    },
+    {
+      "index": 8,
+      "word": "Cantillon",
+      "startSec": 2.825,
+      "endSec": 3.4,
+      "startFrame": 85,
+      "endFrame": 102
+    },
+    {
+      "index": 9,
+      "word": "e",
+      "startSec": 3.7625,
+      "endSec": 3.825,
+      "startFrame": 113,
+      "endFrame": 115
+    },
+    {
+      "index": 10,
+      "word": "ela",
+      "startSec": 3.8375,
+      "endSec": 3.975,
+      "startFrame": 115,
+      "endFrame": 119
+    },
+    {
+      "index": 11,
+      "word": "explica",
+      "startSec": 3.9875,
+      "endSec": 4.4625,
+      "startFrame": 120,
+      "endFrame": 134
+    },
+    {
+      "index": 12,
+      "word": "por",
+      "startSec": 4.475,
+      "endSec": 4.6375,
+      "startFrame": 134,
+      "endFrame": 139
+    },
+    {
+      "index": 13,
+      "word": "que",
+      "startSec": 4.65,
+      "endSec": 4.7625,
+      "startFrame": 140,
+      "endFrame": 143
+    },
+    {
+      "index": 14,
+      "word": "a",
+      "startSec": 4.775,
+      "endSec": 4.85,
+      "startFrame": 143,
+      "endFrame": 146
+    },
+    {
+      "index": 15,
+      "word": "desigualdade",
+      "startSec": 4.8625,
+      "endSec": 5.525,
+      "startFrame": 146,
+      "endFrame": 166
+    },
+    {
+      "index": 16,
+      "word": "explode",
+      "startSec": 5.5375,
+      "endSec": 6.0,
+      "startFrame": 166,
+      "endFrame": 180
+    },
+    {
+      "index": 17,
+      "word": "toda",
+      "startSec": 6.0125,
+      "endSec": 6.2875,
+      "startFrame": 180,
+      "endFrame": 189
+    },
+    {
+      "index": 18,
+      "word": "vez",
+      "startSec": 6.3,
+      "endSec": 6.5625,
+      "startFrame": 189,
+      "endFrame": 197
+    },
+    {
+      "index": 19,
+      "word": "que",
+      "startSec": 6.575,
+      "endSec": 6.675,
+      "startFrame": 197,
+      "endFrame": 200
+    },
+    {
+      "index": 20,
+      "word": "imprimem",
+      "startSec": 6.6875,
+      "endSec": 7.1,
+      "startFrame": 201,
+      "endFrame": 213
+    },
+    {
+      "index": 21,
+      "word": "dinheiro",
+      "startSec": 7.1125,
+      "endSec": 7.575,
+      "startFrame": 213,
+      "endFrame": 227
+    },
+    {
+      "index": 22,
+      "word": "Quando",
+      "startSec": 8.4375,
+      "endSec": 8.75,
+      "startFrame": 253,
+      "endFrame": 262
+    },
+    {
+      "index": 23,
+      "word": "dinheiro",
+      "startSec": 8.7625,
+      "endSec": 9.125,
+      "startFrame": 263,
+      "endFrame": 274
+    },
+    {
+      "index": 24,
+      "word": "novo",
+      "startSec": 9.1375,
+      "endSec": 9.525,
+      "startFrame": 274,
+      "endFrame": 286
+    },
+    {
+      "index": 25,
+      "word": "entra",
+      "startSec": 9.5375,
+      "endSec": 9.7875,
+      "startFrame": 286,
+      "endFrame": 294
+    },
+    {
+      "index": 26,
+      "word": "na",
+      "startSec": 9.8,
+      "endSec": 9.8875,
+      "startFrame": 294,
+      "endFrame": 297
+    },
+    {
+      "index": 27,
+      "word": "economia",
+      "startSec": 9.9,
+      "endSec": 10.4625,
+      "startFrame": 297,
+      "endFrame": 314
+    },
+    {
+      "index": 28,
+      "word": "ele",
+      "startSec": 10.7375,
+      "endSec": 10.8875,
+      "startFrame": 322,
+      "endFrame": 327
+    },
+    {
+      "index": 29,
+      "word": "não",
+      "startSec": 10.9,
+      "endSec": 11.0875,
+      "startFrame": 327,
+      "endFrame": 333
+    },
+    {
+      "index": 30,
+      "word": "cai",
+      "startSec": 11.1,
+      "endSec": 11.3,
+      "startFrame": 333,
+      "endFrame": 339
+    },
+    {
+      "index": 31,
+      "word": "do",
+      "startSec": 11.3125,
+      "endSec": 11.4125,
+      "startFrame": 339,
+      "endFrame": 342
+    },
+    {
+      "index": 32,
+      "word": "céu",
+      "startSec": 11.425,
+      "endSec": 11.75,
+      "startFrame": 343,
+      "endFrame": 352
+    },
+    {
+      "index": 33,
+      "word": "igualmente",
+      "startSec": 11.7625,
+      "endSec": 12.2875,
+      "startFrame": 353,
+      "endFrame": 369
+    },
+    {
+      "index": 34,
+      "word": "para",
+      "startSec": 12.3,
+      "endSec": 12.5125,
+      "startFrame": 369,
+      "endFrame": 375
+    },
+    {
+      "index": 35,
+      "word": "todo",
+      "startSec": 12.525,
+      "endSec": 12.8125,
+      "startFrame": 376,
+      "endFrame": 384
+    },
+    {
+      "index": 36,
+      "word": "mundo",
+      "startSec": 12.825,
+      "endSec": 13.1875,
+      "startFrame": 385,
+      "endFrame": 396
+    },
+    {
+      "index": 37,
+      "word": "Ele",
+      "startSec": 14.05,
+      "endSec": 14.275,
+      "startFrame": 422,
+      "endFrame": 428
+    },
+    {
+      "index": 38,
+      "word": "entra",
+      "startSec": 14.2875,
+      "endSec": 14.5625,
+      "startFrame": 429,
+      "endFrame": 437
+    },
+    {
+      "index": 39,
+      "word": "primeiro",
+      "startSec": 14.575,
+      "endSec": 14.9375,
+      "startFrame": 437,
+      "endFrame": 448
+    },
+    {
+      "index": 40,
+      "word": "pelos",
+      "startSec": 14.95,
+      "endSec": 15.225,
+      "startFrame": 448,
+      "endFrame": 457
+    },
+    {
+      "index": 41,
+      "word": "bancos",
+      "startSec": 15.2375,
+      "endSec": 15.6875,
+      "startFrame": 457,
+      "endFrame": 471
+    },
+    {
+      "index": 42,
+      "word": "governos",
+      "startSec": 15.9375,
+      "endSec": 16.4375,
+      "startFrame": 478,
+      "endFrame": 493
+    },
+    {
+      "index": 43,
+      "word": "e",
+      "startSec": 16.45,
+      "endSec": 16.5625,
+      "startFrame": 494,
+      "endFrame": 497
+    },
+    {
+      "index": 44,
+      "word": "grandes",
+      "startSec": 16.575,
+      "endSec": 16.925,
+      "startFrame": 497,
+      "endFrame": 508
+    },
+    {
+      "index": 45,
+      "word": "investidores",
+      "startSec": 16.9375,
+      "endSec": 17.8375,
+      "startFrame": 508,
+      "endFrame": 535
+    },
+    {
+      "index": 46,
+      "word": "Essas",
+      "startSec": 18.7,
+      "endSec": 19.0625,
+      "startFrame": 561,
+      "endFrame": 572
+    },
+    {
+      "index": 47,
+      "word": "pessoas",
+      "startSec": 19.075,
+      "endSec": 19.5,
+      "startFrame": 572,
+      "endFrame": 585
+    },
+    {
+      "index": 48,
+      "word": "usam",
+      "startSec": 19.5125,
+      "endSec": 19.95,
+      "startFrame": 585,
+      "endFrame": 598
+    },
+    {
+      "index": 49,
+      "word": "o",
+      "startSec": 19.9625,
+      "endSec": 20.0,
+      "startFrame": 599,
+      "endFrame": 600
+    },
+    {
+      "index": 50,
+      "word": "dinheiro",
+      "startSec": 20.0125,
+      "endSec": 20.375,
+      "startFrame": 600,
+      "endFrame": 611
+    },
+    {
+      "index": 51,
+      "word": "novo",
+      "startSec": 20.3875,
+      "endSec": 20.775,
+      "startFrame": 612,
+      "endFrame": 623
+    },
+    {
+      "index": 52,
+      "word": "para",
+      "startSec": 20.7875,
+      "endSec": 20.9625,
+      "startFrame": 624,
+      "endFrame": 629
+    },
+    {
+      "index": 53,
+      "word": "comprar",
+      "startSec": 20.975,
+      "endSec": 21.2875,
+      "startFrame": 629,
+      "endFrame": 639
+    },
+    {
+      "index": 54,
+      "word": "ações",
+      "startSec": 21.3,
+      "endSec": 21.775,
+      "startFrame": 639,
+      "endFrame": 653
+    },
+    {
+      "index": 55,
+      "word": "imóveis",
+      "startSec": 22.0875,
+      "endSec": 22.5375,
+      "startFrame": 663,
+      "endFrame": 676
+    },
+    {
+      "index": 56,
+      "word": "e",
+      "startSec": 22.55,
+      "endSec": 22.625,
+      "startFrame": 676,
+      "endFrame": 679
+    },
+    {
+      "index": 57,
+      "word": "empresas",
+      "startSec": 22.6375,
+      "endSec": 23.075,
+      "startFrame": 679,
+      "endFrame": 692
+    },
+    {
+      "index": 58,
+      "word": "enquanto",
+      "startSec": 23.0875,
+      "endSec": 23.475,
+      "startFrame": 693,
+      "endFrame": 704
+    },
+    {
+      "index": 59,
+      "word": "os",
+      "startSec": 23.4875,
+      "endSec": 23.5875,
+      "startFrame": 705,
+      "endFrame": 708
+    },
+    {
+      "index": 60,
+      "word": "preços",
+      "startSec": 23.6,
+      "endSec": 23.9875,
+      "startFrame": 708,
+      "endFrame": 720
+    },
+    {
+      "index": 61,
+      "word": "ainda",
+      "startSec": 24.0,
+      "endSec": 24.3125,
+      "startFrame": 720,
+      "endFrame": 729
+    },
+    {
+      "index": 62,
+      "word": "estão",
+      "startSec": 24.325,
+      "endSec": 24.5875,
+      "startFrame": 730,
+      "endFrame": 738
+    },
+    {
+      "index": 63,
+      "word": "velhos",
+      "startSec": 24.6,
+      "endSec": 25.1,
+      "startFrame": 738,
+      "endFrame": 753
+    },
+    {
+      "index": 64,
+      "word": "Quando",
+      "startSec": 25.9625,
+      "endSec": 26.2375,
+      "startFrame": 779,
+      "endFrame": 787
+    },
+    {
+      "index": 65,
+      "word": "esse",
+      "startSec": 26.25,
+      "endSec": 26.425,
+      "startFrame": 788,
+      "endFrame": 793
+    },
+    {
+      "index": 66,
+      "word": "dinheiro",
+      "startSec": 26.4375,
+      "endSec": 26.825,
+      "startFrame": 793,
+      "endFrame": 805
+    },
+    {
+      "index": 67,
+      "word": "finalmente",
+      "startSec": 26.8375,
+      "endSec": 27.3875,
+      "startFrame": 805,
+      "endFrame": 822
+    },
+    {
+      "index": 68,
+      "word": "circula",
+      "startSec": 27.4,
+      "endSec": 27.8875,
+      "startFrame": 822,
+      "endFrame": 837
+    },
+    {
+      "index": 69,
+      "word": "e",
+      "startSec": 27.9,
+      "endSec": 27.9375,
+      "startFrame": 837,
+      "endFrame": 838
+    },
+    {
+      "index": 70,
+      "word": "chega",
+      "startSec": 27.95,
+      "endSec": 28.225,
+      "startFrame": 838,
+      "endFrame": 847
+    },
+    {
+      "index": 71,
+      "word": "no",
+      "startSec": 28.2375,
+      "endSec": 28.3375,
+      "startFrame": 847,
+      "endFrame": 850
+    },
+    {
+      "index": 72,
+      "word": "salário",
+      "startSec": 28.35,
+      "endSec": 28.725,
+      "startFrame": 850,
+      "endFrame": 862
+    },
+    {
+      "index": 73,
+      "word": "do",
+      "startSec": 28.7375,
+      "endSec": 28.825,
+      "startFrame": 862,
+      "endFrame": 865
+    },
+    {
+      "index": 74,
+      "word": "trabalhador",
+      "startSec": 28.8375,
+      "endSec": 29.4,
+      "startFrame": 865,
+      "endFrame": 882
+    },
+    {
+      "index": 75,
+      "word": "comum",
+      "startSec": 29.4125,
+      "endSec": 29.75,
+      "startFrame": 882,
+      "endFrame": 892
+    },
+    {
+      "index": 76,
+      "word": "meses",
+      "startSec": 29.7625,
+      "endSec": 30.1125,
+      "startFrame": 893,
+      "endFrame": 903
+    },
+    {
+      "index": 77,
+      "word": "depois",
+      "startSec": 30.125,
+      "endSec": 30.5875,
+      "startFrame": 904,
+      "endFrame": 918
+    },
+    {
+      "index": 78,
+      "word": "os",
+      "startSec": 30.925,
+      "endSec": 31.0875,
+      "startFrame": 928,
+      "endFrame": 933
+    },
+    {
+      "index": 79,
+      "word": "preços",
+      "startSec": 31.1,
+      "endSec": 31.5375,
+      "startFrame": 933,
+      "endFrame": 946
+    },
+    {
+      "index": 80,
+      "word": "no",
+      "startSec": 31.55,
+      "endSec": 31.625,
+      "startFrame": 946,
+      "endFrame": 949
+    },
+    {
+      "index": 81,
+      "word": "mercado",
+      "startSec": 31.6375,
+      "endSec": 32.15,
+      "startFrame": 949,
+      "endFrame": 964
+    },
+    {
+      "index": 82,
+      "word": "e",
+      "startSec": 32.1625,
+      "endSec": 32.2,
+      "startFrame": 965,
+      "endFrame": 966
+    },
+    {
+      "index": 83,
+      "word": "nos",
+      "startSec": 32.2125,
+      "endSec": 32.3125,
+      "startFrame": 966,
+      "endFrame": 969
+    },
+    {
+      "index": 84,
+      "word": "imóveis",
+      "startSec": 32.325,
+      "endSec": 32.8875,
+      "startFrame": 970,
+      "endFrame": 987
+    },
+    {
+      "index": 85,
+      "word": "já",
+      "startSec": 32.9,
+      "endSec": 33.0375,
+      "startFrame": 987,
+      "endFrame": 991
+    },
+    {
+      "index": 86,
+      "word": "subiram",
+      "startSec": 33.05,
+      "endSec": 33.5625,
+      "startFrame": 991,
+      "endFrame": 1007
+    },
+    {
+      "index": 87,
+      "word": "Quem",
+      "startSec": 34.425,
+      "endSec": 34.65,
+      "startFrame": 1033,
+      "endFrame": 1040
+    },
+    {
+      "index": 88,
+      "word": "está",
+      "startSec": 34.6625,
+      "endSec": 34.8875,
+      "startFrame": 1040,
+      "endFrame": 1047
+    },
+    {
+      "index": 89,
+      "word": "perto",
+      "startSec": 34.9,
+      "endSec": 35.275,
+      "startFrame": 1047,
+      "endFrame": 1058
+    },
+    {
+      "index": 90,
+      "word": "da",
+      "startSec": 35.2875,
+      "endSec": 35.4,
+      "startFrame": 1059,
+      "endFrame": 1062
+    },
+    {
+      "index": 91,
+      "word": "torneira",
+      "startSec": 35.4125,
+      "endSec": 35.8625,
+      "startFrame": 1062,
+      "endFrame": 1076
+    },
+    {
+      "index": 92,
+      "word": "fica",
+      "startSec": 35.875,
+      "endSec": 36.1,
+      "startFrame": 1076,
+      "endFrame": 1083
+    },
+    {
+      "index": 93,
+      "word": "mais",
+      "startSec": 36.1125,
+      "endSec": 36.3125,
+      "startFrame": 1083,
+      "endFrame": 1089
+    },
+    {
+      "index": 94,
+      "word": "rico",
+      "startSec": 36.325,
+      "endSec": 36.675,
+      "startFrame": 1090,
+      "endFrame": 1100
+    },
+    {
+      "index": 95,
+      "word": "quem",
+      "startSec": 36.875,
+      "endSec": 37.0625,
+      "startFrame": 1106,
+      "endFrame": 1112
+    },
+    {
+      "index": 96,
+      "word": "está",
+      "startSec": 37.075,
+      "endSec": 37.3375,
+      "startFrame": 1112,
+      "endFrame": 1120
+    },
+    {
+      "index": 97,
+      "word": "no",
+      "startSec": 37.35,
+      "endSec": 37.475,
+      "startFrame": 1120,
+      "endFrame": 1124
+    },
+    {
+      "index": 98,
+      "word": "fim",
+      "startSec": 37.4875,
+      "endSec": 37.7125,
+      "startFrame": 1125,
+      "endFrame": 1131
+    },
+    {
+      "index": 99,
+      "word": "da",
+      "startSec": 37.725,
+      "endSec": 37.8625,
+      "startFrame": 1132,
+      "endFrame": 1136
+    },
+    {
+      "index": 100,
+      "word": "fila",
+      "startSec": 37.875,
+      "endSec": 38.15,
+      "startFrame": 1136,
+      "endFrame": 1144
+    },
+    {
+      "index": 101,
+      "word": "paga",
+      "startSec": 38.1625,
+      "endSec": 38.3875,
+      "startFrame": 1145,
+      "endFrame": 1152
+    },
+    {
+      "index": 102,
+      "word": "a",
+      "startSec": 38.4,
+      "endSec": 38.4375,
+      "startFrame": 1152,
+      "endFrame": 1153
+    },
+    {
+      "index": 103,
+      "word": "conta",
+      "startSec": 38.45,
+      "endSec": 38.875,
+      "startFrame": 1154,
+      "endFrame": 1166
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.4,
+      "startFrame": 3,
+      "endFrame": 102,
+      "text": "Existe uma lei invisível da economia chamada Efeito Cantillon",
+      "words": [
+        {
+          "index": 0,
+          "word": "Existe",
+          "startSec": 0.1,
+          "endSec": 0.5625,
+          "startFrame": 3,
+          "endFrame": 17
+        },
+        {
+          "index": 1,
+          "word": "uma",
+          "startSec": 0.575,
+          "endSec": 0.7,
+          "startFrame": 17,
+          "endFrame": 21
+        },
+        {
+          "index": 2,
+          "word": "lei",
+          "startSec": 0.7125,
+          "endSec": 0.875,
+          "startFrame": 21,
+          "endFrame": 26
+        },
+        {
+          "index": 3,
+          "word": "invisível",
+          "startSec": 0.8875,
+          "endSec": 1.5,
+          "startFrame": 27,
+          "endFrame": 45
+        },
+        {
+          "index": 4,
+          "word": "da",
+          "startSec": 1.5125,
+          "endSec": 1.5875,
+          "startFrame": 45,
+          "endFrame": 48
+        },
+        {
+          "index": 5,
+          "word": "economia",
+          "startSec": 1.6,
+          "endSec": 2.0625,
+          "startFrame": 48,
+          "endFrame": 62
+        },
+        {
+          "index": 6,
+          "word": "chamada",
+          "startSec": 2.075,
+          "endSec": 2.4625,
+          "startFrame": 62,
+          "endFrame": 74
+        },
+        {
+          "index": 7,
+          "word": "Efeito",
+          "startSec": 2.475,
+          "endSec": 2.8125,
+          "startFrame": 74,
+          "endFrame": 84
+        },
+        {
+          "index": 8,
+          "word": "Cantillon",
+          "startSec": 2.825,
+          "endSec": 3.4,
+          "startFrame": 85,
+          "endFrame": 102
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.7625,
+      "endSec": 6.675,
+      "startFrame": 113,
+      "endFrame": 200,
+      "text": "e ela explica por que a desigualdade explode toda vez que",
+      "words": [
+        {
+          "index": 9,
+          "word": "e",
+          "startSec": 3.7625,
+          "endSec": 3.825,
+          "startFrame": 113,
+          "endFrame": 115
+        },
+        {
+          "index": 10,
+          "word": "ela",
+          "startSec": 3.8375,
+          "endSec": 3.975,
+          "startFrame": 115,
+          "endFrame": 119
+        },
+        {
+          "index": 11,
+          "word": "explica",
+          "startSec": 3.9875,
+          "endSec": 4.4625,
+          "startFrame": 120,
+          "endFrame": 134
+        },
+        {
+          "index": 12,
+          "word": "por",
+          "startSec": 4.475,
+          "endSec": 4.6375,
+          "startFrame": 134,
+          "endFrame": 139
+        },
+        {
+          "index": 13,
+          "word": "que",
+          "startSec": 4.65,
+          "endSec": 4.7625,
+          "startFrame": 140,
+          "endFrame": 143
+        },
+        {
+          "index": 14,
+          "word": "a",
+          "startSec": 4.775,
+          "endSec": 4.85,
+          "startFrame": 143,
+          "endFrame": 146
+        },
+        {
+          "index": 15,
+          "word": "desigualdade",
+          "startSec": 4.8625,
+          "endSec": 5.525,
+          "startFrame": 146,
+          "endFrame": 166
+        },
+        {
+          "index": 16,
+          "word": "explode",
+          "startSec": 5.5375,
+          "endSec": 6.0,
+          "startFrame": 166,
+          "endFrame": 180
+        },
+        {
+          "index": 17,
+          "word": "toda",
+          "startSec": 6.0125,
+          "endSec": 6.2875,
+          "startFrame": 180,
+          "endFrame": 189
+        },
+        {
+          "index": 18,
+          "word": "vez",
+          "startSec": 6.3,
+          "endSec": 6.5625,
+          "startFrame": 189,
+          "endFrame": 197
+        },
+        {
+          "index": 19,
+          "word": "que",
+          "startSec": 6.575,
+          "endSec": 6.675,
+          "startFrame": 197,
+          "endFrame": 200
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.6875,
+      "endSec": 7.575,
+      "startFrame": 201,
+      "endFrame": 227,
+      "text": "imprimem dinheiro",
+      "words": [
+        {
+          "index": 20,
+          "word": "imprimem",
+          "startSec": 6.6875,
+          "endSec": 7.1,
+          "startFrame": 201,
+          "endFrame": 213
+        },
+        {
+          "index": 21,
+          "word": "dinheiro",
+          "startSec": 7.1125,
+          "endSec": 7.575,
+          "startFrame": 213,
+          "endFrame": 227
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.4375,
+      "endSec": 11.75,
+      "startFrame": 253,
+      "endFrame": 352,
+      "text": "Quando dinheiro novo entra na economia ele não cai do céu",
+      "words": [
+        {
+          "index": 22,
+          "word": "Quando",
+          "startSec": 8.4375,
+          "endSec": 8.75,
+          "startFrame": 253,
+          "endFrame": 262
+        },
+        {
+          "index": 23,
+          "word": "dinheiro",
+          "startSec": 8.7625,
+          "endSec": 9.125,
+          "startFrame": 263,
+          "endFrame": 274
+        },
+        {
+          "index": 24,
+          "word": "novo",
+          "startSec": 9.1375,
+          "endSec": 9.525,
+          "startFrame": 274,
+          "endFrame": 286
+        },
+        {
+          "index": 25,
+          "word": "entra",
+          "startSec": 9.5375,
+          "endSec": 9.7875,
+          "startFrame": 286,
+          "endFrame": 294
+        },
+        {
+          "index": 26,
+          "word": "na",
+          "startSec": 9.8,
+          "endSec": 9.8875,
+          "startFrame": 294,
+          "endFrame": 297
+        },
+        {
+          "index": 27,
+          "word": "economia",
+          "startSec": 9.9,
+          "endSec": 10.4625,
+          "startFrame": 297,
+          "endFrame": 314
+        },
+        {
+          "index": 28,
+          "word": "ele",
+          "startSec": 10.7375,
+          "endSec": 10.8875,
+          "startFrame": 322,
+          "endFrame": 327
+        },
+        {
+          "index": 29,
+          "word": "não",
+          "startSec": 10.9,
+          "endSec": 11.0875,
+          "startFrame": 327,
+          "endFrame": 333
+        },
+        {
+          "index": 30,
+          "word": "cai",
+          "startSec": 11.1,
+          "endSec": 11.3,
+          "startFrame": 333,
+          "endFrame": 339
+        },
+        {
+          "index": 31,
+          "word": "do",
+          "startSec": 11.3125,
+          "endSec": 11.4125,
+          "startFrame": 339,
+          "endFrame": 342
+        },
+        {
+          "index": 32,
+          "word": "céu",
+          "startSec": 11.425,
+          "endSec": 11.75,
+          "startFrame": 343,
+          "endFrame": 352
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.7625,
+      "endSec": 13.1875,
+      "startFrame": 353,
+      "endFrame": 396,
+      "text": "igualmente para todo mundo",
+      "words": [
+        {
+          "index": 33,
+          "word": "igualmente",
+          "startSec": 11.7625,
+          "endSec": 12.2875,
+          "startFrame": 353,
+          "endFrame": 369
+        },
+        {
+          "index": 34,
+          "word": "para",
+          "startSec": 12.3,
+          "endSec": 12.5125,
+          "startFrame": 369,
+          "endFrame": 375
+        },
+        {
+          "index": 35,
+          "word": "todo",
+          "startSec": 12.525,
+          "endSec": 12.8125,
+          "startFrame": 376,
+          "endFrame": 384
+        },
+        {
+          "index": 36,
+          "word": "mundo",
+          "startSec": 12.825,
+          "endSec": 13.1875,
+          "startFrame": 385,
+          "endFrame": 396
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.05,
+      "endSec": 17.8375,
+      "startFrame": 422,
+      "endFrame": 535,
+      "text": "Ele entra primeiro pelos bancos governos e grandes investidores",
+      "words": [
+        {
+          "index": 37,
+          "word": "Ele",
+          "startSec": 14.05,
+          "endSec": 14.275,
+          "startFrame": 422,
+          "endFrame": 428
+        },
+        {
+          "index": 38,
+          "word": "entra",
+          "startSec": 14.2875,
+          "endSec": 14.5625,
+          "startFrame": 429,
+          "endFrame": 437
+        },
+        {
+          "index": 39,
+          "word": "primeiro",
+          "startSec": 14.575,
+          "endSec": 14.9375,
+          "startFrame": 437,
+          "endFrame": 448
+        },
+        {
+          "index": 40,
+          "word": "pelos",
+          "startSec": 14.95,
+          "endSec": 15.225,
+          "startFrame": 448,
+          "endFrame": 457
+        },
+        {
+          "index": 41,
+          "word": "bancos",
+          "startSec": 15.2375,
+          "endSec": 15.6875,
+          "startFrame": 457,
+          "endFrame": 471
+        },
+        {
+          "index": 42,
+          "word": "governos",
+          "startSec": 15.9375,
+          "endSec": 16.4375,
+          "startFrame": 478,
+          "endFrame": 493
+        },
+        {
+          "index": 43,
+          "word": "e",
+          "startSec": 16.45,
+          "endSec": 16.5625,
+          "startFrame": 494,
+          "endFrame": 497
+        },
+        {
+          "index": 44,
+          "word": "grandes",
+          "startSec": 16.575,
+          "endSec": 16.925,
+          "startFrame": 497,
+          "endFrame": 508
+        },
+        {
+          "index": 45,
+          "word": "investidores",
+          "startSec": 16.9375,
+          "endSec": 17.8375,
+          "startFrame": 508,
+          "endFrame": 535
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.7,
+      "endSec": 22.625,
+      "startFrame": 561,
+      "endFrame": 679,
+      "text": "Essas pessoas usam o dinheiro novo para comprar ações imóveis e",
+      "words": [
+        {
+          "index": 46,
+          "word": "Essas",
+          "startSec": 18.7,
+          "endSec": 19.0625,
+          "startFrame": 561,
+          "endFrame": 572
+        },
+        {
+          "index": 47,
+          "word": "pessoas",
+          "startSec": 19.075,
+          "endSec": 19.5,
+          "startFrame": 572,
+          "endFrame": 585
+        },
+        {
+          "index": 48,
+          "word": "usam",
+          "startSec": 19.5125,
+          "endSec": 19.95,
+          "startFrame": 585,
+          "endFrame": 598
+        },
+        {
+          "index": 49,
+          "word": "o",
+          "startSec": 19.9625,
+          "endSec": 20.0,
+          "startFrame": 599,
+          "endFrame": 600
+        },
+        {
+          "index": 50,
+          "word": "dinheiro",
+          "startSec": 20.0125,
+          "endSec": 20.375,
+          "startFrame": 600,
+          "endFrame": 611
+        },
+        {
+          "index": 51,
+          "word": "novo",
+          "startSec": 20.3875,
+          "endSec": 20.775,
+          "startFrame": 612,
+          "endFrame": 623
+        },
+        {
+          "index": 52,
+          "word": "para",
+          "startSec": 20.7875,
+          "endSec": 20.9625,
+          "startFrame": 624,
+          "endFrame": 629
+        },
+        {
+          "index": 53,
+          "word": "comprar",
+          "startSec": 20.975,
+          "endSec": 21.2875,
+          "startFrame": 629,
+          "endFrame": 639
+        },
+        {
+          "index": 54,
+          "word": "ações",
+          "startSec": 21.3,
+          "endSec": 21.775,
+          "startFrame": 639,
+          "endFrame": 653
+        },
+        {
+          "index": 55,
+          "word": "imóveis",
+          "startSec": 22.0875,
+          "endSec": 22.5375,
+          "startFrame": 663,
+          "endFrame": 676
+        },
+        {
+          "index": 56,
+          "word": "e",
+          "startSec": 22.55,
+          "endSec": 22.625,
+          "startFrame": 676,
+          "endFrame": 679
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 22.6375,
+      "endSec": 25.1,
+      "startFrame": 679,
+      "endFrame": 753,
+      "text": "empresas enquanto os preços ainda estão velhos",
+      "words": [
+        {
+          "index": 57,
+          "word": "empresas",
+          "startSec": 22.6375,
+          "endSec": 23.075,
+          "startFrame": 679,
+          "endFrame": 692
+        },
+        {
+          "index": 58,
+          "word": "enquanto",
+          "startSec": 23.0875,
+          "endSec": 23.475,
+          "startFrame": 693,
+          "endFrame": 704
+        },
+        {
+          "index": 59,
+          "word": "os",
+          "startSec": 23.4875,
+          "endSec": 23.5875,
+          "startFrame": 705,
+          "endFrame": 708
+        },
+        {
+          "index": 60,
+          "word": "preços",
+          "startSec": 23.6,
+          "endSec": 23.9875,
+          "startFrame": 708,
+          "endFrame": 720
+        },
+        {
+          "index": 61,
+          "word": "ainda",
+          "startSec": 24.0,
+          "endSec": 24.3125,
+          "startFrame": 720,
+          "endFrame": 729
+        },
+        {
+          "index": 62,
+          "word": "estão",
+          "startSec": 24.325,
+          "endSec": 24.5875,
+          "startFrame": 730,
+          "endFrame": 738
+        },
+        {
+          "index": 63,
+          "word": "velhos",
+          "startSec": 24.6,
+          "endSec": 25.1,
+          "startFrame": 738,
+          "endFrame": 753
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.9625,
+      "endSec": 29.4,
+      "startFrame": 779,
+      "endFrame": 882,
+      "text": "Quando esse dinheiro finalmente circula e chega no salário do trabalhador",
+      "words": [
+        {
+          "index": 64,
+          "word": "Quando",
+          "startSec": 25.9625,
+          "endSec": 26.2375,
+          "startFrame": 779,
+          "endFrame": 787
+        },
+        {
+          "index": 65,
+          "word": "esse",
+          "startSec": 26.25,
+          "endSec": 26.425,
+          "startFrame": 788,
+          "endFrame": 793
+        },
+        {
+          "index": 66,
+          "word": "dinheiro",
+          "startSec": 26.4375,
+          "endSec": 26.825,
+          "startFrame": 793,
+          "endFrame": 805
+        },
+        {
+          "index": 67,
+          "word": "finalmente",
+          "startSec": 26.8375,
+          "endSec": 27.3875,
+          "startFrame": 805,
+          "endFrame": 822
+        },
+        {
+          "index": 68,
+          "word": "circula",
+          "startSec": 27.4,
+          "endSec": 27.8875,
+          "startFrame": 822,
+          "endFrame": 837
+        },
+        {
+          "index": 69,
+          "word": "e",
+          "startSec": 27.9,
+          "endSec": 27.9375,
+          "startFrame": 837,
+          "endFrame": 838
+        },
+        {
+          "index": 70,
+          "word": "chega",
+          "startSec": 27.95,
+          "endSec": 28.225,
+          "startFrame": 838,
+          "endFrame": 847
+        },
+        {
+          "index": 71,
+          "word": "no",
+          "startSec": 28.2375,
+          "endSec": 28.3375,
+          "startFrame": 847,
+          "endFrame": 850
+        },
+        {
+          "index": 72,
+          "word": "salário",
+          "startSec": 28.35,
+          "endSec": 28.725,
+          "startFrame": 850,
+          "endFrame": 862
+        },
+        {
+          "index": 73,
+          "word": "do",
+          "startSec": 28.7375,
+          "endSec": 28.825,
+          "startFrame": 862,
+          "endFrame": 865
+        },
+        {
+          "index": 74,
+          "word": "trabalhador",
+          "startSec": 28.8375,
+          "endSec": 29.4,
+          "startFrame": 865,
+          "endFrame": 882
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.4125,
+      "endSec": 33.0375,
+      "startFrame": 882,
+      "endFrame": 991,
+      "text": "comum meses depois os preços no mercado e nos imóveis já",
+      "words": [
+        {
+          "index": 75,
+          "word": "comum",
+          "startSec": 29.4125,
+          "endSec": 29.75,
+          "startFrame": 882,
+          "endFrame": 892
+        },
+        {
+          "index": 76,
+          "word": "meses",
+          "startSec": 29.7625,
+          "endSec": 30.1125,
+          "startFrame": 893,
+          "endFrame": 903
+        },
+        {
+          "index": 77,
+          "word": "depois",
+          "startSec": 30.125,
+          "endSec": 30.5875,
+          "startFrame": 904,
+          "endFrame": 918
+        },
+        {
+          "index": 78,
+          "word": "os",
+          "startSec": 30.925,
+          "endSec": 31.0875,
+          "startFrame": 928,
+          "endFrame": 933
+        },
+        {
+          "index": 79,
+          "word": "preços",
+          "startSec": 31.1,
+          "endSec": 31.5375,
+          "startFrame": 933,
+          "endFrame": 946
+        },
+        {
+          "index": 80,
+          "word": "no",
+          "startSec": 31.55,
+          "endSec": 31.625,
+          "startFrame": 946,
+          "endFrame": 949
+        },
+        {
+          "index": 81,
+          "word": "mercado",
+          "startSec": 31.6375,
+          "endSec": 32.15,
+          "startFrame": 949,
+          "endFrame": 964
+        },
+        {
+          "index": 82,
+          "word": "e",
+          "startSec": 32.1625,
+          "endSec": 32.2,
+          "startFrame": 965,
+          "endFrame": 966
+        },
+        {
+          "index": 83,
+          "word": "nos",
+          "startSec": 32.2125,
+          "endSec": 32.3125,
+          "startFrame": 966,
+          "endFrame": 969
+        },
+        {
+          "index": 84,
+          "word": "imóveis",
+          "startSec": 32.325,
+          "endSec": 32.8875,
+          "startFrame": 970,
+          "endFrame": 987
+        },
+        {
+          "index": 85,
+          "word": "já",
+          "startSec": 32.9,
+          "endSec": 33.0375,
+          "startFrame": 987,
+          "endFrame": 991
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 33.05,
+      "endSec": 33.5625,
+      "startFrame": 991,
+      "endFrame": 1007,
+      "text": "subiram",
+      "words": [
+        {
+          "index": 86,
+          "word": "subiram",
+          "startSec": 33.05,
+          "endSec": 33.5625,
+          "startFrame": 991,
+          "endFrame": 1007
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 34.425,
+      "endSec": 37.475,
+      "startFrame": 1033,
+      "endFrame": 1124,
+      "text": "Quem está perto da torneira fica mais rico quem está no",
+      "words": [
+        {
+          "index": 87,
+          "word": "Quem",
+          "startSec": 34.425,
+          "endSec": 34.65,
+          "startFrame": 1033,
+          "endFrame": 1040
+        },
+        {
+          "index": 88,
+          "word": "está",
+          "startSec": 34.6625,
+          "endSec": 34.8875,
+          "startFrame": 1040,
+          "endFrame": 1047
+        },
+        {
+          "index": 89,
+          "word": "perto",
+          "startSec": 34.9,
+          "endSec": 35.275,
+          "startFrame": 1047,
+          "endFrame": 1058
+        },
+        {
+          "index": 90,
+          "word": "da",
+          "startSec": 35.2875,
+          "endSec": 35.4,
+          "startFrame": 1059,
+          "endFrame": 1062
+        },
+        {
+          "index": 91,
+          "word": "torneira",
+          "startSec": 35.4125,
+          "endSec": 35.8625,
+          "startFrame": 1062,
+          "endFrame": 1076
+        },
+        {
+          "index": 92,
+          "word": "fica",
+          "startSec": 35.875,
+          "endSec": 36.1,
+          "startFrame": 1076,
+          "endFrame": 1083
+        },
+        {
+          "index": 93,
+          "word": "mais",
+          "startSec": 36.1125,
+          "endSec": 36.3125,
+          "startFrame": 1083,
+          "endFrame": 1089
+        },
+        {
+          "index": 94,
+          "word": "rico",
+          "startSec": 36.325,
+          "endSec": 36.675,
+          "startFrame": 1090,
+          "endFrame": 1100
+        },
+        {
+          "index": 95,
+          "word": "quem",
+          "startSec": 36.875,
+          "endSec": 37.0625,
+          "startFrame": 1106,
+          "endFrame": 1112
+        },
+        {
+          "index": 96,
+          "word": "está",
+          "startSec": 37.075,
+          "endSec": 37.3375,
+          "startFrame": 1112,
+          "endFrame": 1120
+        },
+        {
+          "index": 97,
+          "word": "no",
+          "startSec": 37.35,
+          "endSec": 37.475,
+          "startFrame": 1120,
+          "endFrame": 1124
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 37.4875,
+      "endSec": 38.875,
+      "startFrame": 1125,
+      "endFrame": 1166,
+      "text": "fim da fila paga a conta",
+      "words": [
+        {
+          "index": 98,
+          "word": "fim",
+          "startSec": 37.4875,
+          "endSec": 37.7125,
+          "startFrame": 1125,
+          "endFrame": 1131
+        },
+        {
+          "index": 99,
+          "word": "da",
+          "startSec": 37.725,
+          "endSec": 37.8625,
+          "startFrame": 1132,
+          "endFrame": 1136
+        },
+        {
+          "index": 100,
+          "word": "fila",
+          "startSec": 37.875,
+          "endSec": 38.15,
+          "startFrame": 1136,
+          "endFrame": 1144
+        },
+        {
+          "index": 101,
+          "word": "paga",
+          "startSec": 38.1625,
+          "endSec": 38.3875,
+          "startFrame": 1145,
+          "endFrame": 1152
+        },
+        {
+          "index": 102,
+          "word": "a",
+          "startSec": 38.4,
+          "endSec": 38.4375,
+          "startFrame": 1152,
+          "endFrame": 1153
+        },
+        {
+          "index": 103,
+          "word": "conta",
+          "startSec": 38.45,
+          "endSec": 38.875,
+          "startFrame": 1154,
+          "endFrame": 1166
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

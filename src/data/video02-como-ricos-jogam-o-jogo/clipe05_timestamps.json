@@ -1,0 +1,2176 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe05",
+  "slug": "clipe05",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe05.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 44.592,
+  "durationSeconds": 45.242,
+  "durationInFrames": 1357,
+  "text": "Agora entra uma das partes mais contraintuitivas do jogo. Lembra que na Parte Um a gente viu que a inflação beneficia quem deve? Os ricos sabem disso melhor do que ninguém. Só que existem dois tipos de dívida. A dívida ruim é aquela que você faz para comprar algo que perde valor — como parcelar uma viagem ou financiar um carro de luxo pagando juros absurdos. A dívida boa é quando alguém toma crédito barato para comprar um ativo que gera caixa ou se valoriza acima dos juros pagos. Nesse caso, a inflação vai corroendo o valor real da parcela ao longo dos anos, enquanto o ativo e a renda dele sobem. O pobre paga juros; o rico usa os juros da máquina para comprar ativos.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.5625,
+      "startFrame": 3,
+      "endFrame": 17
+    },
+    {
+      "index": 1,
+      "word": "entra",
+      "startSec": 0.575,
+      "endSec": 0.8,
+      "startFrame": 17,
+      "endFrame": 24
+    },
+    {
+      "index": 2,
+      "word": "uma",
+      "startSec": 0.8125,
+      "endSec": 0.95,
+      "startFrame": 24,
+      "endFrame": 28
+    },
+    {
+      "index": 3,
+      "word": "das",
+      "startSec": 0.9625,
+      "endSec": 1.1625,
+      "startFrame": 29,
+      "endFrame": 35
+    },
+    {
+      "index": 4,
+      "word": "partes",
+      "startSec": 1.175,
+      "endSec": 1.6125,
+      "startFrame": 35,
+      "endFrame": 48
+    },
+    {
+      "index": 5,
+      "word": "mais",
+      "startSec": 1.625,
+      "endSec": 1.9125,
+      "startFrame": 49,
+      "endFrame": 57
+    },
+    {
+      "index": 6,
+      "word": "contraintuitivas",
+      "startSec": 1.925,
+      "endSec": 2.8,
+      "startFrame": 58,
+      "endFrame": 84
+    },
+    {
+      "index": 7,
+      "word": "do",
+      "startSec": 2.8125,
+      "endSec": 2.925,
+      "startFrame": 84,
+      "endFrame": 88
+    },
+    {
+      "index": 8,
+      "word": "jogo",
+      "startSec": 2.9375,
+      "endSec": 3.3375,
+      "startFrame": 88,
+      "endFrame": 100
+    },
+    {
+      "index": 9,
+      "word": "Lembra",
+      "startSec": 4.2,
+      "endSec": 4.6125,
+      "startFrame": 126,
+      "endFrame": 138
+    },
+    {
+      "index": 10,
+      "word": "que",
+      "startSec": 4.625,
+      "endSec": 4.725,
+      "startFrame": 139,
+      "endFrame": 142
+    },
+    {
+      "index": 11,
+      "word": "na",
+      "startSec": 4.7375,
+      "endSec": 4.875,
+      "startFrame": 142,
+      "endFrame": 146
+    },
+    {
+      "index": 12,
+      "word": "Parte",
+      "startSec": 4.8875,
+      "endSec": 5.225,
+      "startFrame": 147,
+      "endFrame": 157
+    },
+    {
+      "index": 13,
+      "word": "Um",
+      "startSec": 5.2375,
+      "endSec": 5.3375,
+      "startFrame": 157,
+      "endFrame": 160
+    },
+    {
+      "index": 14,
+      "word": "a",
+      "startSec": 5.35,
+      "endSec": 5.3875,
+      "startFrame": 160,
+      "endFrame": 162
+    },
+    {
+      "index": 15,
+      "word": "gente",
+      "startSec": 5.4,
+      "endSec": 5.7125,
+      "startFrame": 162,
+      "endFrame": 171
+    },
+    {
+      "index": 16,
+      "word": "viu",
+      "startSec": 5.725,
+      "endSec": 5.95,
+      "startFrame": 172,
+      "endFrame": 178
+    },
+    {
+      "index": 17,
+      "word": "que",
+      "startSec": 5.9625,
+      "endSec": 6.0375,
+      "startFrame": 179,
+      "endFrame": 181
+    },
+    {
+      "index": 18,
+      "word": "a",
+      "startSec": 6.05,
+      "endSec": 6.075,
+      "startFrame": 182,
+      "endFrame": 183
+    },
+    {
+      "index": 19,
+      "word": "inflação",
+      "startSec": 6.0875,
+      "endSec": 6.5625,
+      "startFrame": 183,
+      "endFrame": 197
+    },
+    {
+      "index": 20,
+      "word": "beneficia",
+      "startSec": 6.575,
+      "endSec": 7.2,
+      "startFrame": 197,
+      "endFrame": 216
+    },
+    {
+      "index": 21,
+      "word": "quem",
+      "startSec": 7.2125,
+      "endSec": 7.4125,
+      "startFrame": 216,
+      "endFrame": 222
+    },
+    {
+      "index": 22,
+      "word": "deve",
+      "startSec": 7.425,
+      "endSec": 7.85,
+      "startFrame": 223,
+      "endFrame": 236
+    },
+    {
+      "index": 23,
+      "word": "Os",
+      "startSec": 8.7125,
+      "endSec": 8.8875,
+      "startFrame": 261,
+      "endFrame": 267
+    },
+    {
+      "index": 24,
+      "word": "ricos",
+      "startSec": 8.9,
+      "endSec": 9.2625,
+      "startFrame": 267,
+      "endFrame": 278
+    },
+    {
+      "index": 25,
+      "word": "sabem",
+      "startSec": 9.275,
+      "endSec": 9.6,
+      "startFrame": 278,
+      "endFrame": 288
+    },
+    {
+      "index": 26,
+      "word": "disso",
+      "startSec": 9.6125,
+      "endSec": 9.975,
+      "startFrame": 288,
+      "endFrame": 299
+    },
+    {
+      "index": 27,
+      "word": "melhor",
+      "startSec": 9.9875,
+      "endSec": 10.3375,
+      "startFrame": 300,
+      "endFrame": 310
+    },
+    {
+      "index": 28,
+      "word": "do",
+      "startSec": 10.35,
+      "endSec": 10.475,
+      "startFrame": 310,
+      "endFrame": 314
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "startSec": 10.4875,
+      "endSec": 10.6,
+      "startFrame": 315,
+      "endFrame": 318
+    },
+    {
+      "index": 30,
+      "word": "ninguém",
+      "startSec": 10.6125,
+      "endSec": 11.05,
+      "startFrame": 318,
+      "endFrame": 332
+    },
+    {
+      "index": 31,
+      "word": "Só",
+      "startSec": 11.9125,
+      "endSec": 12.2125,
+      "startFrame": 357,
+      "endFrame": 366
+    },
+    {
+      "index": 32,
+      "word": "que",
+      "startSec": 12.225,
+      "endSec": 12.325,
+      "startFrame": 367,
+      "endFrame": 370
+    },
+    {
+      "index": 33,
+      "word": "existem",
+      "startSec": 12.3375,
+      "endSec": 12.8375,
+      "startFrame": 370,
+      "endFrame": 385
+    },
+    {
+      "index": 34,
+      "word": "dois",
+      "startSec": 12.85,
+      "endSec": 13.1875,
+      "startFrame": 386,
+      "endFrame": 396
+    },
+    {
+      "index": 35,
+      "word": "tipos",
+      "startSec": 13.2,
+      "endSec": 13.5125,
+      "startFrame": 396,
+      "endFrame": 405
+    },
+    {
+      "index": 36,
+      "word": "de",
+      "startSec": 13.525,
+      "endSec": 13.625,
+      "startFrame": 406,
+      "endFrame": 409
+    },
+    {
+      "index": 37,
+      "word": "dívida",
+      "startSec": 13.6375,
+      "endSec": 14.075,
+      "startFrame": 409,
+      "endFrame": 422
+    },
+    {
+      "index": 38,
+      "word": "A",
+      "startSec": 14.9375,
+      "endSec": 15.075,
+      "startFrame": 448,
+      "endFrame": 452
+    },
+    {
+      "index": 39,
+      "word": "dívida",
+      "startSec": 15.0875,
+      "endSec": 15.4875,
+      "startFrame": 453,
+      "endFrame": 465
+    },
+    {
+      "index": 40,
+      "word": "ruim",
+      "startSec": 15.5,
+      "endSec": 15.825,
+      "startFrame": 465,
+      "endFrame": 475
+    },
+    {
+      "index": 41,
+      "word": "é",
+      "startSec": 15.8375,
+      "endSec": 15.8875,
+      "startFrame": 475,
+      "endFrame": 477
+    },
+    {
+      "index": 42,
+      "word": "aquela",
+      "startSec": 15.9,
+      "endSec": 16.2125,
+      "startFrame": 477,
+      "endFrame": 486
+    },
+    {
+      "index": 43,
+      "word": "que",
+      "startSec": 16.225,
+      "endSec": 16.325,
+      "startFrame": 487,
+      "endFrame": 490
+    },
+    {
+      "index": 44,
+      "word": "você",
+      "startSec": 16.3375,
+      "endSec": 16.575,
+      "startFrame": 490,
+      "endFrame": 497
+    },
+    {
+      "index": 45,
+      "word": "faz",
+      "startSec": 16.5875,
+      "endSec": 16.8375,
+      "startFrame": 498,
+      "endFrame": 505
+    },
+    {
+      "index": 46,
+      "word": "para",
+      "startSec": 16.85,
+      "endSec": 17.025,
+      "startFrame": 506,
+      "endFrame": 511
+    },
+    {
+      "index": 47,
+      "word": "comprar",
+      "startSec": 17.0375,
+      "endSec": 17.3875,
+      "startFrame": 511,
+      "endFrame": 522
+    },
+    {
+      "index": 48,
+      "word": "algo",
+      "startSec": 17.4,
+      "endSec": 17.6875,
+      "startFrame": 522,
+      "endFrame": 531
+    },
+    {
+      "index": 49,
+      "word": "que",
+      "startSec": 17.7,
+      "endSec": 17.8125,
+      "startFrame": 531,
+      "endFrame": 534
+    },
+    {
+      "index": 50,
+      "word": "perde",
+      "startSec": 17.825,
+      "endSec": 18.1375,
+      "startFrame": 535,
+      "endFrame": 544
+    },
+    {
+      "index": 51,
+      "word": "valor",
+      "startSec": 18.15,
+      "endSec": 18.55,
+      "startFrame": 544,
+      "endFrame": 556
+    },
+    {
+      "index": 52,
+      "word": "como",
+      "startSec": 18.9,
+      "endSec": 19.1625,
+      "startFrame": 567,
+      "endFrame": 575
+    },
+    {
+      "index": 53,
+      "word": "parcelar",
+      "startSec": 19.175,
+      "endSec": 19.7,
+      "startFrame": 575,
+      "endFrame": 591
+    },
+    {
+      "index": 54,
+      "word": "uma",
+      "startSec": 19.7125,
+      "endSec": 19.85,
+      "startFrame": 591,
+      "endFrame": 596
+    },
+    {
+      "index": 55,
+      "word": "viagem",
+      "startSec": 19.8625,
+      "endSec": 20.3375,
+      "startFrame": 596,
+      "endFrame": 610
+    },
+    {
+      "index": 56,
+      "word": "ou",
+      "startSec": 20.35,
+      "endSec": 20.4375,
+      "startFrame": 610,
+      "endFrame": 613
+    },
+    {
+      "index": 57,
+      "word": "financiar",
+      "startSec": 20.45,
+      "endSec": 20.975,
+      "startFrame": 614,
+      "endFrame": 629
+    },
+    {
+      "index": 58,
+      "word": "um",
+      "startSec": 20.9875,
+      "endSec": 21.1,
+      "startFrame": 630,
+      "endFrame": 633
+    },
+    {
+      "index": 59,
+      "word": "carro",
+      "startSec": 21.1125,
+      "endSec": 21.4375,
+      "startFrame": 633,
+      "endFrame": 643
+    },
+    {
+      "index": 60,
+      "word": "de",
+      "startSec": 21.45,
+      "endSec": 21.55,
+      "startFrame": 644,
+      "endFrame": 646
+    },
+    {
+      "index": 61,
+      "word": "luxo",
+      "startSec": 21.5625,
+      "endSec": 21.9125,
+      "startFrame": 647,
+      "endFrame": 657
+    },
+    {
+      "index": 62,
+      "word": "pagando",
+      "startSec": 21.925,
+      "endSec": 22.325,
+      "startFrame": 658,
+      "endFrame": 670
+    },
+    {
+      "index": 63,
+      "word": "juros",
+      "startSec": 22.3375,
+      "endSec": 22.6375,
+      "startFrame": 670,
+      "endFrame": 679
+    },
+    {
+      "index": 64,
+      "word": "absurdos",
+      "startSec": 22.65,
+      "endSec": 23.4375,
+      "startFrame": 680,
+      "endFrame": 703
+    },
+    {
+      "index": 65,
+      "word": "A",
+      "startSec": 24.3,
+      "endSec": 24.4375,
+      "startFrame": 729,
+      "endFrame": 733
+    },
+    {
+      "index": 66,
+      "word": "dívida",
+      "startSec": 24.45,
+      "endSec": 24.85,
+      "startFrame": 734,
+      "endFrame": 746
+    },
+    {
+      "index": 67,
+      "word": "boa",
+      "startSec": 24.8625,
+      "endSec": 25.2,
+      "startFrame": 746,
+      "endFrame": 756
+    },
+    {
+      "index": 68,
+      "word": "é",
+      "startSec": 25.2125,
+      "endSec": 25.275,
+      "startFrame": 756,
+      "endFrame": 758
+    },
+    {
+      "index": 69,
+      "word": "quando",
+      "startSec": 25.2875,
+      "endSec": 25.475,
+      "startFrame": 759,
+      "endFrame": 764
+    },
+    {
+      "index": 70,
+      "word": "alguém",
+      "startSec": 25.4875,
+      "endSec": 25.775,
+      "startFrame": 765,
+      "endFrame": 773
+    },
+    {
+      "index": 71,
+      "word": "toma",
+      "startSec": 25.7875,
+      "endSec": 26.0375,
+      "startFrame": 774,
+      "endFrame": 781
+    },
+    {
+      "index": 72,
+      "word": "crédito",
+      "startSec": 26.05,
+      "endSec": 26.4125,
+      "startFrame": 782,
+      "endFrame": 792
+    },
+    {
+      "index": 73,
+      "word": "barato",
+      "startSec": 26.425,
+      "endSec": 26.8625,
+      "startFrame": 793,
+      "endFrame": 806
+    },
+    {
+      "index": 74,
+      "word": "para",
+      "startSec": 26.875,
+      "endSec": 27.0625,
+      "startFrame": 806,
+      "endFrame": 812
+    },
+    {
+      "index": 75,
+      "word": "comprar",
+      "startSec": 27.075,
+      "endSec": 27.4125,
+      "startFrame": 812,
+      "endFrame": 822
+    },
+    {
+      "index": 76,
+      "word": "um",
+      "startSec": 27.425,
+      "endSec": 27.525,
+      "startFrame": 823,
+      "endFrame": 826
+    },
+    {
+      "index": 77,
+      "word": "ativo",
+      "startSec": 27.5375,
+      "endSec": 27.95,
+      "startFrame": 826,
+      "endFrame": 838
+    },
+    {
+      "index": 78,
+      "word": "que",
+      "startSec": 27.9625,
+      "endSec": 28.05,
+      "startFrame": 839,
+      "endFrame": 842
+    },
+    {
+      "index": 79,
+      "word": "gera",
+      "startSec": 28.0625,
+      "endSec": 28.35,
+      "startFrame": 842,
+      "endFrame": 850
+    },
+    {
+      "index": 80,
+      "word": "caixa",
+      "startSec": 28.3625,
+      "endSec": 28.825,
+      "startFrame": 851,
+      "endFrame": 865
+    },
+    {
+      "index": 81,
+      "word": "ou",
+      "startSec": 28.8375,
+      "endSec": 28.9125,
+      "startFrame": 865,
+      "endFrame": 867
+    },
+    {
+      "index": 82,
+      "word": "se",
+      "startSec": 28.925,
+      "endSec": 29.0375,
+      "startFrame": 868,
+      "endFrame": 871
+    },
+    {
+      "index": 83,
+      "word": "valoriza",
+      "startSec": 29.05,
+      "endSec": 29.525,
+      "startFrame": 872,
+      "endFrame": 886
+    },
+    {
+      "index": 84,
+      "word": "acima",
+      "startSec": 29.5375,
+      "endSec": 29.9,
+      "startFrame": 886,
+      "endFrame": 897
+    },
+    {
+      "index": 85,
+      "word": "dos",
+      "startSec": 29.9125,
+      "endSec": 30.075,
+      "startFrame": 897,
+      "endFrame": 902
+    },
+    {
+      "index": 86,
+      "word": "juros",
+      "startSec": 30.0875,
+      "endSec": 30.4125,
+      "startFrame": 903,
+      "endFrame": 912
+    },
+    {
+      "index": 87,
+      "word": "pagos",
+      "startSec": 30.425,
+      "endSec": 30.9375,
+      "startFrame": 913,
+      "endFrame": 928
+    },
+    {
+      "index": 88,
+      "word": "Nesse",
+      "startSec": 31.8,
+      "endSec": 32.2,
+      "startFrame": 954,
+      "endFrame": 966
+    },
+    {
+      "index": 89,
+      "word": "caso",
+      "startSec": 32.2125,
+      "endSec": 32.6375,
+      "startFrame": 966,
+      "endFrame": 979
+    },
+    {
+      "index": 90,
+      "word": "a",
+      "startSec": 32.775,
+      "endSec": 32.825,
+      "startFrame": 983,
+      "endFrame": 985
+    },
+    {
+      "index": 91,
+      "word": "inflação",
+      "startSec": 32.8375,
+      "endSec": 33.4125,
+      "startFrame": 985,
+      "endFrame": 1002
+    },
+    {
+      "index": 92,
+      "word": "vai",
+      "startSec": 33.425,
+      "endSec": 33.5625,
+      "startFrame": 1003,
+      "endFrame": 1007
+    },
+    {
+      "index": 93,
+      "word": "corroendo",
+      "startSec": 33.575,
+      "endSec": 34.0625,
+      "startFrame": 1007,
+      "endFrame": 1022
+    },
+    {
+      "index": 94,
+      "word": "o",
+      "startSec": 34.075,
+      "endSec": 34.1,
+      "startFrame": 1022,
+      "endFrame": 1023
+    },
+    {
+      "index": 95,
+      "word": "valor",
+      "startSec": 34.1125,
+      "endSec": 34.425,
+      "startFrame": 1023,
+      "endFrame": 1033
+    },
+    {
+      "index": 96,
+      "word": "real",
+      "startSec": 34.4375,
+      "endSec": 34.75,
+      "startFrame": 1033,
+      "endFrame": 1042
+    },
+    {
+      "index": 97,
+      "word": "da",
+      "startSec": 34.7625,
+      "endSec": 34.8625,
+      "startFrame": 1043,
+      "endFrame": 1046
+    },
+    {
+      "index": 98,
+      "word": "parcela",
+      "startSec": 34.875,
+      "endSec": 35.3125,
+      "startFrame": 1046,
+      "endFrame": 1059
+    },
+    {
+      "index": 99,
+      "word": "ao",
+      "startSec": 35.325,
+      "endSec": 35.4,
+      "startFrame": 1060,
+      "endFrame": 1062
+    },
+    {
+      "index": 100,
+      "word": "longo",
+      "startSec": 35.4125,
+      "endSec": 35.7125,
+      "startFrame": 1062,
+      "endFrame": 1071
+    },
+    {
+      "index": 101,
+      "word": "dos",
+      "startSec": 35.725,
+      "endSec": 35.8375,
+      "startFrame": 1072,
+      "endFrame": 1075
+    },
+    {
+      "index": 102,
+      "word": "anos",
+      "startSec": 35.85,
+      "endSec": 36.2625,
+      "startFrame": 1076,
+      "endFrame": 1088
+    },
+    {
+      "index": 103,
+      "word": "enquanto",
+      "startSec": 36.55,
+      "endSec": 36.9,
+      "startFrame": 1096,
+      "endFrame": 1107
+    },
+    {
+      "index": 104,
+      "word": "o",
+      "startSec": 36.9125,
+      "endSec": 36.95,
+      "startFrame": 1107,
+      "endFrame": 1108
+    },
+    {
+      "index": 105,
+      "word": "ativo",
+      "startSec": 36.9625,
+      "endSec": 37.475,
+      "startFrame": 1109,
+      "endFrame": 1124
+    },
+    {
+      "index": 106,
+      "word": "e",
+      "startSec": 37.4875,
+      "endSec": 37.55,
+      "startFrame": 1125,
+      "endFrame": 1126
+    },
+    {
+      "index": 107,
+      "word": "a",
+      "startSec": 37.5625,
+      "endSec": 37.65,
+      "startFrame": 1127,
+      "endFrame": 1130
+    },
+    {
+      "index": 108,
+      "word": "renda",
+      "startSec": 37.6625,
+      "endSec": 37.975,
+      "startFrame": 1130,
+      "endFrame": 1139
+    },
+    {
+      "index": 109,
+      "word": "dele",
+      "startSec": 37.9875,
+      "endSec": 38.2375,
+      "startFrame": 1140,
+      "endFrame": 1147
+    },
+    {
+      "index": 110,
+      "word": "sobem",
+      "startSec": 38.25,
+      "endSec": 38.7,
+      "startFrame": 1148,
+      "endFrame": 1161
+    },
+    {
+      "index": 111,
+      "word": "O",
+      "startSec": 39.5625,
+      "endSec": 39.7,
+      "startFrame": 1187,
+      "endFrame": 1191
+    },
+    {
+      "index": 112,
+      "word": "pobre",
+      "startSec": 39.7125,
+      "endSec": 40.0375,
+      "startFrame": 1191,
+      "endFrame": 1201
+    },
+    {
+      "index": 113,
+      "word": "paga",
+      "startSec": 40.05,
+      "endSec": 40.325,
+      "startFrame": 1202,
+      "endFrame": 1210
+    },
+    {
+      "index": 114,
+      "word": "juros",
+      "startSec": 40.3375,
+      "endSec": 40.75,
+      "startFrame": 1210,
+      "endFrame": 1222
+    },
+    {
+      "index": 115,
+      "word": "o",
+      "startSec": 41.0375,
+      "endSec": 41.1,
+      "startFrame": 1231,
+      "endFrame": 1233
+    },
+    {
+      "index": 116,
+      "word": "rico",
+      "startSec": 41.1125,
+      "endSec": 41.4375,
+      "startFrame": 1233,
+      "endFrame": 1243
+    },
+    {
+      "index": 117,
+      "word": "usa",
+      "startSec": 41.45,
+      "endSec": 41.6625,
+      "startFrame": 1244,
+      "endFrame": 1250
+    },
+    {
+      "index": 118,
+      "word": "os",
+      "startSec": 41.675,
+      "endSec": 41.7375,
+      "startFrame": 1250,
+      "endFrame": 1252
+    },
+    {
+      "index": 119,
+      "word": "juros",
+      "startSec": 41.75,
+      "endSec": 42.05,
+      "startFrame": 1252,
+      "endFrame": 1262
+    },
+    {
+      "index": 120,
+      "word": "da",
+      "startSec": 42.0625,
+      "endSec": 42.1625,
+      "startFrame": 1262,
+      "endFrame": 1265
+    },
+    {
+      "index": 121,
+      "word": "máquina",
+      "startSec": 42.175,
+      "endSec": 42.5875,
+      "startFrame": 1265,
+      "endFrame": 1278
+    },
+    {
+      "index": 122,
+      "word": "para",
+      "startSec": 42.6,
+      "endSec": 42.7625,
+      "startFrame": 1278,
+      "endFrame": 1283
+    },
+    {
+      "index": 123,
+      "word": "comprar",
+      "startSec": 42.775,
+      "endSec": 43.125,
+      "startFrame": 1283,
+      "endFrame": 1294
+    },
+    {
+      "index": 124,
+      "word": "ativos",
+      "startSec": 43.1375,
+      "endSec": 43.725,
+      "startFrame": 1294,
+      "endFrame": 1312
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.3375,
+      "startFrame": 3,
+      "endFrame": 100,
+      "text": "Agora entra uma das partes mais contraintuitivas do jogo",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.5625,
+          "startFrame": 3,
+          "endFrame": 17
+        },
+        {
+          "index": 1,
+          "word": "entra",
+          "startSec": 0.575,
+          "endSec": 0.8,
+          "startFrame": 17,
+          "endFrame": 24
+        },
+        {
+          "index": 2,
+          "word": "uma",
+          "startSec": 0.8125,
+          "endSec": 0.95,
+          "startFrame": 24,
+          "endFrame": 28
+        },
+        {
+          "index": 3,
+          "word": "das",
+          "startSec": 0.9625,
+          "endSec": 1.1625,
+          "startFrame": 29,
+          "endFrame": 35
+        },
+        {
+          "index": 4,
+          "word": "partes",
+          "startSec": 1.175,
+          "endSec": 1.6125,
+          "startFrame": 35,
+          "endFrame": 48
+        },
+        {
+          "index": 5,
+          "word": "mais",
+          "startSec": 1.625,
+          "endSec": 1.9125,
+          "startFrame": 49,
+          "endFrame": 57
+        },
+        {
+          "index": 6,
+          "word": "contraintuitivas",
+          "startSec": 1.925,
+          "endSec": 2.8,
+          "startFrame": 58,
+          "endFrame": 84
+        },
+        {
+          "index": 7,
+          "word": "do",
+          "startSec": 2.8125,
+          "endSec": 2.925,
+          "startFrame": 84,
+          "endFrame": 88
+        },
+        {
+          "index": 8,
+          "word": "jogo",
+          "startSec": 2.9375,
+          "endSec": 3.3375,
+          "startFrame": 88,
+          "endFrame": 100
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.2,
+      "endSec": 6.5625,
+      "startFrame": 126,
+      "endFrame": 197,
+      "text": "Lembra que na Parte Um a gente viu que a inflação",
+      "words": [
+        {
+          "index": 9,
+          "word": "Lembra",
+          "startSec": 4.2,
+          "endSec": 4.6125,
+          "startFrame": 126,
+          "endFrame": 138
+        },
+        {
+          "index": 10,
+          "word": "que",
+          "startSec": 4.625,
+          "endSec": 4.725,
+          "startFrame": 139,
+          "endFrame": 142
+        },
+        {
+          "index": 11,
+          "word": "na",
+          "startSec": 4.7375,
+          "endSec": 4.875,
+          "startFrame": 142,
+          "endFrame": 146
+        },
+        {
+          "index": 12,
+          "word": "Parte",
+          "startSec": 4.8875,
+          "endSec": 5.225,
+          "startFrame": 147,
+          "endFrame": 157
+        },
+        {
+          "index": 13,
+          "word": "Um",
+          "startSec": 5.2375,
+          "endSec": 5.3375,
+          "startFrame": 157,
+          "endFrame": 160
+        },
+        {
+          "index": 14,
+          "word": "a",
+          "startSec": 5.35,
+          "endSec": 5.3875,
+          "startFrame": 160,
+          "endFrame": 162
+        },
+        {
+          "index": 15,
+          "word": "gente",
+          "startSec": 5.4,
+          "endSec": 5.7125,
+          "startFrame": 162,
+          "endFrame": 171
+        },
+        {
+          "index": 16,
+          "word": "viu",
+          "startSec": 5.725,
+          "endSec": 5.95,
+          "startFrame": 172,
+          "endFrame": 178
+        },
+        {
+          "index": 17,
+          "word": "que",
+          "startSec": 5.9625,
+          "endSec": 6.0375,
+          "startFrame": 179,
+          "endFrame": 181
+        },
+        {
+          "index": 18,
+          "word": "a",
+          "startSec": 6.05,
+          "endSec": 6.075,
+          "startFrame": 182,
+          "endFrame": 183
+        },
+        {
+          "index": 19,
+          "word": "inflação",
+          "startSec": 6.0875,
+          "endSec": 6.5625,
+          "startFrame": 183,
+          "endFrame": 197
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.575,
+      "endSec": 7.85,
+      "startFrame": 197,
+      "endFrame": 236,
+      "text": "beneficia quem deve",
+      "words": [
+        {
+          "index": 20,
+          "word": "beneficia",
+          "startSec": 6.575,
+          "endSec": 7.2,
+          "startFrame": 197,
+          "endFrame": 216
+        },
+        {
+          "index": 21,
+          "word": "quem",
+          "startSec": 7.2125,
+          "endSec": 7.4125,
+          "startFrame": 216,
+          "endFrame": 222
+        },
+        {
+          "index": 22,
+          "word": "deve",
+          "startSec": 7.425,
+          "endSec": 7.85,
+          "startFrame": 223,
+          "endFrame": 236
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.7125,
+      "endSec": 11.05,
+      "startFrame": 261,
+      "endFrame": 332,
+      "text": "Os ricos sabem disso melhor do que ninguém",
+      "words": [
+        {
+          "index": 23,
+          "word": "Os",
+          "startSec": 8.7125,
+          "endSec": 8.8875,
+          "startFrame": 261,
+          "endFrame": 267
+        },
+        {
+          "index": 24,
+          "word": "ricos",
+          "startSec": 8.9,
+          "endSec": 9.2625,
+          "startFrame": 267,
+          "endFrame": 278
+        },
+        {
+          "index": 25,
+          "word": "sabem",
+          "startSec": 9.275,
+          "endSec": 9.6,
+          "startFrame": 278,
+          "endFrame": 288
+        },
+        {
+          "index": 26,
+          "word": "disso",
+          "startSec": 9.6125,
+          "endSec": 9.975,
+          "startFrame": 288,
+          "endFrame": 299
+        },
+        {
+          "index": 27,
+          "word": "melhor",
+          "startSec": 9.9875,
+          "endSec": 10.3375,
+          "startFrame": 300,
+          "endFrame": 310
+        },
+        {
+          "index": 28,
+          "word": "do",
+          "startSec": 10.35,
+          "endSec": 10.475,
+          "startFrame": 310,
+          "endFrame": 314
+        },
+        {
+          "index": 29,
+          "word": "que",
+          "startSec": 10.4875,
+          "endSec": 10.6,
+          "startFrame": 315,
+          "endFrame": 318
+        },
+        {
+          "index": 30,
+          "word": "ninguém",
+          "startSec": 10.6125,
+          "endSec": 11.05,
+          "startFrame": 318,
+          "endFrame": 332
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.9125,
+      "endSec": 14.075,
+      "startFrame": 357,
+      "endFrame": 422,
+      "text": "Só que existem dois tipos de dívida",
+      "words": [
+        {
+          "index": 31,
+          "word": "Só",
+          "startSec": 11.9125,
+          "endSec": 12.2125,
+          "startFrame": 357,
+          "endFrame": 366
+        },
+        {
+          "index": 32,
+          "word": "que",
+          "startSec": 12.225,
+          "endSec": 12.325,
+          "startFrame": 367,
+          "endFrame": 370
+        },
+        {
+          "index": 33,
+          "word": "existem",
+          "startSec": 12.3375,
+          "endSec": 12.8375,
+          "startFrame": 370,
+          "endFrame": 385
+        },
+        {
+          "index": 34,
+          "word": "dois",
+          "startSec": 12.85,
+          "endSec": 13.1875,
+          "startFrame": 386,
+          "endFrame": 396
+        },
+        {
+          "index": 35,
+          "word": "tipos",
+          "startSec": 13.2,
+          "endSec": 13.5125,
+          "startFrame": 396,
+          "endFrame": 405
+        },
+        {
+          "index": 36,
+          "word": "de",
+          "startSec": 13.525,
+          "endSec": 13.625,
+          "startFrame": 406,
+          "endFrame": 409
+        },
+        {
+          "index": 37,
+          "word": "dívida",
+          "startSec": 13.6375,
+          "endSec": 14.075,
+          "startFrame": 409,
+          "endFrame": 422
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.9375,
+      "endSec": 17.6875,
+      "startFrame": 448,
+      "endFrame": 531,
+      "text": "A dívida ruim é aquela que você faz para comprar algo",
+      "words": [
+        {
+          "index": 38,
+          "word": "A",
+          "startSec": 14.9375,
+          "endSec": 15.075,
+          "startFrame": 448,
+          "endFrame": 452
+        },
+        {
+          "index": 39,
+          "word": "dívida",
+          "startSec": 15.0875,
+          "endSec": 15.4875,
+          "startFrame": 453,
+          "endFrame": 465
+        },
+        {
+          "index": 40,
+          "word": "ruim",
+          "startSec": 15.5,
+          "endSec": 15.825,
+          "startFrame": 465,
+          "endFrame": 475
+        },
+        {
+          "index": 41,
+          "word": "é",
+          "startSec": 15.8375,
+          "endSec": 15.8875,
+          "startFrame": 475,
+          "endFrame": 477
+        },
+        {
+          "index": 42,
+          "word": "aquela",
+          "startSec": 15.9,
+          "endSec": 16.2125,
+          "startFrame": 477,
+          "endFrame": 486
+        },
+        {
+          "index": 43,
+          "word": "que",
+          "startSec": 16.225,
+          "endSec": 16.325,
+          "startFrame": 487,
+          "endFrame": 490
+        },
+        {
+          "index": 44,
+          "word": "você",
+          "startSec": 16.3375,
+          "endSec": 16.575,
+          "startFrame": 490,
+          "endFrame": 497
+        },
+        {
+          "index": 45,
+          "word": "faz",
+          "startSec": 16.5875,
+          "endSec": 16.8375,
+          "startFrame": 498,
+          "endFrame": 505
+        },
+        {
+          "index": 46,
+          "word": "para",
+          "startSec": 16.85,
+          "endSec": 17.025,
+          "startFrame": 506,
+          "endFrame": 511
+        },
+        {
+          "index": 47,
+          "word": "comprar",
+          "startSec": 17.0375,
+          "endSec": 17.3875,
+          "startFrame": 511,
+          "endFrame": 522
+        },
+        {
+          "index": 48,
+          "word": "algo",
+          "startSec": 17.4,
+          "endSec": 17.6875,
+          "startFrame": 522,
+          "endFrame": 531
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 17.7,
+      "endSec": 21.4375,
+      "startFrame": 531,
+      "endFrame": 643,
+      "text": "que perde valor como parcelar uma viagem ou financiar um carro",
+      "words": [
+        {
+          "index": 49,
+          "word": "que",
+          "startSec": 17.7,
+          "endSec": 17.8125,
+          "startFrame": 531,
+          "endFrame": 534
+        },
+        {
+          "index": 50,
+          "word": "perde",
+          "startSec": 17.825,
+          "endSec": 18.1375,
+          "startFrame": 535,
+          "endFrame": 544
+        },
+        {
+          "index": 51,
+          "word": "valor",
+          "startSec": 18.15,
+          "endSec": 18.55,
+          "startFrame": 544,
+          "endFrame": 556
+        },
+        {
+          "index": 52,
+          "word": "como",
+          "startSec": 18.9,
+          "endSec": 19.1625,
+          "startFrame": 567,
+          "endFrame": 575
+        },
+        {
+          "index": 53,
+          "word": "parcelar",
+          "startSec": 19.175,
+          "endSec": 19.7,
+          "startFrame": 575,
+          "endFrame": 591
+        },
+        {
+          "index": 54,
+          "word": "uma",
+          "startSec": 19.7125,
+          "endSec": 19.85,
+          "startFrame": 591,
+          "endFrame": 596
+        },
+        {
+          "index": 55,
+          "word": "viagem",
+          "startSec": 19.8625,
+          "endSec": 20.3375,
+          "startFrame": 596,
+          "endFrame": 610
+        },
+        {
+          "index": 56,
+          "word": "ou",
+          "startSec": 20.35,
+          "endSec": 20.4375,
+          "startFrame": 610,
+          "endFrame": 613
+        },
+        {
+          "index": 57,
+          "word": "financiar",
+          "startSec": 20.45,
+          "endSec": 20.975,
+          "startFrame": 614,
+          "endFrame": 629
+        },
+        {
+          "index": 58,
+          "word": "um",
+          "startSec": 20.9875,
+          "endSec": 21.1,
+          "startFrame": 630,
+          "endFrame": 633
+        },
+        {
+          "index": 59,
+          "word": "carro",
+          "startSec": 21.1125,
+          "endSec": 21.4375,
+          "startFrame": 633,
+          "endFrame": 643
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.45,
+      "endSec": 23.4375,
+      "startFrame": 644,
+      "endFrame": 703,
+      "text": "de luxo pagando juros absurdos",
+      "words": [
+        {
+          "index": 60,
+          "word": "de",
+          "startSec": 21.45,
+          "endSec": 21.55,
+          "startFrame": 644,
+          "endFrame": 646
+        },
+        {
+          "index": 61,
+          "word": "luxo",
+          "startSec": 21.5625,
+          "endSec": 21.9125,
+          "startFrame": 647,
+          "endFrame": 657
+        },
+        {
+          "index": 62,
+          "word": "pagando",
+          "startSec": 21.925,
+          "endSec": 22.325,
+          "startFrame": 658,
+          "endFrame": 670
+        },
+        {
+          "index": 63,
+          "word": "juros",
+          "startSec": 22.3375,
+          "endSec": 22.6375,
+          "startFrame": 670,
+          "endFrame": 679
+        },
+        {
+          "index": 64,
+          "word": "absurdos",
+          "startSec": 22.65,
+          "endSec": 23.4375,
+          "startFrame": 680,
+          "endFrame": 703
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.3,
+      "endSec": 27.4125,
+      "startFrame": 729,
+      "endFrame": 822,
+      "text": "A dívida boa é quando alguém toma crédito barato para comprar",
+      "words": [
+        {
+          "index": 65,
+          "word": "A",
+          "startSec": 24.3,
+          "endSec": 24.4375,
+          "startFrame": 729,
+          "endFrame": 733
+        },
+        {
+          "index": 66,
+          "word": "dívida",
+          "startSec": 24.45,
+          "endSec": 24.85,
+          "startFrame": 734,
+          "endFrame": 746
+        },
+        {
+          "index": 67,
+          "word": "boa",
+          "startSec": 24.8625,
+          "endSec": 25.2,
+          "startFrame": 746,
+          "endFrame": 756
+        },
+        {
+          "index": 68,
+          "word": "é",
+          "startSec": 25.2125,
+          "endSec": 25.275,
+          "startFrame": 756,
+          "endFrame": 758
+        },
+        {
+          "index": 69,
+          "word": "quando",
+          "startSec": 25.2875,
+          "endSec": 25.475,
+          "startFrame": 759,
+          "endFrame": 764
+        },
+        {
+          "index": 70,
+          "word": "alguém",
+          "startSec": 25.4875,
+          "endSec": 25.775,
+          "startFrame": 765,
+          "endFrame": 773
+        },
+        {
+          "index": 71,
+          "word": "toma",
+          "startSec": 25.7875,
+          "endSec": 26.0375,
+          "startFrame": 774,
+          "endFrame": 781
+        },
+        {
+          "index": 72,
+          "word": "crédito",
+          "startSec": 26.05,
+          "endSec": 26.4125,
+          "startFrame": 782,
+          "endFrame": 792
+        },
+        {
+          "index": 73,
+          "word": "barato",
+          "startSec": 26.425,
+          "endSec": 26.8625,
+          "startFrame": 793,
+          "endFrame": 806
+        },
+        {
+          "index": 74,
+          "word": "para",
+          "startSec": 26.875,
+          "endSec": 27.0625,
+          "startFrame": 806,
+          "endFrame": 812
+        },
+        {
+          "index": 75,
+          "word": "comprar",
+          "startSec": 27.075,
+          "endSec": 27.4125,
+          "startFrame": 812,
+          "endFrame": 822
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 27.425,
+      "endSec": 30.4125,
+      "startFrame": 823,
+      "endFrame": 912,
+      "text": "um ativo que gera caixa ou se valoriza acima dos juros",
+      "words": [
+        {
+          "index": 76,
+          "word": "um",
+          "startSec": 27.425,
+          "endSec": 27.525,
+          "startFrame": 823,
+          "endFrame": 826
+        },
+        {
+          "index": 77,
+          "word": "ativo",
+          "startSec": 27.5375,
+          "endSec": 27.95,
+          "startFrame": 826,
+          "endFrame": 838
+        },
+        {
+          "index": 78,
+          "word": "que",
+          "startSec": 27.9625,
+          "endSec": 28.05,
+          "startFrame": 839,
+          "endFrame": 842
+        },
+        {
+          "index": 79,
+          "word": "gera",
+          "startSec": 28.0625,
+          "endSec": 28.35,
+          "startFrame": 842,
+          "endFrame": 850
+        },
+        {
+          "index": 80,
+          "word": "caixa",
+          "startSec": 28.3625,
+          "endSec": 28.825,
+          "startFrame": 851,
+          "endFrame": 865
+        },
+        {
+          "index": 81,
+          "word": "ou",
+          "startSec": 28.8375,
+          "endSec": 28.9125,
+          "startFrame": 865,
+          "endFrame": 867
+        },
+        {
+          "index": 82,
+          "word": "se",
+          "startSec": 28.925,
+          "endSec": 29.0375,
+          "startFrame": 868,
+          "endFrame": 871
+        },
+        {
+          "index": 83,
+          "word": "valoriza",
+          "startSec": 29.05,
+          "endSec": 29.525,
+          "startFrame": 872,
+          "endFrame": 886
+        },
+        {
+          "index": 84,
+          "word": "acima",
+          "startSec": 29.5375,
+          "endSec": 29.9,
+          "startFrame": 886,
+          "endFrame": 897
+        },
+        {
+          "index": 85,
+          "word": "dos",
+          "startSec": 29.9125,
+          "endSec": 30.075,
+          "startFrame": 897,
+          "endFrame": 902
+        },
+        {
+          "index": 86,
+          "word": "juros",
+          "startSec": 30.0875,
+          "endSec": 30.4125,
+          "startFrame": 903,
+          "endFrame": 912
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 30.425,
+      "endSec": 30.9375,
+      "startFrame": 913,
+      "endFrame": 928,
+      "text": "pagos",
+      "words": [
+        {
+          "index": 87,
+          "word": "pagos",
+          "startSec": 30.425,
+          "endSec": 30.9375,
+          "startFrame": 913,
+          "endFrame": 928
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 31.8,
+      "endSec": 35.3125,
+      "startFrame": 954,
+      "endFrame": 1059,
+      "text": "Nesse caso a inflação vai corroendo o valor real da parcela",
+      "words": [
+        {
+          "index": 88,
+          "word": "Nesse",
+          "startSec": 31.8,
+          "endSec": 32.2,
+          "startFrame": 954,
+          "endFrame": 966
+        },
+        {
+          "index": 89,
+          "word": "caso",
+          "startSec": 32.2125,
+          "endSec": 32.6375,
+          "startFrame": 966,
+          "endFrame": 979
+        },
+        {
+          "index": 90,
+          "word": "a",
+          "startSec": 32.775,
+          "endSec": 32.825,
+          "startFrame": 983,
+          "endFrame": 985
+        },
+        {
+          "index": 91,
+          "word": "inflação",
+          "startSec": 32.8375,
+          "endSec": 33.4125,
+          "startFrame": 985,
+          "endFrame": 1002
+        },
+        {
+          "index": 92,
+          "word": "vai",
+          "startSec": 33.425,
+          "endSec": 33.5625,
+          "startFrame": 1003,
+          "endFrame": 1007
+        },
+        {
+          "index": 93,
+          "word": "corroendo",
+          "startSec": 33.575,
+          "endSec": 34.0625,
+          "startFrame": 1007,
+          "endFrame": 1022
+        },
+        {
+          "index": 94,
+          "word": "o",
+          "startSec": 34.075,
+          "endSec": 34.1,
+          "startFrame": 1022,
+          "endFrame": 1023
+        },
+        {
+          "index": 95,
+          "word": "valor",
+          "startSec": 34.1125,
+          "endSec": 34.425,
+          "startFrame": 1023,
+          "endFrame": 1033
+        },
+        {
+          "index": 96,
+          "word": "real",
+          "startSec": 34.4375,
+          "endSec": 34.75,
+          "startFrame": 1033,
+          "endFrame": 1042
+        },
+        {
+          "index": 97,
+          "word": "da",
+          "startSec": 34.7625,
+          "endSec": 34.8625,
+          "startFrame": 1043,
+          "endFrame": 1046
+        },
+        {
+          "index": 98,
+          "word": "parcela",
+          "startSec": 34.875,
+          "endSec": 35.3125,
+          "startFrame": 1046,
+          "endFrame": 1059
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 35.325,
+      "endSec": 38.2375,
+      "startFrame": 1060,
+      "endFrame": 1147,
+      "text": "ao longo dos anos enquanto o ativo e a renda dele",
+      "words": [
+        {
+          "index": 99,
+          "word": "ao",
+          "startSec": 35.325,
+          "endSec": 35.4,
+          "startFrame": 1060,
+          "endFrame": 1062
+        },
+        {
+          "index": 100,
+          "word": "longo",
+          "startSec": 35.4125,
+          "endSec": 35.7125,
+          "startFrame": 1062,
+          "endFrame": 1071
+        },
+        {
+          "index": 101,
+          "word": "dos",
+          "startSec": 35.725,
+          "endSec": 35.8375,
+          "startFrame": 1072,
+          "endFrame": 1075
+        },
+        {
+          "index": 102,
+          "word": "anos",
+          "startSec": 35.85,
+          "endSec": 36.2625,
+          "startFrame": 1076,
+          "endFrame": 1088
+        },
+        {
+          "index": 103,
+          "word": "enquanto",
+          "startSec": 36.55,
+          "endSec": 36.9,
+          "startFrame": 1096,
+          "endFrame": 1107
+        },
+        {
+          "index": 104,
+          "word": "o",
+          "startSec": 36.9125,
+          "endSec": 36.95,
+          "startFrame": 1107,
+          "endFrame": 1108
+        },
+        {
+          "index": 105,
+          "word": "ativo",
+          "startSec": 36.9625,
+          "endSec": 37.475,
+          "startFrame": 1109,
+          "endFrame": 1124
+        },
+        {
+          "index": 106,
+          "word": "e",
+          "startSec": 37.4875,
+          "endSec": 37.55,
+          "startFrame": 1125,
+          "endFrame": 1126
+        },
+        {
+          "index": 107,
+          "word": "a",
+          "startSec": 37.5625,
+          "endSec": 37.65,
+          "startFrame": 1127,
+          "endFrame": 1130
+        },
+        {
+          "index": 108,
+          "word": "renda",
+          "startSec": 37.6625,
+          "endSec": 37.975,
+          "startFrame": 1130,
+          "endFrame": 1139
+        },
+        {
+          "index": 109,
+          "word": "dele",
+          "startSec": 37.9875,
+          "endSec": 38.2375,
+          "startFrame": 1140,
+          "endFrame": 1147
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 38.25,
+      "endSec": 38.7,
+      "startFrame": 1148,
+      "endFrame": 1161,
+      "text": "sobem",
+      "words": [
+        {
+          "index": 110,
+          "word": "sobem",
+          "startSec": 38.25,
+          "endSec": 38.7,
+          "startFrame": 1148,
+          "endFrame": 1161
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 39.5625,
+      "endSec": 42.5875,
+      "startFrame": 1187,
+      "endFrame": 1278,
+      "text": "O pobre paga juros o rico usa os juros da máquina",
+      "words": [
+        {
+          "index": 111,
+          "word": "O",
+          "startSec": 39.5625,
+          "endSec": 39.7,
+          "startFrame": 1187,
+          "endFrame": 1191
+        },
+        {
+          "index": 112,
+          "word": "pobre",
+          "startSec": 39.7125,
+          "endSec": 40.0375,
+          "startFrame": 1191,
+          "endFrame": 1201
+        },
+        {
+          "index": 113,
+          "word": "paga",
+          "startSec": 40.05,
+          "endSec": 40.325,
+          "startFrame": 1202,
+          "endFrame": 1210
+        },
+        {
+          "index": 114,
+          "word": "juros",
+          "startSec": 40.3375,
+          "endSec": 40.75,
+          "startFrame": 1210,
+          "endFrame": 1222
+        },
+        {
+          "index": 115,
+          "word": "o",
+          "startSec": 41.0375,
+          "endSec": 41.1,
+          "startFrame": 1231,
+          "endFrame": 1233
+        },
+        {
+          "index": 116,
+          "word": "rico",
+          "startSec": 41.1125,
+          "endSec": 41.4375,
+          "startFrame": 1233,
+          "endFrame": 1243
+        },
+        {
+          "index": 117,
+          "word": "usa",
+          "startSec": 41.45,
+          "endSec": 41.6625,
+          "startFrame": 1244,
+          "endFrame": 1250
+        },
+        {
+          "index": 118,
+          "word": "os",
+          "startSec": 41.675,
+          "endSec": 41.7375,
+          "startFrame": 1250,
+          "endFrame": 1252
+        },
+        {
+          "index": 119,
+          "word": "juros",
+          "startSec": 41.75,
+          "endSec": 42.05,
+          "startFrame": 1252,
+          "endFrame": 1262
+        },
+        {
+          "index": 120,
+          "word": "da",
+          "startSec": 42.0625,
+          "endSec": 42.1625,
+          "startFrame": 1262,
+          "endFrame": 1265
+        },
+        {
+          "index": 121,
+          "word": "máquina",
+          "startSec": 42.175,
+          "endSec": 42.5875,
+          "startFrame": 1265,
+          "endFrame": 1278
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 42.6,
+      "endSec": 43.725,
+      "startFrame": 1278,
+      "endFrame": 1312,
+      "text": "para comprar ativos",
+      "words": [
+        {
+          "index": 122,
+          "word": "para",
+          "startSec": 42.6,
+          "endSec": 42.7625,
+          "startFrame": 1278,
+          "endFrame": 1283
+        },
+        {
+          "index": 123,
+          "word": "comprar",
+          "startSec": 42.775,
+          "endSec": 43.125,
+          "startFrame": 1283,
+          "endFrame": 1294
+        },
+        {
+          "index": 124,
+          "word": "ativos",
+          "startSec": 43.1375,
+          "endSec": 43.725,
+          "startFrame": 1294,
+          "endFrame": 1312
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

@@ -1,0 +1,1986 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe01",
+  "slug": "clipe01",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe01.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 41.28,
+  "durationSeconds": 41.93,
+  "durationInFrames": 1258,
+  "text": "Na Parte Um, você descobriu a verdade incômoda: o dinheiro que você guarda parado foi desenhado para perder valor todos os anos. A régua está sendo serrada de propósito. E aí vem a pergunta que todo mundo faz na hora: se guardar dinheiro no banco é perder o jogo, onde é que os ricos colocam o dinheiro deles? Eles não têm um cofre mágico secreto. Eles simplesmente param de segurar papel que derrete e passam a segurar coisas que sobem de preço junto com a máquina. Nos próximos minutos, eu vou desenhar no quadro exatamente como funciona o playbook de quem joga do lado do sistema — e como você pode aplicar isso mesmo começando pequeno.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Na",
+      "startSec": 0.1,
+      "endSec": 0.3,
+      "startFrame": 3,
+      "endFrame": 9
+    },
+    {
+      "index": 1,
+      "word": "Parte",
+      "startSec": 0.3125,
+      "endSec": 0.6625,
+      "startFrame": 9,
+      "endFrame": 20
+    },
+    {
+      "index": 2,
+      "word": "Um",
+      "startSec": 0.675,
+      "endSec": 0.85,
+      "startFrame": 20,
+      "endFrame": 26
+    },
+    {
+      "index": 3,
+      "word": "você",
+      "startSec": 1.25,
+      "endSec": 1.5125,
+      "startFrame": 38,
+      "endFrame": 45
+    },
+    {
+      "index": 4,
+      "word": "descobriu",
+      "startSec": 1.525,
+      "endSec": 2.075,
+      "startFrame": 46,
+      "endFrame": 62
+    },
+    {
+      "index": 5,
+      "word": "a",
+      "startSec": 2.0875,
+      "endSec": 2.1125,
+      "startFrame": 63,
+      "endFrame": 64
+    },
+    {
+      "index": 6,
+      "word": "verdade",
+      "startSec": 2.125,
+      "endSec": 2.575,
+      "startFrame": 64,
+      "endFrame": 77
+    },
+    {
+      "index": 7,
+      "word": "incômoda",
+      "startSec": 2.5875,
+      "endSec": 3.1125,
+      "startFrame": 78,
+      "endFrame": 93
+    },
+    {
+      "index": 8,
+      "word": "o",
+      "startSec": 3.4375,
+      "endSec": 3.5125,
+      "startFrame": 103,
+      "endFrame": 105
+    },
+    {
+      "index": 9,
+      "word": "dinheiro",
+      "startSec": 3.525,
+      "endSec": 3.925,
+      "startFrame": 106,
+      "endFrame": 118
+    },
+    {
+      "index": 10,
+      "word": "que",
+      "startSec": 3.9375,
+      "endSec": 4.025,
+      "startFrame": 118,
+      "endFrame": 121
+    },
+    {
+      "index": 11,
+      "word": "você",
+      "startSec": 4.0375,
+      "endSec": 4.3125,
+      "startFrame": 121,
+      "endFrame": 129
+    },
+    {
+      "index": 12,
+      "word": "guarda",
+      "startSec": 4.325,
+      "endSec": 4.6875,
+      "startFrame": 130,
+      "endFrame": 141
+    },
+    {
+      "index": 13,
+      "word": "parado",
+      "startSec": 4.7,
+      "endSec": 5.1375,
+      "startFrame": 141,
+      "endFrame": 154
+    },
+    {
+      "index": 14,
+      "word": "foi",
+      "startSec": 5.15,
+      "endSec": 5.3,
+      "startFrame": 154,
+      "endFrame": 159
+    },
+    {
+      "index": 15,
+      "word": "desenhado",
+      "startSec": 5.3125,
+      "endSec": 5.8375,
+      "startFrame": 159,
+      "endFrame": 175
+    },
+    {
+      "index": 16,
+      "word": "para",
+      "startSec": 5.85,
+      "endSec": 6.0375,
+      "startFrame": 176,
+      "endFrame": 181
+    },
+    {
+      "index": 17,
+      "word": "perder",
+      "startSec": 6.05,
+      "endSec": 6.375,
+      "startFrame": 182,
+      "endFrame": 191
+    },
+    {
+      "index": 18,
+      "word": "valor",
+      "startSec": 6.3875,
+      "endSec": 6.75,
+      "startFrame": 192,
+      "endFrame": 202
+    },
+    {
+      "index": 19,
+      "word": "todos",
+      "startSec": 6.7625,
+      "endSec": 7.1,
+      "startFrame": 203,
+      "endFrame": 213
+    },
+    {
+      "index": 20,
+      "word": "os",
+      "startSec": 7.1125,
+      "endSec": 7.225,
+      "startFrame": 213,
+      "endFrame": 217
+    },
+    {
+      "index": 21,
+      "word": "anos",
+      "startSec": 7.2375,
+      "endSec": 7.75,
+      "startFrame": 217,
+      "endFrame": 232
+    },
+    {
+      "index": 22,
+      "word": "A",
+      "startSec": 8.6125,
+      "endSec": 8.725,
+      "startFrame": 258,
+      "endFrame": 262
+    },
+    {
+      "index": 23,
+      "word": "régua",
+      "startSec": 8.7375,
+      "endSec": 9.0625,
+      "startFrame": 262,
+      "endFrame": 272
+    },
+    {
+      "index": 24,
+      "word": "está",
+      "startSec": 9.075,
+      "endSec": 9.2625,
+      "startFrame": 272,
+      "endFrame": 278
+    },
+    {
+      "index": 25,
+      "word": "sendo",
+      "startSec": 9.275,
+      "endSec": 9.575,
+      "startFrame": 278,
+      "endFrame": 287
+    },
+    {
+      "index": 26,
+      "word": "serrada",
+      "startSec": 9.5875,
+      "endSec": 10.075,
+      "startFrame": 288,
+      "endFrame": 302
+    },
+    {
+      "index": 27,
+      "word": "de",
+      "startSec": 10.0875,
+      "endSec": 10.1875,
+      "startFrame": 303,
+      "endFrame": 306
+    },
+    {
+      "index": 28,
+      "word": "propósito",
+      "startSec": 10.2,
+      "endSec": 10.85,
+      "startFrame": 306,
+      "endFrame": 326
+    },
+    {
+      "index": 29,
+      "word": "E",
+      "startSec": 11.7125,
+      "endSec": 11.8375,
+      "startFrame": 351,
+      "endFrame": 355
+    },
+    {
+      "index": 30,
+      "word": "aí",
+      "startSec": 11.85,
+      "endSec": 12.1,
+      "startFrame": 356,
+      "endFrame": 363
+    },
+    {
+      "index": 31,
+      "word": "vem",
+      "startSec": 12.1125,
+      "endSec": 12.3125,
+      "startFrame": 363,
+      "endFrame": 369
+    },
+    {
+      "index": 32,
+      "word": "a",
+      "startSec": 12.325,
+      "endSec": 12.4,
+      "startFrame": 370,
+      "endFrame": 372
+    },
+    {
+      "index": 33,
+      "word": "pergunta",
+      "startSec": 12.4125,
+      "endSec": 12.8875,
+      "startFrame": 372,
+      "endFrame": 387
+    },
+    {
+      "index": 34,
+      "word": "que",
+      "startSec": 12.9,
+      "endSec": 13.0375,
+      "startFrame": 387,
+      "endFrame": 391
+    },
+    {
+      "index": 35,
+      "word": "todo",
+      "startSec": 13.05,
+      "endSec": 13.3375,
+      "startFrame": 392,
+      "endFrame": 400
+    },
+    {
+      "index": 36,
+      "word": "mundo",
+      "startSec": 13.35,
+      "endSec": 13.625,
+      "startFrame": 400,
+      "endFrame": 409
+    },
+    {
+      "index": 37,
+      "word": "faz",
+      "startSec": 13.6375,
+      "endSec": 13.875,
+      "startFrame": 409,
+      "endFrame": 416
+    },
+    {
+      "index": 38,
+      "word": "na",
+      "startSec": 13.8875,
+      "endSec": 14.0,
+      "startFrame": 417,
+      "endFrame": 420
+    },
+    {
+      "index": 39,
+      "word": "hora",
+      "startSec": 14.0125,
+      "endSec": 14.25,
+      "startFrame": 420,
+      "endFrame": 428
+    },
+    {
+      "index": 40,
+      "word": "se",
+      "startSec": 14.575,
+      "endSec": 14.675,
+      "startFrame": 437,
+      "endFrame": 440
+    },
+    {
+      "index": 41,
+      "word": "guardar",
+      "startSec": 14.6875,
+      "endSec": 15.1,
+      "startFrame": 441,
+      "endFrame": 453
+    },
+    {
+      "index": 42,
+      "word": "dinheiro",
+      "startSec": 15.1125,
+      "endSec": 15.5375,
+      "startFrame": 453,
+      "endFrame": 466
+    },
+    {
+      "index": 43,
+      "word": "no",
+      "startSec": 15.55,
+      "endSec": 15.6625,
+      "startFrame": 466,
+      "endFrame": 470
+    },
+    {
+      "index": 44,
+      "word": "banco",
+      "startSec": 15.675,
+      "endSec": 16.0,
+      "startFrame": 470,
+      "endFrame": 480
+    },
+    {
+      "index": 45,
+      "word": "é",
+      "startSec": 16.0125,
+      "endSec": 16.05,
+      "startFrame": 480,
+      "endFrame": 482
+    },
+    {
+      "index": 46,
+      "word": "perder",
+      "startSec": 16.0625,
+      "endSec": 16.45,
+      "startFrame": 482,
+      "endFrame": 494
+    },
+    {
+      "index": 47,
+      "word": "o",
+      "startSec": 16.4625,
+      "endSec": 16.5125,
+      "startFrame": 494,
+      "endFrame": 495
+    },
+    {
+      "index": 48,
+      "word": "jogo",
+      "startSec": 16.525,
+      "endSec": 16.9,
+      "startFrame": 496,
+      "endFrame": 507
+    },
+    {
+      "index": 49,
+      "word": "onde",
+      "startSec": 17.2,
+      "endSec": 17.4625,
+      "startFrame": 516,
+      "endFrame": 524
+    },
+    {
+      "index": 50,
+      "word": "é",
+      "startSec": 17.475,
+      "endSec": 17.525,
+      "startFrame": 524,
+      "endFrame": 526
+    },
+    {
+      "index": 51,
+      "word": "que",
+      "startSec": 17.5375,
+      "endSec": 17.6375,
+      "startFrame": 526,
+      "endFrame": 529
+    },
+    {
+      "index": 52,
+      "word": "os",
+      "startSec": 17.65,
+      "endSec": 17.725,
+      "startFrame": 530,
+      "endFrame": 532
+    },
+    {
+      "index": 53,
+      "word": "ricos",
+      "startSec": 17.7375,
+      "endSec": 18.075,
+      "startFrame": 532,
+      "endFrame": 542
+    },
+    {
+      "index": 54,
+      "word": "colocam",
+      "startSec": 18.0875,
+      "endSec": 18.575,
+      "startFrame": 543,
+      "endFrame": 557
+    },
+    {
+      "index": 55,
+      "word": "o",
+      "startSec": 18.5875,
+      "endSec": 18.6375,
+      "startFrame": 558,
+      "endFrame": 559
+    },
+    {
+      "index": 56,
+      "word": "dinheiro",
+      "startSec": 18.65,
+      "endSec": 19.05,
+      "startFrame": 560,
+      "endFrame": 572
+    },
+    {
+      "index": 57,
+      "word": "deles",
+      "startSec": 19.0625,
+      "endSec": 19.55,
+      "startFrame": 572,
+      "endFrame": 586
+    },
+    {
+      "index": 58,
+      "word": "Eles",
+      "startSec": 20.4125,
+      "endSec": 20.6625,
+      "startFrame": 612,
+      "endFrame": 620
+    },
+    {
+      "index": 59,
+      "word": "não",
+      "startSec": 20.675,
+      "endSec": 20.85,
+      "startFrame": 620,
+      "endFrame": 626
+    },
+    {
+      "index": 60,
+      "word": "têm",
+      "startSec": 20.8625,
+      "endSec": 21.0125,
+      "startFrame": 626,
+      "endFrame": 630
+    },
+    {
+      "index": 61,
+      "word": "um",
+      "startSec": 21.025,
+      "endSec": 21.1375,
+      "startFrame": 631,
+      "endFrame": 634
+    },
+    {
+      "index": 62,
+      "word": "cofre",
+      "startSec": 21.15,
+      "endSec": 21.5125,
+      "startFrame": 634,
+      "endFrame": 645
+    },
+    {
+      "index": 63,
+      "word": "mágico",
+      "startSec": 21.525,
+      "endSec": 21.9625,
+      "startFrame": 646,
+      "endFrame": 659
+    },
+    {
+      "index": 64,
+      "word": "secreto",
+      "startSec": 21.975,
+      "endSec": 22.5125,
+      "startFrame": 659,
+      "endFrame": 675
+    },
+    {
+      "index": 65,
+      "word": "Eles",
+      "startSec": 23.375,
+      "endSec": 23.625,
+      "startFrame": 701,
+      "endFrame": 709
+    },
+    {
+      "index": 66,
+      "word": "simplesmente",
+      "startSec": 23.6375,
+      "endSec": 24.4125,
+      "startFrame": 709,
+      "endFrame": 732
+    },
+    {
+      "index": 67,
+      "word": "param",
+      "startSec": 24.425,
+      "endSec": 24.625,
+      "startFrame": 733,
+      "endFrame": 739
+    },
+    {
+      "index": 68,
+      "word": "de",
+      "startSec": 24.6375,
+      "endSec": 24.725,
+      "startFrame": 739,
+      "endFrame": 742
+    },
+    {
+      "index": 69,
+      "word": "segurar",
+      "startSec": 24.7375,
+      "endSec": 25.1375,
+      "startFrame": 742,
+      "endFrame": 754
+    },
+    {
+      "index": 70,
+      "word": "papel",
+      "startSec": 25.15,
+      "endSec": 25.5375,
+      "startFrame": 754,
+      "endFrame": 766
+    },
+    {
+      "index": 71,
+      "word": "que",
+      "startSec": 25.55,
+      "endSec": 25.65,
+      "startFrame": 766,
+      "endFrame": 770
+    },
+    {
+      "index": 72,
+      "word": "derrete",
+      "startSec": 25.6625,
+      "endSec": 26.15,
+      "startFrame": 770,
+      "endFrame": 784
+    },
+    {
+      "index": 73,
+      "word": "e",
+      "startSec": 26.1625,
+      "endSec": 26.2,
+      "startFrame": 785,
+      "endFrame": 786
+    },
+    {
+      "index": 74,
+      "word": "passam",
+      "startSec": 26.2125,
+      "endSec": 26.5625,
+      "startFrame": 786,
+      "endFrame": 797
+    },
+    {
+      "index": 75,
+      "word": "a",
+      "startSec": 26.575,
+      "endSec": 26.6125,
+      "startFrame": 797,
+      "endFrame": 798
+    },
+    {
+      "index": 76,
+      "word": "segurar",
+      "startSec": 26.625,
+      "endSec": 27.05,
+      "startFrame": 799,
+      "endFrame": 812
+    },
+    {
+      "index": 77,
+      "word": "coisas",
+      "startSec": 27.0625,
+      "endSec": 27.475,
+      "startFrame": 812,
+      "endFrame": 824
+    },
+    {
+      "index": 78,
+      "word": "que",
+      "startSec": 27.4875,
+      "endSec": 27.6,
+      "startFrame": 825,
+      "endFrame": 828
+    },
+    {
+      "index": 79,
+      "word": "sobem",
+      "startSec": 27.6125,
+      "endSec": 27.9625,
+      "startFrame": 828,
+      "endFrame": 839
+    },
+    {
+      "index": 80,
+      "word": "de",
+      "startSec": 27.975,
+      "endSec": 28.1,
+      "startFrame": 839,
+      "endFrame": 843
+    },
+    {
+      "index": 81,
+      "word": "preço",
+      "startSec": 28.1125,
+      "endSec": 28.5125,
+      "startFrame": 843,
+      "endFrame": 855
+    },
+    {
+      "index": 82,
+      "word": "junto",
+      "startSec": 28.525,
+      "endSec": 28.85,
+      "startFrame": 856,
+      "endFrame": 866
+    },
+    {
+      "index": 83,
+      "word": "com",
+      "startSec": 28.8625,
+      "endSec": 29.0375,
+      "startFrame": 866,
+      "endFrame": 871
+    },
+    {
+      "index": 84,
+      "word": "a",
+      "startSec": 29.05,
+      "endSec": 29.0875,
+      "startFrame": 872,
+      "endFrame": 873
+    },
+    {
+      "index": 85,
+      "word": "máquina",
+      "startSec": 29.1,
+      "endSec": 29.575,
+      "startFrame": 873,
+      "endFrame": 887
+    },
+    {
+      "index": 86,
+      "word": "Nos",
+      "startSec": 30.4375,
+      "endSec": 30.7,
+      "startFrame": 913,
+      "endFrame": 921
+    },
+    {
+      "index": 87,
+      "word": "próximos",
+      "startSec": 30.7125,
+      "endSec": 31.2125,
+      "startFrame": 921,
+      "endFrame": 936
+    },
+    {
+      "index": 88,
+      "word": "minutos",
+      "startSec": 31.225,
+      "endSec": 31.7125,
+      "startFrame": 937,
+      "endFrame": 951
+    },
+    {
+      "index": 89,
+      "word": "eu",
+      "startSec": 32.0125,
+      "endSec": 32.125,
+      "startFrame": 960,
+      "endFrame": 964
+    },
+    {
+      "index": 90,
+      "word": "vou",
+      "startSec": 32.1375,
+      "endSec": 32.2875,
+      "startFrame": 964,
+      "endFrame": 969
+    },
+    {
+      "index": 91,
+      "word": "desenhar",
+      "startSec": 32.3,
+      "endSec": 32.8,
+      "startFrame": 969,
+      "endFrame": 984
+    },
+    {
+      "index": 92,
+      "word": "no",
+      "startSec": 32.8125,
+      "endSec": 32.9375,
+      "startFrame": 984,
+      "endFrame": 988
+    },
+    {
+      "index": 93,
+      "word": "quadro",
+      "startSec": 32.95,
+      "endSec": 33.275,
+      "startFrame": 989,
+      "endFrame": 998
+    },
+    {
+      "index": 94,
+      "word": "exatamente",
+      "startSec": 33.2875,
+      "endSec": 33.925,
+      "startFrame": 999,
+      "endFrame": 1018
+    },
+    {
+      "index": 95,
+      "word": "como",
+      "startSec": 33.9375,
+      "endSec": 34.1625,
+      "startFrame": 1018,
+      "endFrame": 1025
+    },
+    {
+      "index": 96,
+      "word": "funciona",
+      "startSec": 34.175,
+      "endSec": 34.6875,
+      "startFrame": 1025,
+      "endFrame": 1041
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 34.7,
+      "endSec": 34.7375,
+      "startFrame": 1041,
+      "endFrame": 1042
+    },
+    {
+      "index": 98,
+      "word": "playbook",
+      "startSec": 34.75,
+      "endSec": 35.375,
+      "startFrame": 1042,
+      "endFrame": 1061
+    },
+    {
+      "index": 99,
+      "word": "de",
+      "startSec": 35.3875,
+      "endSec": 35.4875,
+      "startFrame": 1062,
+      "endFrame": 1065
+    },
+    {
+      "index": 100,
+      "word": "quem",
+      "startSec": 35.5,
+      "endSec": 35.7,
+      "startFrame": 1065,
+      "endFrame": 1071
+    },
+    {
+      "index": 101,
+      "word": "joga",
+      "startSec": 35.7125,
+      "endSec": 36.05,
+      "startFrame": 1071,
+      "endFrame": 1082
+    },
+    {
+      "index": 102,
+      "word": "do",
+      "startSec": 36.0625,
+      "endSec": 36.15,
+      "startFrame": 1082,
+      "endFrame": 1084
+    },
+    {
+      "index": 103,
+      "word": "lado",
+      "startSec": 36.1625,
+      "endSec": 36.475,
+      "startFrame": 1085,
+      "endFrame": 1094
+    },
+    {
+      "index": 104,
+      "word": "do",
+      "startSec": 36.4875,
+      "endSec": 36.6,
+      "startFrame": 1095,
+      "endFrame": 1098
+    },
+    {
+      "index": 105,
+      "word": "sistema",
+      "startSec": 36.6125,
+      "endSec": 37.1625,
+      "startFrame": 1098,
+      "endFrame": 1115
+    },
+    {
+      "index": 106,
+      "word": "e",
+      "startSec": 37.475,
+      "endSec": 37.5625,
+      "startFrame": 1124,
+      "endFrame": 1127
+    },
+    {
+      "index": 107,
+      "word": "como",
+      "startSec": 37.575,
+      "endSec": 37.825,
+      "startFrame": 1127,
+      "endFrame": 1135
+    },
+    {
+      "index": 108,
+      "word": "você",
+      "startSec": 37.8375,
+      "endSec": 38.1,
+      "startFrame": 1135,
+      "endFrame": 1143
+    },
+    {
+      "index": 109,
+      "word": "pode",
+      "startSec": 38.1125,
+      "endSec": 38.3375,
+      "startFrame": 1143,
+      "endFrame": 1150
+    },
+    {
+      "index": 110,
+      "word": "aplicar",
+      "startSec": 38.35,
+      "endSec": 38.75,
+      "startFrame": 1150,
+      "endFrame": 1162
+    },
+    {
+      "index": 111,
+      "word": "isso",
+      "startSec": 38.7625,
+      "endSec": 39.025,
+      "startFrame": 1163,
+      "endFrame": 1171
+    },
+    {
+      "index": 112,
+      "word": "mesmo",
+      "startSec": 39.0375,
+      "endSec": 39.375,
+      "startFrame": 1171,
+      "endFrame": 1181
+    },
+    {
+      "index": 113,
+      "word": "começando",
+      "startSec": 39.3875,
+      "endSec": 39.925,
+      "startFrame": 1182,
+      "endFrame": 1198
+    },
+    {
+      "index": 114,
+      "word": "pequeno",
+      "startSec": 39.9375,
+      "endSec": 40.4,
+      "startFrame": 1198,
+      "endFrame": 1212
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 0.85,
+      "startFrame": 3,
+      "endFrame": 26,
+      "text": "Na Parte Um",
+      "words": [
+        {
+          "index": 0,
+          "word": "Na",
+          "startSec": 0.1,
+          "endSec": 0.3,
+          "startFrame": 3,
+          "endFrame": 9
+        },
+        {
+          "index": 1,
+          "word": "Parte",
+          "startSec": 0.3125,
+          "endSec": 0.6625,
+          "startFrame": 9,
+          "endFrame": 20
+        },
+        {
+          "index": 2,
+          "word": "Um",
+          "startSec": 0.675,
+          "endSec": 0.85,
+          "startFrame": 20,
+          "endFrame": 26
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 1.25,
+      "endSec": 5.1375,
+      "startFrame": 38,
+      "endFrame": 154,
+      "text": "você descobriu a verdade incômoda o dinheiro que você guarda parado",
+      "words": [
+        {
+          "index": 3,
+          "word": "você",
+          "startSec": 1.25,
+          "endSec": 1.5125,
+          "startFrame": 38,
+          "endFrame": 45
+        },
+        {
+          "index": 4,
+          "word": "descobriu",
+          "startSec": 1.525,
+          "endSec": 2.075,
+          "startFrame": 46,
+          "endFrame": 62
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "startSec": 2.0875,
+          "endSec": 2.1125,
+          "startFrame": 63,
+          "endFrame": 64
+        },
+        {
+          "index": 6,
+          "word": "verdade",
+          "startSec": 2.125,
+          "endSec": 2.575,
+          "startFrame": 64,
+          "endFrame": 77
+        },
+        {
+          "index": 7,
+          "word": "incômoda",
+          "startSec": 2.5875,
+          "endSec": 3.1125,
+          "startFrame": 78,
+          "endFrame": 93
+        },
+        {
+          "index": 8,
+          "word": "o",
+          "startSec": 3.4375,
+          "endSec": 3.5125,
+          "startFrame": 103,
+          "endFrame": 105
+        },
+        {
+          "index": 9,
+          "word": "dinheiro",
+          "startSec": 3.525,
+          "endSec": 3.925,
+          "startFrame": 106,
+          "endFrame": 118
+        },
+        {
+          "index": 10,
+          "word": "que",
+          "startSec": 3.9375,
+          "endSec": 4.025,
+          "startFrame": 118,
+          "endFrame": 121
+        },
+        {
+          "index": 11,
+          "word": "você",
+          "startSec": 4.0375,
+          "endSec": 4.3125,
+          "startFrame": 121,
+          "endFrame": 129
+        },
+        {
+          "index": 12,
+          "word": "guarda",
+          "startSec": 4.325,
+          "endSec": 4.6875,
+          "startFrame": 130,
+          "endFrame": 141
+        },
+        {
+          "index": 13,
+          "word": "parado",
+          "startSec": 4.7,
+          "endSec": 5.1375,
+          "startFrame": 141,
+          "endFrame": 154
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 5.15,
+      "endSec": 7.75,
+      "startFrame": 154,
+      "endFrame": 232,
+      "text": "foi desenhado para perder valor todos os anos",
+      "words": [
+        {
+          "index": 14,
+          "word": "foi",
+          "startSec": 5.15,
+          "endSec": 5.3,
+          "startFrame": 154,
+          "endFrame": 159
+        },
+        {
+          "index": 15,
+          "word": "desenhado",
+          "startSec": 5.3125,
+          "endSec": 5.8375,
+          "startFrame": 159,
+          "endFrame": 175
+        },
+        {
+          "index": 16,
+          "word": "para",
+          "startSec": 5.85,
+          "endSec": 6.0375,
+          "startFrame": 176,
+          "endFrame": 181
+        },
+        {
+          "index": 17,
+          "word": "perder",
+          "startSec": 6.05,
+          "endSec": 6.375,
+          "startFrame": 182,
+          "endFrame": 191
+        },
+        {
+          "index": 18,
+          "word": "valor",
+          "startSec": 6.3875,
+          "endSec": 6.75,
+          "startFrame": 192,
+          "endFrame": 202
+        },
+        {
+          "index": 19,
+          "word": "todos",
+          "startSec": 6.7625,
+          "endSec": 7.1,
+          "startFrame": 203,
+          "endFrame": 213
+        },
+        {
+          "index": 20,
+          "word": "os",
+          "startSec": 7.1125,
+          "endSec": 7.225,
+          "startFrame": 213,
+          "endFrame": 217
+        },
+        {
+          "index": 21,
+          "word": "anos",
+          "startSec": 7.2375,
+          "endSec": 7.75,
+          "startFrame": 217,
+          "endFrame": 232
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.6125,
+      "endSec": 10.85,
+      "startFrame": 258,
+      "endFrame": 326,
+      "text": "A régua está sendo serrada de propósito",
+      "words": [
+        {
+          "index": 22,
+          "word": "A",
+          "startSec": 8.6125,
+          "endSec": 8.725,
+          "startFrame": 258,
+          "endFrame": 262
+        },
+        {
+          "index": 23,
+          "word": "régua",
+          "startSec": 8.7375,
+          "endSec": 9.0625,
+          "startFrame": 262,
+          "endFrame": 272
+        },
+        {
+          "index": 24,
+          "word": "está",
+          "startSec": 9.075,
+          "endSec": 9.2625,
+          "startFrame": 272,
+          "endFrame": 278
+        },
+        {
+          "index": 25,
+          "word": "sendo",
+          "startSec": 9.275,
+          "endSec": 9.575,
+          "startFrame": 278,
+          "endFrame": 287
+        },
+        {
+          "index": 26,
+          "word": "serrada",
+          "startSec": 9.5875,
+          "endSec": 10.075,
+          "startFrame": 288,
+          "endFrame": 302
+        },
+        {
+          "index": 27,
+          "word": "de",
+          "startSec": 10.0875,
+          "endSec": 10.1875,
+          "startFrame": 303,
+          "endFrame": 306
+        },
+        {
+          "index": 28,
+          "word": "propósito",
+          "startSec": 10.2,
+          "endSec": 10.85,
+          "startFrame": 306,
+          "endFrame": 326
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.7125,
+      "endSec": 14.25,
+      "startFrame": 351,
+      "endFrame": 428,
+      "text": "E aí vem a pergunta que todo mundo faz na hora",
+      "words": [
+        {
+          "index": 29,
+          "word": "E",
+          "startSec": 11.7125,
+          "endSec": 11.8375,
+          "startFrame": 351,
+          "endFrame": 355
+        },
+        {
+          "index": 30,
+          "word": "aí",
+          "startSec": 11.85,
+          "endSec": 12.1,
+          "startFrame": 356,
+          "endFrame": 363
+        },
+        {
+          "index": 31,
+          "word": "vem",
+          "startSec": 12.1125,
+          "endSec": 12.3125,
+          "startFrame": 363,
+          "endFrame": 369
+        },
+        {
+          "index": 32,
+          "word": "a",
+          "startSec": 12.325,
+          "endSec": 12.4,
+          "startFrame": 370,
+          "endFrame": 372
+        },
+        {
+          "index": 33,
+          "word": "pergunta",
+          "startSec": 12.4125,
+          "endSec": 12.8875,
+          "startFrame": 372,
+          "endFrame": 387
+        },
+        {
+          "index": 34,
+          "word": "que",
+          "startSec": 12.9,
+          "endSec": 13.0375,
+          "startFrame": 387,
+          "endFrame": 391
+        },
+        {
+          "index": 35,
+          "word": "todo",
+          "startSec": 13.05,
+          "endSec": 13.3375,
+          "startFrame": 392,
+          "endFrame": 400
+        },
+        {
+          "index": 36,
+          "word": "mundo",
+          "startSec": 13.35,
+          "endSec": 13.625,
+          "startFrame": 400,
+          "endFrame": 409
+        },
+        {
+          "index": 37,
+          "word": "faz",
+          "startSec": 13.6375,
+          "endSec": 13.875,
+          "startFrame": 409,
+          "endFrame": 416
+        },
+        {
+          "index": 38,
+          "word": "na",
+          "startSec": 13.8875,
+          "endSec": 14.0,
+          "startFrame": 417,
+          "endFrame": 420
+        },
+        {
+          "index": 39,
+          "word": "hora",
+          "startSec": 14.0125,
+          "endSec": 14.25,
+          "startFrame": 420,
+          "endFrame": 428
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.575,
+      "endSec": 17.525,
+      "startFrame": 437,
+      "endFrame": 526,
+      "text": "se guardar dinheiro no banco é perder o jogo onde é",
+      "words": [
+        {
+          "index": 40,
+          "word": "se",
+          "startSec": 14.575,
+          "endSec": 14.675,
+          "startFrame": 437,
+          "endFrame": 440
+        },
+        {
+          "index": 41,
+          "word": "guardar",
+          "startSec": 14.6875,
+          "endSec": 15.1,
+          "startFrame": 441,
+          "endFrame": 453
+        },
+        {
+          "index": 42,
+          "word": "dinheiro",
+          "startSec": 15.1125,
+          "endSec": 15.5375,
+          "startFrame": 453,
+          "endFrame": 466
+        },
+        {
+          "index": 43,
+          "word": "no",
+          "startSec": 15.55,
+          "endSec": 15.6625,
+          "startFrame": 466,
+          "endFrame": 470
+        },
+        {
+          "index": 44,
+          "word": "banco",
+          "startSec": 15.675,
+          "endSec": 16.0,
+          "startFrame": 470,
+          "endFrame": 480
+        },
+        {
+          "index": 45,
+          "word": "é",
+          "startSec": 16.0125,
+          "endSec": 16.05,
+          "startFrame": 480,
+          "endFrame": 482
+        },
+        {
+          "index": 46,
+          "word": "perder",
+          "startSec": 16.0625,
+          "endSec": 16.45,
+          "startFrame": 482,
+          "endFrame": 494
+        },
+        {
+          "index": 47,
+          "word": "o",
+          "startSec": 16.4625,
+          "endSec": 16.5125,
+          "startFrame": 494,
+          "endFrame": 495
+        },
+        {
+          "index": 48,
+          "word": "jogo",
+          "startSec": 16.525,
+          "endSec": 16.9,
+          "startFrame": 496,
+          "endFrame": 507
+        },
+        {
+          "index": 49,
+          "word": "onde",
+          "startSec": 17.2,
+          "endSec": 17.4625,
+          "startFrame": 516,
+          "endFrame": 524
+        },
+        {
+          "index": 50,
+          "word": "é",
+          "startSec": 17.475,
+          "endSec": 17.525,
+          "startFrame": 524,
+          "endFrame": 526
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 17.5375,
+      "endSec": 19.55,
+      "startFrame": 526,
+      "endFrame": 586,
+      "text": "que os ricos colocam o dinheiro deles",
+      "words": [
+        {
+          "index": 51,
+          "word": "que",
+          "startSec": 17.5375,
+          "endSec": 17.6375,
+          "startFrame": 526,
+          "endFrame": 529
+        },
+        {
+          "index": 52,
+          "word": "os",
+          "startSec": 17.65,
+          "endSec": 17.725,
+          "startFrame": 530,
+          "endFrame": 532
+        },
+        {
+          "index": 53,
+          "word": "ricos",
+          "startSec": 17.7375,
+          "endSec": 18.075,
+          "startFrame": 532,
+          "endFrame": 542
+        },
+        {
+          "index": 54,
+          "word": "colocam",
+          "startSec": 18.0875,
+          "endSec": 18.575,
+          "startFrame": 543,
+          "endFrame": 557
+        },
+        {
+          "index": 55,
+          "word": "o",
+          "startSec": 18.5875,
+          "endSec": 18.6375,
+          "startFrame": 558,
+          "endFrame": 559
+        },
+        {
+          "index": 56,
+          "word": "dinheiro",
+          "startSec": 18.65,
+          "endSec": 19.05,
+          "startFrame": 560,
+          "endFrame": 572
+        },
+        {
+          "index": 57,
+          "word": "deles",
+          "startSec": 19.0625,
+          "endSec": 19.55,
+          "startFrame": 572,
+          "endFrame": 586
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 20.4125,
+      "endSec": 22.5125,
+      "startFrame": 612,
+      "endFrame": 675,
+      "text": "Eles não têm um cofre mágico secreto",
+      "words": [
+        {
+          "index": 58,
+          "word": "Eles",
+          "startSec": 20.4125,
+          "endSec": 20.6625,
+          "startFrame": 612,
+          "endFrame": 620
+        },
+        {
+          "index": 59,
+          "word": "não",
+          "startSec": 20.675,
+          "endSec": 20.85,
+          "startFrame": 620,
+          "endFrame": 626
+        },
+        {
+          "index": 60,
+          "word": "têm",
+          "startSec": 20.8625,
+          "endSec": 21.0125,
+          "startFrame": 626,
+          "endFrame": 630
+        },
+        {
+          "index": 61,
+          "word": "um",
+          "startSec": 21.025,
+          "endSec": 21.1375,
+          "startFrame": 631,
+          "endFrame": 634
+        },
+        {
+          "index": 62,
+          "word": "cofre",
+          "startSec": 21.15,
+          "endSec": 21.5125,
+          "startFrame": 634,
+          "endFrame": 645
+        },
+        {
+          "index": 63,
+          "word": "mágico",
+          "startSec": 21.525,
+          "endSec": 21.9625,
+          "startFrame": 646,
+          "endFrame": 659
+        },
+        {
+          "index": 64,
+          "word": "secreto",
+          "startSec": 21.975,
+          "endSec": 22.5125,
+          "startFrame": 659,
+          "endFrame": 675
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 23.375,
+      "endSec": 26.6125,
+      "startFrame": 701,
+      "endFrame": 798,
+      "text": "Eles simplesmente param de segurar papel que derrete e passam a",
+      "words": [
+        {
+          "index": 65,
+          "word": "Eles",
+          "startSec": 23.375,
+          "endSec": 23.625,
+          "startFrame": 701,
+          "endFrame": 709
+        },
+        {
+          "index": 66,
+          "word": "simplesmente",
+          "startSec": 23.6375,
+          "endSec": 24.4125,
+          "startFrame": 709,
+          "endFrame": 732
+        },
+        {
+          "index": 67,
+          "word": "param",
+          "startSec": 24.425,
+          "endSec": 24.625,
+          "startFrame": 733,
+          "endFrame": 739
+        },
+        {
+          "index": 68,
+          "word": "de",
+          "startSec": 24.6375,
+          "endSec": 24.725,
+          "startFrame": 739,
+          "endFrame": 742
+        },
+        {
+          "index": 69,
+          "word": "segurar",
+          "startSec": 24.7375,
+          "endSec": 25.1375,
+          "startFrame": 742,
+          "endFrame": 754
+        },
+        {
+          "index": 70,
+          "word": "papel",
+          "startSec": 25.15,
+          "endSec": 25.5375,
+          "startFrame": 754,
+          "endFrame": 766
+        },
+        {
+          "index": 71,
+          "word": "que",
+          "startSec": 25.55,
+          "endSec": 25.65,
+          "startFrame": 766,
+          "endFrame": 770
+        },
+        {
+          "index": 72,
+          "word": "derrete",
+          "startSec": 25.6625,
+          "endSec": 26.15,
+          "startFrame": 770,
+          "endFrame": 784
+        },
+        {
+          "index": 73,
+          "word": "e",
+          "startSec": 26.1625,
+          "endSec": 26.2,
+          "startFrame": 785,
+          "endFrame": 786
+        },
+        {
+          "index": 74,
+          "word": "passam",
+          "startSec": 26.2125,
+          "endSec": 26.5625,
+          "startFrame": 786,
+          "endFrame": 797
+        },
+        {
+          "index": 75,
+          "word": "a",
+          "startSec": 26.575,
+          "endSec": 26.6125,
+          "startFrame": 797,
+          "endFrame": 798
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 26.625,
+      "endSec": 29.575,
+      "startFrame": 799,
+      "endFrame": 887,
+      "text": "segurar coisas que sobem de preço junto com a máquina",
+      "words": [
+        {
+          "index": 76,
+          "word": "segurar",
+          "startSec": 26.625,
+          "endSec": 27.05,
+          "startFrame": 799,
+          "endFrame": 812
+        },
+        {
+          "index": 77,
+          "word": "coisas",
+          "startSec": 27.0625,
+          "endSec": 27.475,
+          "startFrame": 812,
+          "endFrame": 824
+        },
+        {
+          "index": 78,
+          "word": "que",
+          "startSec": 27.4875,
+          "endSec": 27.6,
+          "startFrame": 825,
+          "endFrame": 828
+        },
+        {
+          "index": 79,
+          "word": "sobem",
+          "startSec": 27.6125,
+          "endSec": 27.9625,
+          "startFrame": 828,
+          "endFrame": 839
+        },
+        {
+          "index": 80,
+          "word": "de",
+          "startSec": 27.975,
+          "endSec": 28.1,
+          "startFrame": 839,
+          "endFrame": 843
+        },
+        {
+          "index": 81,
+          "word": "preço",
+          "startSec": 28.1125,
+          "endSec": 28.5125,
+          "startFrame": 843,
+          "endFrame": 855
+        },
+        {
+          "index": 82,
+          "word": "junto",
+          "startSec": 28.525,
+          "endSec": 28.85,
+          "startFrame": 856,
+          "endFrame": 866
+        },
+        {
+          "index": 83,
+          "word": "com",
+          "startSec": 28.8625,
+          "endSec": 29.0375,
+          "startFrame": 866,
+          "endFrame": 871
+        },
+        {
+          "index": 84,
+          "word": "a",
+          "startSec": 29.05,
+          "endSec": 29.0875,
+          "startFrame": 872,
+          "endFrame": 873
+        },
+        {
+          "index": 85,
+          "word": "máquina",
+          "startSec": 29.1,
+          "endSec": 29.575,
+          "startFrame": 873,
+          "endFrame": 887
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 30.4375,
+      "endSec": 34.6875,
+      "startFrame": 913,
+      "endFrame": 1041,
+      "text": "Nos próximos minutos eu vou desenhar no quadro exatamente como funciona",
+      "words": [
+        {
+          "index": 86,
+          "word": "Nos",
+          "startSec": 30.4375,
+          "endSec": 30.7,
+          "startFrame": 913,
+          "endFrame": 921
+        },
+        {
+          "index": 87,
+          "word": "próximos",
+          "startSec": 30.7125,
+          "endSec": 31.2125,
+          "startFrame": 921,
+          "endFrame": 936
+        },
+        {
+          "index": 88,
+          "word": "minutos",
+          "startSec": 31.225,
+          "endSec": 31.7125,
+          "startFrame": 937,
+          "endFrame": 951
+        },
+        {
+          "index": 89,
+          "word": "eu",
+          "startSec": 32.0125,
+          "endSec": 32.125,
+          "startFrame": 960,
+          "endFrame": 964
+        },
+        {
+          "index": 90,
+          "word": "vou",
+          "startSec": 32.1375,
+          "endSec": 32.2875,
+          "startFrame": 964,
+          "endFrame": 969
+        },
+        {
+          "index": 91,
+          "word": "desenhar",
+          "startSec": 32.3,
+          "endSec": 32.8,
+          "startFrame": 969,
+          "endFrame": 984
+        },
+        {
+          "index": 92,
+          "word": "no",
+          "startSec": 32.8125,
+          "endSec": 32.9375,
+          "startFrame": 984,
+          "endFrame": 988
+        },
+        {
+          "index": 93,
+          "word": "quadro",
+          "startSec": 32.95,
+          "endSec": 33.275,
+          "startFrame": 989,
+          "endFrame": 998
+        },
+        {
+          "index": 94,
+          "word": "exatamente",
+          "startSec": 33.2875,
+          "endSec": 33.925,
+          "startFrame": 999,
+          "endFrame": 1018
+        },
+        {
+          "index": 95,
+          "word": "como",
+          "startSec": 33.9375,
+          "endSec": 34.1625,
+          "startFrame": 1018,
+          "endFrame": 1025
+        },
+        {
+          "index": 96,
+          "word": "funciona",
+          "startSec": 34.175,
+          "endSec": 34.6875,
+          "startFrame": 1025,
+          "endFrame": 1041
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 34.7,
+      "endSec": 37.825,
+      "startFrame": 1041,
+      "endFrame": 1135,
+      "text": "o playbook de quem joga do lado do sistema e como",
+      "words": [
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 34.7,
+          "endSec": 34.7375,
+          "startFrame": 1041,
+          "endFrame": 1042
+        },
+        {
+          "index": 98,
+          "word": "playbook",
+          "startSec": 34.75,
+          "endSec": 35.375,
+          "startFrame": 1042,
+          "endFrame": 1061
+        },
+        {
+          "index": 99,
+          "word": "de",
+          "startSec": 35.3875,
+          "endSec": 35.4875,
+          "startFrame": 1062,
+          "endFrame": 1065
+        },
+        {
+          "index": 100,
+          "word": "quem",
+          "startSec": 35.5,
+          "endSec": 35.7,
+          "startFrame": 1065,
+          "endFrame": 1071
+        },
+        {
+          "index": 101,
+          "word": "joga",
+          "startSec": 35.7125,
+          "endSec": 36.05,
+          "startFrame": 1071,
+          "endFrame": 1082
+        },
+        {
+          "index": 102,
+          "word": "do",
+          "startSec": 36.0625,
+          "endSec": 36.15,
+          "startFrame": 1082,
+          "endFrame": 1084
+        },
+        {
+          "index": 103,
+          "word": "lado",
+          "startSec": 36.1625,
+          "endSec": 36.475,
+          "startFrame": 1085,
+          "endFrame": 1094
+        },
+        {
+          "index": 104,
+          "word": "do",
+          "startSec": 36.4875,
+          "endSec": 36.6,
+          "startFrame": 1095,
+          "endFrame": 1098
+        },
+        {
+          "index": 105,
+          "word": "sistema",
+          "startSec": 36.6125,
+          "endSec": 37.1625,
+          "startFrame": 1098,
+          "endFrame": 1115
+        },
+        {
+          "index": 106,
+          "word": "e",
+          "startSec": 37.475,
+          "endSec": 37.5625,
+          "startFrame": 1124,
+          "endFrame": 1127
+        },
+        {
+          "index": 107,
+          "word": "como",
+          "startSec": 37.575,
+          "endSec": 37.825,
+          "startFrame": 1127,
+          "endFrame": 1135
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 37.8375,
+      "endSec": 40.4,
+      "startFrame": 1135,
+      "endFrame": 1212,
+      "text": "você pode aplicar isso mesmo começando pequeno",
+      "words": [
+        {
+          "index": 108,
+          "word": "você",
+          "startSec": 37.8375,
+          "endSec": 38.1,
+          "startFrame": 1135,
+          "endFrame": 1143
+        },
+        {
+          "index": 109,
+          "word": "pode",
+          "startSec": 38.1125,
+          "endSec": 38.3375,
+          "startFrame": 1143,
+          "endFrame": 1150
+        },
+        {
+          "index": 110,
+          "word": "aplicar",
+          "startSec": 38.35,
+          "endSec": 38.75,
+          "startFrame": 1150,
+          "endFrame": 1162
+        },
+        {
+          "index": 111,
+          "word": "isso",
+          "startSec": 38.7625,
+          "endSec": 39.025,
+          "startFrame": 1163,
+          "endFrame": 1171
+        },
+        {
+          "index": 112,
+          "word": "mesmo",
+          "startSec": 39.0375,
+          "endSec": 39.375,
+          "startFrame": 1171,
+          "endFrame": 1181
+        },
+        {
+          "index": 113,
+          "word": "começando",
+          "startSec": 39.3875,
+          "endSec": 39.925,
+          "startFrame": 1182,
+          "endFrame": 1198
+        },
+        {
+          "index": 114,
+          "word": "pequeno",
+          "startSec": 39.9375,
+          "endSec": 40.4,
+          "startFrame": 1198,
+          "endFrame": 1212
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

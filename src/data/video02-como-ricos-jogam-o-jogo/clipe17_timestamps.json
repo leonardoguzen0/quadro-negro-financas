@@ -1,0 +1,1566 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe17",
+  "slug": "clipe17",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe17.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 31.008,
+  "durationSeconds": 31.658,
+  "durationInFrames": 950,
+  "text": "Os maiores investidores da história não passam o dia inteiro olhando gráfico de cinco minutos tentando adivinhar o que o mercado vai fazer amanhã. Eles fazem o básico bem feito por tempo suficiente para a matemática fazer o trabalho pesado. Automatize os seus aportes no dia em que o dinheiro cai na conta — antes de pagar qualquer luxo. Se você esperar sobrar dinheiro no final do mês para investir, nunca vai sobrar. Pague o seu eu do futuro primeiro, construa seus três baldes e deixe o tempo fazer o resto.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Os",
+      "startSec": 0.1,
+      "endSec": 0.2625,
+      "startFrame": 3,
+      "endFrame": 8
+    },
+    {
+      "index": 1,
+      "word": "maiores",
+      "startSec": 0.275,
+      "endSec": 0.6875,
+      "startFrame": 8,
+      "endFrame": 21
+    },
+    {
+      "index": 2,
+      "word": "investidores",
+      "startSec": 0.7,
+      "endSec": 1.4,
+      "startFrame": 21,
+      "endFrame": 42
+    },
+    {
+      "index": 3,
+      "word": "da",
+      "startSec": 1.4125,
+      "endSec": 1.5,
+      "startFrame": 42,
+      "endFrame": 45
+    },
+    {
+      "index": 4,
+      "word": "história",
+      "startSec": 1.5125,
+      "endSec": 1.8875,
+      "startFrame": 45,
+      "endFrame": 57
+    },
+    {
+      "index": 5,
+      "word": "não",
+      "startSec": 1.9,
+      "endSec": 2.1,
+      "startFrame": 57,
+      "endFrame": 63
+    },
+    {
+      "index": 6,
+      "word": "passam",
+      "startSec": 2.1125,
+      "endSec": 2.55,
+      "startFrame": 63,
+      "endFrame": 76
+    },
+    {
+      "index": 7,
+      "word": "o",
+      "startSec": 2.5625,
+      "endSec": 2.6,
+      "startFrame": 77,
+      "endFrame": 78
+    },
+    {
+      "index": 8,
+      "word": "dia",
+      "startSec": 2.6125,
+      "endSec": 2.7625,
+      "startFrame": 78,
+      "endFrame": 83
+    },
+    {
+      "index": 9,
+      "word": "inteiro",
+      "startSec": 2.775,
+      "endSec": 3.1125,
+      "startFrame": 83,
+      "endFrame": 93
+    },
+    {
+      "index": 10,
+      "word": "olhando",
+      "startSec": 3.125,
+      "endSec": 3.375,
+      "startFrame": 94,
+      "endFrame": 101
+    },
+    {
+      "index": 11,
+      "word": "gráfico",
+      "startSec": 3.3875,
+      "endSec": 3.8375,
+      "startFrame": 102,
+      "endFrame": 115
+    },
+    {
+      "index": 12,
+      "word": "de",
+      "startSec": 3.85,
+      "endSec": 3.9625,
+      "startFrame": 116,
+      "endFrame": 119
+    },
+    {
+      "index": 13,
+      "word": "cinco",
+      "startSec": 3.975,
+      "endSec": 4.35,
+      "startFrame": 119,
+      "endFrame": 130
+    },
+    {
+      "index": 14,
+      "word": "minutos",
+      "startSec": 4.3625,
+      "endSec": 4.8125,
+      "startFrame": 131,
+      "endFrame": 144
+    },
+    {
+      "index": 15,
+      "word": "tentando",
+      "startSec": 4.825,
+      "endSec": 5.1875,
+      "startFrame": 145,
+      "endFrame": 156
+    },
+    {
+      "index": 16,
+      "word": "adivinhar",
+      "startSec": 5.2,
+      "endSec": 5.7,
+      "startFrame": 156,
+      "endFrame": 171
+    },
+    {
+      "index": 17,
+      "word": "o",
+      "startSec": 5.7125,
+      "endSec": 5.7625,
+      "startFrame": 171,
+      "endFrame": 173
+    },
+    {
+      "index": 18,
+      "word": "que",
+      "startSec": 5.775,
+      "endSec": 5.8375,
+      "startFrame": 173,
+      "endFrame": 175
+    },
+    {
+      "index": 19,
+      "word": "o",
+      "startSec": 5.85,
+      "endSec": 5.875,
+      "startFrame": 176,
+      "endFrame": 177
+    },
+    {
+      "index": 20,
+      "word": "mercado",
+      "startSec": 5.8875,
+      "endSec": 6.375,
+      "startFrame": 177,
+      "endFrame": 191
+    },
+    {
+      "index": 21,
+      "word": "vai",
+      "startSec": 6.3875,
+      "endSec": 6.5125,
+      "startFrame": 192,
+      "endFrame": 195
+    },
+    {
+      "index": 22,
+      "word": "fazer",
+      "startSec": 6.525,
+      "endSec": 6.8,
+      "startFrame": 196,
+      "endFrame": 204
+    },
+    {
+      "index": 23,
+      "word": "amanhã",
+      "startSec": 6.8125,
+      "endSec": 7.2,
+      "startFrame": 204,
+      "endFrame": 216
+    },
+    {
+      "index": 24,
+      "word": "Eles",
+      "startSec": 8.0625,
+      "endSec": 8.3,
+      "startFrame": 242,
+      "endFrame": 249
+    },
+    {
+      "index": 25,
+      "word": "fazem",
+      "startSec": 8.3125,
+      "endSec": 8.675,
+      "startFrame": 249,
+      "endFrame": 260
+    },
+    {
+      "index": 26,
+      "word": "o",
+      "startSec": 8.6875,
+      "endSec": 8.75,
+      "startFrame": 261,
+      "endFrame": 262
+    },
+    {
+      "index": 27,
+      "word": "básico",
+      "startSec": 8.7625,
+      "endSec": 9.225,
+      "startFrame": 263,
+      "endFrame": 277
+    },
+    {
+      "index": 28,
+      "word": "bem",
+      "startSec": 9.2375,
+      "endSec": 9.425,
+      "startFrame": 277,
+      "endFrame": 283
+    },
+    {
+      "index": 29,
+      "word": "feito",
+      "startSec": 9.4375,
+      "endSec": 9.7625,
+      "startFrame": 283,
+      "endFrame": 293
+    },
+    {
+      "index": 30,
+      "word": "por",
+      "startSec": 9.775,
+      "endSec": 9.925,
+      "startFrame": 293,
+      "endFrame": 298
+    },
+    {
+      "index": 31,
+      "word": "tempo",
+      "startSec": 9.9375,
+      "endSec": 10.2375,
+      "startFrame": 298,
+      "endFrame": 307
+    },
+    {
+      "index": 32,
+      "word": "suficiente",
+      "startSec": 10.25,
+      "endSec": 10.8875,
+      "startFrame": 308,
+      "endFrame": 327
+    },
+    {
+      "index": 33,
+      "word": "para",
+      "startSec": 10.9,
+      "endSec": 11.0375,
+      "startFrame": 327,
+      "endFrame": 331
+    },
+    {
+      "index": 34,
+      "word": "a",
+      "startSec": 11.05,
+      "endSec": 11.0625,
+      "startFrame": 332,
+      "endFrame": 333
+    },
+    {
+      "index": 35,
+      "word": "matemática",
+      "startSec": 11.075,
+      "endSec": 11.7,
+      "startFrame": 332,
+      "endFrame": 351
+    },
+    {
+      "index": 36,
+      "word": "fazer",
+      "startSec": 11.7125,
+      "endSec": 12.0125,
+      "startFrame": 351,
+      "endFrame": 360
+    },
+    {
+      "index": 37,
+      "word": "o",
+      "startSec": 12.025,
+      "endSec": 12.0625,
+      "startFrame": 361,
+      "endFrame": 362
+    },
+    {
+      "index": 38,
+      "word": "trabalho",
+      "startSec": 12.075,
+      "endSec": 12.475,
+      "startFrame": 362,
+      "endFrame": 374
+    },
+    {
+      "index": 39,
+      "word": "pesado",
+      "startSec": 12.4875,
+      "endSec": 13.0125,
+      "startFrame": 375,
+      "endFrame": 390
+    },
+    {
+      "index": 40,
+      "word": "Automatize",
+      "startSec": 13.875,
+      "endSec": 14.5625,
+      "startFrame": 416,
+      "endFrame": 437
+    },
+    {
+      "index": 41,
+      "word": "os",
+      "startSec": 14.575,
+      "endSec": 14.6375,
+      "startFrame": 437,
+      "endFrame": 439
+    },
+    {
+      "index": 42,
+      "word": "seus",
+      "startSec": 14.65,
+      "endSec": 14.775,
+      "startFrame": 440,
+      "endFrame": 443
+    },
+    {
+      "index": 43,
+      "word": "aportes",
+      "startSec": 14.7875,
+      "endSec": 15.375,
+      "startFrame": 444,
+      "endFrame": 461
+    },
+    {
+      "index": 44,
+      "word": "no",
+      "startSec": 15.3875,
+      "endSec": 15.4875,
+      "startFrame": 462,
+      "endFrame": 465
+    },
+    {
+      "index": 45,
+      "word": "dia",
+      "startSec": 15.5,
+      "endSec": 15.675,
+      "startFrame": 465,
+      "endFrame": 470
+    },
+    {
+      "index": 46,
+      "word": "em",
+      "startSec": 15.6875,
+      "endSec": 15.75,
+      "startFrame": 471,
+      "endFrame": 472
+    },
+    {
+      "index": 47,
+      "word": "que",
+      "startSec": 15.7625,
+      "endSec": 15.825,
+      "startFrame": 473,
+      "endFrame": 475
+    },
+    {
+      "index": 48,
+      "word": "o",
+      "startSec": 15.8375,
+      "endSec": 15.8875,
+      "startFrame": 475,
+      "endFrame": 477
+    },
+    {
+      "index": 49,
+      "word": "dinheiro",
+      "startSec": 15.9,
+      "endSec": 16.2625,
+      "startFrame": 477,
+      "endFrame": 488
+    },
+    {
+      "index": 50,
+      "word": "cai",
+      "startSec": 16.275,
+      "endSec": 16.475,
+      "startFrame": 488,
+      "endFrame": 494
+    },
+    {
+      "index": 51,
+      "word": "na",
+      "startSec": 16.4875,
+      "endSec": 16.6125,
+      "startFrame": 495,
+      "endFrame": 498
+    },
+    {
+      "index": 52,
+      "word": "conta",
+      "startSec": 16.625,
+      "endSec": 17.05,
+      "startFrame": 499,
+      "endFrame": 512
+    },
+    {
+      "index": 53,
+      "word": "antes",
+      "startSec": 17.2875,
+      "endSec": 17.625,
+      "startFrame": 519,
+      "endFrame": 529
+    },
+    {
+      "index": 54,
+      "word": "de",
+      "startSec": 17.6375,
+      "endSec": 17.725,
+      "startFrame": 529,
+      "endFrame": 532
+    },
+    {
+      "index": 55,
+      "word": "pagar",
+      "startSec": 17.7375,
+      "endSec": 18.0625,
+      "startFrame": 532,
+      "endFrame": 542
+    },
+    {
+      "index": 56,
+      "word": "qualquer",
+      "startSec": 18.075,
+      "endSec": 18.5125,
+      "startFrame": 542,
+      "endFrame": 555
+    },
+    {
+      "index": 57,
+      "word": "luxo",
+      "startSec": 18.525,
+      "endSec": 18.9375,
+      "startFrame": 556,
+      "endFrame": 568
+    },
+    {
+      "index": 58,
+      "word": "Se",
+      "startSec": 19.8,
+      "endSec": 20.0,
+      "startFrame": 594,
+      "endFrame": 600
+    },
+    {
+      "index": 59,
+      "word": "você",
+      "startSec": 20.0125,
+      "endSec": 20.2625,
+      "startFrame": 600,
+      "endFrame": 608
+    },
+    {
+      "index": 60,
+      "word": "esperar",
+      "startSec": 20.275,
+      "endSec": 20.6375,
+      "startFrame": 608,
+      "endFrame": 619
+    },
+    {
+      "index": 61,
+      "word": "sobrar",
+      "startSec": 20.65,
+      "endSec": 21.05,
+      "startFrame": 620,
+      "endFrame": 632
+    },
+    {
+      "index": 62,
+      "word": "dinheiro",
+      "startSec": 21.0625,
+      "endSec": 21.4625,
+      "startFrame": 632,
+      "endFrame": 644
+    },
+    {
+      "index": 63,
+      "word": "no",
+      "startSec": 21.475,
+      "endSec": 21.5625,
+      "startFrame": 644,
+      "endFrame": 647
+    },
+    {
+      "index": 64,
+      "word": "final",
+      "startSec": 21.575,
+      "endSec": 21.9125,
+      "startFrame": 647,
+      "endFrame": 657
+    },
+    {
+      "index": 65,
+      "word": "do",
+      "startSec": 21.925,
+      "endSec": 22.0375,
+      "startFrame": 658,
+      "endFrame": 661
+    },
+    {
+      "index": 66,
+      "word": "mês",
+      "startSec": 22.05,
+      "endSec": 22.3125,
+      "startFrame": 662,
+      "endFrame": 669
+    },
+    {
+      "index": 67,
+      "word": "para",
+      "startSec": 22.325,
+      "endSec": 22.475,
+      "startFrame": 670,
+      "endFrame": 674
+    },
+    {
+      "index": 68,
+      "word": "investir",
+      "startSec": 22.4875,
+      "endSec": 23.0,
+      "startFrame": 675,
+      "endFrame": 690
+    },
+    {
+      "index": 69,
+      "word": "nunca",
+      "startSec": 23.1875,
+      "endSec": 23.6,
+      "startFrame": 696,
+      "endFrame": 708
+    },
+    {
+      "index": 70,
+      "word": "vai",
+      "startSec": 23.6125,
+      "endSec": 23.775,
+      "startFrame": 708,
+      "endFrame": 713
+    },
+    {
+      "index": 71,
+      "word": "sobrar",
+      "startSec": 23.7875,
+      "endSec": 24.2125,
+      "startFrame": 714,
+      "endFrame": 726
+    },
+    {
+      "index": 72,
+      "word": "Pague",
+      "startSec": 25.075,
+      "endSec": 25.325,
+      "startFrame": 752,
+      "endFrame": 760
+    },
+    {
+      "index": 73,
+      "word": "o",
+      "startSec": 25.3375,
+      "endSec": 25.375,
+      "startFrame": 760,
+      "endFrame": 761
+    },
+    {
+      "index": 74,
+      "word": "seu",
+      "startSec": 25.3875,
+      "endSec": 25.65,
+      "startFrame": 762,
+      "endFrame": 770
+    },
+    {
+      "index": 75,
+      "word": "eu",
+      "startSec": 25.6625,
+      "endSec": 25.7625,
+      "startFrame": 770,
+      "endFrame": 773
+    },
+    {
+      "index": 76,
+      "word": "do",
+      "startSec": 25.775,
+      "endSec": 25.8625,
+      "startFrame": 773,
+      "endFrame": 776
+    },
+    {
+      "index": 77,
+      "word": "futuro",
+      "startSec": 25.875,
+      "endSec": 26.225,
+      "startFrame": 776,
+      "endFrame": 787
+    },
+    {
+      "index": 78,
+      "word": "primeiro",
+      "startSec": 26.2375,
+      "endSec": 26.675,
+      "startFrame": 787,
+      "endFrame": 800
+    },
+    {
+      "index": 79,
+      "word": "construa",
+      "startSec": 26.9875,
+      "endSec": 27.4875,
+      "startFrame": 810,
+      "endFrame": 825
+    },
+    {
+      "index": 80,
+      "word": "seus",
+      "startSec": 27.5,
+      "endSec": 27.75,
+      "startFrame": 825,
+      "endFrame": 832
+    },
+    {
+      "index": 81,
+      "word": "três",
+      "startSec": 27.7625,
+      "endSec": 28.05,
+      "startFrame": 833,
+      "endFrame": 842
+    },
+    {
+      "index": 82,
+      "word": "baldes",
+      "startSec": 28.0625,
+      "endSec": 28.4375,
+      "startFrame": 842,
+      "endFrame": 853
+    },
+    {
+      "index": 83,
+      "word": "e",
+      "startSec": 28.45,
+      "endSec": 28.575,
+      "startFrame": 854,
+      "endFrame": 857
+    },
+    {
+      "index": 84,
+      "word": "deixe",
+      "startSec": 28.5875,
+      "endSec": 28.8875,
+      "startFrame": 858,
+      "endFrame": 867
+    },
+    {
+      "index": 85,
+      "word": "o",
+      "startSec": 28.9,
+      "endSec": 28.9625,
+      "startFrame": 867,
+      "endFrame": 869
+    },
+    {
+      "index": 86,
+      "word": "tempo",
+      "startSec": 28.975,
+      "endSec": 29.2875,
+      "startFrame": 869,
+      "endFrame": 879
+    },
+    {
+      "index": 87,
+      "word": "fazer",
+      "startSec": 29.3,
+      "endSec": 29.6375,
+      "startFrame": 879,
+      "endFrame": 889
+    },
+    {
+      "index": 88,
+      "word": "o",
+      "startSec": 29.65,
+      "endSec": 29.7,
+      "startFrame": 890,
+      "endFrame": 891
+    },
+    {
+      "index": 89,
+      "word": "resto",
+      "startSec": 29.7125,
+      "endSec": 30.1375,
+      "startFrame": 891,
+      "endFrame": 904
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.375,
+      "startFrame": 3,
+      "endFrame": 101,
+      "text": "Os maiores investidores da história não passam o dia inteiro olhando",
+      "words": [
+        {
+          "index": 0,
+          "word": "Os",
+          "startSec": 0.1,
+          "endSec": 0.2625,
+          "startFrame": 3,
+          "endFrame": 8
+        },
+        {
+          "index": 1,
+          "word": "maiores",
+          "startSec": 0.275,
+          "endSec": 0.6875,
+          "startFrame": 8,
+          "endFrame": 21
+        },
+        {
+          "index": 2,
+          "word": "investidores",
+          "startSec": 0.7,
+          "endSec": 1.4,
+          "startFrame": 21,
+          "endFrame": 42
+        },
+        {
+          "index": 3,
+          "word": "da",
+          "startSec": 1.4125,
+          "endSec": 1.5,
+          "startFrame": 42,
+          "endFrame": 45
+        },
+        {
+          "index": 4,
+          "word": "história",
+          "startSec": 1.5125,
+          "endSec": 1.8875,
+          "startFrame": 45,
+          "endFrame": 57
+        },
+        {
+          "index": 5,
+          "word": "não",
+          "startSec": 1.9,
+          "endSec": 2.1,
+          "startFrame": 57,
+          "endFrame": 63
+        },
+        {
+          "index": 6,
+          "word": "passam",
+          "startSec": 2.1125,
+          "endSec": 2.55,
+          "startFrame": 63,
+          "endFrame": 76
+        },
+        {
+          "index": 7,
+          "word": "o",
+          "startSec": 2.5625,
+          "endSec": 2.6,
+          "startFrame": 77,
+          "endFrame": 78
+        },
+        {
+          "index": 8,
+          "word": "dia",
+          "startSec": 2.6125,
+          "endSec": 2.7625,
+          "startFrame": 78,
+          "endFrame": 83
+        },
+        {
+          "index": 9,
+          "word": "inteiro",
+          "startSec": 2.775,
+          "endSec": 3.1125,
+          "startFrame": 83,
+          "endFrame": 93
+        },
+        {
+          "index": 10,
+          "word": "olhando",
+          "startSec": 3.125,
+          "endSec": 3.375,
+          "startFrame": 94,
+          "endFrame": 101
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.3875,
+      "endSec": 6.5125,
+      "startFrame": 102,
+      "endFrame": 195,
+      "text": "gráfico de cinco minutos tentando adivinhar o que o mercado vai",
+      "words": [
+        {
+          "index": 11,
+          "word": "gráfico",
+          "startSec": 3.3875,
+          "endSec": 3.8375,
+          "startFrame": 102,
+          "endFrame": 115
+        },
+        {
+          "index": 12,
+          "word": "de",
+          "startSec": 3.85,
+          "endSec": 3.9625,
+          "startFrame": 116,
+          "endFrame": 119
+        },
+        {
+          "index": 13,
+          "word": "cinco",
+          "startSec": 3.975,
+          "endSec": 4.35,
+          "startFrame": 119,
+          "endFrame": 130
+        },
+        {
+          "index": 14,
+          "word": "minutos",
+          "startSec": 4.3625,
+          "endSec": 4.8125,
+          "startFrame": 131,
+          "endFrame": 144
+        },
+        {
+          "index": 15,
+          "word": "tentando",
+          "startSec": 4.825,
+          "endSec": 5.1875,
+          "startFrame": 145,
+          "endFrame": 156
+        },
+        {
+          "index": 16,
+          "word": "adivinhar",
+          "startSec": 5.2,
+          "endSec": 5.7,
+          "startFrame": 156,
+          "endFrame": 171
+        },
+        {
+          "index": 17,
+          "word": "o",
+          "startSec": 5.7125,
+          "endSec": 5.7625,
+          "startFrame": 171,
+          "endFrame": 173
+        },
+        {
+          "index": 18,
+          "word": "que",
+          "startSec": 5.775,
+          "endSec": 5.8375,
+          "startFrame": 173,
+          "endFrame": 175
+        },
+        {
+          "index": 19,
+          "word": "o",
+          "startSec": 5.85,
+          "endSec": 5.875,
+          "startFrame": 176,
+          "endFrame": 177
+        },
+        {
+          "index": 20,
+          "word": "mercado",
+          "startSec": 5.8875,
+          "endSec": 6.375,
+          "startFrame": 177,
+          "endFrame": 191
+        },
+        {
+          "index": 21,
+          "word": "vai",
+          "startSec": 6.3875,
+          "endSec": 6.5125,
+          "startFrame": 192,
+          "endFrame": 195
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.525,
+      "endSec": 7.2,
+      "startFrame": 196,
+      "endFrame": 216,
+      "text": "fazer amanhã",
+      "words": [
+        {
+          "index": 22,
+          "word": "fazer",
+          "startSec": 6.525,
+          "endSec": 6.8,
+          "startFrame": 196,
+          "endFrame": 204
+        },
+        {
+          "index": 23,
+          "word": "amanhã",
+          "startSec": 6.8125,
+          "endSec": 7.2,
+          "startFrame": 204,
+          "endFrame": 216
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.0625,
+      "endSec": 11.0625,
+      "startFrame": 242,
+      "endFrame": 333,
+      "text": "Eles fazem o básico bem feito por tempo suficiente para a",
+      "words": [
+        {
+          "index": 24,
+          "word": "Eles",
+          "startSec": 8.0625,
+          "endSec": 8.3,
+          "startFrame": 242,
+          "endFrame": 249
+        },
+        {
+          "index": 25,
+          "word": "fazem",
+          "startSec": 8.3125,
+          "endSec": 8.675,
+          "startFrame": 249,
+          "endFrame": 260
+        },
+        {
+          "index": 26,
+          "word": "o",
+          "startSec": 8.6875,
+          "endSec": 8.75,
+          "startFrame": 261,
+          "endFrame": 262
+        },
+        {
+          "index": 27,
+          "word": "básico",
+          "startSec": 8.7625,
+          "endSec": 9.225,
+          "startFrame": 263,
+          "endFrame": 277
+        },
+        {
+          "index": 28,
+          "word": "bem",
+          "startSec": 9.2375,
+          "endSec": 9.425,
+          "startFrame": 277,
+          "endFrame": 283
+        },
+        {
+          "index": 29,
+          "word": "feito",
+          "startSec": 9.4375,
+          "endSec": 9.7625,
+          "startFrame": 283,
+          "endFrame": 293
+        },
+        {
+          "index": 30,
+          "word": "por",
+          "startSec": 9.775,
+          "endSec": 9.925,
+          "startFrame": 293,
+          "endFrame": 298
+        },
+        {
+          "index": 31,
+          "word": "tempo",
+          "startSec": 9.9375,
+          "endSec": 10.2375,
+          "startFrame": 298,
+          "endFrame": 307
+        },
+        {
+          "index": 32,
+          "word": "suficiente",
+          "startSec": 10.25,
+          "endSec": 10.8875,
+          "startFrame": 308,
+          "endFrame": 327
+        },
+        {
+          "index": 33,
+          "word": "para",
+          "startSec": 10.9,
+          "endSec": 11.0375,
+          "startFrame": 327,
+          "endFrame": 331
+        },
+        {
+          "index": 34,
+          "word": "a",
+          "startSec": 11.05,
+          "endSec": 11.0625,
+          "startFrame": 332,
+          "endFrame": 333
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.075,
+      "endSec": 13.0125,
+      "startFrame": 332,
+      "endFrame": 390,
+      "text": "matemática fazer o trabalho pesado",
+      "words": [
+        {
+          "index": 35,
+          "word": "matemática",
+          "startSec": 11.075,
+          "endSec": 11.7,
+          "startFrame": 332,
+          "endFrame": 351
+        },
+        {
+          "index": 36,
+          "word": "fazer",
+          "startSec": 11.7125,
+          "endSec": 12.0125,
+          "startFrame": 351,
+          "endFrame": 360
+        },
+        {
+          "index": 37,
+          "word": "o",
+          "startSec": 12.025,
+          "endSec": 12.0625,
+          "startFrame": 361,
+          "endFrame": 362
+        },
+        {
+          "index": 38,
+          "word": "trabalho",
+          "startSec": 12.075,
+          "endSec": 12.475,
+          "startFrame": 362,
+          "endFrame": 374
+        },
+        {
+          "index": 39,
+          "word": "pesado",
+          "startSec": 12.4875,
+          "endSec": 13.0125,
+          "startFrame": 375,
+          "endFrame": 390
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 13.875,
+      "endSec": 16.475,
+      "startFrame": 416,
+      "endFrame": 494,
+      "text": "Automatize os seus aportes no dia em que o dinheiro cai",
+      "words": [
+        {
+          "index": 40,
+          "word": "Automatize",
+          "startSec": 13.875,
+          "endSec": 14.5625,
+          "startFrame": 416,
+          "endFrame": 437
+        },
+        {
+          "index": 41,
+          "word": "os",
+          "startSec": 14.575,
+          "endSec": 14.6375,
+          "startFrame": 437,
+          "endFrame": 439
+        },
+        {
+          "index": 42,
+          "word": "seus",
+          "startSec": 14.65,
+          "endSec": 14.775,
+          "startFrame": 440,
+          "endFrame": 443
+        },
+        {
+          "index": 43,
+          "word": "aportes",
+          "startSec": 14.7875,
+          "endSec": 15.375,
+          "startFrame": 444,
+          "endFrame": 461
+        },
+        {
+          "index": 44,
+          "word": "no",
+          "startSec": 15.3875,
+          "endSec": 15.4875,
+          "startFrame": 462,
+          "endFrame": 465
+        },
+        {
+          "index": 45,
+          "word": "dia",
+          "startSec": 15.5,
+          "endSec": 15.675,
+          "startFrame": 465,
+          "endFrame": 470
+        },
+        {
+          "index": 46,
+          "word": "em",
+          "startSec": 15.6875,
+          "endSec": 15.75,
+          "startFrame": 471,
+          "endFrame": 472
+        },
+        {
+          "index": 47,
+          "word": "que",
+          "startSec": 15.7625,
+          "endSec": 15.825,
+          "startFrame": 473,
+          "endFrame": 475
+        },
+        {
+          "index": 48,
+          "word": "o",
+          "startSec": 15.8375,
+          "endSec": 15.8875,
+          "startFrame": 475,
+          "endFrame": 477
+        },
+        {
+          "index": 49,
+          "word": "dinheiro",
+          "startSec": 15.9,
+          "endSec": 16.2625,
+          "startFrame": 477,
+          "endFrame": 488
+        },
+        {
+          "index": 50,
+          "word": "cai",
+          "startSec": 16.275,
+          "endSec": 16.475,
+          "startFrame": 488,
+          "endFrame": 494
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 16.4875,
+      "endSec": 18.9375,
+      "startFrame": 495,
+      "endFrame": 568,
+      "text": "na conta antes de pagar qualquer luxo",
+      "words": [
+        {
+          "index": 51,
+          "word": "na",
+          "startSec": 16.4875,
+          "endSec": 16.6125,
+          "startFrame": 495,
+          "endFrame": 498
+        },
+        {
+          "index": 52,
+          "word": "conta",
+          "startSec": 16.625,
+          "endSec": 17.05,
+          "startFrame": 499,
+          "endFrame": 512
+        },
+        {
+          "index": 53,
+          "word": "antes",
+          "startSec": 17.2875,
+          "endSec": 17.625,
+          "startFrame": 519,
+          "endFrame": 529
+        },
+        {
+          "index": 54,
+          "word": "de",
+          "startSec": 17.6375,
+          "endSec": 17.725,
+          "startFrame": 529,
+          "endFrame": 532
+        },
+        {
+          "index": 55,
+          "word": "pagar",
+          "startSec": 17.7375,
+          "endSec": 18.0625,
+          "startFrame": 532,
+          "endFrame": 542
+        },
+        {
+          "index": 56,
+          "word": "qualquer",
+          "startSec": 18.075,
+          "endSec": 18.5125,
+          "startFrame": 542,
+          "endFrame": 555
+        },
+        {
+          "index": 57,
+          "word": "luxo",
+          "startSec": 18.525,
+          "endSec": 18.9375,
+          "startFrame": 556,
+          "endFrame": 568
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 19.8,
+      "endSec": 23.0,
+      "startFrame": 594,
+      "endFrame": 690,
+      "text": "Se você esperar sobrar dinheiro no final do mês para investir",
+      "words": [
+        {
+          "index": 58,
+          "word": "Se",
+          "startSec": 19.8,
+          "endSec": 20.0,
+          "startFrame": 594,
+          "endFrame": 600
+        },
+        {
+          "index": 59,
+          "word": "você",
+          "startSec": 20.0125,
+          "endSec": 20.2625,
+          "startFrame": 600,
+          "endFrame": 608
+        },
+        {
+          "index": 60,
+          "word": "esperar",
+          "startSec": 20.275,
+          "endSec": 20.6375,
+          "startFrame": 608,
+          "endFrame": 619
+        },
+        {
+          "index": 61,
+          "word": "sobrar",
+          "startSec": 20.65,
+          "endSec": 21.05,
+          "startFrame": 620,
+          "endFrame": 632
+        },
+        {
+          "index": 62,
+          "word": "dinheiro",
+          "startSec": 21.0625,
+          "endSec": 21.4625,
+          "startFrame": 632,
+          "endFrame": 644
+        },
+        {
+          "index": 63,
+          "word": "no",
+          "startSec": 21.475,
+          "endSec": 21.5625,
+          "startFrame": 644,
+          "endFrame": 647
+        },
+        {
+          "index": 64,
+          "word": "final",
+          "startSec": 21.575,
+          "endSec": 21.9125,
+          "startFrame": 647,
+          "endFrame": 657
+        },
+        {
+          "index": 65,
+          "word": "do",
+          "startSec": 21.925,
+          "endSec": 22.0375,
+          "startFrame": 658,
+          "endFrame": 661
+        },
+        {
+          "index": 66,
+          "word": "mês",
+          "startSec": 22.05,
+          "endSec": 22.3125,
+          "startFrame": 662,
+          "endFrame": 669
+        },
+        {
+          "index": 67,
+          "word": "para",
+          "startSec": 22.325,
+          "endSec": 22.475,
+          "startFrame": 670,
+          "endFrame": 674
+        },
+        {
+          "index": 68,
+          "word": "investir",
+          "startSec": 22.4875,
+          "endSec": 23.0,
+          "startFrame": 675,
+          "endFrame": 690
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 23.1875,
+      "endSec": 24.2125,
+      "startFrame": 696,
+      "endFrame": 726,
+      "text": "nunca vai sobrar",
+      "words": [
+        {
+          "index": 69,
+          "word": "nunca",
+          "startSec": 23.1875,
+          "endSec": 23.6,
+          "startFrame": 696,
+          "endFrame": 708
+        },
+        {
+          "index": 70,
+          "word": "vai",
+          "startSec": 23.6125,
+          "endSec": 23.775,
+          "startFrame": 708,
+          "endFrame": 713
+        },
+        {
+          "index": 71,
+          "word": "sobrar",
+          "startSec": 23.7875,
+          "endSec": 24.2125,
+          "startFrame": 714,
+          "endFrame": 726
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 25.075,
+      "endSec": 28.4375,
+      "startFrame": 752,
+      "endFrame": 853,
+      "text": "Pague o seu eu do futuro primeiro construa seus três baldes",
+      "words": [
+        {
+          "index": 72,
+          "word": "Pague",
+          "startSec": 25.075,
+          "endSec": 25.325,
+          "startFrame": 752,
+          "endFrame": 760
+        },
+        {
+          "index": 73,
+          "word": "o",
+          "startSec": 25.3375,
+          "endSec": 25.375,
+          "startFrame": 760,
+          "endFrame": 761
+        },
+        {
+          "index": 74,
+          "word": "seu",
+          "startSec": 25.3875,
+          "endSec": 25.65,
+          "startFrame": 762,
+          "endFrame": 770
+        },
+        {
+          "index": 75,
+          "word": "eu",
+          "startSec": 25.6625,
+          "endSec": 25.7625,
+          "startFrame": 770,
+          "endFrame": 773
+        },
+        {
+          "index": 76,
+          "word": "do",
+          "startSec": 25.775,
+          "endSec": 25.8625,
+          "startFrame": 773,
+          "endFrame": 776
+        },
+        {
+          "index": 77,
+          "word": "futuro",
+          "startSec": 25.875,
+          "endSec": 26.225,
+          "startFrame": 776,
+          "endFrame": 787
+        },
+        {
+          "index": 78,
+          "word": "primeiro",
+          "startSec": 26.2375,
+          "endSec": 26.675,
+          "startFrame": 787,
+          "endFrame": 800
+        },
+        {
+          "index": 79,
+          "word": "construa",
+          "startSec": 26.9875,
+          "endSec": 27.4875,
+          "startFrame": 810,
+          "endFrame": 825
+        },
+        {
+          "index": 80,
+          "word": "seus",
+          "startSec": 27.5,
+          "endSec": 27.75,
+          "startFrame": 825,
+          "endFrame": 832
+        },
+        {
+          "index": 81,
+          "word": "três",
+          "startSec": 27.7625,
+          "endSec": 28.05,
+          "startFrame": 833,
+          "endFrame": 842
+        },
+        {
+          "index": 82,
+          "word": "baldes",
+          "startSec": 28.0625,
+          "endSec": 28.4375,
+          "startFrame": 842,
+          "endFrame": 853
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 28.45,
+      "endSec": 30.1375,
+      "startFrame": 854,
+      "endFrame": 904,
+      "text": "e deixe o tempo fazer o resto",
+      "words": [
+        {
+          "index": 83,
+          "word": "e",
+          "startSec": 28.45,
+          "endSec": 28.575,
+          "startFrame": 854,
+          "endFrame": 857
+        },
+        {
+          "index": 84,
+          "word": "deixe",
+          "startSec": 28.5875,
+          "endSec": 28.8875,
+          "startFrame": 858,
+          "endFrame": 867
+        },
+        {
+          "index": 85,
+          "word": "o",
+          "startSec": 28.9,
+          "endSec": 28.9625,
+          "startFrame": 867,
+          "endFrame": 869
+        },
+        {
+          "index": 86,
+          "word": "tempo",
+          "startSec": 28.975,
+          "endSec": 29.2875,
+          "startFrame": 869,
+          "endFrame": 879
+        },
+        {
+          "index": 87,
+          "word": "fazer",
+          "startSec": 29.3,
+          "endSec": 29.6375,
+          "startFrame": 879,
+          "endFrame": 889
+        },
+        {
+          "index": 88,
+          "word": "o",
+          "startSec": 29.65,
+          "endSec": 29.7,
+          "startFrame": 890,
+          "endFrame": 891
+        },
+        {
+          "index": 89,
+          "word": "resto",
+          "startSec": 29.7125,
+          "endSec": 30.1375,
+          "startFrame": 891,
+          "endFrame": 904
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

@@ -1,0 +1,1964 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe15",
+  "slug": "clipe15",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe15.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 42.744,
+  "durationSeconds": 43.394,
+  "durationInFrames": 1302,
+  "text": "Agora eu preciso ser cem por cento honesto com você. Noventa por cento das pessoas que entendem tudo isso ainda vão falhar. E não é porque escolheram o investimento errado. É porque abandonam o plano no que eu chamo de Vale do Tédio. Nos primeiros dois ou três anos, o resultado parece lento demais. Aí aparece um vídeo prometendo multiplicar seu dinheiro em trinta dias, ou uma dica quente de aposta rápida. A pessoa sai do plano sólido, tenta pegar um atalho, perde o que construiu e volta para a estaca zero. Ficar rico de verdade é chato no começo e emocionante no final. Quem busca emoção no começo acaba quebrado no final.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.5,
+      "startFrame": 3,
+      "endFrame": 15
+    },
+    {
+      "index": 1,
+      "word": "eu",
+      "startSec": 0.5125,
+      "endSec": 0.575,
+      "startFrame": 15,
+      "endFrame": 17
+    },
+    {
+      "index": 2,
+      "word": "preciso",
+      "startSec": 0.5875,
+      "endSec": 1.025,
+      "startFrame": 18,
+      "endFrame": 31
+    },
+    {
+      "index": 3,
+      "word": "ser",
+      "startSec": 1.0375,
+      "endSec": 1.2375,
+      "startFrame": 31,
+      "endFrame": 37
+    },
+    {
+      "index": 4,
+      "word": "cem",
+      "startSec": 1.25,
+      "endSec": 1.5125,
+      "startFrame": 38,
+      "endFrame": 45
+    },
+    {
+      "index": 5,
+      "word": "por",
+      "startSec": 1.525,
+      "endSec": 1.6875,
+      "startFrame": 46,
+      "endFrame": 51
+    },
+    {
+      "index": 6,
+      "word": "cento",
+      "startSec": 1.7,
+      "endSec": 2.025,
+      "startFrame": 51,
+      "endFrame": 61
+    },
+    {
+      "index": 7,
+      "word": "honesto",
+      "startSec": 2.0375,
+      "endSec": 2.4125,
+      "startFrame": 61,
+      "endFrame": 72
+    },
+    {
+      "index": 8,
+      "word": "com",
+      "startSec": 2.425,
+      "endSec": 2.575,
+      "startFrame": 73,
+      "endFrame": 77
+    },
+    {
+      "index": 9,
+      "word": "você",
+      "startSec": 2.5875,
+      "endSec": 3.0,
+      "startFrame": 78,
+      "endFrame": 90
+    },
+    {
+      "index": 10,
+      "word": "Noventa",
+      "startSec": 3.8625,
+      "endSec": 4.4375,
+      "startFrame": 116,
+      "endFrame": 133
+    },
+    {
+      "index": 11,
+      "word": "por",
+      "startSec": 4.45,
+      "endSec": 4.5875,
+      "startFrame": 134,
+      "endFrame": 138
+    },
+    {
+      "index": 12,
+      "word": "cento",
+      "startSec": 4.6,
+      "endSec": 4.8875,
+      "startFrame": 138,
+      "endFrame": 147
+    },
+    {
+      "index": 13,
+      "word": "das",
+      "startSec": 4.9,
+      "endSec": 5.05,
+      "startFrame": 147,
+      "endFrame": 152
+    },
+    {
+      "index": 14,
+      "word": "pessoas",
+      "startSec": 5.0625,
+      "endSec": 5.5875,
+      "startFrame": 152,
+      "endFrame": 168
+    },
+    {
+      "index": 15,
+      "word": "que",
+      "startSec": 5.6,
+      "endSec": 5.6875,
+      "startFrame": 168,
+      "endFrame": 171
+    },
+    {
+      "index": 16,
+      "word": "entendem",
+      "startSec": 5.7,
+      "endSec": 6.1375,
+      "startFrame": 171,
+      "endFrame": 184
+    },
+    {
+      "index": 17,
+      "word": "tudo",
+      "startSec": 6.15,
+      "endSec": 6.4875,
+      "startFrame": 184,
+      "endFrame": 195
+    },
+    {
+      "index": 18,
+      "word": "isso",
+      "startSec": 6.5,
+      "endSec": 6.75,
+      "startFrame": 195,
+      "endFrame": 202
+    },
+    {
+      "index": 19,
+      "word": "ainda",
+      "startSec": 6.7625,
+      "endSec": 7.0375,
+      "startFrame": 203,
+      "endFrame": 211
+    },
+    {
+      "index": 20,
+      "word": "vão",
+      "startSec": 7.05,
+      "endSec": 7.2125,
+      "startFrame": 212,
+      "endFrame": 216
+    },
+    {
+      "index": 21,
+      "word": "falhar",
+      "startSec": 7.225,
+      "endSec": 7.625,
+      "startFrame": 217,
+      "endFrame": 229
+    },
+    {
+      "index": 22,
+      "word": "E",
+      "startSec": 8.4875,
+      "endSec": 8.5875,
+      "startFrame": 255,
+      "endFrame": 258
+    },
+    {
+      "index": 23,
+      "word": "não",
+      "startSec": 8.6,
+      "endSec": 8.85,
+      "startFrame": 258,
+      "endFrame": 266
+    },
+    {
+      "index": 24,
+      "word": "é",
+      "startSec": 8.8625,
+      "endSec": 8.975,
+      "startFrame": 266,
+      "endFrame": 269
+    },
+    {
+      "index": 25,
+      "word": "porque",
+      "startSec": 8.9875,
+      "endSec": 9.2625,
+      "startFrame": 270,
+      "endFrame": 278
+    },
+    {
+      "index": 26,
+      "word": "escolheram",
+      "startSec": 9.275,
+      "endSec": 9.825,
+      "startFrame": 278,
+      "endFrame": 295
+    },
+    {
+      "index": 27,
+      "word": "o",
+      "startSec": 9.8375,
+      "endSec": 9.8625,
+      "startFrame": 295,
+      "endFrame": 296
+    },
+    {
+      "index": 28,
+      "word": "investimento",
+      "startSec": 9.875,
+      "endSec": 10.475,
+      "startFrame": 296,
+      "endFrame": 314
+    },
+    {
+      "index": 29,
+      "word": "errado",
+      "startSec": 10.4875,
+      "endSec": 10.9,
+      "startFrame": 315,
+      "endFrame": 327
+    },
+    {
+      "index": 30,
+      "word": "É",
+      "startSec": 11.7625,
+      "endSec": 11.9125,
+      "startFrame": 353,
+      "endFrame": 357
+    },
+    {
+      "index": 31,
+      "word": "porque",
+      "startSec": 11.925,
+      "endSec": 12.2625,
+      "startFrame": 358,
+      "endFrame": 368
+    },
+    {
+      "index": 32,
+      "word": "abandonam",
+      "startSec": 12.275,
+      "endSec": 12.825,
+      "startFrame": 368,
+      "endFrame": 385
+    },
+    {
+      "index": 33,
+      "word": "o",
+      "startSec": 12.8375,
+      "endSec": 12.875,
+      "startFrame": 385,
+      "endFrame": 386
+    },
+    {
+      "index": 34,
+      "word": "plano",
+      "startSec": 12.8875,
+      "endSec": 13.2375,
+      "startFrame": 387,
+      "endFrame": 397
+    },
+    {
+      "index": 35,
+      "word": "no",
+      "startSec": 13.25,
+      "endSec": 13.35,
+      "startFrame": 398,
+      "endFrame": 400
+    },
+    {
+      "index": 36,
+      "word": "que",
+      "startSec": 13.3625,
+      "endSec": 13.45,
+      "startFrame": 401,
+      "endFrame": 404
+    },
+    {
+      "index": 37,
+      "word": "eu",
+      "startSec": 13.4625,
+      "endSec": 13.55,
+      "startFrame": 404,
+      "endFrame": 406
+    },
+    {
+      "index": 38,
+      "word": "chamo",
+      "startSec": 13.5625,
+      "endSec": 13.875,
+      "startFrame": 407,
+      "endFrame": 416
+    },
+    {
+      "index": 39,
+      "word": "de",
+      "startSec": 13.8875,
+      "endSec": 13.9875,
+      "startFrame": 417,
+      "endFrame": 420
+    },
+    {
+      "index": 40,
+      "word": "Vale",
+      "startSec": 14.0,
+      "endSec": 14.2875,
+      "startFrame": 420,
+      "endFrame": 429
+    },
+    {
+      "index": 41,
+      "word": "do",
+      "startSec": 14.3,
+      "endSec": 14.425,
+      "startFrame": 429,
+      "endFrame": 433
+    },
+    {
+      "index": 42,
+      "word": "Tédio",
+      "startSec": 14.4375,
+      "endSec": 14.85,
+      "startFrame": 433,
+      "endFrame": 446
+    },
+    {
+      "index": 43,
+      "word": "Nos",
+      "startSec": 15.7125,
+      "endSec": 15.9375,
+      "startFrame": 471,
+      "endFrame": 478
+    },
+    {
+      "index": 44,
+      "word": "primeiros",
+      "startSec": 15.95,
+      "endSec": 16.3875,
+      "startFrame": 478,
+      "endFrame": 492
+    },
+    {
+      "index": 45,
+      "word": "dois",
+      "startSec": 16.4,
+      "endSec": 16.625,
+      "startFrame": 492,
+      "endFrame": 499
+    },
+    {
+      "index": 46,
+      "word": "ou",
+      "startSec": 16.6375,
+      "endSec": 16.8125,
+      "startFrame": 499,
+      "endFrame": 504
+    },
+    {
+      "index": 47,
+      "word": "três",
+      "startSec": 16.825,
+      "endSec": 17.0375,
+      "startFrame": 505,
+      "endFrame": 511
+    },
+    {
+      "index": 48,
+      "word": "anos",
+      "startSec": 17.05,
+      "endSec": 17.4875,
+      "startFrame": 512,
+      "endFrame": 525
+    },
+    {
+      "index": 49,
+      "word": "o",
+      "startSec": 17.7875,
+      "endSec": 17.85,
+      "startFrame": 534,
+      "endFrame": 536
+    },
+    {
+      "index": 50,
+      "word": "resultado",
+      "startSec": 17.8625,
+      "endSec": 18.4625,
+      "startFrame": 536,
+      "endFrame": 554
+    },
+    {
+      "index": 51,
+      "word": "parece",
+      "startSec": 18.475,
+      "endSec": 18.9,
+      "startFrame": 554,
+      "endFrame": 567
+    },
+    {
+      "index": 52,
+      "word": "lento",
+      "startSec": 18.9125,
+      "endSec": 19.2625,
+      "startFrame": 567,
+      "endFrame": 578
+    },
+    {
+      "index": 53,
+      "word": "demais",
+      "startSec": 19.275,
+      "endSec": 19.8375,
+      "startFrame": 578,
+      "endFrame": 595
+    },
+    {
+      "index": 54,
+      "word": "Aí",
+      "startSec": 20.7,
+      "endSec": 21.025,
+      "startFrame": 621,
+      "endFrame": 631
+    },
+    {
+      "index": 55,
+      "word": "aparece",
+      "startSec": 21.0375,
+      "endSec": 21.525,
+      "startFrame": 631,
+      "endFrame": 646
+    },
+    {
+      "index": 56,
+      "word": "um",
+      "startSec": 21.5375,
+      "endSec": 21.6375,
+      "startFrame": 646,
+      "endFrame": 649
+    },
+    {
+      "index": 57,
+      "word": "vídeo",
+      "startSec": 21.65,
+      "endSec": 21.9625,
+      "startFrame": 650,
+      "endFrame": 659
+    },
+    {
+      "index": 58,
+      "word": "prometendo",
+      "startSec": 21.975,
+      "endSec": 22.4875,
+      "startFrame": 659,
+      "endFrame": 675
+    },
+    {
+      "index": 59,
+      "word": "multiplicar",
+      "startSec": 22.5,
+      "endSec": 23.1,
+      "startFrame": 675,
+      "endFrame": 693
+    },
+    {
+      "index": 60,
+      "word": "seu",
+      "startSec": 23.1125,
+      "endSec": 23.2625,
+      "startFrame": 693,
+      "endFrame": 698
+    },
+    {
+      "index": 61,
+      "word": "dinheiro",
+      "startSec": 23.275,
+      "endSec": 23.625,
+      "startFrame": 698,
+      "endFrame": 709
+    },
+    {
+      "index": 62,
+      "word": "em",
+      "startSec": 23.6375,
+      "endSec": 23.725,
+      "startFrame": 709,
+      "endFrame": 712
+    },
+    {
+      "index": 63,
+      "word": "trinta",
+      "startSec": 23.7375,
+      "endSec": 24.0625,
+      "startFrame": 712,
+      "endFrame": 722
+    },
+    {
+      "index": 64,
+      "word": "dias",
+      "startSec": 24.075,
+      "endSec": 24.4875,
+      "startFrame": 722,
+      "endFrame": 735
+    },
+    {
+      "index": 65,
+      "word": "ou",
+      "startSec": 24.7125,
+      "endSec": 24.8125,
+      "startFrame": 741,
+      "endFrame": 744
+    },
+    {
+      "index": 66,
+      "word": "uma",
+      "startSec": 24.825,
+      "endSec": 24.9875,
+      "startFrame": 745,
+      "endFrame": 750
+    },
+    {
+      "index": 67,
+      "word": "dica",
+      "startSec": 25.0,
+      "endSec": 25.3125,
+      "startFrame": 750,
+      "endFrame": 759
+    },
+    {
+      "index": 68,
+      "word": "quente",
+      "startSec": 25.325,
+      "endSec": 25.65,
+      "startFrame": 760,
+      "endFrame": 770
+    },
+    {
+      "index": 69,
+      "word": "de",
+      "startSec": 25.6625,
+      "endSec": 25.725,
+      "startFrame": 770,
+      "endFrame": 772
+    },
+    {
+      "index": 70,
+      "word": "aposta",
+      "startSec": 25.7375,
+      "endSec": 26.1875,
+      "startFrame": 772,
+      "endFrame": 786
+    },
+    {
+      "index": 71,
+      "word": "rápida",
+      "startSec": 26.2,
+      "endSec": 26.6625,
+      "startFrame": 786,
+      "endFrame": 800
+    },
+    {
+      "index": 72,
+      "word": "A",
+      "startSec": 27.525,
+      "endSec": 27.65,
+      "startFrame": 826,
+      "endFrame": 830
+    },
+    {
+      "index": 73,
+      "word": "pessoa",
+      "startSec": 27.6625,
+      "endSec": 28.0875,
+      "startFrame": 830,
+      "endFrame": 843
+    },
+    {
+      "index": 74,
+      "word": "sai",
+      "startSec": 28.1,
+      "endSec": 28.3375,
+      "startFrame": 843,
+      "endFrame": 850
+    },
+    {
+      "index": 75,
+      "word": "do",
+      "startSec": 28.35,
+      "endSec": 28.4625,
+      "startFrame": 850,
+      "endFrame": 854
+    },
+    {
+      "index": 76,
+      "word": "plano",
+      "startSec": 28.475,
+      "endSec": 28.8,
+      "startFrame": 854,
+      "endFrame": 864
+    },
+    {
+      "index": 77,
+      "word": "sólido",
+      "startSec": 28.8125,
+      "endSec": 29.2875,
+      "startFrame": 864,
+      "endFrame": 879
+    },
+    {
+      "index": 78,
+      "word": "tenta",
+      "startSec": 29.6,
+      "endSec": 29.9,
+      "startFrame": 888,
+      "endFrame": 897
+    },
+    {
+      "index": 79,
+      "word": "pegar",
+      "startSec": 29.9125,
+      "endSec": 30.2,
+      "startFrame": 897,
+      "endFrame": 906
+    },
+    {
+      "index": 80,
+      "word": "um",
+      "startSec": 30.2125,
+      "endSec": 30.3125,
+      "startFrame": 906,
+      "endFrame": 909
+    },
+    {
+      "index": 81,
+      "word": "atalho",
+      "startSec": 30.325,
+      "endSec": 30.7875,
+      "startFrame": 910,
+      "endFrame": 924
+    },
+    {
+      "index": 82,
+      "word": "perde",
+      "startSec": 31.075,
+      "endSec": 31.4125,
+      "startFrame": 932,
+      "endFrame": 942
+    },
+    {
+      "index": 83,
+      "word": "o",
+      "startSec": 31.425,
+      "endSec": 31.4625,
+      "startFrame": 943,
+      "endFrame": 944
+    },
+    {
+      "index": 84,
+      "word": "que",
+      "startSec": 31.475,
+      "endSec": 31.575,
+      "startFrame": 944,
+      "endFrame": 947
+    },
+    {
+      "index": 85,
+      "word": "construiu",
+      "startSec": 31.5875,
+      "endSec": 32.1,
+      "startFrame": 948,
+      "endFrame": 963
+    },
+    {
+      "index": 86,
+      "word": "e",
+      "startSec": 32.1125,
+      "endSec": 32.1625,
+      "startFrame": 963,
+      "endFrame": 965
+    },
+    {
+      "index": 87,
+      "word": "volta",
+      "startSec": 32.175,
+      "endSec": 32.5625,
+      "startFrame": 965,
+      "endFrame": 977
+    },
+    {
+      "index": 88,
+      "word": "para",
+      "startSec": 32.575,
+      "endSec": 32.7375,
+      "startFrame": 977,
+      "endFrame": 982
+    },
+    {
+      "index": 89,
+      "word": "a",
+      "startSec": 32.75,
+      "endSec": 32.7625,
+      "startFrame": 982,
+      "endFrame": 983
+    },
+    {
+      "index": 90,
+      "word": "estaca",
+      "startSec": 32.775,
+      "endSec": 33.2,
+      "startFrame": 983,
+      "endFrame": 996
+    },
+    {
+      "index": 91,
+      "word": "zero",
+      "startSec": 33.2125,
+      "endSec": 33.5625,
+      "startFrame": 996,
+      "endFrame": 1007
+    },
+    {
+      "index": 92,
+      "word": "Ficar",
+      "startSec": 34.425,
+      "endSec": 34.9,
+      "startFrame": 1033,
+      "endFrame": 1047
+    },
+    {
+      "index": 93,
+      "word": "rico",
+      "startSec": 34.9125,
+      "endSec": 35.2,
+      "startFrame": 1047,
+      "endFrame": 1056
+    },
+    {
+      "index": 94,
+      "word": "de",
+      "startSec": 35.2125,
+      "endSec": 35.275,
+      "startFrame": 1056,
+      "endFrame": 1058
+    },
+    {
+      "index": 95,
+      "word": "verdade",
+      "startSec": 35.2875,
+      "endSec": 35.775,
+      "startFrame": 1059,
+      "endFrame": 1073
+    },
+    {
+      "index": 96,
+      "word": "é",
+      "startSec": 35.7875,
+      "endSec": 35.8125,
+      "startFrame": 1074,
+      "endFrame": 1075
+    },
+    {
+      "index": 97,
+      "word": "chato",
+      "startSec": 35.825,
+      "endSec": 36.2125,
+      "startFrame": 1075,
+      "endFrame": 1086
+    },
+    {
+      "index": 98,
+      "word": "no",
+      "startSec": 36.225,
+      "endSec": 36.325,
+      "startFrame": 1087,
+      "endFrame": 1090
+    },
+    {
+      "index": 99,
+      "word": "começo",
+      "startSec": 36.3375,
+      "endSec": 36.8625,
+      "startFrame": 1090,
+      "endFrame": 1106
+    },
+    {
+      "index": 100,
+      "word": "e",
+      "startSec": 36.875,
+      "endSec": 36.9,
+      "startFrame": 1106,
+      "endFrame": 1107
+    },
+    {
+      "index": 101,
+      "word": "emocionante",
+      "startSec": 36.9125,
+      "endSec": 37.55,
+      "startFrame": 1107,
+      "endFrame": 1126
+    },
+    {
+      "index": 102,
+      "word": "no",
+      "startSec": 37.5625,
+      "endSec": 37.6375,
+      "startFrame": 1127,
+      "endFrame": 1129
+    },
+    {
+      "index": 103,
+      "word": "final",
+      "startSec": 37.65,
+      "endSec": 38.05,
+      "startFrame": 1130,
+      "endFrame": 1142
+    },
+    {
+      "index": 104,
+      "word": "Quem",
+      "startSec": 38.9125,
+      "endSec": 39.1375,
+      "startFrame": 1167,
+      "endFrame": 1174
+    },
+    {
+      "index": 105,
+      "word": "busca",
+      "startSec": 39.15,
+      "endSec": 39.5125,
+      "startFrame": 1174,
+      "endFrame": 1185
+    },
+    {
+      "index": 106,
+      "word": "emoção",
+      "startSec": 39.525,
+      "endSec": 39.975,
+      "startFrame": 1186,
+      "endFrame": 1199
+    },
+    {
+      "index": 107,
+      "word": "no",
+      "startSec": 39.9875,
+      "endSec": 40.0875,
+      "startFrame": 1200,
+      "endFrame": 1203
+    },
+    {
+      "index": 108,
+      "word": "começo",
+      "startSec": 40.1,
+      "endSec": 40.5625,
+      "startFrame": 1203,
+      "endFrame": 1217
+    },
+    {
+      "index": 109,
+      "word": "acaba",
+      "startSec": 40.575,
+      "endSec": 40.875,
+      "startFrame": 1217,
+      "endFrame": 1226
+    },
+    {
+      "index": 110,
+      "word": "quebrado",
+      "startSec": 40.8875,
+      "endSec": 41.375,
+      "startFrame": 1227,
+      "endFrame": 1241
+    },
+    {
+      "index": 111,
+      "word": "no",
+      "startSec": 41.3875,
+      "endSec": 41.475,
+      "startFrame": 1242,
+      "endFrame": 1244
+    },
+    {
+      "index": 112,
+      "word": "final",
+      "startSec": 41.4875,
+      "endSec": 41.875,
+      "startFrame": 1245,
+      "endFrame": 1256
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.0,
+      "startFrame": 3,
+      "endFrame": 90,
+      "text": "Agora eu preciso ser cem por cento honesto com você",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.5,
+          "startFrame": 3,
+          "endFrame": 15
+        },
+        {
+          "index": 1,
+          "word": "eu",
+          "startSec": 0.5125,
+          "endSec": 0.575,
+          "startFrame": 15,
+          "endFrame": 17
+        },
+        {
+          "index": 2,
+          "word": "preciso",
+          "startSec": 0.5875,
+          "endSec": 1.025,
+          "startFrame": 18,
+          "endFrame": 31
+        },
+        {
+          "index": 3,
+          "word": "ser",
+          "startSec": 1.0375,
+          "endSec": 1.2375,
+          "startFrame": 31,
+          "endFrame": 37
+        },
+        {
+          "index": 4,
+          "word": "cem",
+          "startSec": 1.25,
+          "endSec": 1.5125,
+          "startFrame": 38,
+          "endFrame": 45
+        },
+        {
+          "index": 5,
+          "word": "por",
+          "startSec": 1.525,
+          "endSec": 1.6875,
+          "startFrame": 46,
+          "endFrame": 51
+        },
+        {
+          "index": 6,
+          "word": "cento",
+          "startSec": 1.7,
+          "endSec": 2.025,
+          "startFrame": 51,
+          "endFrame": 61
+        },
+        {
+          "index": 7,
+          "word": "honesto",
+          "startSec": 2.0375,
+          "endSec": 2.4125,
+          "startFrame": 61,
+          "endFrame": 72
+        },
+        {
+          "index": 8,
+          "word": "com",
+          "startSec": 2.425,
+          "endSec": 2.575,
+          "startFrame": 73,
+          "endFrame": 77
+        },
+        {
+          "index": 9,
+          "word": "você",
+          "startSec": 2.5875,
+          "endSec": 3.0,
+          "startFrame": 78,
+          "endFrame": 90
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.8625,
+      "endSec": 7.2125,
+      "startFrame": 116,
+      "endFrame": 216,
+      "text": "Noventa por cento das pessoas que entendem tudo isso ainda vão",
+      "words": [
+        {
+          "index": 10,
+          "word": "Noventa",
+          "startSec": 3.8625,
+          "endSec": 4.4375,
+          "startFrame": 116,
+          "endFrame": 133
+        },
+        {
+          "index": 11,
+          "word": "por",
+          "startSec": 4.45,
+          "endSec": 4.5875,
+          "startFrame": 134,
+          "endFrame": 138
+        },
+        {
+          "index": 12,
+          "word": "cento",
+          "startSec": 4.6,
+          "endSec": 4.8875,
+          "startFrame": 138,
+          "endFrame": 147
+        },
+        {
+          "index": 13,
+          "word": "das",
+          "startSec": 4.9,
+          "endSec": 5.05,
+          "startFrame": 147,
+          "endFrame": 152
+        },
+        {
+          "index": 14,
+          "word": "pessoas",
+          "startSec": 5.0625,
+          "endSec": 5.5875,
+          "startFrame": 152,
+          "endFrame": 168
+        },
+        {
+          "index": 15,
+          "word": "que",
+          "startSec": 5.6,
+          "endSec": 5.6875,
+          "startFrame": 168,
+          "endFrame": 171
+        },
+        {
+          "index": 16,
+          "word": "entendem",
+          "startSec": 5.7,
+          "endSec": 6.1375,
+          "startFrame": 171,
+          "endFrame": 184
+        },
+        {
+          "index": 17,
+          "word": "tudo",
+          "startSec": 6.15,
+          "endSec": 6.4875,
+          "startFrame": 184,
+          "endFrame": 195
+        },
+        {
+          "index": 18,
+          "word": "isso",
+          "startSec": 6.5,
+          "endSec": 6.75,
+          "startFrame": 195,
+          "endFrame": 202
+        },
+        {
+          "index": 19,
+          "word": "ainda",
+          "startSec": 6.7625,
+          "endSec": 7.0375,
+          "startFrame": 203,
+          "endFrame": 211
+        },
+        {
+          "index": 20,
+          "word": "vão",
+          "startSec": 7.05,
+          "endSec": 7.2125,
+          "startFrame": 212,
+          "endFrame": 216
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.225,
+      "endSec": 7.625,
+      "startFrame": 217,
+      "endFrame": 229,
+      "text": "falhar",
+      "words": [
+        {
+          "index": 21,
+          "word": "falhar",
+          "startSec": 7.225,
+          "endSec": 7.625,
+          "startFrame": 217,
+          "endFrame": 229
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.4875,
+      "endSec": 10.9,
+      "startFrame": 255,
+      "endFrame": 327,
+      "text": "E não é porque escolheram o investimento errado",
+      "words": [
+        {
+          "index": 22,
+          "word": "E",
+          "startSec": 8.4875,
+          "endSec": 8.5875,
+          "startFrame": 255,
+          "endFrame": 258
+        },
+        {
+          "index": 23,
+          "word": "não",
+          "startSec": 8.6,
+          "endSec": 8.85,
+          "startFrame": 258,
+          "endFrame": 266
+        },
+        {
+          "index": 24,
+          "word": "é",
+          "startSec": 8.8625,
+          "endSec": 8.975,
+          "startFrame": 266,
+          "endFrame": 269
+        },
+        {
+          "index": 25,
+          "word": "porque",
+          "startSec": 8.9875,
+          "endSec": 9.2625,
+          "startFrame": 270,
+          "endFrame": 278
+        },
+        {
+          "index": 26,
+          "word": "escolheram",
+          "startSec": 9.275,
+          "endSec": 9.825,
+          "startFrame": 278,
+          "endFrame": 295
+        },
+        {
+          "index": 27,
+          "word": "o",
+          "startSec": 9.8375,
+          "endSec": 9.8625,
+          "startFrame": 295,
+          "endFrame": 296
+        },
+        {
+          "index": 28,
+          "word": "investimento",
+          "startSec": 9.875,
+          "endSec": 10.475,
+          "startFrame": 296,
+          "endFrame": 314
+        },
+        {
+          "index": 29,
+          "word": "errado",
+          "startSec": 10.4875,
+          "endSec": 10.9,
+          "startFrame": 315,
+          "endFrame": 327
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.7625,
+      "endSec": 14.2875,
+      "startFrame": 353,
+      "endFrame": 429,
+      "text": "É porque abandonam o plano no que eu chamo de Vale",
+      "words": [
+        {
+          "index": 30,
+          "word": "É",
+          "startSec": 11.7625,
+          "endSec": 11.9125,
+          "startFrame": 353,
+          "endFrame": 357
+        },
+        {
+          "index": 31,
+          "word": "porque",
+          "startSec": 11.925,
+          "endSec": 12.2625,
+          "startFrame": 358,
+          "endFrame": 368
+        },
+        {
+          "index": 32,
+          "word": "abandonam",
+          "startSec": 12.275,
+          "endSec": 12.825,
+          "startFrame": 368,
+          "endFrame": 385
+        },
+        {
+          "index": 33,
+          "word": "o",
+          "startSec": 12.8375,
+          "endSec": 12.875,
+          "startFrame": 385,
+          "endFrame": 386
+        },
+        {
+          "index": 34,
+          "word": "plano",
+          "startSec": 12.8875,
+          "endSec": 13.2375,
+          "startFrame": 387,
+          "endFrame": 397
+        },
+        {
+          "index": 35,
+          "word": "no",
+          "startSec": 13.25,
+          "endSec": 13.35,
+          "startFrame": 398,
+          "endFrame": 400
+        },
+        {
+          "index": 36,
+          "word": "que",
+          "startSec": 13.3625,
+          "endSec": 13.45,
+          "startFrame": 401,
+          "endFrame": 404
+        },
+        {
+          "index": 37,
+          "word": "eu",
+          "startSec": 13.4625,
+          "endSec": 13.55,
+          "startFrame": 404,
+          "endFrame": 406
+        },
+        {
+          "index": 38,
+          "word": "chamo",
+          "startSec": 13.5625,
+          "endSec": 13.875,
+          "startFrame": 407,
+          "endFrame": 416
+        },
+        {
+          "index": 39,
+          "word": "de",
+          "startSec": 13.8875,
+          "endSec": 13.9875,
+          "startFrame": 417,
+          "endFrame": 420
+        },
+        {
+          "index": 40,
+          "word": "Vale",
+          "startSec": 14.0,
+          "endSec": 14.2875,
+          "startFrame": 420,
+          "endFrame": 429
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.3,
+      "endSec": 14.85,
+      "startFrame": 429,
+      "endFrame": 446,
+      "text": "do Tédio",
+      "words": [
+        {
+          "index": 41,
+          "word": "do",
+          "startSec": 14.3,
+          "endSec": 14.425,
+          "startFrame": 429,
+          "endFrame": 433
+        },
+        {
+          "index": 42,
+          "word": "Tédio",
+          "startSec": 14.4375,
+          "endSec": 14.85,
+          "startFrame": 433,
+          "endFrame": 446
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 15.7125,
+      "endSec": 19.8375,
+      "startFrame": 471,
+      "endFrame": 595,
+      "text": "Nos primeiros dois ou três anos o resultado parece lento demais",
+      "words": [
+        {
+          "index": 43,
+          "word": "Nos",
+          "startSec": 15.7125,
+          "endSec": 15.9375,
+          "startFrame": 471,
+          "endFrame": 478
+        },
+        {
+          "index": 44,
+          "word": "primeiros",
+          "startSec": 15.95,
+          "endSec": 16.3875,
+          "startFrame": 478,
+          "endFrame": 492
+        },
+        {
+          "index": 45,
+          "word": "dois",
+          "startSec": 16.4,
+          "endSec": 16.625,
+          "startFrame": 492,
+          "endFrame": 499
+        },
+        {
+          "index": 46,
+          "word": "ou",
+          "startSec": 16.6375,
+          "endSec": 16.8125,
+          "startFrame": 499,
+          "endFrame": 504
+        },
+        {
+          "index": 47,
+          "word": "três",
+          "startSec": 16.825,
+          "endSec": 17.0375,
+          "startFrame": 505,
+          "endFrame": 511
+        },
+        {
+          "index": 48,
+          "word": "anos",
+          "startSec": 17.05,
+          "endSec": 17.4875,
+          "startFrame": 512,
+          "endFrame": 525
+        },
+        {
+          "index": 49,
+          "word": "o",
+          "startSec": 17.7875,
+          "endSec": 17.85,
+          "startFrame": 534,
+          "endFrame": 536
+        },
+        {
+          "index": 50,
+          "word": "resultado",
+          "startSec": 17.8625,
+          "endSec": 18.4625,
+          "startFrame": 536,
+          "endFrame": 554
+        },
+        {
+          "index": 51,
+          "word": "parece",
+          "startSec": 18.475,
+          "endSec": 18.9,
+          "startFrame": 554,
+          "endFrame": 567
+        },
+        {
+          "index": 52,
+          "word": "lento",
+          "startSec": 18.9125,
+          "endSec": 19.2625,
+          "startFrame": 567,
+          "endFrame": 578
+        },
+        {
+          "index": 53,
+          "word": "demais",
+          "startSec": 19.275,
+          "endSec": 19.8375,
+          "startFrame": 578,
+          "endFrame": 595
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 20.7,
+      "endSec": 24.4875,
+      "startFrame": 621,
+      "endFrame": 735,
+      "text": "Aí aparece um vídeo prometendo multiplicar seu dinheiro em trinta dias",
+      "words": [
+        {
+          "index": 54,
+          "word": "Aí",
+          "startSec": 20.7,
+          "endSec": 21.025,
+          "startFrame": 621,
+          "endFrame": 631
+        },
+        {
+          "index": 55,
+          "word": "aparece",
+          "startSec": 21.0375,
+          "endSec": 21.525,
+          "startFrame": 631,
+          "endFrame": 646
+        },
+        {
+          "index": 56,
+          "word": "um",
+          "startSec": 21.5375,
+          "endSec": 21.6375,
+          "startFrame": 646,
+          "endFrame": 649
+        },
+        {
+          "index": 57,
+          "word": "vídeo",
+          "startSec": 21.65,
+          "endSec": 21.9625,
+          "startFrame": 650,
+          "endFrame": 659
+        },
+        {
+          "index": 58,
+          "word": "prometendo",
+          "startSec": 21.975,
+          "endSec": 22.4875,
+          "startFrame": 659,
+          "endFrame": 675
+        },
+        {
+          "index": 59,
+          "word": "multiplicar",
+          "startSec": 22.5,
+          "endSec": 23.1,
+          "startFrame": 675,
+          "endFrame": 693
+        },
+        {
+          "index": 60,
+          "word": "seu",
+          "startSec": 23.1125,
+          "endSec": 23.2625,
+          "startFrame": 693,
+          "endFrame": 698
+        },
+        {
+          "index": 61,
+          "word": "dinheiro",
+          "startSec": 23.275,
+          "endSec": 23.625,
+          "startFrame": 698,
+          "endFrame": 709
+        },
+        {
+          "index": 62,
+          "word": "em",
+          "startSec": 23.6375,
+          "endSec": 23.725,
+          "startFrame": 709,
+          "endFrame": 712
+        },
+        {
+          "index": 63,
+          "word": "trinta",
+          "startSec": 23.7375,
+          "endSec": 24.0625,
+          "startFrame": 712,
+          "endFrame": 722
+        },
+        {
+          "index": 64,
+          "word": "dias",
+          "startSec": 24.075,
+          "endSec": 24.4875,
+          "startFrame": 722,
+          "endFrame": 735
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.7125,
+      "endSec": 26.6625,
+      "startFrame": 741,
+      "endFrame": 800,
+      "text": "ou uma dica quente de aposta rápida",
+      "words": [
+        {
+          "index": 65,
+          "word": "ou",
+          "startSec": 24.7125,
+          "endSec": 24.8125,
+          "startFrame": 741,
+          "endFrame": 744
+        },
+        {
+          "index": 66,
+          "word": "uma",
+          "startSec": 24.825,
+          "endSec": 24.9875,
+          "startFrame": 745,
+          "endFrame": 750
+        },
+        {
+          "index": 67,
+          "word": "dica",
+          "startSec": 25.0,
+          "endSec": 25.3125,
+          "startFrame": 750,
+          "endFrame": 759
+        },
+        {
+          "index": 68,
+          "word": "quente",
+          "startSec": 25.325,
+          "endSec": 25.65,
+          "startFrame": 760,
+          "endFrame": 770
+        },
+        {
+          "index": 69,
+          "word": "de",
+          "startSec": 25.6625,
+          "endSec": 25.725,
+          "startFrame": 770,
+          "endFrame": 772
+        },
+        {
+          "index": 70,
+          "word": "aposta",
+          "startSec": 25.7375,
+          "endSec": 26.1875,
+          "startFrame": 772,
+          "endFrame": 786
+        },
+        {
+          "index": 71,
+          "word": "rápida",
+          "startSec": 26.2,
+          "endSec": 26.6625,
+          "startFrame": 786,
+          "endFrame": 800
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 27.525,
+      "endSec": 31.4125,
+      "startFrame": 826,
+      "endFrame": 942,
+      "text": "A pessoa sai do plano sólido tenta pegar um atalho perde",
+      "words": [
+        {
+          "index": 72,
+          "word": "A",
+          "startSec": 27.525,
+          "endSec": 27.65,
+          "startFrame": 826,
+          "endFrame": 830
+        },
+        {
+          "index": 73,
+          "word": "pessoa",
+          "startSec": 27.6625,
+          "endSec": 28.0875,
+          "startFrame": 830,
+          "endFrame": 843
+        },
+        {
+          "index": 74,
+          "word": "sai",
+          "startSec": 28.1,
+          "endSec": 28.3375,
+          "startFrame": 843,
+          "endFrame": 850
+        },
+        {
+          "index": 75,
+          "word": "do",
+          "startSec": 28.35,
+          "endSec": 28.4625,
+          "startFrame": 850,
+          "endFrame": 854
+        },
+        {
+          "index": 76,
+          "word": "plano",
+          "startSec": 28.475,
+          "endSec": 28.8,
+          "startFrame": 854,
+          "endFrame": 864
+        },
+        {
+          "index": 77,
+          "word": "sólido",
+          "startSec": 28.8125,
+          "endSec": 29.2875,
+          "startFrame": 864,
+          "endFrame": 879
+        },
+        {
+          "index": 78,
+          "word": "tenta",
+          "startSec": 29.6,
+          "endSec": 29.9,
+          "startFrame": 888,
+          "endFrame": 897
+        },
+        {
+          "index": 79,
+          "word": "pegar",
+          "startSec": 29.9125,
+          "endSec": 30.2,
+          "startFrame": 897,
+          "endFrame": 906
+        },
+        {
+          "index": 80,
+          "word": "um",
+          "startSec": 30.2125,
+          "endSec": 30.3125,
+          "startFrame": 906,
+          "endFrame": 909
+        },
+        {
+          "index": 81,
+          "word": "atalho",
+          "startSec": 30.325,
+          "endSec": 30.7875,
+          "startFrame": 910,
+          "endFrame": 924
+        },
+        {
+          "index": 82,
+          "word": "perde",
+          "startSec": 31.075,
+          "endSec": 31.4125,
+          "startFrame": 932,
+          "endFrame": 942
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.425,
+      "endSec": 33.5625,
+      "startFrame": 943,
+      "endFrame": 1007,
+      "text": "o que construiu e volta para a estaca zero",
+      "words": [
+        {
+          "index": 83,
+          "word": "o",
+          "startSec": 31.425,
+          "endSec": 31.4625,
+          "startFrame": 943,
+          "endFrame": 944
+        },
+        {
+          "index": 84,
+          "word": "que",
+          "startSec": 31.475,
+          "endSec": 31.575,
+          "startFrame": 944,
+          "endFrame": 947
+        },
+        {
+          "index": 85,
+          "word": "construiu",
+          "startSec": 31.5875,
+          "endSec": 32.1,
+          "startFrame": 948,
+          "endFrame": 963
+        },
+        {
+          "index": 86,
+          "word": "e",
+          "startSec": 32.1125,
+          "endSec": 32.1625,
+          "startFrame": 963,
+          "endFrame": 965
+        },
+        {
+          "index": 87,
+          "word": "volta",
+          "startSec": 32.175,
+          "endSec": 32.5625,
+          "startFrame": 965,
+          "endFrame": 977
+        },
+        {
+          "index": 88,
+          "word": "para",
+          "startSec": 32.575,
+          "endSec": 32.7375,
+          "startFrame": 977,
+          "endFrame": 982
+        },
+        {
+          "index": 89,
+          "word": "a",
+          "startSec": 32.75,
+          "endSec": 32.7625,
+          "startFrame": 982,
+          "endFrame": 983
+        },
+        {
+          "index": 90,
+          "word": "estaca",
+          "startSec": 32.775,
+          "endSec": 33.2,
+          "startFrame": 983,
+          "endFrame": 996
+        },
+        {
+          "index": 91,
+          "word": "zero",
+          "startSec": 33.2125,
+          "endSec": 33.5625,
+          "startFrame": 996,
+          "endFrame": 1007
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 34.425,
+      "endSec": 37.6375,
+      "startFrame": 1033,
+      "endFrame": 1129,
+      "text": "Ficar rico de verdade é chato no começo e emocionante no",
+      "words": [
+        {
+          "index": 92,
+          "word": "Ficar",
+          "startSec": 34.425,
+          "endSec": 34.9,
+          "startFrame": 1033,
+          "endFrame": 1047
+        },
+        {
+          "index": 93,
+          "word": "rico",
+          "startSec": 34.9125,
+          "endSec": 35.2,
+          "startFrame": 1047,
+          "endFrame": 1056
+        },
+        {
+          "index": 94,
+          "word": "de",
+          "startSec": 35.2125,
+          "endSec": 35.275,
+          "startFrame": 1056,
+          "endFrame": 1058
+        },
+        {
+          "index": 95,
+          "word": "verdade",
+          "startSec": 35.2875,
+          "endSec": 35.775,
+          "startFrame": 1059,
+          "endFrame": 1073
+        },
+        {
+          "index": 96,
+          "word": "é",
+          "startSec": 35.7875,
+          "endSec": 35.8125,
+          "startFrame": 1074,
+          "endFrame": 1075
+        },
+        {
+          "index": 97,
+          "word": "chato",
+          "startSec": 35.825,
+          "endSec": 36.2125,
+          "startFrame": 1075,
+          "endFrame": 1086
+        },
+        {
+          "index": 98,
+          "word": "no",
+          "startSec": 36.225,
+          "endSec": 36.325,
+          "startFrame": 1087,
+          "endFrame": 1090
+        },
+        {
+          "index": 99,
+          "word": "começo",
+          "startSec": 36.3375,
+          "endSec": 36.8625,
+          "startFrame": 1090,
+          "endFrame": 1106
+        },
+        {
+          "index": 100,
+          "word": "e",
+          "startSec": 36.875,
+          "endSec": 36.9,
+          "startFrame": 1106,
+          "endFrame": 1107
+        },
+        {
+          "index": 101,
+          "word": "emocionante",
+          "startSec": 36.9125,
+          "endSec": 37.55,
+          "startFrame": 1107,
+          "endFrame": 1126
+        },
+        {
+          "index": 102,
+          "word": "no",
+          "startSec": 37.5625,
+          "endSec": 37.6375,
+          "startFrame": 1127,
+          "endFrame": 1129
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 37.65,
+      "endSec": 38.05,
+      "startFrame": 1130,
+      "endFrame": 1142,
+      "text": "final",
+      "words": [
+        {
+          "index": 103,
+          "word": "final",
+          "startSec": 37.65,
+          "endSec": 38.05,
+          "startFrame": 1130,
+          "endFrame": 1142
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 38.9125,
+      "endSec": 41.875,
+      "startFrame": 1167,
+      "endFrame": 1256,
+      "text": "Quem busca emoção no começo acaba quebrado no final",
+      "words": [
+        {
+          "index": 104,
+          "word": "Quem",
+          "startSec": 38.9125,
+          "endSec": 39.1375,
+          "startFrame": 1167,
+          "endFrame": 1174
+        },
+        {
+          "index": 105,
+          "word": "busca",
+          "startSec": 39.15,
+          "endSec": 39.5125,
+          "startFrame": 1174,
+          "endFrame": 1185
+        },
+        {
+          "index": 106,
+          "word": "emoção",
+          "startSec": 39.525,
+          "endSec": 39.975,
+          "startFrame": 1186,
+          "endFrame": 1199
+        },
+        {
+          "index": 107,
+          "word": "no",
+          "startSec": 39.9875,
+          "endSec": 40.0875,
+          "startFrame": 1200,
+          "endFrame": 1203
+        },
+        {
+          "index": 108,
+          "word": "começo",
+          "startSec": 40.1,
+          "endSec": 40.5625,
+          "startFrame": 1203,
+          "endFrame": 1217
+        },
+        {
+          "index": 109,
+          "word": "acaba",
+          "startSec": 40.575,
+          "endSec": 40.875,
+          "startFrame": 1217,
+          "endFrame": 1226
+        },
+        {
+          "index": 110,
+          "word": "quebrado",
+          "startSec": 40.8875,
+          "endSec": 41.375,
+          "startFrame": 1227,
+          "endFrame": 1241
+        },
+        {
+          "index": 111,
+          "word": "no",
+          "startSec": 41.3875,
+          "endSec": 41.475,
+          "startFrame": 1242,
+          "endFrame": 1244
+        },
+        {
+          "index": 112,
+          "word": "final",
+          "startSec": 41.4875,
+          "endSec": 41.875,
+          "startFrame": 1245,
+          "endFrame": 1256
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

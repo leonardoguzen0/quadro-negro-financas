@@ -1,0 +1,1954 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe13",
+  "slug": "clipe13",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe13.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 41.112,
+  "durationSeconds": 41.762,
+  "durationInFrames": 1253,
+  "text": "E é aqui que entra a única força matemática capaz de vencer a máquina da inflação: os juros compostos trabalhando a seu favor. Nos primeiros anos, parece que nada está acontecendo. Você aporta todo mês, o rendimento parece pequeno e dá vontade de desistir. Mas existe um momento mágico chamado ponto de virada. É o dia em que os rendimentos dos seus investimentos em um único mês passam a ser maiores do que o valor que você consegue tirar do próprio salário para investir. A partir desse ponto, o jogo inverte completamente. Você deixa de empurrar a bola de neve morro acima e passa a ver ela rolar morro abaixo ficando gigante sozinha.",
+  "words": [
+    {
+      "index": 0,
+      "word": "E",
+      "startSec": 0.1,
+      "endSec": 0.225,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "index": 1,
+      "word": "é",
+      "startSec": 0.2375,
+      "endSec": 0.3125,
+      "startFrame": 7,
+      "endFrame": 9
+    },
+    {
+      "index": 2,
+      "word": "aqui",
+      "startSec": 0.325,
+      "endSec": 0.6,
+      "startFrame": 10,
+      "endFrame": 18
+    },
+    {
+      "index": 3,
+      "word": "que",
+      "startSec": 0.6125,
+      "endSec": 0.7625,
+      "startFrame": 18,
+      "endFrame": 23
+    },
+    {
+      "index": 4,
+      "word": "entra",
+      "startSec": 0.775,
+      "endSec": 1.025,
+      "startFrame": 23,
+      "endFrame": 31
+    },
+    {
+      "index": 5,
+      "word": "a",
+      "startSec": 1.0375,
+      "endSec": 1.0875,
+      "startFrame": 31,
+      "endFrame": 33
+    },
+    {
+      "index": 6,
+      "word": "única",
+      "startSec": 1.1,
+      "endSec": 1.4625,
+      "startFrame": 33,
+      "endFrame": 44
+    },
+    {
+      "index": 7,
+      "word": "força",
+      "startSec": 1.475,
+      "endSec": 1.8125,
+      "startFrame": 44,
+      "endFrame": 54
+    },
+    {
+      "index": 8,
+      "word": "matemática",
+      "startSec": 1.825,
+      "endSec": 2.45,
+      "startFrame": 55,
+      "endFrame": 74
+    },
+    {
+      "index": 9,
+      "word": "capaz",
+      "startSec": 2.4625,
+      "endSec": 2.85,
+      "startFrame": 74,
+      "endFrame": 86
+    },
+    {
+      "index": 10,
+      "word": "de",
+      "startSec": 2.8625,
+      "endSec": 2.9375,
+      "startFrame": 86,
+      "endFrame": 88
+    },
+    {
+      "index": 11,
+      "word": "vencer",
+      "startSec": 2.95,
+      "endSec": 3.3125,
+      "startFrame": 88,
+      "endFrame": 99
+    },
+    {
+      "index": 12,
+      "word": "a",
+      "startSec": 3.325,
+      "endSec": 3.3875,
+      "startFrame": 100,
+      "endFrame": 102
+    },
+    {
+      "index": 13,
+      "word": "máquina",
+      "startSec": 3.4,
+      "endSec": 3.8125,
+      "startFrame": 102,
+      "endFrame": 114
+    },
+    {
+      "index": 14,
+      "word": "da",
+      "startSec": 3.825,
+      "endSec": 3.9,
+      "startFrame": 115,
+      "endFrame": 117
+    },
+    {
+      "index": 15,
+      "word": "inflação",
+      "startSec": 3.9125,
+      "endSec": 4.4875,
+      "startFrame": 117,
+      "endFrame": 135
+    },
+    {
+      "index": 16,
+      "word": "os",
+      "startSec": 4.8375,
+      "endSec": 4.95,
+      "startFrame": 145,
+      "endFrame": 148
+    },
+    {
+      "index": 17,
+      "word": "juros",
+      "startSec": 4.9625,
+      "endSec": 5.2625,
+      "startFrame": 149,
+      "endFrame": 158
+    },
+    {
+      "index": 18,
+      "word": "compostos",
+      "startSec": 5.275,
+      "endSec": 5.9,
+      "startFrame": 158,
+      "endFrame": 177
+    },
+    {
+      "index": 19,
+      "word": "trabalhando",
+      "startSec": 5.9125,
+      "endSec": 6.3625,
+      "startFrame": 177,
+      "endFrame": 191
+    },
+    {
+      "index": 20,
+      "word": "a",
+      "startSec": 6.375,
+      "endSec": 6.4125,
+      "startFrame": 191,
+      "endFrame": 192
+    },
+    {
+      "index": 21,
+      "word": "seu",
+      "startSec": 6.425,
+      "endSec": 6.5875,
+      "startFrame": 193,
+      "endFrame": 198
+    },
+    {
+      "index": 22,
+      "word": "favor",
+      "startSec": 6.6,
+      "endSec": 7.0,
+      "startFrame": 198,
+      "endFrame": 210
+    },
+    {
+      "index": 23,
+      "word": "Nos",
+      "startSec": 7.8625,
+      "endSec": 8.1,
+      "startFrame": 236,
+      "endFrame": 243
+    },
+    {
+      "index": 24,
+      "word": "primeiros",
+      "startSec": 8.1125,
+      "endSec": 8.45,
+      "startFrame": 243,
+      "endFrame": 253
+    },
+    {
+      "index": 25,
+      "word": "anos",
+      "startSec": 8.4625,
+      "endSec": 8.875,
+      "startFrame": 254,
+      "endFrame": 266
+    },
+    {
+      "index": 26,
+      "word": "parece",
+      "startSec": 9.1625,
+      "endSec": 9.5625,
+      "startFrame": 275,
+      "endFrame": 287
+    },
+    {
+      "index": 27,
+      "word": "que",
+      "startSec": 9.575,
+      "endSec": 9.675,
+      "startFrame": 287,
+      "endFrame": 290
+    },
+    {
+      "index": 28,
+      "word": "nada",
+      "startSec": 9.6875,
+      "endSec": 9.95,
+      "startFrame": 291,
+      "endFrame": 298
+    },
+    {
+      "index": 29,
+      "word": "está",
+      "startSec": 9.9625,
+      "endSec": 10.1875,
+      "startFrame": 299,
+      "endFrame": 306
+    },
+    {
+      "index": 30,
+      "word": "acontecendo",
+      "startSec": 10.2,
+      "endSec": 10.925,
+      "startFrame": 306,
+      "endFrame": 328
+    },
+    {
+      "index": 31,
+      "word": "Você",
+      "startSec": 11.7875,
+      "endSec": 12.125,
+      "startFrame": 354,
+      "endFrame": 364
+    },
+    {
+      "index": 32,
+      "word": "aporta",
+      "startSec": 12.1375,
+      "endSec": 12.5875,
+      "startFrame": 364,
+      "endFrame": 378
+    },
+    {
+      "index": 33,
+      "word": "todo",
+      "startSec": 12.6,
+      "endSec": 12.875,
+      "startFrame": 378,
+      "endFrame": 386
+    },
+    {
+      "index": 34,
+      "word": "mês",
+      "startSec": 12.8875,
+      "endSec": 13.225,
+      "startFrame": 387,
+      "endFrame": 397
+    },
+    {
+      "index": 35,
+      "word": "o",
+      "startSec": 13.5625,
+      "endSec": 13.6375,
+      "startFrame": 407,
+      "endFrame": 409
+    },
+    {
+      "index": 36,
+      "word": "rendimento",
+      "startSec": 13.65,
+      "endSec": 14.2375,
+      "startFrame": 410,
+      "endFrame": 427
+    },
+    {
+      "index": 37,
+      "word": "parece",
+      "startSec": 14.25,
+      "endSec": 14.6,
+      "startFrame": 428,
+      "endFrame": 438
+    },
+    {
+      "index": 38,
+      "word": "pequeno",
+      "startSec": 14.6125,
+      "endSec": 15.0625,
+      "startFrame": 438,
+      "endFrame": 452
+    },
+    {
+      "index": 39,
+      "word": "e",
+      "startSec": 15.075,
+      "endSec": 15.1,
+      "startFrame": 452,
+      "endFrame": 453
+    },
+    {
+      "index": 40,
+      "word": "dá",
+      "startSec": 15.1125,
+      "endSec": 15.2375,
+      "startFrame": 453,
+      "endFrame": 457
+    },
+    {
+      "index": 41,
+      "word": "vontade",
+      "startSec": 15.25,
+      "endSec": 15.7625,
+      "startFrame": 458,
+      "endFrame": 473
+    },
+    {
+      "index": 42,
+      "word": "de",
+      "startSec": 15.775,
+      "endSec": 15.8875,
+      "startFrame": 473,
+      "endFrame": 477
+    },
+    {
+      "index": 43,
+      "word": "desistir",
+      "startSec": 15.9,
+      "endSec": 16.45,
+      "startFrame": 477,
+      "endFrame": 494
+    },
+    {
+      "index": 44,
+      "word": "Mas",
+      "startSec": 17.3125,
+      "endSec": 17.5,
+      "startFrame": 519,
+      "endFrame": 525
+    },
+    {
+      "index": 45,
+      "word": "existe",
+      "startSec": 17.5125,
+      "endSec": 18.0,
+      "startFrame": 525,
+      "endFrame": 540
+    },
+    {
+      "index": 46,
+      "word": "um",
+      "startSec": 18.0125,
+      "endSec": 18.0625,
+      "startFrame": 540,
+      "endFrame": 542
+    },
+    {
+      "index": 47,
+      "word": "momento",
+      "startSec": 18.075,
+      "endSec": 18.4875,
+      "startFrame": 542,
+      "endFrame": 555
+    },
+    {
+      "index": 48,
+      "word": "mágico",
+      "startSec": 18.5,
+      "endSec": 18.9375,
+      "startFrame": 555,
+      "endFrame": 568
+    },
+    {
+      "index": 49,
+      "word": "chamado",
+      "startSec": 18.95,
+      "endSec": 19.4375,
+      "startFrame": 568,
+      "endFrame": 583
+    },
+    {
+      "index": 50,
+      "word": "ponto",
+      "startSec": 19.45,
+      "endSec": 19.7875,
+      "startFrame": 584,
+      "endFrame": 594
+    },
+    {
+      "index": 51,
+      "word": "de",
+      "startSec": 19.8,
+      "endSec": 19.875,
+      "startFrame": 594,
+      "endFrame": 596
+    },
+    {
+      "index": 52,
+      "word": "virada",
+      "startSec": 19.8875,
+      "endSec": 20.3375,
+      "startFrame": 597,
+      "endFrame": 610
+    },
+    {
+      "index": 53,
+      "word": "É",
+      "startSec": 21.2,
+      "endSec": 21.35,
+      "startFrame": 636,
+      "endFrame": 640
+    },
+    {
+      "index": 54,
+      "word": "o",
+      "startSec": 21.3625,
+      "endSec": 21.45,
+      "startFrame": 641,
+      "endFrame": 644
+    },
+    {
+      "index": 55,
+      "word": "dia",
+      "startSec": 21.4625,
+      "endSec": 21.7125,
+      "startFrame": 644,
+      "endFrame": 651
+    },
+    {
+      "index": 56,
+      "word": "em",
+      "startSec": 21.725,
+      "endSec": 21.7875,
+      "startFrame": 652,
+      "endFrame": 654
+    },
+    {
+      "index": 57,
+      "word": "que",
+      "startSec": 21.8,
+      "endSec": 21.8875,
+      "startFrame": 654,
+      "endFrame": 657
+    },
+    {
+      "index": 58,
+      "word": "os",
+      "startSec": 21.9,
+      "endSec": 21.9625,
+      "startFrame": 657,
+      "endFrame": 659
+    },
+    {
+      "index": 59,
+      "word": "rendimentos",
+      "startSec": 21.975,
+      "endSec": 22.6125,
+      "startFrame": 659,
+      "endFrame": 678
+    },
+    {
+      "index": 60,
+      "word": "dos",
+      "startSec": 22.625,
+      "endSec": 22.8125,
+      "startFrame": 679,
+      "endFrame": 684
+    },
+    {
+      "index": 61,
+      "word": "seus",
+      "startSec": 22.825,
+      "endSec": 22.9625,
+      "startFrame": 685,
+      "endFrame": 689
+    },
+    {
+      "index": 62,
+      "word": "investimentos",
+      "startSec": 22.975,
+      "endSec": 23.7625,
+      "startFrame": 689,
+      "endFrame": 713
+    },
+    {
+      "index": 63,
+      "word": "em",
+      "startSec": 23.775,
+      "endSec": 23.95,
+      "startFrame": 713,
+      "endFrame": 718
+    },
+    {
+      "index": 64,
+      "word": "um",
+      "startSec": 23.9625,
+      "endSec": 24.0625,
+      "startFrame": 719,
+      "endFrame": 722
+    },
+    {
+      "index": 65,
+      "word": "único",
+      "startSec": 24.075,
+      "endSec": 24.375,
+      "startFrame": 722,
+      "endFrame": 731
+    },
+    {
+      "index": 66,
+      "word": "mês",
+      "startSec": 24.3875,
+      "endSec": 24.6125,
+      "startFrame": 732,
+      "endFrame": 738
+    },
+    {
+      "index": 67,
+      "word": "passam",
+      "startSec": 24.625,
+      "endSec": 25.0125,
+      "startFrame": 739,
+      "endFrame": 750
+    },
+    {
+      "index": 68,
+      "word": "a",
+      "startSec": 25.025,
+      "endSec": 25.0625,
+      "startFrame": 751,
+      "endFrame": 752
+    },
+    {
+      "index": 69,
+      "word": "ser",
+      "startSec": 25.075,
+      "endSec": 25.2625,
+      "startFrame": 752,
+      "endFrame": 758
+    },
+    {
+      "index": 70,
+      "word": "maiores",
+      "startSec": 25.275,
+      "endSec": 25.75,
+      "startFrame": 758,
+      "endFrame": 772
+    },
+    {
+      "index": 71,
+      "word": "do",
+      "startSec": 25.7625,
+      "endSec": 25.8875,
+      "startFrame": 773,
+      "endFrame": 777
+    },
+    {
+      "index": 72,
+      "word": "que",
+      "startSec": 25.9,
+      "endSec": 25.9875,
+      "startFrame": 777,
+      "endFrame": 780
+    },
+    {
+      "index": 73,
+      "word": "o",
+      "startSec": 26.0,
+      "endSec": 26.0375,
+      "startFrame": 780,
+      "endFrame": 781
+    },
+    {
+      "index": 74,
+      "word": "valor",
+      "startSec": 26.05,
+      "endSec": 26.425,
+      "startFrame": 782,
+      "endFrame": 793
+    },
+    {
+      "index": 75,
+      "word": "que",
+      "startSec": 26.4375,
+      "endSec": 26.55,
+      "startFrame": 793,
+      "endFrame": 796
+    },
+    {
+      "index": 76,
+      "word": "você",
+      "startSec": 26.5625,
+      "endSec": 26.8125,
+      "startFrame": 797,
+      "endFrame": 804
+    },
+    {
+      "index": 77,
+      "word": "consegue",
+      "startSec": 26.825,
+      "endSec": 27.2875,
+      "startFrame": 805,
+      "endFrame": 819
+    },
+    {
+      "index": 78,
+      "word": "tirar",
+      "startSec": 27.3,
+      "endSec": 27.5875,
+      "startFrame": 819,
+      "endFrame": 828
+    },
+    {
+      "index": 79,
+      "word": "do",
+      "startSec": 27.6,
+      "endSec": 27.725,
+      "startFrame": 828,
+      "endFrame": 832
+    },
+    {
+      "index": 80,
+      "word": "próprio",
+      "startSec": 27.7375,
+      "endSec": 28.075,
+      "startFrame": 832,
+      "endFrame": 842
+    },
+    {
+      "index": 81,
+      "word": "salário",
+      "startSec": 28.0875,
+      "endSec": 28.5375,
+      "startFrame": 843,
+      "endFrame": 856
+    },
+    {
+      "index": 82,
+      "word": "para",
+      "startSec": 28.55,
+      "endSec": 28.7,
+      "startFrame": 856,
+      "endFrame": 861
+    },
+    {
+      "index": 83,
+      "word": "investir",
+      "startSec": 28.7125,
+      "endSec": 29.2375,
+      "startFrame": 861,
+      "endFrame": 877
+    },
+    {
+      "index": 84,
+      "word": "A",
+      "startSec": 30.1,
+      "endSec": 30.2125,
+      "startFrame": 903,
+      "endFrame": 906
+    },
+    {
+      "index": 85,
+      "word": "partir",
+      "startSec": 30.225,
+      "endSec": 30.6125,
+      "startFrame": 907,
+      "endFrame": 918
+    },
+    {
+      "index": 86,
+      "word": "desse",
+      "startSec": 30.625,
+      "endSec": 30.925,
+      "startFrame": 919,
+      "endFrame": 928
+    },
+    {
+      "index": 87,
+      "word": "ponto",
+      "startSec": 30.9375,
+      "endSec": 31.3375,
+      "startFrame": 928,
+      "endFrame": 940
+    },
+    {
+      "index": 88,
+      "word": "o",
+      "startSec": 31.5875,
+      "endSec": 31.6625,
+      "startFrame": 948,
+      "endFrame": 950
+    },
+    {
+      "index": 89,
+      "word": "jogo",
+      "startSec": 31.675,
+      "endSec": 31.9625,
+      "startFrame": 950,
+      "endFrame": 959
+    },
+    {
+      "index": 90,
+      "word": "inverte",
+      "startSec": 31.975,
+      "endSec": 32.45,
+      "startFrame": 959,
+      "endFrame": 974
+    },
+    {
+      "index": 91,
+      "word": "completamente",
+      "startSec": 32.4625,
+      "endSec": 33.325,
+      "startFrame": 974,
+      "endFrame": 1000
+    },
+    {
+      "index": 92,
+      "word": "Você",
+      "startSec": 34.1875,
+      "endSec": 34.5,
+      "startFrame": 1026,
+      "endFrame": 1035
+    },
+    {
+      "index": 93,
+      "word": "deixa",
+      "startSec": 34.5125,
+      "endSec": 34.8,
+      "startFrame": 1035,
+      "endFrame": 1044
+    },
+    {
+      "index": 94,
+      "word": "de",
+      "startSec": 34.8125,
+      "endSec": 34.8875,
+      "startFrame": 1044,
+      "endFrame": 1047
+    },
+    {
+      "index": 95,
+      "word": "empurrar",
+      "startSec": 34.9,
+      "endSec": 35.2875,
+      "startFrame": 1047,
+      "endFrame": 1059
+    },
+    {
+      "index": 96,
+      "word": "a",
+      "startSec": 35.3,
+      "endSec": 35.35,
+      "startFrame": 1059,
+      "endFrame": 1060
+    },
+    {
+      "index": 97,
+      "word": "bola",
+      "startSec": 35.3625,
+      "endSec": 35.725,
+      "startFrame": 1061,
+      "endFrame": 1072
+    },
+    {
+      "index": 98,
+      "word": "de",
+      "startSec": 35.7375,
+      "endSec": 35.8375,
+      "startFrame": 1072,
+      "endFrame": 1075
+    },
+    {
+      "index": 99,
+      "word": "neve",
+      "startSec": 35.85,
+      "endSec": 36.1,
+      "startFrame": 1076,
+      "endFrame": 1083
+    },
+    {
+      "index": 100,
+      "word": "morro",
+      "startSec": 36.1125,
+      "endSec": 36.4125,
+      "startFrame": 1083,
+      "endFrame": 1092
+    },
+    {
+      "index": 101,
+      "word": "acima",
+      "startSec": 36.425,
+      "endSec": 36.8625,
+      "startFrame": 1093,
+      "endFrame": 1106
+    },
+    {
+      "index": 102,
+      "word": "e",
+      "startSec": 36.875,
+      "endSec": 36.9375,
+      "startFrame": 1106,
+      "endFrame": 1108
+    },
+    {
+      "index": 103,
+      "word": "passa",
+      "startSec": 36.95,
+      "endSec": 37.2625,
+      "startFrame": 1108,
+      "endFrame": 1118
+    },
+    {
+      "index": 104,
+      "word": "a",
+      "startSec": 37.275,
+      "endSec": 37.3,
+      "startFrame": 1118,
+      "endFrame": 1119
+    },
+    {
+      "index": 105,
+      "word": "ver",
+      "startSec": 37.3125,
+      "endSec": 37.4625,
+      "startFrame": 1119,
+      "endFrame": 1124
+    },
+    {
+      "index": 106,
+      "word": "ela",
+      "startSec": 37.475,
+      "endSec": 37.625,
+      "startFrame": 1124,
+      "endFrame": 1129
+    },
+    {
+      "index": 107,
+      "word": "rolar",
+      "startSec": 37.6375,
+      "endSec": 38.0,
+      "startFrame": 1129,
+      "endFrame": 1140
+    },
+    {
+      "index": 108,
+      "word": "morro",
+      "startSec": 38.0125,
+      "endSec": 38.325,
+      "startFrame": 1140,
+      "endFrame": 1150
+    },
+    {
+      "index": 109,
+      "word": "abaixo",
+      "startSec": 38.3375,
+      "endSec": 38.7625,
+      "startFrame": 1150,
+      "endFrame": 1163
+    },
+    {
+      "index": 110,
+      "word": "ficando",
+      "startSec": 38.775,
+      "endSec": 39.175,
+      "startFrame": 1163,
+      "endFrame": 1175
+    },
+    {
+      "index": 111,
+      "word": "gigante",
+      "startSec": 39.1875,
+      "endSec": 39.6375,
+      "startFrame": 1176,
+      "endFrame": 1189
+    },
+    {
+      "index": 112,
+      "word": "sozinha",
+      "startSec": 39.65,
+      "endSec": 40.25,
+      "startFrame": 1190,
+      "endFrame": 1208
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.9375,
+      "startFrame": 3,
+      "endFrame": 88,
+      "text": "E é aqui que entra a única força matemática capaz de",
+      "words": [
+        {
+          "index": 0,
+          "word": "E",
+          "startSec": 0.1,
+          "endSec": 0.225,
+          "startFrame": 3,
+          "endFrame": 7
+        },
+        {
+          "index": 1,
+          "word": "é",
+          "startSec": 0.2375,
+          "endSec": 0.3125,
+          "startFrame": 7,
+          "endFrame": 9
+        },
+        {
+          "index": 2,
+          "word": "aqui",
+          "startSec": 0.325,
+          "endSec": 0.6,
+          "startFrame": 10,
+          "endFrame": 18
+        },
+        {
+          "index": 3,
+          "word": "que",
+          "startSec": 0.6125,
+          "endSec": 0.7625,
+          "startFrame": 18,
+          "endFrame": 23
+        },
+        {
+          "index": 4,
+          "word": "entra",
+          "startSec": 0.775,
+          "endSec": 1.025,
+          "startFrame": 23,
+          "endFrame": 31
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "startSec": 1.0375,
+          "endSec": 1.0875,
+          "startFrame": 31,
+          "endFrame": 33
+        },
+        {
+          "index": 6,
+          "word": "única",
+          "startSec": 1.1,
+          "endSec": 1.4625,
+          "startFrame": 33,
+          "endFrame": 44
+        },
+        {
+          "index": 7,
+          "word": "força",
+          "startSec": 1.475,
+          "endSec": 1.8125,
+          "startFrame": 44,
+          "endFrame": 54
+        },
+        {
+          "index": 8,
+          "word": "matemática",
+          "startSec": 1.825,
+          "endSec": 2.45,
+          "startFrame": 55,
+          "endFrame": 74
+        },
+        {
+          "index": 9,
+          "word": "capaz",
+          "startSec": 2.4625,
+          "endSec": 2.85,
+          "startFrame": 74,
+          "endFrame": 86
+        },
+        {
+          "index": 10,
+          "word": "de",
+          "startSec": 2.8625,
+          "endSec": 2.9375,
+          "startFrame": 86,
+          "endFrame": 88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 2.95,
+      "endSec": 4.4875,
+      "startFrame": 88,
+      "endFrame": 135,
+      "text": "vencer a máquina da inflação",
+      "words": [
+        {
+          "index": 11,
+          "word": "vencer",
+          "startSec": 2.95,
+          "endSec": 3.3125,
+          "startFrame": 88,
+          "endFrame": 99
+        },
+        {
+          "index": 12,
+          "word": "a",
+          "startSec": 3.325,
+          "endSec": 3.3875,
+          "startFrame": 100,
+          "endFrame": 102
+        },
+        {
+          "index": 13,
+          "word": "máquina",
+          "startSec": 3.4,
+          "endSec": 3.8125,
+          "startFrame": 102,
+          "endFrame": 114
+        },
+        {
+          "index": 14,
+          "word": "da",
+          "startSec": 3.825,
+          "endSec": 3.9,
+          "startFrame": 115,
+          "endFrame": 117
+        },
+        {
+          "index": 15,
+          "word": "inflação",
+          "startSec": 3.9125,
+          "endSec": 4.4875,
+          "startFrame": 117,
+          "endFrame": 135
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 4.8375,
+      "endSec": 7.0,
+      "startFrame": 145,
+      "endFrame": 210,
+      "text": "os juros compostos trabalhando a seu favor",
+      "words": [
+        {
+          "index": 16,
+          "word": "os",
+          "startSec": 4.8375,
+          "endSec": 4.95,
+          "startFrame": 145,
+          "endFrame": 148
+        },
+        {
+          "index": 17,
+          "word": "juros",
+          "startSec": 4.9625,
+          "endSec": 5.2625,
+          "startFrame": 149,
+          "endFrame": 158
+        },
+        {
+          "index": 18,
+          "word": "compostos",
+          "startSec": 5.275,
+          "endSec": 5.9,
+          "startFrame": 158,
+          "endFrame": 177
+        },
+        {
+          "index": 19,
+          "word": "trabalhando",
+          "startSec": 5.9125,
+          "endSec": 6.3625,
+          "startFrame": 177,
+          "endFrame": 191
+        },
+        {
+          "index": 20,
+          "word": "a",
+          "startSec": 6.375,
+          "endSec": 6.4125,
+          "startFrame": 191,
+          "endFrame": 192
+        },
+        {
+          "index": 21,
+          "word": "seu",
+          "startSec": 6.425,
+          "endSec": 6.5875,
+          "startFrame": 193,
+          "endFrame": 198
+        },
+        {
+          "index": 22,
+          "word": "favor",
+          "startSec": 6.6,
+          "endSec": 7.0,
+          "startFrame": 198,
+          "endFrame": 210
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 7.8625,
+      "endSec": 10.925,
+      "startFrame": 236,
+      "endFrame": 328,
+      "text": "Nos primeiros anos parece que nada está acontecendo",
+      "words": [
+        {
+          "index": 23,
+          "word": "Nos",
+          "startSec": 7.8625,
+          "endSec": 8.1,
+          "startFrame": 236,
+          "endFrame": 243
+        },
+        {
+          "index": 24,
+          "word": "primeiros",
+          "startSec": 8.1125,
+          "endSec": 8.45,
+          "startFrame": 243,
+          "endFrame": 253
+        },
+        {
+          "index": 25,
+          "word": "anos",
+          "startSec": 8.4625,
+          "endSec": 8.875,
+          "startFrame": 254,
+          "endFrame": 266
+        },
+        {
+          "index": 26,
+          "word": "parece",
+          "startSec": 9.1625,
+          "endSec": 9.5625,
+          "startFrame": 275,
+          "endFrame": 287
+        },
+        {
+          "index": 27,
+          "word": "que",
+          "startSec": 9.575,
+          "endSec": 9.675,
+          "startFrame": 287,
+          "endFrame": 290
+        },
+        {
+          "index": 28,
+          "word": "nada",
+          "startSec": 9.6875,
+          "endSec": 9.95,
+          "startFrame": 291,
+          "endFrame": 298
+        },
+        {
+          "index": 29,
+          "word": "está",
+          "startSec": 9.9625,
+          "endSec": 10.1875,
+          "startFrame": 299,
+          "endFrame": 306
+        },
+        {
+          "index": 30,
+          "word": "acontecendo",
+          "startSec": 10.2,
+          "endSec": 10.925,
+          "startFrame": 306,
+          "endFrame": 328
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.7875,
+      "endSec": 15.7625,
+      "startFrame": 354,
+      "endFrame": 473,
+      "text": "Você aporta todo mês o rendimento parece pequeno e dá vontade",
+      "words": [
+        {
+          "index": 31,
+          "word": "Você",
+          "startSec": 11.7875,
+          "endSec": 12.125,
+          "startFrame": 354,
+          "endFrame": 364
+        },
+        {
+          "index": 32,
+          "word": "aporta",
+          "startSec": 12.1375,
+          "endSec": 12.5875,
+          "startFrame": 364,
+          "endFrame": 378
+        },
+        {
+          "index": 33,
+          "word": "todo",
+          "startSec": 12.6,
+          "endSec": 12.875,
+          "startFrame": 378,
+          "endFrame": 386
+        },
+        {
+          "index": 34,
+          "word": "mês",
+          "startSec": 12.8875,
+          "endSec": 13.225,
+          "startFrame": 387,
+          "endFrame": 397
+        },
+        {
+          "index": 35,
+          "word": "o",
+          "startSec": 13.5625,
+          "endSec": 13.6375,
+          "startFrame": 407,
+          "endFrame": 409
+        },
+        {
+          "index": 36,
+          "word": "rendimento",
+          "startSec": 13.65,
+          "endSec": 14.2375,
+          "startFrame": 410,
+          "endFrame": 427
+        },
+        {
+          "index": 37,
+          "word": "parece",
+          "startSec": 14.25,
+          "endSec": 14.6,
+          "startFrame": 428,
+          "endFrame": 438
+        },
+        {
+          "index": 38,
+          "word": "pequeno",
+          "startSec": 14.6125,
+          "endSec": 15.0625,
+          "startFrame": 438,
+          "endFrame": 452
+        },
+        {
+          "index": 39,
+          "word": "e",
+          "startSec": 15.075,
+          "endSec": 15.1,
+          "startFrame": 452,
+          "endFrame": 453
+        },
+        {
+          "index": 40,
+          "word": "dá",
+          "startSec": 15.1125,
+          "endSec": 15.2375,
+          "startFrame": 453,
+          "endFrame": 457
+        },
+        {
+          "index": 41,
+          "word": "vontade",
+          "startSec": 15.25,
+          "endSec": 15.7625,
+          "startFrame": 458,
+          "endFrame": 473
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.775,
+      "endSec": 16.45,
+      "startFrame": 473,
+      "endFrame": 494,
+      "text": "de desistir",
+      "words": [
+        {
+          "index": 42,
+          "word": "de",
+          "startSec": 15.775,
+          "endSec": 15.8875,
+          "startFrame": 473,
+          "endFrame": 477
+        },
+        {
+          "index": 43,
+          "word": "desistir",
+          "startSec": 15.9,
+          "endSec": 16.45,
+          "startFrame": 477,
+          "endFrame": 494
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 17.3125,
+      "endSec": 20.3375,
+      "startFrame": 519,
+      "endFrame": 610,
+      "text": "Mas existe um momento mágico chamado ponto de virada",
+      "words": [
+        {
+          "index": 44,
+          "word": "Mas",
+          "startSec": 17.3125,
+          "endSec": 17.5,
+          "startFrame": 519,
+          "endFrame": 525
+        },
+        {
+          "index": 45,
+          "word": "existe",
+          "startSec": 17.5125,
+          "endSec": 18.0,
+          "startFrame": 525,
+          "endFrame": 540
+        },
+        {
+          "index": 46,
+          "word": "um",
+          "startSec": 18.0125,
+          "endSec": 18.0625,
+          "startFrame": 540,
+          "endFrame": 542
+        },
+        {
+          "index": 47,
+          "word": "momento",
+          "startSec": 18.075,
+          "endSec": 18.4875,
+          "startFrame": 542,
+          "endFrame": 555
+        },
+        {
+          "index": 48,
+          "word": "mágico",
+          "startSec": 18.5,
+          "endSec": 18.9375,
+          "startFrame": 555,
+          "endFrame": 568
+        },
+        {
+          "index": 49,
+          "word": "chamado",
+          "startSec": 18.95,
+          "endSec": 19.4375,
+          "startFrame": 568,
+          "endFrame": 583
+        },
+        {
+          "index": 50,
+          "word": "ponto",
+          "startSec": 19.45,
+          "endSec": 19.7875,
+          "startFrame": 584,
+          "endFrame": 594
+        },
+        {
+          "index": 51,
+          "word": "de",
+          "startSec": 19.8,
+          "endSec": 19.875,
+          "startFrame": 594,
+          "endFrame": 596
+        },
+        {
+          "index": 52,
+          "word": "virada",
+          "startSec": 19.8875,
+          "endSec": 20.3375,
+          "startFrame": 597,
+          "endFrame": 610
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.2,
+      "endSec": 23.95,
+      "startFrame": 636,
+      "endFrame": 718,
+      "text": "É o dia em que os rendimentos dos seus investimentos em",
+      "words": [
+        {
+          "index": 53,
+          "word": "É",
+          "startSec": 21.2,
+          "endSec": 21.35,
+          "startFrame": 636,
+          "endFrame": 640
+        },
+        {
+          "index": 54,
+          "word": "o",
+          "startSec": 21.3625,
+          "endSec": 21.45,
+          "startFrame": 641,
+          "endFrame": 644
+        },
+        {
+          "index": 55,
+          "word": "dia",
+          "startSec": 21.4625,
+          "endSec": 21.7125,
+          "startFrame": 644,
+          "endFrame": 651
+        },
+        {
+          "index": 56,
+          "word": "em",
+          "startSec": 21.725,
+          "endSec": 21.7875,
+          "startFrame": 652,
+          "endFrame": 654
+        },
+        {
+          "index": 57,
+          "word": "que",
+          "startSec": 21.8,
+          "endSec": 21.8875,
+          "startFrame": 654,
+          "endFrame": 657
+        },
+        {
+          "index": 58,
+          "word": "os",
+          "startSec": 21.9,
+          "endSec": 21.9625,
+          "startFrame": 657,
+          "endFrame": 659
+        },
+        {
+          "index": 59,
+          "word": "rendimentos",
+          "startSec": 21.975,
+          "endSec": 22.6125,
+          "startFrame": 659,
+          "endFrame": 678
+        },
+        {
+          "index": 60,
+          "word": "dos",
+          "startSec": 22.625,
+          "endSec": 22.8125,
+          "startFrame": 679,
+          "endFrame": 684
+        },
+        {
+          "index": 61,
+          "word": "seus",
+          "startSec": 22.825,
+          "endSec": 22.9625,
+          "startFrame": 685,
+          "endFrame": 689
+        },
+        {
+          "index": 62,
+          "word": "investimentos",
+          "startSec": 22.975,
+          "endSec": 23.7625,
+          "startFrame": 689,
+          "endFrame": 713
+        },
+        {
+          "index": 63,
+          "word": "em",
+          "startSec": 23.775,
+          "endSec": 23.95,
+          "startFrame": 713,
+          "endFrame": 718
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 23.9625,
+      "endSec": 26.425,
+      "startFrame": 719,
+      "endFrame": 793,
+      "text": "um único mês passam a ser maiores do que o valor",
+      "words": [
+        {
+          "index": 64,
+          "word": "um",
+          "startSec": 23.9625,
+          "endSec": 24.0625,
+          "startFrame": 719,
+          "endFrame": 722
+        },
+        {
+          "index": 65,
+          "word": "único",
+          "startSec": 24.075,
+          "endSec": 24.375,
+          "startFrame": 722,
+          "endFrame": 731
+        },
+        {
+          "index": 66,
+          "word": "mês",
+          "startSec": 24.3875,
+          "endSec": 24.6125,
+          "startFrame": 732,
+          "endFrame": 738
+        },
+        {
+          "index": 67,
+          "word": "passam",
+          "startSec": 24.625,
+          "endSec": 25.0125,
+          "startFrame": 739,
+          "endFrame": 750
+        },
+        {
+          "index": 68,
+          "word": "a",
+          "startSec": 25.025,
+          "endSec": 25.0625,
+          "startFrame": 751,
+          "endFrame": 752
+        },
+        {
+          "index": 69,
+          "word": "ser",
+          "startSec": 25.075,
+          "endSec": 25.2625,
+          "startFrame": 752,
+          "endFrame": 758
+        },
+        {
+          "index": 70,
+          "word": "maiores",
+          "startSec": 25.275,
+          "endSec": 25.75,
+          "startFrame": 758,
+          "endFrame": 772
+        },
+        {
+          "index": 71,
+          "word": "do",
+          "startSec": 25.7625,
+          "endSec": 25.8875,
+          "startFrame": 773,
+          "endFrame": 777
+        },
+        {
+          "index": 72,
+          "word": "que",
+          "startSec": 25.9,
+          "endSec": 25.9875,
+          "startFrame": 777,
+          "endFrame": 780
+        },
+        {
+          "index": 73,
+          "word": "o",
+          "startSec": 26.0,
+          "endSec": 26.0375,
+          "startFrame": 780,
+          "endFrame": 781
+        },
+        {
+          "index": 74,
+          "word": "valor",
+          "startSec": 26.05,
+          "endSec": 26.425,
+          "startFrame": 782,
+          "endFrame": 793
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 26.4375,
+      "endSec": 29.2375,
+      "startFrame": 793,
+      "endFrame": 877,
+      "text": "que você consegue tirar do próprio salário para investir",
+      "words": [
+        {
+          "index": 75,
+          "word": "que",
+          "startSec": 26.4375,
+          "endSec": 26.55,
+          "startFrame": 793,
+          "endFrame": 796
+        },
+        {
+          "index": 76,
+          "word": "você",
+          "startSec": 26.5625,
+          "endSec": 26.8125,
+          "startFrame": 797,
+          "endFrame": 804
+        },
+        {
+          "index": 77,
+          "word": "consegue",
+          "startSec": 26.825,
+          "endSec": 27.2875,
+          "startFrame": 805,
+          "endFrame": 819
+        },
+        {
+          "index": 78,
+          "word": "tirar",
+          "startSec": 27.3,
+          "endSec": 27.5875,
+          "startFrame": 819,
+          "endFrame": 828
+        },
+        {
+          "index": 79,
+          "word": "do",
+          "startSec": 27.6,
+          "endSec": 27.725,
+          "startFrame": 828,
+          "endFrame": 832
+        },
+        {
+          "index": 80,
+          "word": "próprio",
+          "startSec": 27.7375,
+          "endSec": 28.075,
+          "startFrame": 832,
+          "endFrame": 842
+        },
+        {
+          "index": 81,
+          "word": "salário",
+          "startSec": 28.0875,
+          "endSec": 28.5375,
+          "startFrame": 843,
+          "endFrame": 856
+        },
+        {
+          "index": 82,
+          "word": "para",
+          "startSec": 28.55,
+          "endSec": 28.7,
+          "startFrame": 856,
+          "endFrame": 861
+        },
+        {
+          "index": 83,
+          "word": "investir",
+          "startSec": 28.7125,
+          "endSec": 29.2375,
+          "startFrame": 861,
+          "endFrame": 877
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 30.1,
+      "endSec": 33.325,
+      "startFrame": 903,
+      "endFrame": 1000,
+      "text": "A partir desse ponto o jogo inverte completamente",
+      "words": [
+        {
+          "index": 84,
+          "word": "A",
+          "startSec": 30.1,
+          "endSec": 30.2125,
+          "startFrame": 903,
+          "endFrame": 906
+        },
+        {
+          "index": 85,
+          "word": "partir",
+          "startSec": 30.225,
+          "endSec": 30.6125,
+          "startFrame": 907,
+          "endFrame": 918
+        },
+        {
+          "index": 86,
+          "word": "desse",
+          "startSec": 30.625,
+          "endSec": 30.925,
+          "startFrame": 919,
+          "endFrame": 928
+        },
+        {
+          "index": 87,
+          "word": "ponto",
+          "startSec": 30.9375,
+          "endSec": 31.3375,
+          "startFrame": 928,
+          "endFrame": 940
+        },
+        {
+          "index": 88,
+          "word": "o",
+          "startSec": 31.5875,
+          "endSec": 31.6625,
+          "startFrame": 948,
+          "endFrame": 950
+        },
+        {
+          "index": 89,
+          "word": "jogo",
+          "startSec": 31.675,
+          "endSec": 31.9625,
+          "startFrame": 950,
+          "endFrame": 959
+        },
+        {
+          "index": 90,
+          "word": "inverte",
+          "startSec": 31.975,
+          "endSec": 32.45,
+          "startFrame": 959,
+          "endFrame": 974
+        },
+        {
+          "index": 91,
+          "word": "completamente",
+          "startSec": 32.4625,
+          "endSec": 33.325,
+          "startFrame": 974,
+          "endFrame": 1000
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 34.1875,
+      "endSec": 36.9375,
+      "startFrame": 1026,
+      "endFrame": 1108,
+      "text": "Você deixa de empurrar a bola de neve morro acima e",
+      "words": [
+        {
+          "index": 92,
+          "word": "Você",
+          "startSec": 34.1875,
+          "endSec": 34.5,
+          "startFrame": 1026,
+          "endFrame": 1035
+        },
+        {
+          "index": 93,
+          "word": "deixa",
+          "startSec": 34.5125,
+          "endSec": 34.8,
+          "startFrame": 1035,
+          "endFrame": 1044
+        },
+        {
+          "index": 94,
+          "word": "de",
+          "startSec": 34.8125,
+          "endSec": 34.8875,
+          "startFrame": 1044,
+          "endFrame": 1047
+        },
+        {
+          "index": 95,
+          "word": "empurrar",
+          "startSec": 34.9,
+          "endSec": 35.2875,
+          "startFrame": 1047,
+          "endFrame": 1059
+        },
+        {
+          "index": 96,
+          "word": "a",
+          "startSec": 35.3,
+          "endSec": 35.35,
+          "startFrame": 1059,
+          "endFrame": 1060
+        },
+        {
+          "index": 97,
+          "word": "bola",
+          "startSec": 35.3625,
+          "endSec": 35.725,
+          "startFrame": 1061,
+          "endFrame": 1072
+        },
+        {
+          "index": 98,
+          "word": "de",
+          "startSec": 35.7375,
+          "endSec": 35.8375,
+          "startFrame": 1072,
+          "endFrame": 1075
+        },
+        {
+          "index": 99,
+          "word": "neve",
+          "startSec": 35.85,
+          "endSec": 36.1,
+          "startFrame": 1076,
+          "endFrame": 1083
+        },
+        {
+          "index": 100,
+          "word": "morro",
+          "startSec": 36.1125,
+          "endSec": 36.4125,
+          "startFrame": 1083,
+          "endFrame": 1092
+        },
+        {
+          "index": 101,
+          "word": "acima",
+          "startSec": 36.425,
+          "endSec": 36.8625,
+          "startFrame": 1093,
+          "endFrame": 1106
+        },
+        {
+          "index": 102,
+          "word": "e",
+          "startSec": 36.875,
+          "endSec": 36.9375,
+          "startFrame": 1106,
+          "endFrame": 1108
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 36.95,
+      "endSec": 40.25,
+      "startFrame": 1108,
+      "endFrame": 1208,
+      "text": "passa a ver ela rolar morro abaixo ficando gigante sozinha",
+      "words": [
+        {
+          "index": 103,
+          "word": "passa",
+          "startSec": 36.95,
+          "endSec": 37.2625,
+          "startFrame": 1108,
+          "endFrame": 1118
+        },
+        {
+          "index": 104,
+          "word": "a",
+          "startSec": 37.275,
+          "endSec": 37.3,
+          "startFrame": 1118,
+          "endFrame": 1119
+        },
+        {
+          "index": 105,
+          "word": "ver",
+          "startSec": 37.3125,
+          "endSec": 37.4625,
+          "startFrame": 1119,
+          "endFrame": 1124
+        },
+        {
+          "index": 106,
+          "word": "ela",
+          "startSec": 37.475,
+          "endSec": 37.625,
+          "startFrame": 1124,
+          "endFrame": 1129
+        },
+        {
+          "index": 107,
+          "word": "rolar",
+          "startSec": 37.6375,
+          "endSec": 38.0,
+          "startFrame": 1129,
+          "endFrame": 1140
+        },
+        {
+          "index": 108,
+          "word": "morro",
+          "startSec": 38.0125,
+          "endSec": 38.325,
+          "startFrame": 1140,
+          "endFrame": 1150
+        },
+        {
+          "index": 109,
+          "word": "abaixo",
+          "startSec": 38.3375,
+          "endSec": 38.7625,
+          "startFrame": 1150,
+          "endFrame": 1163
+        },
+        {
+          "index": 110,
+          "word": "ficando",
+          "startSec": 38.775,
+          "endSec": 39.175,
+          "startFrame": 1163,
+          "endFrame": 1175
+        },
+        {
+          "index": 111,
+          "word": "gigante",
+          "startSec": 39.1875,
+          "endSec": 39.6375,
+          "startFrame": 1176,
+          "endFrame": 1189
+        },
+        {
+          "index": 112,
+          "word": "sozinha",
+          "startSec": 39.65,
+          "endSec": 40.25,
+          "startFrame": 1190,
+          "endFrame": 1208
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

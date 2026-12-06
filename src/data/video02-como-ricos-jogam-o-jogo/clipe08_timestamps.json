@@ -1,0 +1,1832 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe08",
+  "slug": "clipe08",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe08.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 40.464,
+  "durationSeconds": 41.114,
+  "durationInFrames": 1233,
+  "text": "O segundo pilar histórico de proteção contra a impressão de dinheiro são os imóveis — tanto físicos quanto através de Fundos Imobiliários, onde você pode começar com pouco dinheiro. Por que os imóveis atravessam séculos protegendo fortunas? Porque terra boa e bem localizada não pode ser impressa por nenhum banco central. Além disso, os contratos de aluguel são corrigidos todos os anos por índices de inflação. Enquanto a nota de cem reais encolhe na carteira, o valor do metro quadrado e do aluguel acompanha o custo de vida. E quando você pega esses aluguéis mensais e compra mais cotas, cria uma bola de neve que acelera sozinha.",
+  "words": [
+    {
+      "index": 0,
+      "word": "O",
+      "startSec": 0.1,
+      "endSec": 0.2125,
+      "startFrame": 3,
+      "endFrame": 6
+    },
+    {
+      "index": 1,
+      "word": "segundo",
+      "startSec": 0.225,
+      "endSec": 0.6375,
+      "startFrame": 7,
+      "endFrame": 19
+    },
+    {
+      "index": 2,
+      "word": "pilar",
+      "startSec": 0.65,
+      "endSec": 0.975,
+      "startFrame": 20,
+      "endFrame": 29
+    },
+    {
+      "index": 3,
+      "word": "histórico",
+      "startSec": 0.9875,
+      "endSec": 1.4875,
+      "startFrame": 30,
+      "endFrame": 45
+    },
+    {
+      "index": 4,
+      "word": "de",
+      "startSec": 1.5,
+      "endSec": 1.5875,
+      "startFrame": 45,
+      "endFrame": 48
+    },
+    {
+      "index": 5,
+      "word": "proteção",
+      "startSec": 1.6,
+      "endSec": 2.1375,
+      "startFrame": 48,
+      "endFrame": 64
+    },
+    {
+      "index": 6,
+      "word": "contra",
+      "startSec": 2.15,
+      "endSec": 2.4625,
+      "startFrame": 64,
+      "endFrame": 74
+    },
+    {
+      "index": 7,
+      "word": "a",
+      "startSec": 2.475,
+      "endSec": 2.4875,
+      "startFrame": 74,
+      "endFrame": 75
+    },
+    {
+      "index": 8,
+      "word": "impressão",
+      "startSec": 2.5,
+      "endSec": 2.975,
+      "startFrame": 75,
+      "endFrame": 89
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "startSec": 2.9875,
+      "endSec": 3.075,
+      "startFrame": 90,
+      "endFrame": 92
+    },
+    {
+      "index": 10,
+      "word": "dinheiro",
+      "startSec": 3.0875,
+      "endSec": 3.4625,
+      "startFrame": 93,
+      "endFrame": 104
+    },
+    {
+      "index": 11,
+      "word": "são",
+      "startSec": 3.475,
+      "endSec": 3.7,
+      "startFrame": 104,
+      "endFrame": 111
+    },
+    {
+      "index": 12,
+      "word": "os",
+      "startSec": 3.7125,
+      "endSec": 3.75,
+      "startFrame": 111,
+      "endFrame": 112
+    },
+    {
+      "index": 13,
+      "word": "imóveis",
+      "startSec": 3.7625,
+      "endSec": 4.4125,
+      "startFrame": 113,
+      "endFrame": 132
+    },
+    {
+      "index": 14,
+      "word": "tanto",
+      "startSec": 4.6125,
+      "endSec": 4.9375,
+      "startFrame": 138,
+      "endFrame": 148
+    },
+    {
+      "index": 15,
+      "word": "físicos",
+      "startSec": 4.95,
+      "endSec": 5.4625,
+      "startFrame": 148,
+      "endFrame": 164
+    },
+    {
+      "index": 16,
+      "word": "quanto",
+      "startSec": 5.475,
+      "endSec": 5.7,
+      "startFrame": 164,
+      "endFrame": 171
+    },
+    {
+      "index": 17,
+      "word": "através",
+      "startSec": 5.7125,
+      "endSec": 6.075,
+      "startFrame": 171,
+      "endFrame": 182
+    },
+    {
+      "index": 18,
+      "word": "de",
+      "startSec": 6.0875,
+      "endSec": 6.2,
+      "startFrame": 183,
+      "endFrame": 186
+    },
+    {
+      "index": 19,
+      "word": "Fundos",
+      "startSec": 6.2125,
+      "endSec": 6.55,
+      "startFrame": 186,
+      "endFrame": 196
+    },
+    {
+      "index": 20,
+      "word": "Imobiliários",
+      "startSec": 6.5625,
+      "endSec": 7.4125,
+      "startFrame": 197,
+      "endFrame": 222
+    },
+    {
+      "index": 21,
+      "word": "onde",
+      "startSec": 7.7,
+      "endSec": 7.9,
+      "startFrame": 231,
+      "endFrame": 237
+    },
+    {
+      "index": 22,
+      "word": "você",
+      "startSec": 7.9125,
+      "endSec": 8.175,
+      "startFrame": 237,
+      "endFrame": 245
+    },
+    {
+      "index": 23,
+      "word": "pode",
+      "startSec": 8.1875,
+      "endSec": 8.425,
+      "startFrame": 246,
+      "endFrame": 253
+    },
+    {
+      "index": 24,
+      "word": "começar",
+      "startSec": 8.4375,
+      "endSec": 8.925,
+      "startFrame": 253,
+      "endFrame": 268
+    },
+    {
+      "index": 25,
+      "word": "com",
+      "startSec": 8.9375,
+      "endSec": 9.15,
+      "startFrame": 268,
+      "endFrame": 274
+    },
+    {
+      "index": 26,
+      "word": "pouco",
+      "startSec": 9.1625,
+      "endSec": 9.5,
+      "startFrame": 275,
+      "endFrame": 285
+    },
+    {
+      "index": 27,
+      "word": "dinheiro",
+      "startSec": 9.5125,
+      "endSec": 9.9625,
+      "startFrame": 285,
+      "endFrame": 299
+    },
+    {
+      "index": 28,
+      "word": "Por",
+      "startSec": 10.825,
+      "endSec": 11.0125,
+      "startFrame": 325,
+      "endFrame": 330
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "startSec": 11.025,
+      "endSec": 11.1875,
+      "startFrame": 331,
+      "endFrame": 336
+    },
+    {
+      "index": 30,
+      "word": "os",
+      "startSec": 11.2,
+      "endSec": 11.275,
+      "startFrame": 336,
+      "endFrame": 338
+    },
+    {
+      "index": 31,
+      "word": "imóveis",
+      "startSec": 11.2875,
+      "endSec": 11.8125,
+      "startFrame": 339,
+      "endFrame": 354
+    },
+    {
+      "index": 32,
+      "word": "atravessam",
+      "startSec": 11.825,
+      "endSec": 12.3875,
+      "startFrame": 355,
+      "endFrame": 372
+    },
+    {
+      "index": 33,
+      "word": "séculos",
+      "startSec": 12.4,
+      "endSec": 12.85,
+      "startFrame": 372,
+      "endFrame": 386
+    },
+    {
+      "index": 34,
+      "word": "protegendo",
+      "startSec": 12.8625,
+      "endSec": 13.45,
+      "startFrame": 386,
+      "endFrame": 404
+    },
+    {
+      "index": 35,
+      "word": "fortunas",
+      "startSec": 13.4625,
+      "endSec": 14.2,
+      "startFrame": 404,
+      "endFrame": 426
+    },
+    {
+      "index": 36,
+      "word": "Porque",
+      "startSec": 15.0625,
+      "endSec": 15.4125,
+      "startFrame": 452,
+      "endFrame": 462
+    },
+    {
+      "index": 37,
+      "word": "terra",
+      "startSec": 15.425,
+      "endSec": 15.7,
+      "startFrame": 463,
+      "endFrame": 471
+    },
+    {
+      "index": 38,
+      "word": "boa",
+      "startSec": 15.7125,
+      "endSec": 16.025,
+      "startFrame": 471,
+      "endFrame": 481
+    },
+    {
+      "index": 39,
+      "word": "e",
+      "startSec": 16.0375,
+      "endSec": 16.0875,
+      "startFrame": 481,
+      "endFrame": 483
+    },
+    {
+      "index": 40,
+      "word": "bem",
+      "startSec": 16.1,
+      "endSec": 16.2875,
+      "startFrame": 483,
+      "endFrame": 489
+    },
+    {
+      "index": 41,
+      "word": "localizada",
+      "startSec": 16.3,
+      "endSec": 16.9625,
+      "startFrame": 489,
+      "endFrame": 509
+    },
+    {
+      "index": 42,
+      "word": "não",
+      "startSec": 16.975,
+      "endSec": 17.15,
+      "startFrame": 509,
+      "endFrame": 514
+    },
+    {
+      "index": 43,
+      "word": "pode",
+      "startSec": 17.1625,
+      "endSec": 17.425,
+      "startFrame": 515,
+      "endFrame": 523
+    },
+    {
+      "index": 44,
+      "word": "ser",
+      "startSec": 17.4375,
+      "endSec": 17.5875,
+      "startFrame": 523,
+      "endFrame": 528
+    },
+    {
+      "index": 45,
+      "word": "impressa",
+      "startSec": 17.6,
+      "endSec": 18.0875,
+      "startFrame": 528,
+      "endFrame": 543
+    },
+    {
+      "index": 46,
+      "word": "por",
+      "startSec": 18.1,
+      "endSec": 18.25,
+      "startFrame": 543,
+      "endFrame": 548
+    },
+    {
+      "index": 47,
+      "word": "nenhum",
+      "startSec": 18.2625,
+      "endSec": 18.6,
+      "startFrame": 548,
+      "endFrame": 558
+    },
+    {
+      "index": 48,
+      "word": "banco",
+      "startSec": 18.6125,
+      "endSec": 18.9875,
+      "startFrame": 558,
+      "endFrame": 570
+    },
+    {
+      "index": 49,
+      "word": "central",
+      "startSec": 19.0,
+      "endSec": 19.4875,
+      "startFrame": 570,
+      "endFrame": 585
+    },
+    {
+      "index": 50,
+      "word": "Além",
+      "startSec": 20.35,
+      "endSec": 20.675,
+      "startFrame": 610,
+      "endFrame": 620
+    },
+    {
+      "index": 51,
+      "word": "disso",
+      "startSec": 20.6875,
+      "endSec": 21.0625,
+      "startFrame": 621,
+      "endFrame": 632
+    },
+    {
+      "index": 52,
+      "word": "os",
+      "startSec": 21.3375,
+      "endSec": 21.4375,
+      "startFrame": 640,
+      "endFrame": 643
+    },
+    {
+      "index": 53,
+      "word": "contratos",
+      "startSec": 21.45,
+      "endSec": 22.05,
+      "startFrame": 644,
+      "endFrame": 662
+    },
+    {
+      "index": 54,
+      "word": "de",
+      "startSec": 22.0625,
+      "endSec": 22.1125,
+      "startFrame": 662,
+      "endFrame": 663
+    },
+    {
+      "index": 55,
+      "word": "aluguel",
+      "startSec": 22.125,
+      "endSec": 22.5375,
+      "startFrame": 664,
+      "endFrame": 676
+    },
+    {
+      "index": 56,
+      "word": "são",
+      "startSec": 22.55,
+      "endSec": 22.7375,
+      "startFrame": 676,
+      "endFrame": 682
+    },
+    {
+      "index": 57,
+      "word": "corrigidos",
+      "startSec": 22.75,
+      "endSec": 23.4125,
+      "startFrame": 682,
+      "endFrame": 702
+    },
+    {
+      "index": 58,
+      "word": "todos",
+      "startSec": 23.425,
+      "endSec": 23.75,
+      "startFrame": 703,
+      "endFrame": 712
+    },
+    {
+      "index": 59,
+      "word": "os",
+      "startSec": 23.7625,
+      "endSec": 23.875,
+      "startFrame": 713,
+      "endFrame": 716
+    },
+    {
+      "index": 60,
+      "word": "anos",
+      "startSec": 23.8875,
+      "endSec": 24.2625,
+      "startFrame": 717,
+      "endFrame": 728
+    },
+    {
+      "index": 61,
+      "word": "por",
+      "startSec": 24.275,
+      "endSec": 24.4625,
+      "startFrame": 728,
+      "endFrame": 734
+    },
+    {
+      "index": 62,
+      "word": "índices",
+      "startSec": 24.475,
+      "endSec": 24.8875,
+      "startFrame": 734,
+      "endFrame": 747
+    },
+    {
+      "index": 63,
+      "word": "de",
+      "startSec": 24.9,
+      "endSec": 24.9625,
+      "startFrame": 747,
+      "endFrame": 749
+    },
+    {
+      "index": 64,
+      "word": "inflação",
+      "startSec": 24.975,
+      "endSec": 25.575,
+      "startFrame": 749,
+      "endFrame": 767
+    },
+    {
+      "index": 65,
+      "word": "Enquanto",
+      "startSec": 26.4375,
+      "endSec": 26.9,
+      "startFrame": 793,
+      "endFrame": 807
+    },
+    {
+      "index": 66,
+      "word": "a",
+      "startSec": 26.9125,
+      "endSec": 26.95,
+      "startFrame": 807,
+      "endFrame": 808
+    },
+    {
+      "index": 67,
+      "word": "nota",
+      "startSec": 26.9625,
+      "endSec": 27.3,
+      "startFrame": 809,
+      "endFrame": 819
+    },
+    {
+      "index": 68,
+      "word": "de",
+      "startSec": 27.3125,
+      "endSec": 27.425,
+      "startFrame": 819,
+      "endFrame": 823
+    },
+    {
+      "index": 69,
+      "word": "cem",
+      "startSec": 27.4375,
+      "endSec": 27.6625,
+      "startFrame": 823,
+      "endFrame": 830
+    },
+    {
+      "index": 70,
+      "word": "reais",
+      "startSec": 27.675,
+      "endSec": 27.9875,
+      "startFrame": 830,
+      "endFrame": 840
+    },
+    {
+      "index": 71,
+      "word": "encolhe",
+      "startSec": 28.0,
+      "endSec": 28.4625,
+      "startFrame": 840,
+      "endFrame": 854
+    },
+    {
+      "index": 72,
+      "word": "na",
+      "startSec": 28.475,
+      "endSec": 28.5875,
+      "startFrame": 854,
+      "endFrame": 858
+    },
+    {
+      "index": 73,
+      "word": "carteira",
+      "startSec": 28.6,
+      "endSec": 29.1,
+      "startFrame": 858,
+      "endFrame": 873
+    },
+    {
+      "index": 74,
+      "word": "o",
+      "startSec": 29.45,
+      "endSec": 29.525,
+      "startFrame": 884,
+      "endFrame": 886
+    },
+    {
+      "index": 75,
+      "word": "valor",
+      "startSec": 29.5375,
+      "endSec": 29.8875,
+      "startFrame": 886,
+      "endFrame": 897
+    },
+    {
+      "index": 76,
+      "word": "do",
+      "startSec": 29.9,
+      "endSec": 30.0,
+      "startFrame": 897,
+      "endFrame": 900
+    },
+    {
+      "index": 77,
+      "word": "metro",
+      "startSec": 30.0125,
+      "endSec": 30.325,
+      "startFrame": 900,
+      "endFrame": 910
+    },
+    {
+      "index": 78,
+      "word": "quadrado",
+      "startSec": 30.3375,
+      "endSec": 30.85,
+      "startFrame": 910,
+      "endFrame": 926
+    },
+    {
+      "index": 79,
+      "word": "e",
+      "startSec": 30.8625,
+      "endSec": 30.8875,
+      "startFrame": 926,
+      "endFrame": 927
+    },
+    {
+      "index": 80,
+      "word": "do",
+      "startSec": 30.9,
+      "endSec": 30.9875,
+      "startFrame": 927,
+      "endFrame": 930
+    },
+    {
+      "index": 81,
+      "word": "aluguel",
+      "startSec": 31.0,
+      "endSec": 31.4375,
+      "startFrame": 930,
+      "endFrame": 943
+    },
+    {
+      "index": 82,
+      "word": "acompanha",
+      "startSec": 31.45,
+      "endSec": 31.975,
+      "startFrame": 944,
+      "endFrame": 959
+    },
+    {
+      "index": 83,
+      "word": "o",
+      "startSec": 31.9875,
+      "endSec": 32.0375,
+      "startFrame": 960,
+      "endFrame": 961
+    },
+    {
+      "index": 84,
+      "word": "custo",
+      "startSec": 32.05,
+      "endSec": 32.4375,
+      "startFrame": 961,
+      "endFrame": 973
+    },
+    {
+      "index": 85,
+      "word": "de",
+      "startSec": 32.45,
+      "endSec": 32.55,
+      "startFrame": 974,
+      "endFrame": 976
+    },
+    {
+      "index": 86,
+      "word": "vida",
+      "startSec": 32.5625,
+      "endSec": 32.925,
+      "startFrame": 977,
+      "endFrame": 988
+    },
+    {
+      "index": 87,
+      "word": "E",
+      "startSec": 33.7875,
+      "endSec": 33.8875,
+      "startFrame": 1014,
+      "endFrame": 1017
+    },
+    {
+      "index": 88,
+      "word": "quando",
+      "startSec": 33.9,
+      "endSec": 34.175,
+      "startFrame": 1017,
+      "endFrame": 1025
+    },
+    {
+      "index": 89,
+      "word": "você",
+      "startSec": 34.1875,
+      "endSec": 34.45,
+      "startFrame": 1026,
+      "endFrame": 1034
+    },
+    {
+      "index": 90,
+      "word": "pega",
+      "startSec": 34.4625,
+      "endSec": 34.7125,
+      "startFrame": 1034,
+      "endFrame": 1041
+    },
+    {
+      "index": 91,
+      "word": "esses",
+      "startSec": 34.725,
+      "endSec": 34.875,
+      "startFrame": 1042,
+      "endFrame": 1046
+    },
+    {
+      "index": 92,
+      "word": "aluguéis",
+      "startSec": 34.8875,
+      "endSec": 35.325,
+      "startFrame": 1047,
+      "endFrame": 1060
+    },
+    {
+      "index": 93,
+      "word": "mensais",
+      "startSec": 35.3375,
+      "endSec": 35.8375,
+      "startFrame": 1060,
+      "endFrame": 1075
+    },
+    {
+      "index": 94,
+      "word": "e",
+      "startSec": 35.85,
+      "endSec": 35.975,
+      "startFrame": 1076,
+      "endFrame": 1079
+    },
+    {
+      "index": 95,
+      "word": "compra",
+      "startSec": 35.9875,
+      "endSec": 36.25,
+      "startFrame": 1080,
+      "endFrame": 1088
+    },
+    {
+      "index": 96,
+      "word": "mais",
+      "startSec": 36.2625,
+      "endSec": 36.4875,
+      "startFrame": 1088,
+      "endFrame": 1095
+    },
+    {
+      "index": 97,
+      "word": "cotas",
+      "startSec": 36.5,
+      "endSec": 37.0,
+      "startFrame": 1095,
+      "endFrame": 1110
+    },
+    {
+      "index": 98,
+      "word": "cria",
+      "startSec": 37.25,
+      "endSec": 37.475,
+      "startFrame": 1118,
+      "endFrame": 1124
+    },
+    {
+      "index": 99,
+      "word": "uma",
+      "startSec": 37.4875,
+      "endSec": 37.625,
+      "startFrame": 1125,
+      "endFrame": 1129
+    },
+    {
+      "index": 100,
+      "word": "bola",
+      "startSec": 37.6375,
+      "endSec": 37.9125,
+      "startFrame": 1129,
+      "endFrame": 1137
+    },
+    {
+      "index": 101,
+      "word": "de",
+      "startSec": 37.925,
+      "endSec": 38.0375,
+      "startFrame": 1138,
+      "endFrame": 1141
+    },
+    {
+      "index": 102,
+      "word": "neve",
+      "startSec": 38.05,
+      "endSec": 38.4,
+      "startFrame": 1142,
+      "endFrame": 1152
+    },
+    {
+      "index": 103,
+      "word": "que",
+      "startSec": 38.4125,
+      "endSec": 38.4875,
+      "startFrame": 1152,
+      "endFrame": 1155
+    },
+    {
+      "index": 104,
+      "word": "acelera",
+      "startSec": 38.5,
+      "endSec": 38.975,
+      "startFrame": 1155,
+      "endFrame": 1169
+    },
+    {
+      "index": 105,
+      "word": "sozinha",
+      "startSec": 38.9875,
+      "endSec": 39.5875,
+      "startFrame": 1170,
+      "endFrame": 1188
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.4625,
+      "startFrame": 3,
+      "endFrame": 104,
+      "text": "O segundo pilar histórico de proteção contra a impressão de dinheiro",
+      "words": [
+        {
+          "index": 0,
+          "word": "O",
+          "startSec": 0.1,
+          "endSec": 0.2125,
+          "startFrame": 3,
+          "endFrame": 6
+        },
+        {
+          "index": 1,
+          "word": "segundo",
+          "startSec": 0.225,
+          "endSec": 0.6375,
+          "startFrame": 7,
+          "endFrame": 19
+        },
+        {
+          "index": 2,
+          "word": "pilar",
+          "startSec": 0.65,
+          "endSec": 0.975,
+          "startFrame": 20,
+          "endFrame": 29
+        },
+        {
+          "index": 3,
+          "word": "histórico",
+          "startSec": 0.9875,
+          "endSec": 1.4875,
+          "startFrame": 30,
+          "endFrame": 45
+        },
+        {
+          "index": 4,
+          "word": "de",
+          "startSec": 1.5,
+          "endSec": 1.5875,
+          "startFrame": 45,
+          "endFrame": 48
+        },
+        {
+          "index": 5,
+          "word": "proteção",
+          "startSec": 1.6,
+          "endSec": 2.1375,
+          "startFrame": 48,
+          "endFrame": 64
+        },
+        {
+          "index": 6,
+          "word": "contra",
+          "startSec": 2.15,
+          "endSec": 2.4625,
+          "startFrame": 64,
+          "endFrame": 74
+        },
+        {
+          "index": 7,
+          "word": "a",
+          "startSec": 2.475,
+          "endSec": 2.4875,
+          "startFrame": 74,
+          "endFrame": 75
+        },
+        {
+          "index": 8,
+          "word": "impressão",
+          "startSec": 2.5,
+          "endSec": 2.975,
+          "startFrame": 75,
+          "endFrame": 89
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "startSec": 2.9875,
+          "endSec": 3.075,
+          "startFrame": 90,
+          "endFrame": 92
+        },
+        {
+          "index": 10,
+          "word": "dinheiro",
+          "startSec": 3.0875,
+          "endSec": 3.4625,
+          "startFrame": 93,
+          "endFrame": 104
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.475,
+      "endSec": 7.9,
+      "startFrame": 104,
+      "endFrame": 237,
+      "text": "são os imóveis tanto físicos quanto através de Fundos Imobiliários onde",
+      "words": [
+        {
+          "index": 11,
+          "word": "são",
+          "startSec": 3.475,
+          "endSec": 3.7,
+          "startFrame": 104,
+          "endFrame": 111
+        },
+        {
+          "index": 12,
+          "word": "os",
+          "startSec": 3.7125,
+          "endSec": 3.75,
+          "startFrame": 111,
+          "endFrame": 112
+        },
+        {
+          "index": 13,
+          "word": "imóveis",
+          "startSec": 3.7625,
+          "endSec": 4.4125,
+          "startFrame": 113,
+          "endFrame": 132
+        },
+        {
+          "index": 14,
+          "word": "tanto",
+          "startSec": 4.6125,
+          "endSec": 4.9375,
+          "startFrame": 138,
+          "endFrame": 148
+        },
+        {
+          "index": 15,
+          "word": "físicos",
+          "startSec": 4.95,
+          "endSec": 5.4625,
+          "startFrame": 148,
+          "endFrame": 164
+        },
+        {
+          "index": 16,
+          "word": "quanto",
+          "startSec": 5.475,
+          "endSec": 5.7,
+          "startFrame": 164,
+          "endFrame": 171
+        },
+        {
+          "index": 17,
+          "word": "através",
+          "startSec": 5.7125,
+          "endSec": 6.075,
+          "startFrame": 171,
+          "endFrame": 182
+        },
+        {
+          "index": 18,
+          "word": "de",
+          "startSec": 6.0875,
+          "endSec": 6.2,
+          "startFrame": 183,
+          "endFrame": 186
+        },
+        {
+          "index": 19,
+          "word": "Fundos",
+          "startSec": 6.2125,
+          "endSec": 6.55,
+          "startFrame": 186,
+          "endFrame": 196
+        },
+        {
+          "index": 20,
+          "word": "Imobiliários",
+          "startSec": 6.5625,
+          "endSec": 7.4125,
+          "startFrame": 197,
+          "endFrame": 222
+        },
+        {
+          "index": 21,
+          "word": "onde",
+          "startSec": 7.7,
+          "endSec": 7.9,
+          "startFrame": 231,
+          "endFrame": 237
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.9125,
+      "endSec": 9.9625,
+      "startFrame": 237,
+      "endFrame": 299,
+      "text": "você pode começar com pouco dinheiro",
+      "words": [
+        {
+          "index": 22,
+          "word": "você",
+          "startSec": 7.9125,
+          "endSec": 8.175,
+          "startFrame": 237,
+          "endFrame": 245
+        },
+        {
+          "index": 23,
+          "word": "pode",
+          "startSec": 8.1875,
+          "endSec": 8.425,
+          "startFrame": 246,
+          "endFrame": 253
+        },
+        {
+          "index": 24,
+          "word": "começar",
+          "startSec": 8.4375,
+          "endSec": 8.925,
+          "startFrame": 253,
+          "endFrame": 268
+        },
+        {
+          "index": 25,
+          "word": "com",
+          "startSec": 8.9375,
+          "endSec": 9.15,
+          "startFrame": 268,
+          "endFrame": 274
+        },
+        {
+          "index": 26,
+          "word": "pouco",
+          "startSec": 9.1625,
+          "endSec": 9.5,
+          "startFrame": 275,
+          "endFrame": 285
+        },
+        {
+          "index": 27,
+          "word": "dinheiro",
+          "startSec": 9.5125,
+          "endSec": 9.9625,
+          "startFrame": 285,
+          "endFrame": 299
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.825,
+      "endSec": 14.2,
+      "startFrame": 325,
+      "endFrame": 426,
+      "text": "Por que os imóveis atravessam séculos protegendo fortunas",
+      "words": [
+        {
+          "index": 28,
+          "word": "Por",
+          "startSec": 10.825,
+          "endSec": 11.0125,
+          "startFrame": 325,
+          "endFrame": 330
+        },
+        {
+          "index": 29,
+          "word": "que",
+          "startSec": 11.025,
+          "endSec": 11.1875,
+          "startFrame": 331,
+          "endFrame": 336
+        },
+        {
+          "index": 30,
+          "word": "os",
+          "startSec": 11.2,
+          "endSec": 11.275,
+          "startFrame": 336,
+          "endFrame": 338
+        },
+        {
+          "index": 31,
+          "word": "imóveis",
+          "startSec": 11.2875,
+          "endSec": 11.8125,
+          "startFrame": 339,
+          "endFrame": 354
+        },
+        {
+          "index": 32,
+          "word": "atravessam",
+          "startSec": 11.825,
+          "endSec": 12.3875,
+          "startFrame": 355,
+          "endFrame": 372
+        },
+        {
+          "index": 33,
+          "word": "séculos",
+          "startSec": 12.4,
+          "endSec": 12.85,
+          "startFrame": 372,
+          "endFrame": 386
+        },
+        {
+          "index": 34,
+          "word": "protegendo",
+          "startSec": 12.8625,
+          "endSec": 13.45,
+          "startFrame": 386,
+          "endFrame": 404
+        },
+        {
+          "index": 35,
+          "word": "fortunas",
+          "startSec": 13.4625,
+          "endSec": 14.2,
+          "startFrame": 404,
+          "endFrame": 426
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 15.0625,
+      "endSec": 18.25,
+      "startFrame": 452,
+      "endFrame": 548,
+      "text": "Porque terra boa e bem localizada não pode ser impressa por",
+      "words": [
+        {
+          "index": 36,
+          "word": "Porque",
+          "startSec": 15.0625,
+          "endSec": 15.4125,
+          "startFrame": 452,
+          "endFrame": 462
+        },
+        {
+          "index": 37,
+          "word": "terra",
+          "startSec": 15.425,
+          "endSec": 15.7,
+          "startFrame": 463,
+          "endFrame": 471
+        },
+        {
+          "index": 38,
+          "word": "boa",
+          "startSec": 15.7125,
+          "endSec": 16.025,
+          "startFrame": 471,
+          "endFrame": 481
+        },
+        {
+          "index": 39,
+          "word": "e",
+          "startSec": 16.0375,
+          "endSec": 16.0875,
+          "startFrame": 481,
+          "endFrame": 483
+        },
+        {
+          "index": 40,
+          "word": "bem",
+          "startSec": 16.1,
+          "endSec": 16.2875,
+          "startFrame": 483,
+          "endFrame": 489
+        },
+        {
+          "index": 41,
+          "word": "localizada",
+          "startSec": 16.3,
+          "endSec": 16.9625,
+          "startFrame": 489,
+          "endFrame": 509
+        },
+        {
+          "index": 42,
+          "word": "não",
+          "startSec": 16.975,
+          "endSec": 17.15,
+          "startFrame": 509,
+          "endFrame": 514
+        },
+        {
+          "index": 43,
+          "word": "pode",
+          "startSec": 17.1625,
+          "endSec": 17.425,
+          "startFrame": 515,
+          "endFrame": 523
+        },
+        {
+          "index": 44,
+          "word": "ser",
+          "startSec": 17.4375,
+          "endSec": 17.5875,
+          "startFrame": 523,
+          "endFrame": 528
+        },
+        {
+          "index": 45,
+          "word": "impressa",
+          "startSec": 17.6,
+          "endSec": 18.0875,
+          "startFrame": 528,
+          "endFrame": 543
+        },
+        {
+          "index": 46,
+          "word": "por",
+          "startSec": 18.1,
+          "endSec": 18.25,
+          "startFrame": 543,
+          "endFrame": 548
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 18.2625,
+      "endSec": 19.4875,
+      "startFrame": 548,
+      "endFrame": 585,
+      "text": "nenhum banco central",
+      "words": [
+        {
+          "index": 47,
+          "word": "nenhum",
+          "startSec": 18.2625,
+          "endSec": 18.6,
+          "startFrame": 548,
+          "endFrame": 558
+        },
+        {
+          "index": 48,
+          "word": "banco",
+          "startSec": 18.6125,
+          "endSec": 18.9875,
+          "startFrame": 558,
+          "endFrame": 570
+        },
+        {
+          "index": 49,
+          "word": "central",
+          "startSec": 19.0,
+          "endSec": 19.4875,
+          "startFrame": 570,
+          "endFrame": 585
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 20.35,
+      "endSec": 24.2625,
+      "startFrame": 610,
+      "endFrame": 728,
+      "text": "Além disso os contratos de aluguel são corrigidos todos os anos",
+      "words": [
+        {
+          "index": 50,
+          "word": "Além",
+          "startSec": 20.35,
+          "endSec": 20.675,
+          "startFrame": 610,
+          "endFrame": 620
+        },
+        {
+          "index": 51,
+          "word": "disso",
+          "startSec": 20.6875,
+          "endSec": 21.0625,
+          "startFrame": 621,
+          "endFrame": 632
+        },
+        {
+          "index": 52,
+          "word": "os",
+          "startSec": 21.3375,
+          "endSec": 21.4375,
+          "startFrame": 640,
+          "endFrame": 643
+        },
+        {
+          "index": 53,
+          "word": "contratos",
+          "startSec": 21.45,
+          "endSec": 22.05,
+          "startFrame": 644,
+          "endFrame": 662
+        },
+        {
+          "index": 54,
+          "word": "de",
+          "startSec": 22.0625,
+          "endSec": 22.1125,
+          "startFrame": 662,
+          "endFrame": 663
+        },
+        {
+          "index": 55,
+          "word": "aluguel",
+          "startSec": 22.125,
+          "endSec": 22.5375,
+          "startFrame": 664,
+          "endFrame": 676
+        },
+        {
+          "index": 56,
+          "word": "são",
+          "startSec": 22.55,
+          "endSec": 22.7375,
+          "startFrame": 676,
+          "endFrame": 682
+        },
+        {
+          "index": 57,
+          "word": "corrigidos",
+          "startSec": 22.75,
+          "endSec": 23.4125,
+          "startFrame": 682,
+          "endFrame": 702
+        },
+        {
+          "index": 58,
+          "word": "todos",
+          "startSec": 23.425,
+          "endSec": 23.75,
+          "startFrame": 703,
+          "endFrame": 712
+        },
+        {
+          "index": 59,
+          "word": "os",
+          "startSec": 23.7625,
+          "endSec": 23.875,
+          "startFrame": 713,
+          "endFrame": 716
+        },
+        {
+          "index": 60,
+          "word": "anos",
+          "startSec": 23.8875,
+          "endSec": 24.2625,
+          "startFrame": 717,
+          "endFrame": 728
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 24.275,
+      "endSec": 25.575,
+      "startFrame": 728,
+      "endFrame": 767,
+      "text": "por índices de inflação",
+      "words": [
+        {
+          "index": 61,
+          "word": "por",
+          "startSec": 24.275,
+          "endSec": 24.4625,
+          "startFrame": 728,
+          "endFrame": 734
+        },
+        {
+          "index": 62,
+          "word": "índices",
+          "startSec": 24.475,
+          "endSec": 24.8875,
+          "startFrame": 734,
+          "endFrame": 747
+        },
+        {
+          "index": 63,
+          "word": "de",
+          "startSec": 24.9,
+          "endSec": 24.9625,
+          "startFrame": 747,
+          "endFrame": 749
+        },
+        {
+          "index": 64,
+          "word": "inflação",
+          "startSec": 24.975,
+          "endSec": 25.575,
+          "startFrame": 749,
+          "endFrame": 767
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 26.4375,
+      "endSec": 29.8875,
+      "startFrame": 793,
+      "endFrame": 897,
+      "text": "Enquanto a nota de cem reais encolhe na carteira o valor",
+      "words": [
+        {
+          "index": 65,
+          "word": "Enquanto",
+          "startSec": 26.4375,
+          "endSec": 26.9,
+          "startFrame": 793,
+          "endFrame": 807
+        },
+        {
+          "index": 66,
+          "word": "a",
+          "startSec": 26.9125,
+          "endSec": 26.95,
+          "startFrame": 807,
+          "endFrame": 808
+        },
+        {
+          "index": 67,
+          "word": "nota",
+          "startSec": 26.9625,
+          "endSec": 27.3,
+          "startFrame": 809,
+          "endFrame": 819
+        },
+        {
+          "index": 68,
+          "word": "de",
+          "startSec": 27.3125,
+          "endSec": 27.425,
+          "startFrame": 819,
+          "endFrame": 823
+        },
+        {
+          "index": 69,
+          "word": "cem",
+          "startSec": 27.4375,
+          "endSec": 27.6625,
+          "startFrame": 823,
+          "endFrame": 830
+        },
+        {
+          "index": 70,
+          "word": "reais",
+          "startSec": 27.675,
+          "endSec": 27.9875,
+          "startFrame": 830,
+          "endFrame": 840
+        },
+        {
+          "index": 71,
+          "word": "encolhe",
+          "startSec": 28.0,
+          "endSec": 28.4625,
+          "startFrame": 840,
+          "endFrame": 854
+        },
+        {
+          "index": 72,
+          "word": "na",
+          "startSec": 28.475,
+          "endSec": 28.5875,
+          "startFrame": 854,
+          "endFrame": 858
+        },
+        {
+          "index": 73,
+          "word": "carteira",
+          "startSec": 28.6,
+          "endSec": 29.1,
+          "startFrame": 858,
+          "endFrame": 873
+        },
+        {
+          "index": 74,
+          "word": "o",
+          "startSec": 29.45,
+          "endSec": 29.525,
+          "startFrame": 884,
+          "endFrame": 886
+        },
+        {
+          "index": 75,
+          "word": "valor",
+          "startSec": 29.5375,
+          "endSec": 29.8875,
+          "startFrame": 886,
+          "endFrame": 897
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.9,
+      "endSec": 32.925,
+      "startFrame": 897,
+      "endFrame": 988,
+      "text": "do metro quadrado e do aluguel acompanha o custo de vida",
+      "words": [
+        {
+          "index": 76,
+          "word": "do",
+          "startSec": 29.9,
+          "endSec": 30.0,
+          "startFrame": 897,
+          "endFrame": 900
+        },
+        {
+          "index": 77,
+          "word": "metro",
+          "startSec": 30.0125,
+          "endSec": 30.325,
+          "startFrame": 900,
+          "endFrame": 910
+        },
+        {
+          "index": 78,
+          "word": "quadrado",
+          "startSec": 30.3375,
+          "endSec": 30.85,
+          "startFrame": 910,
+          "endFrame": 926
+        },
+        {
+          "index": 79,
+          "word": "e",
+          "startSec": 30.8625,
+          "endSec": 30.8875,
+          "startFrame": 926,
+          "endFrame": 927
+        },
+        {
+          "index": 80,
+          "word": "do",
+          "startSec": 30.9,
+          "endSec": 30.9875,
+          "startFrame": 927,
+          "endFrame": 930
+        },
+        {
+          "index": 81,
+          "word": "aluguel",
+          "startSec": 31.0,
+          "endSec": 31.4375,
+          "startFrame": 930,
+          "endFrame": 943
+        },
+        {
+          "index": 82,
+          "word": "acompanha",
+          "startSec": 31.45,
+          "endSec": 31.975,
+          "startFrame": 944,
+          "endFrame": 959
+        },
+        {
+          "index": 83,
+          "word": "o",
+          "startSec": 31.9875,
+          "endSec": 32.0375,
+          "startFrame": 960,
+          "endFrame": 961
+        },
+        {
+          "index": 84,
+          "word": "custo",
+          "startSec": 32.05,
+          "endSec": 32.4375,
+          "startFrame": 961,
+          "endFrame": 973
+        },
+        {
+          "index": 85,
+          "word": "de",
+          "startSec": 32.45,
+          "endSec": 32.55,
+          "startFrame": 974,
+          "endFrame": 976
+        },
+        {
+          "index": 86,
+          "word": "vida",
+          "startSec": 32.5625,
+          "endSec": 32.925,
+          "startFrame": 977,
+          "endFrame": 988
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 33.7875,
+      "endSec": 37.0,
+      "startFrame": 1014,
+      "endFrame": 1110,
+      "text": "E quando você pega esses aluguéis mensais e compra mais cotas",
+      "words": [
+        {
+          "index": 87,
+          "word": "E",
+          "startSec": 33.7875,
+          "endSec": 33.8875,
+          "startFrame": 1014,
+          "endFrame": 1017
+        },
+        {
+          "index": 88,
+          "word": "quando",
+          "startSec": 33.9,
+          "endSec": 34.175,
+          "startFrame": 1017,
+          "endFrame": 1025
+        },
+        {
+          "index": 89,
+          "word": "você",
+          "startSec": 34.1875,
+          "endSec": 34.45,
+          "startFrame": 1026,
+          "endFrame": 1034
+        },
+        {
+          "index": 90,
+          "word": "pega",
+          "startSec": 34.4625,
+          "endSec": 34.7125,
+          "startFrame": 1034,
+          "endFrame": 1041
+        },
+        {
+          "index": 91,
+          "word": "esses",
+          "startSec": 34.725,
+          "endSec": 34.875,
+          "startFrame": 1042,
+          "endFrame": 1046
+        },
+        {
+          "index": 92,
+          "word": "aluguéis",
+          "startSec": 34.8875,
+          "endSec": 35.325,
+          "startFrame": 1047,
+          "endFrame": 1060
+        },
+        {
+          "index": 93,
+          "word": "mensais",
+          "startSec": 35.3375,
+          "endSec": 35.8375,
+          "startFrame": 1060,
+          "endFrame": 1075
+        },
+        {
+          "index": 94,
+          "word": "e",
+          "startSec": 35.85,
+          "endSec": 35.975,
+          "startFrame": 1076,
+          "endFrame": 1079
+        },
+        {
+          "index": 95,
+          "word": "compra",
+          "startSec": 35.9875,
+          "endSec": 36.25,
+          "startFrame": 1080,
+          "endFrame": 1088
+        },
+        {
+          "index": 96,
+          "word": "mais",
+          "startSec": 36.2625,
+          "endSec": 36.4875,
+          "startFrame": 1088,
+          "endFrame": 1095
+        },
+        {
+          "index": 97,
+          "word": "cotas",
+          "startSec": 36.5,
+          "endSec": 37.0,
+          "startFrame": 1095,
+          "endFrame": 1110
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 37.25,
+      "endSec": 39.5875,
+      "startFrame": 1118,
+      "endFrame": 1188,
+      "text": "cria uma bola de neve que acelera sozinha",
+      "words": [
+        {
+          "index": 98,
+          "word": "cria",
+          "startSec": 37.25,
+          "endSec": 37.475,
+          "startFrame": 1118,
+          "endFrame": 1124
+        },
+        {
+          "index": 99,
+          "word": "uma",
+          "startSec": 37.4875,
+          "endSec": 37.625,
+          "startFrame": 1125,
+          "endFrame": 1129
+        },
+        {
+          "index": 100,
+          "word": "bola",
+          "startSec": 37.6375,
+          "endSec": 37.9125,
+          "startFrame": 1129,
+          "endFrame": 1137
+        },
+        {
+          "index": 101,
+          "word": "de",
+          "startSec": 37.925,
+          "endSec": 38.0375,
+          "startFrame": 1138,
+          "endFrame": 1141
+        },
+        {
+          "index": 102,
+          "word": "neve",
+          "startSec": 38.05,
+          "endSec": 38.4,
+          "startFrame": 1142,
+          "endFrame": 1152
+        },
+        {
+          "index": 103,
+          "word": "que",
+          "startSec": 38.4125,
+          "endSec": 38.4875,
+          "startFrame": 1152,
+          "endFrame": 1155
+        },
+        {
+          "index": 104,
+          "word": "acelera",
+          "startSec": 38.5,
+          "endSec": 38.975,
+          "startFrame": 1155,
+          "endFrame": 1169
+        },
+        {
+          "index": 105,
+          "word": "sozinha",
+          "startSec": 38.9875,
+          "endSec": 39.5875,
+          "startFrame": 1170,
+          "endFrame": 1188
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

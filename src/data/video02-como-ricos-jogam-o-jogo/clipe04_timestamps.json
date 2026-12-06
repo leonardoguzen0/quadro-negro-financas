@@ -1,0 +1,1906 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe04",
+  "slug": "clipe04",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe04.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 41.184,
+  "durationSeconds": 41.834,
+  "durationInFrames": 1255,
+  "text": "Antes de pensar em multiplicar patrimônio, o primeiro passo é estancar o sangramento. No Brasil, deixar dinheiro parado na conta corrente ou na poupança é aceitar perder dinheiro todos os anos. O primeiro escudo básico que qualquer pessoa precisa montar é a reserva de emergência em renda fixa segura com liquidez diária, rendendo pelo menos cem por cento do CDI. E para o dinheiro de médio e longo prazo que não pode correr risco, existem títulos atrelados à própria inflação, como o Tesouro IPCA mais. Você literalmente empresta para o maior devedor do país — o governo — exigindo que ele te devolva a inflação inteira mais um juro real por cima.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Antes",
+      "startSec": 0.1,
+      "endSec": 0.4625,
+      "startFrame": 3,
+      "endFrame": 14
+    },
+    {
+      "index": 1,
+      "word": "de",
+      "startSec": 0.475,
+      "endSec": 0.5625,
+      "startFrame": 14,
+      "endFrame": 17
+    },
+    {
+      "index": 2,
+      "word": "pensar",
+      "startSec": 0.575,
+      "endSec": 1.0,
+      "startFrame": 17,
+      "endFrame": 30
+    },
+    {
+      "index": 3,
+      "word": "em",
+      "startSec": 1.0125,
+      "endSec": 1.0875,
+      "startFrame": 30,
+      "endFrame": 33
+    },
+    {
+      "index": 4,
+      "word": "multiplicar",
+      "startSec": 1.1,
+      "endSec": 1.8,
+      "startFrame": 33,
+      "endFrame": 54
+    },
+    {
+      "index": 5,
+      "word": "patrimônio",
+      "startSec": 1.8125,
+      "endSec": 2.4375,
+      "startFrame": 54,
+      "endFrame": 73
+    },
+    {
+      "index": 6,
+      "word": "o",
+      "startSec": 2.7125,
+      "endSec": 2.8,
+      "startFrame": 81,
+      "endFrame": 84
+    },
+    {
+      "index": 7,
+      "word": "primeiro",
+      "startSec": 2.8125,
+      "endSec": 3.1625,
+      "startFrame": 84,
+      "endFrame": 95
+    },
+    {
+      "index": 8,
+      "word": "passo",
+      "startSec": 3.175,
+      "endSec": 3.5375,
+      "startFrame": 95,
+      "endFrame": 106
+    },
+    {
+      "index": 9,
+      "word": "é",
+      "startSec": 3.55,
+      "endSec": 3.5875,
+      "startFrame": 106,
+      "endFrame": 108
+    },
+    {
+      "index": 10,
+      "word": "estancar",
+      "startSec": 3.6,
+      "endSec": 4.1,
+      "startFrame": 108,
+      "endFrame": 123
+    },
+    {
+      "index": 11,
+      "word": "o",
+      "startSec": 4.1125,
+      "endSec": 4.15,
+      "startFrame": 123,
+      "endFrame": 125
+    },
+    {
+      "index": 12,
+      "word": "sangramento",
+      "startSec": 4.1625,
+      "endSec": 4.9375,
+      "startFrame": 125,
+      "endFrame": 148
+    },
+    {
+      "index": 13,
+      "word": "No",
+      "startSec": 5.8,
+      "endSec": 5.9625,
+      "startFrame": 174,
+      "endFrame": 179
+    },
+    {
+      "index": 14,
+      "word": "Brasil",
+      "startSec": 5.975,
+      "endSec": 6.4625,
+      "startFrame": 179,
+      "endFrame": 194
+    },
+    {
+      "index": 15,
+      "word": "deixar",
+      "startSec": 6.725,
+      "endSec": 7.1375,
+      "startFrame": 202,
+      "endFrame": 214
+    },
+    {
+      "index": 16,
+      "word": "dinheiro",
+      "startSec": 7.15,
+      "endSec": 7.5125,
+      "startFrame": 214,
+      "endFrame": 225
+    },
+    {
+      "index": 17,
+      "word": "parado",
+      "startSec": 7.525,
+      "endSec": 7.9375,
+      "startFrame": 226,
+      "endFrame": 238
+    },
+    {
+      "index": 18,
+      "word": "na",
+      "startSec": 7.95,
+      "endSec": 8.075,
+      "startFrame": 238,
+      "endFrame": 242
+    },
+    {
+      "index": 19,
+      "word": "conta",
+      "startSec": 8.0875,
+      "endSec": 8.4,
+      "startFrame": 243,
+      "endFrame": 252
+    },
+    {
+      "index": 20,
+      "word": "corrente",
+      "startSec": 8.4125,
+      "endSec": 8.8375,
+      "startFrame": 252,
+      "endFrame": 265
+    },
+    {
+      "index": 21,
+      "word": "ou",
+      "startSec": 8.85,
+      "endSec": 8.9,
+      "startFrame": 266,
+      "endFrame": 267
+    },
+    {
+      "index": 22,
+      "word": "na",
+      "startSec": 8.9125,
+      "endSec": 9.0375,
+      "startFrame": 267,
+      "endFrame": 271
+    },
+    {
+      "index": 23,
+      "word": "poupança",
+      "startSec": 9.05,
+      "endSec": 9.575,
+      "startFrame": 272,
+      "endFrame": 287
+    },
+    {
+      "index": 24,
+      "word": "é",
+      "startSec": 9.5875,
+      "endSec": 9.625,
+      "startFrame": 288,
+      "endFrame": 289
+    },
+    {
+      "index": 25,
+      "word": "aceitar",
+      "startSec": 9.6375,
+      "endSec": 10.075,
+      "startFrame": 289,
+      "endFrame": 302
+    },
+    {
+      "index": 26,
+      "word": "perder",
+      "startSec": 10.0875,
+      "endSec": 10.475,
+      "startFrame": 303,
+      "endFrame": 314
+    },
+    {
+      "index": 27,
+      "word": "dinheiro",
+      "startSec": 10.4875,
+      "endSec": 10.95,
+      "startFrame": 315,
+      "endFrame": 328
+    },
+    {
+      "index": 28,
+      "word": "todos",
+      "startSec": 10.9625,
+      "endSec": 11.3,
+      "startFrame": 329,
+      "endFrame": 339
+    },
+    {
+      "index": 29,
+      "word": "os",
+      "startSec": 11.3125,
+      "endSec": 11.425,
+      "startFrame": 339,
+      "endFrame": 343
+    },
+    {
+      "index": 30,
+      "word": "anos",
+      "startSec": 11.4375,
+      "endSec": 11.95,
+      "startFrame": 343,
+      "endFrame": 358
+    },
+    {
+      "index": 31,
+      "word": "O",
+      "startSec": 12.8125,
+      "endSec": 12.9375,
+      "startFrame": 384,
+      "endFrame": 388
+    },
+    {
+      "index": 32,
+      "word": "primeiro",
+      "startSec": 12.95,
+      "endSec": 13.3,
+      "startFrame": 388,
+      "endFrame": 399
+    },
+    {
+      "index": 33,
+      "word": "escudo",
+      "startSec": 13.3125,
+      "endSec": 13.65,
+      "startFrame": 399,
+      "endFrame": 410
+    },
+    {
+      "index": 34,
+      "word": "básico",
+      "startSec": 13.6625,
+      "endSec": 14.125,
+      "startFrame": 410,
+      "endFrame": 424
+    },
+    {
+      "index": 35,
+      "word": "que",
+      "startSec": 14.1375,
+      "endSec": 14.25,
+      "startFrame": 424,
+      "endFrame": 428
+    },
+    {
+      "index": 36,
+      "word": "qualquer",
+      "startSec": 14.2625,
+      "endSec": 14.65,
+      "startFrame": 428,
+      "endFrame": 440
+    },
+    {
+      "index": 37,
+      "word": "pessoa",
+      "startSec": 14.6625,
+      "endSec": 15.075,
+      "startFrame": 440,
+      "endFrame": 452
+    },
+    {
+      "index": 38,
+      "word": "precisa",
+      "startSec": 15.0875,
+      "endSec": 15.475,
+      "startFrame": 453,
+      "endFrame": 464
+    },
+    {
+      "index": 39,
+      "word": "montar",
+      "startSec": 15.4875,
+      "endSec": 15.925,
+      "startFrame": 465,
+      "endFrame": 478
+    },
+    {
+      "index": 40,
+      "word": "é",
+      "startSec": 15.9375,
+      "endSec": 16.0,
+      "startFrame": 478,
+      "endFrame": 480
+    },
+    {
+      "index": 41,
+      "word": "a",
+      "startSec": 16.0125,
+      "endSec": 16.025,
+      "startFrame": 480,
+      "endFrame": 481
+    },
+    {
+      "index": 42,
+      "word": "reserva",
+      "startSec": 16.0375,
+      "endSec": 16.55,
+      "startFrame": 481,
+      "endFrame": 496
+    },
+    {
+      "index": 43,
+      "word": "de",
+      "startSec": 16.5625,
+      "endSec": 16.6375,
+      "startFrame": 497,
+      "endFrame": 499
+    },
+    {
+      "index": 44,
+      "word": "emergência",
+      "startSec": 16.65,
+      "endSec": 17.2125,
+      "startFrame": 499,
+      "endFrame": 516
+    },
+    {
+      "index": 45,
+      "word": "em",
+      "startSec": 17.225,
+      "endSec": 17.275,
+      "startFrame": 517,
+      "endFrame": 518
+    },
+    {
+      "index": 46,
+      "word": "renda",
+      "startSec": 17.2875,
+      "endSec": 17.6125,
+      "startFrame": 519,
+      "endFrame": 528
+    },
+    {
+      "index": 47,
+      "word": "fixa",
+      "startSec": 17.625,
+      "endSec": 18.0375,
+      "startFrame": 529,
+      "endFrame": 541
+    },
+    {
+      "index": 48,
+      "word": "segura",
+      "startSec": 18.05,
+      "endSec": 18.5375,
+      "startFrame": 542,
+      "endFrame": 556
+    },
+    {
+      "index": 49,
+      "word": "com",
+      "startSec": 18.55,
+      "endSec": 18.7,
+      "startFrame": 556,
+      "endFrame": 561
+    },
+    {
+      "index": 50,
+      "word": "liquidez",
+      "startSec": 18.7125,
+      "endSec": 19.1625,
+      "startFrame": 561,
+      "endFrame": 575
+    },
+    {
+      "index": 51,
+      "word": "diária",
+      "startSec": 19.175,
+      "endSec": 19.575,
+      "startFrame": 575,
+      "endFrame": 587
+    },
+    {
+      "index": 52,
+      "word": "rendendo",
+      "startSec": 19.875,
+      "endSec": 20.3625,
+      "startFrame": 596,
+      "endFrame": 611
+    },
+    {
+      "index": 53,
+      "word": "pelo",
+      "startSec": 20.375,
+      "endSec": 20.6,
+      "startFrame": 611,
+      "endFrame": 618
+    },
+    {
+      "index": 54,
+      "word": "menos",
+      "startSec": 20.6125,
+      "endSec": 20.975,
+      "startFrame": 618,
+      "endFrame": 629
+    },
+    {
+      "index": 55,
+      "word": "cem",
+      "startSec": 20.9875,
+      "endSec": 21.225,
+      "startFrame": 630,
+      "endFrame": 637
+    },
+    {
+      "index": 56,
+      "word": "por",
+      "startSec": 21.2375,
+      "endSec": 21.4,
+      "startFrame": 637,
+      "endFrame": 642
+    },
+    {
+      "index": 57,
+      "word": "cento",
+      "startSec": 21.4125,
+      "endSec": 21.775,
+      "startFrame": 642,
+      "endFrame": 653
+    },
+    {
+      "index": 58,
+      "word": "do",
+      "startSec": 21.7875,
+      "endSec": 21.8875,
+      "startFrame": 654,
+      "endFrame": 657
+    },
+    {
+      "index": 59,
+      "word": "CDI",
+      "startSec": 21.9,
+      "endSec": 22.375,
+      "startFrame": 657,
+      "endFrame": 671
+    },
+    {
+      "index": 60,
+      "word": "E",
+      "startSec": 23.2375,
+      "endSec": 23.35,
+      "startFrame": 697,
+      "endFrame": 700
+    },
+    {
+      "index": 61,
+      "word": "para",
+      "startSec": 23.3625,
+      "endSec": 23.575,
+      "startFrame": 701,
+      "endFrame": 707
+    },
+    {
+      "index": 62,
+      "word": "o",
+      "startSec": 23.5875,
+      "endSec": 23.6125,
+      "startFrame": 708,
+      "endFrame": 709
+    },
+    {
+      "index": 63,
+      "word": "dinheiro",
+      "startSec": 23.625,
+      "endSec": 24.025,
+      "startFrame": 709,
+      "endFrame": 721
+    },
+    {
+      "index": 64,
+      "word": "de",
+      "startSec": 24.0375,
+      "endSec": 24.1375,
+      "startFrame": 721,
+      "endFrame": 724
+    },
+    {
+      "index": 65,
+      "word": "médio",
+      "startSec": 24.15,
+      "endSec": 24.5,
+      "startFrame": 724,
+      "endFrame": 735
+    },
+    {
+      "index": 66,
+      "word": "e",
+      "startSec": 24.5125,
+      "endSec": 24.525,
+      "startFrame": 735,
+      "endFrame": 736
+    },
+    {
+      "index": 67,
+      "word": "longo",
+      "startSec": 24.5375,
+      "endSec": 24.8375,
+      "startFrame": 736,
+      "endFrame": 745
+    },
+    {
+      "index": 68,
+      "word": "prazo",
+      "startSec": 24.85,
+      "endSec": 25.225,
+      "startFrame": 746,
+      "endFrame": 757
+    },
+    {
+      "index": 69,
+      "word": "que",
+      "startSec": 25.2375,
+      "endSec": 25.3375,
+      "startFrame": 757,
+      "endFrame": 760
+    },
+    {
+      "index": 70,
+      "word": "não",
+      "startSec": 25.35,
+      "endSec": 25.55,
+      "startFrame": 760,
+      "endFrame": 766
+    },
+    {
+      "index": 71,
+      "word": "pode",
+      "startSec": 25.5625,
+      "endSec": 25.8375,
+      "startFrame": 767,
+      "endFrame": 775
+    },
+    {
+      "index": 72,
+      "word": "correr",
+      "startSec": 25.85,
+      "endSec": 26.1875,
+      "startFrame": 776,
+      "endFrame": 786
+    },
+    {
+      "index": 73,
+      "word": "risco",
+      "startSec": 26.2,
+      "endSec": 26.625,
+      "startFrame": 786,
+      "endFrame": 799
+    },
+    {
+      "index": 74,
+      "word": "existem",
+      "startSec": 26.875,
+      "endSec": 27.3625,
+      "startFrame": 806,
+      "endFrame": 821
+    },
+    {
+      "index": 75,
+      "word": "títulos",
+      "startSec": 27.375,
+      "endSec": 27.75,
+      "startFrame": 821,
+      "endFrame": 832
+    },
+    {
+      "index": 76,
+      "word": "atrelados",
+      "startSec": 27.7625,
+      "endSec": 28.35,
+      "startFrame": 833,
+      "endFrame": 850
+    },
+    {
+      "index": 77,
+      "word": "à",
+      "startSec": 28.3625,
+      "endSec": 28.4875,
+      "startFrame": 851,
+      "endFrame": 855
+    },
+    {
+      "index": 78,
+      "word": "própria",
+      "startSec": 28.5,
+      "endSec": 28.8625,
+      "startFrame": 855,
+      "endFrame": 866
+    },
+    {
+      "index": 79,
+      "word": "inflação",
+      "startSec": 28.875,
+      "endSec": 29.45,
+      "startFrame": 866,
+      "endFrame": 884
+    },
+    {
+      "index": 80,
+      "word": "como",
+      "startSec": 29.75,
+      "endSec": 29.9875,
+      "startFrame": 892,
+      "endFrame": 900
+    },
+    {
+      "index": 81,
+      "word": "o",
+      "startSec": 30.0,
+      "endSec": 30.025,
+      "startFrame": 900,
+      "endFrame": 901
+    },
+    {
+      "index": 82,
+      "word": "Tesouro",
+      "startSec": 30.0375,
+      "endSec": 30.5125,
+      "startFrame": 901,
+      "endFrame": 915
+    },
+    {
+      "index": 83,
+      "word": "IPCA",
+      "startSec": 30.525,
+      "endSec": 30.9375,
+      "startFrame": 916,
+      "endFrame": 928
+    },
+    {
+      "index": 84,
+      "word": "mais",
+      "startSec": 30.95,
+      "endSec": 31.4125,
+      "startFrame": 928,
+      "endFrame": 942
+    },
+    {
+      "index": 85,
+      "word": "Você",
+      "startSec": 32.275,
+      "endSec": 32.6,
+      "startFrame": 968,
+      "endFrame": 978
+    },
+    {
+      "index": 86,
+      "word": "literalmente",
+      "startSec": 32.6125,
+      "endSec": 33.2125,
+      "startFrame": 978,
+      "endFrame": 996
+    },
+    {
+      "index": 87,
+      "word": "empresta",
+      "startSec": 33.225,
+      "endSec": 33.6875,
+      "startFrame": 997,
+      "endFrame": 1011
+    },
+    {
+      "index": 88,
+      "word": "para",
+      "startSec": 33.7,
+      "endSec": 33.8625,
+      "startFrame": 1011,
+      "endFrame": 1016
+    },
+    {
+      "index": 89,
+      "word": "o",
+      "startSec": 33.875,
+      "endSec": 33.8875,
+      "startFrame": 1016,
+      "endFrame": 1017
+    },
+    {
+      "index": 90,
+      "word": "maior",
+      "startSec": 33.9,
+      "endSec": 34.2125,
+      "startFrame": 1017,
+      "endFrame": 1026
+    },
+    {
+      "index": 91,
+      "word": "devedor",
+      "startSec": 34.225,
+      "endSec": 34.6375,
+      "startFrame": 1027,
+      "endFrame": 1039
+    },
+    {
+      "index": 92,
+      "word": "do",
+      "startSec": 34.65,
+      "endSec": 34.75,
+      "startFrame": 1040,
+      "endFrame": 1042
+    },
+    {
+      "index": 93,
+      "word": "país",
+      "startSec": 34.7625,
+      "endSec": 35.2,
+      "startFrame": 1043,
+      "endFrame": 1056
+    },
+    {
+      "index": 94,
+      "word": "o",
+      "startSec": 35.5125,
+      "endSec": 35.5625,
+      "startFrame": 1065,
+      "endFrame": 1067
+    },
+    {
+      "index": 95,
+      "word": "governo",
+      "startSec": 35.575,
+      "endSec": 36.125,
+      "startFrame": 1067,
+      "endFrame": 1084
+    },
+    {
+      "index": 96,
+      "word": "exigindo",
+      "startSec": 36.3875,
+      "endSec": 36.8875,
+      "startFrame": 1092,
+      "endFrame": 1107
+    },
+    {
+      "index": 97,
+      "word": "que",
+      "startSec": 36.9,
+      "endSec": 37.0,
+      "startFrame": 1107,
+      "endFrame": 1110
+    },
+    {
+      "index": 98,
+      "word": "ele",
+      "startSec": 37.0125,
+      "endSec": 37.125,
+      "startFrame": 1110,
+      "endFrame": 1114
+    },
+    {
+      "index": 99,
+      "word": "te",
+      "startSec": 37.1375,
+      "endSec": 37.2375,
+      "startFrame": 1114,
+      "endFrame": 1117
+    },
+    {
+      "index": 100,
+      "word": "devolva",
+      "startSec": 37.25,
+      "endSec": 37.6375,
+      "startFrame": 1118,
+      "endFrame": 1129
+    },
+    {
+      "index": 101,
+      "word": "a",
+      "startSec": 37.65,
+      "endSec": 37.6625,
+      "startFrame": 1130,
+      "endFrame": 1131
+    },
+    {
+      "index": 102,
+      "word": "inflação",
+      "startSec": 37.675,
+      "endSec": 38.2125,
+      "startFrame": 1130,
+      "endFrame": 1146
+    },
+    {
+      "index": 103,
+      "word": "inteira",
+      "startSec": 38.225,
+      "endSec": 38.6125,
+      "startFrame": 1147,
+      "endFrame": 1158
+    },
+    {
+      "index": 104,
+      "word": "mais",
+      "startSec": 38.625,
+      "endSec": 38.85,
+      "startFrame": 1159,
+      "endFrame": 1166
+    },
+    {
+      "index": 105,
+      "word": "um",
+      "startSec": 38.8625,
+      "endSec": 39.0625,
+      "startFrame": 1166,
+      "endFrame": 1172
+    },
+    {
+      "index": 106,
+      "word": "juro",
+      "startSec": 39.075,
+      "endSec": 39.3875,
+      "startFrame": 1172,
+      "endFrame": 1182
+    },
+    {
+      "index": 107,
+      "word": "real",
+      "startSec": 39.4,
+      "endSec": 39.7375,
+      "startFrame": 1182,
+      "endFrame": 1192
+    },
+    {
+      "index": 108,
+      "word": "por",
+      "startSec": 39.75,
+      "endSec": 39.9125,
+      "startFrame": 1192,
+      "endFrame": 1197
+    },
+    {
+      "index": 109,
+      "word": "cima",
+      "startSec": 39.925,
+      "endSec": 40.3125,
+      "startFrame": 1198,
+      "endFrame": 1209
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 4.1,
+      "startFrame": 3,
+      "endFrame": 123,
+      "text": "Antes de pensar em multiplicar patrimônio o primeiro passo é estancar",
+      "words": [
+        {
+          "index": 0,
+          "word": "Antes",
+          "startSec": 0.1,
+          "endSec": 0.4625,
+          "startFrame": 3,
+          "endFrame": 14
+        },
+        {
+          "index": 1,
+          "word": "de",
+          "startSec": 0.475,
+          "endSec": 0.5625,
+          "startFrame": 14,
+          "endFrame": 17
+        },
+        {
+          "index": 2,
+          "word": "pensar",
+          "startSec": 0.575,
+          "endSec": 1.0,
+          "startFrame": 17,
+          "endFrame": 30
+        },
+        {
+          "index": 3,
+          "word": "em",
+          "startSec": 1.0125,
+          "endSec": 1.0875,
+          "startFrame": 30,
+          "endFrame": 33
+        },
+        {
+          "index": 4,
+          "word": "multiplicar",
+          "startSec": 1.1,
+          "endSec": 1.8,
+          "startFrame": 33,
+          "endFrame": 54
+        },
+        {
+          "index": 5,
+          "word": "patrimônio",
+          "startSec": 1.8125,
+          "endSec": 2.4375,
+          "startFrame": 54,
+          "endFrame": 73
+        },
+        {
+          "index": 6,
+          "word": "o",
+          "startSec": 2.7125,
+          "endSec": 2.8,
+          "startFrame": 81,
+          "endFrame": 84
+        },
+        {
+          "index": 7,
+          "word": "primeiro",
+          "startSec": 2.8125,
+          "endSec": 3.1625,
+          "startFrame": 84,
+          "endFrame": 95
+        },
+        {
+          "index": 8,
+          "word": "passo",
+          "startSec": 3.175,
+          "endSec": 3.5375,
+          "startFrame": 95,
+          "endFrame": 106
+        },
+        {
+          "index": 9,
+          "word": "é",
+          "startSec": 3.55,
+          "endSec": 3.5875,
+          "startFrame": 106,
+          "endFrame": 108
+        },
+        {
+          "index": 10,
+          "word": "estancar",
+          "startSec": 3.6,
+          "endSec": 4.1,
+          "startFrame": 108,
+          "endFrame": 123
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.1125,
+      "endSec": 4.9375,
+      "startFrame": 123,
+      "endFrame": 148,
+      "text": "o sangramento",
+      "words": [
+        {
+          "index": 11,
+          "word": "o",
+          "startSec": 4.1125,
+          "endSec": 4.15,
+          "startFrame": 123,
+          "endFrame": 125
+        },
+        {
+          "index": 12,
+          "word": "sangramento",
+          "startSec": 4.1625,
+          "endSec": 4.9375,
+          "startFrame": 125,
+          "endFrame": 148
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 5.8,
+      "endSec": 9.575,
+      "startFrame": 174,
+      "endFrame": 287,
+      "text": "No Brasil deixar dinheiro parado na conta corrente ou na poupança",
+      "words": [
+        {
+          "index": 13,
+          "word": "No",
+          "startSec": 5.8,
+          "endSec": 5.9625,
+          "startFrame": 174,
+          "endFrame": 179
+        },
+        {
+          "index": 14,
+          "word": "Brasil",
+          "startSec": 5.975,
+          "endSec": 6.4625,
+          "startFrame": 179,
+          "endFrame": 194
+        },
+        {
+          "index": 15,
+          "word": "deixar",
+          "startSec": 6.725,
+          "endSec": 7.1375,
+          "startFrame": 202,
+          "endFrame": 214
+        },
+        {
+          "index": 16,
+          "word": "dinheiro",
+          "startSec": 7.15,
+          "endSec": 7.5125,
+          "startFrame": 214,
+          "endFrame": 225
+        },
+        {
+          "index": 17,
+          "word": "parado",
+          "startSec": 7.525,
+          "endSec": 7.9375,
+          "startFrame": 226,
+          "endFrame": 238
+        },
+        {
+          "index": 18,
+          "word": "na",
+          "startSec": 7.95,
+          "endSec": 8.075,
+          "startFrame": 238,
+          "endFrame": 242
+        },
+        {
+          "index": 19,
+          "word": "conta",
+          "startSec": 8.0875,
+          "endSec": 8.4,
+          "startFrame": 243,
+          "endFrame": 252
+        },
+        {
+          "index": 20,
+          "word": "corrente",
+          "startSec": 8.4125,
+          "endSec": 8.8375,
+          "startFrame": 252,
+          "endFrame": 265
+        },
+        {
+          "index": 21,
+          "word": "ou",
+          "startSec": 8.85,
+          "endSec": 8.9,
+          "startFrame": 266,
+          "endFrame": 267
+        },
+        {
+          "index": 22,
+          "word": "na",
+          "startSec": 8.9125,
+          "endSec": 9.0375,
+          "startFrame": 267,
+          "endFrame": 271
+        },
+        {
+          "index": 23,
+          "word": "poupança",
+          "startSec": 9.05,
+          "endSec": 9.575,
+          "startFrame": 272,
+          "endFrame": 287
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 9.5875,
+      "endSec": 11.95,
+      "startFrame": 288,
+      "endFrame": 358,
+      "text": "é aceitar perder dinheiro todos os anos",
+      "words": [
+        {
+          "index": 24,
+          "word": "é",
+          "startSec": 9.5875,
+          "endSec": 9.625,
+          "startFrame": 288,
+          "endFrame": 289
+        },
+        {
+          "index": 25,
+          "word": "aceitar",
+          "startSec": 9.6375,
+          "endSec": 10.075,
+          "startFrame": 289,
+          "endFrame": 302
+        },
+        {
+          "index": 26,
+          "word": "perder",
+          "startSec": 10.0875,
+          "endSec": 10.475,
+          "startFrame": 303,
+          "endFrame": 314
+        },
+        {
+          "index": 27,
+          "word": "dinheiro",
+          "startSec": 10.4875,
+          "endSec": 10.95,
+          "startFrame": 315,
+          "endFrame": 328
+        },
+        {
+          "index": 28,
+          "word": "todos",
+          "startSec": 10.9625,
+          "endSec": 11.3,
+          "startFrame": 329,
+          "endFrame": 339
+        },
+        {
+          "index": 29,
+          "word": "os",
+          "startSec": 11.3125,
+          "endSec": 11.425,
+          "startFrame": 339,
+          "endFrame": 343
+        },
+        {
+          "index": 30,
+          "word": "anos",
+          "startSec": 11.4375,
+          "endSec": 11.95,
+          "startFrame": 343,
+          "endFrame": 358
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.8125,
+      "endSec": 16.025,
+      "startFrame": 384,
+      "endFrame": 481,
+      "text": "O primeiro escudo básico que qualquer pessoa precisa montar é a",
+      "words": [
+        {
+          "index": 31,
+          "word": "O",
+          "startSec": 12.8125,
+          "endSec": 12.9375,
+          "startFrame": 384,
+          "endFrame": 388
+        },
+        {
+          "index": 32,
+          "word": "primeiro",
+          "startSec": 12.95,
+          "endSec": 13.3,
+          "startFrame": 388,
+          "endFrame": 399
+        },
+        {
+          "index": 33,
+          "word": "escudo",
+          "startSec": 13.3125,
+          "endSec": 13.65,
+          "startFrame": 399,
+          "endFrame": 410
+        },
+        {
+          "index": 34,
+          "word": "básico",
+          "startSec": 13.6625,
+          "endSec": 14.125,
+          "startFrame": 410,
+          "endFrame": 424
+        },
+        {
+          "index": 35,
+          "word": "que",
+          "startSec": 14.1375,
+          "endSec": 14.25,
+          "startFrame": 424,
+          "endFrame": 428
+        },
+        {
+          "index": 36,
+          "word": "qualquer",
+          "startSec": 14.2625,
+          "endSec": 14.65,
+          "startFrame": 428,
+          "endFrame": 440
+        },
+        {
+          "index": 37,
+          "word": "pessoa",
+          "startSec": 14.6625,
+          "endSec": 15.075,
+          "startFrame": 440,
+          "endFrame": 452
+        },
+        {
+          "index": 38,
+          "word": "precisa",
+          "startSec": 15.0875,
+          "endSec": 15.475,
+          "startFrame": 453,
+          "endFrame": 464
+        },
+        {
+          "index": 39,
+          "word": "montar",
+          "startSec": 15.4875,
+          "endSec": 15.925,
+          "startFrame": 465,
+          "endFrame": 478
+        },
+        {
+          "index": 40,
+          "word": "é",
+          "startSec": 15.9375,
+          "endSec": 16.0,
+          "startFrame": 478,
+          "endFrame": 480
+        },
+        {
+          "index": 41,
+          "word": "a",
+          "startSec": 16.0125,
+          "endSec": 16.025,
+          "startFrame": 480,
+          "endFrame": 481
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 16.0375,
+      "endSec": 20.3625,
+      "startFrame": 481,
+      "endFrame": 611,
+      "text": "reserva de emergência em renda fixa segura com liquidez diária rendendo",
+      "words": [
+        {
+          "index": 42,
+          "word": "reserva",
+          "startSec": 16.0375,
+          "endSec": 16.55,
+          "startFrame": 481,
+          "endFrame": 496
+        },
+        {
+          "index": 43,
+          "word": "de",
+          "startSec": 16.5625,
+          "endSec": 16.6375,
+          "startFrame": 497,
+          "endFrame": 499
+        },
+        {
+          "index": 44,
+          "word": "emergência",
+          "startSec": 16.65,
+          "endSec": 17.2125,
+          "startFrame": 499,
+          "endFrame": 516
+        },
+        {
+          "index": 45,
+          "word": "em",
+          "startSec": 17.225,
+          "endSec": 17.275,
+          "startFrame": 517,
+          "endFrame": 518
+        },
+        {
+          "index": 46,
+          "word": "renda",
+          "startSec": 17.2875,
+          "endSec": 17.6125,
+          "startFrame": 519,
+          "endFrame": 528
+        },
+        {
+          "index": 47,
+          "word": "fixa",
+          "startSec": 17.625,
+          "endSec": 18.0375,
+          "startFrame": 529,
+          "endFrame": 541
+        },
+        {
+          "index": 48,
+          "word": "segura",
+          "startSec": 18.05,
+          "endSec": 18.5375,
+          "startFrame": 542,
+          "endFrame": 556
+        },
+        {
+          "index": 49,
+          "word": "com",
+          "startSec": 18.55,
+          "endSec": 18.7,
+          "startFrame": 556,
+          "endFrame": 561
+        },
+        {
+          "index": 50,
+          "word": "liquidez",
+          "startSec": 18.7125,
+          "endSec": 19.1625,
+          "startFrame": 561,
+          "endFrame": 575
+        },
+        {
+          "index": 51,
+          "word": "diária",
+          "startSec": 19.175,
+          "endSec": 19.575,
+          "startFrame": 575,
+          "endFrame": 587
+        },
+        {
+          "index": 52,
+          "word": "rendendo",
+          "startSec": 19.875,
+          "endSec": 20.3625,
+          "startFrame": 596,
+          "endFrame": 611
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 20.375,
+      "endSec": 22.375,
+      "startFrame": 611,
+      "endFrame": 671,
+      "text": "pelo menos cem por cento do CDI",
+      "words": [
+        {
+          "index": 53,
+          "word": "pelo",
+          "startSec": 20.375,
+          "endSec": 20.6,
+          "startFrame": 611,
+          "endFrame": 618
+        },
+        {
+          "index": 54,
+          "word": "menos",
+          "startSec": 20.6125,
+          "endSec": 20.975,
+          "startFrame": 618,
+          "endFrame": 629
+        },
+        {
+          "index": 55,
+          "word": "cem",
+          "startSec": 20.9875,
+          "endSec": 21.225,
+          "startFrame": 630,
+          "endFrame": 637
+        },
+        {
+          "index": 56,
+          "word": "por",
+          "startSec": 21.2375,
+          "endSec": 21.4,
+          "startFrame": 637,
+          "endFrame": 642
+        },
+        {
+          "index": 57,
+          "word": "cento",
+          "startSec": 21.4125,
+          "endSec": 21.775,
+          "startFrame": 642,
+          "endFrame": 653
+        },
+        {
+          "index": 58,
+          "word": "do",
+          "startSec": 21.7875,
+          "endSec": 21.8875,
+          "startFrame": 654,
+          "endFrame": 657
+        },
+        {
+          "index": 59,
+          "word": "CDI",
+          "startSec": 21.9,
+          "endSec": 22.375,
+          "startFrame": 657,
+          "endFrame": 671
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 23.2375,
+      "endSec": 25.55,
+      "startFrame": 697,
+      "endFrame": 766,
+      "text": "E para o dinheiro de médio e longo prazo que não",
+      "words": [
+        {
+          "index": 60,
+          "word": "E",
+          "startSec": 23.2375,
+          "endSec": 23.35,
+          "startFrame": 697,
+          "endFrame": 700
+        },
+        {
+          "index": 61,
+          "word": "para",
+          "startSec": 23.3625,
+          "endSec": 23.575,
+          "startFrame": 701,
+          "endFrame": 707
+        },
+        {
+          "index": 62,
+          "word": "o",
+          "startSec": 23.5875,
+          "endSec": 23.6125,
+          "startFrame": 708,
+          "endFrame": 709
+        },
+        {
+          "index": 63,
+          "word": "dinheiro",
+          "startSec": 23.625,
+          "endSec": 24.025,
+          "startFrame": 709,
+          "endFrame": 721
+        },
+        {
+          "index": 64,
+          "word": "de",
+          "startSec": 24.0375,
+          "endSec": 24.1375,
+          "startFrame": 721,
+          "endFrame": 724
+        },
+        {
+          "index": 65,
+          "word": "médio",
+          "startSec": 24.15,
+          "endSec": 24.5,
+          "startFrame": 724,
+          "endFrame": 735
+        },
+        {
+          "index": 66,
+          "word": "e",
+          "startSec": 24.5125,
+          "endSec": 24.525,
+          "startFrame": 735,
+          "endFrame": 736
+        },
+        {
+          "index": 67,
+          "word": "longo",
+          "startSec": 24.5375,
+          "endSec": 24.8375,
+          "startFrame": 736,
+          "endFrame": 745
+        },
+        {
+          "index": 68,
+          "word": "prazo",
+          "startSec": 24.85,
+          "endSec": 25.225,
+          "startFrame": 746,
+          "endFrame": 757
+        },
+        {
+          "index": 69,
+          "word": "que",
+          "startSec": 25.2375,
+          "endSec": 25.3375,
+          "startFrame": 757,
+          "endFrame": 760
+        },
+        {
+          "index": 70,
+          "word": "não",
+          "startSec": 25.35,
+          "endSec": 25.55,
+          "startFrame": 760,
+          "endFrame": 766
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.5625,
+      "endSec": 30.025,
+      "startFrame": 767,
+      "endFrame": 901,
+      "text": "pode correr risco existem títulos atrelados à própria inflação como o",
+      "words": [
+        {
+          "index": 71,
+          "word": "pode",
+          "startSec": 25.5625,
+          "endSec": 25.8375,
+          "startFrame": 767,
+          "endFrame": 775
+        },
+        {
+          "index": 72,
+          "word": "correr",
+          "startSec": 25.85,
+          "endSec": 26.1875,
+          "startFrame": 776,
+          "endFrame": 786
+        },
+        {
+          "index": 73,
+          "word": "risco",
+          "startSec": 26.2,
+          "endSec": 26.625,
+          "startFrame": 786,
+          "endFrame": 799
+        },
+        {
+          "index": 74,
+          "word": "existem",
+          "startSec": 26.875,
+          "endSec": 27.3625,
+          "startFrame": 806,
+          "endFrame": 821
+        },
+        {
+          "index": 75,
+          "word": "títulos",
+          "startSec": 27.375,
+          "endSec": 27.75,
+          "startFrame": 821,
+          "endFrame": 832
+        },
+        {
+          "index": 76,
+          "word": "atrelados",
+          "startSec": 27.7625,
+          "endSec": 28.35,
+          "startFrame": 833,
+          "endFrame": 850
+        },
+        {
+          "index": 77,
+          "word": "à",
+          "startSec": 28.3625,
+          "endSec": 28.4875,
+          "startFrame": 851,
+          "endFrame": 855
+        },
+        {
+          "index": 78,
+          "word": "própria",
+          "startSec": 28.5,
+          "endSec": 28.8625,
+          "startFrame": 855,
+          "endFrame": 866
+        },
+        {
+          "index": 79,
+          "word": "inflação",
+          "startSec": 28.875,
+          "endSec": 29.45,
+          "startFrame": 866,
+          "endFrame": 884
+        },
+        {
+          "index": 80,
+          "word": "como",
+          "startSec": 29.75,
+          "endSec": 29.9875,
+          "startFrame": 892,
+          "endFrame": 900
+        },
+        {
+          "index": 81,
+          "word": "o",
+          "startSec": 30.0,
+          "endSec": 30.025,
+          "startFrame": 900,
+          "endFrame": 901
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 30.0375,
+      "endSec": 31.4125,
+      "startFrame": 901,
+      "endFrame": 942,
+      "text": "Tesouro IPCA mais",
+      "words": [
+        {
+          "index": 82,
+          "word": "Tesouro",
+          "startSec": 30.0375,
+          "endSec": 30.5125,
+          "startFrame": 901,
+          "endFrame": 915
+        },
+        {
+          "index": 83,
+          "word": "IPCA",
+          "startSec": 30.525,
+          "endSec": 30.9375,
+          "startFrame": 916,
+          "endFrame": 928
+        },
+        {
+          "index": 84,
+          "word": "mais",
+          "startSec": 30.95,
+          "endSec": 31.4125,
+          "startFrame": 928,
+          "endFrame": 942
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 32.275,
+      "endSec": 36.125,
+      "startFrame": 968,
+      "endFrame": 1084,
+      "text": "Você literalmente empresta para o maior devedor do país o governo",
+      "words": [
+        {
+          "index": 85,
+          "word": "Você",
+          "startSec": 32.275,
+          "endSec": 32.6,
+          "startFrame": 968,
+          "endFrame": 978
+        },
+        {
+          "index": 86,
+          "word": "literalmente",
+          "startSec": 32.6125,
+          "endSec": 33.2125,
+          "startFrame": 978,
+          "endFrame": 996
+        },
+        {
+          "index": 87,
+          "word": "empresta",
+          "startSec": 33.225,
+          "endSec": 33.6875,
+          "startFrame": 997,
+          "endFrame": 1011
+        },
+        {
+          "index": 88,
+          "word": "para",
+          "startSec": 33.7,
+          "endSec": 33.8625,
+          "startFrame": 1011,
+          "endFrame": 1016
+        },
+        {
+          "index": 89,
+          "word": "o",
+          "startSec": 33.875,
+          "endSec": 33.8875,
+          "startFrame": 1016,
+          "endFrame": 1017
+        },
+        {
+          "index": 90,
+          "word": "maior",
+          "startSec": 33.9,
+          "endSec": 34.2125,
+          "startFrame": 1017,
+          "endFrame": 1026
+        },
+        {
+          "index": 91,
+          "word": "devedor",
+          "startSec": 34.225,
+          "endSec": 34.6375,
+          "startFrame": 1027,
+          "endFrame": 1039
+        },
+        {
+          "index": 92,
+          "word": "do",
+          "startSec": 34.65,
+          "endSec": 34.75,
+          "startFrame": 1040,
+          "endFrame": 1042
+        },
+        {
+          "index": 93,
+          "word": "país",
+          "startSec": 34.7625,
+          "endSec": 35.2,
+          "startFrame": 1043,
+          "endFrame": 1056
+        },
+        {
+          "index": 94,
+          "word": "o",
+          "startSec": 35.5125,
+          "endSec": 35.5625,
+          "startFrame": 1065,
+          "endFrame": 1067
+        },
+        {
+          "index": 95,
+          "word": "governo",
+          "startSec": 35.575,
+          "endSec": 36.125,
+          "startFrame": 1067,
+          "endFrame": 1084
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 36.3875,
+      "endSec": 39.3875,
+      "startFrame": 1092,
+      "endFrame": 1182,
+      "text": "exigindo que ele te devolva a inflação inteira mais um juro",
+      "words": [
+        {
+          "index": 96,
+          "word": "exigindo",
+          "startSec": 36.3875,
+          "endSec": 36.8875,
+          "startFrame": 1092,
+          "endFrame": 1107
+        },
+        {
+          "index": 97,
+          "word": "que",
+          "startSec": 36.9,
+          "endSec": 37.0,
+          "startFrame": 1107,
+          "endFrame": 1110
+        },
+        {
+          "index": 98,
+          "word": "ele",
+          "startSec": 37.0125,
+          "endSec": 37.125,
+          "startFrame": 1110,
+          "endFrame": 1114
+        },
+        {
+          "index": 99,
+          "word": "te",
+          "startSec": 37.1375,
+          "endSec": 37.2375,
+          "startFrame": 1114,
+          "endFrame": 1117
+        },
+        {
+          "index": 100,
+          "word": "devolva",
+          "startSec": 37.25,
+          "endSec": 37.6375,
+          "startFrame": 1118,
+          "endFrame": 1129
+        },
+        {
+          "index": 101,
+          "word": "a",
+          "startSec": 37.65,
+          "endSec": 37.6625,
+          "startFrame": 1130,
+          "endFrame": 1131
+        },
+        {
+          "index": 102,
+          "word": "inflação",
+          "startSec": 37.675,
+          "endSec": 38.2125,
+          "startFrame": 1130,
+          "endFrame": 1146
+        },
+        {
+          "index": 103,
+          "word": "inteira",
+          "startSec": 38.225,
+          "endSec": 38.6125,
+          "startFrame": 1147,
+          "endFrame": 1158
+        },
+        {
+          "index": 104,
+          "word": "mais",
+          "startSec": 38.625,
+          "endSec": 38.85,
+          "startFrame": 1159,
+          "endFrame": 1166
+        },
+        {
+          "index": 105,
+          "word": "um",
+          "startSec": 38.8625,
+          "endSec": 39.0625,
+          "startFrame": 1166,
+          "endFrame": 1172
+        },
+        {
+          "index": 106,
+          "word": "juro",
+          "startSec": 39.075,
+          "endSec": 39.3875,
+          "startFrame": 1172,
+          "endFrame": 1182
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 39.4,
+      "endSec": 40.3125,
+      "startFrame": 1182,
+      "endFrame": 1209,
+      "text": "real por cima",
+      "words": [
+        {
+          "index": 107,
+          "word": "real",
+          "startSec": 39.4,
+          "endSec": 39.7375,
+          "startFrame": 1182,
+          "endFrame": 1192
+        },
+        {
+          "index": 108,
+          "word": "por",
+          "startSec": 39.75,
+          "endSec": 39.9125,
+          "startFrame": 1192,
+          "endFrame": 1197
+        },
+        {
+          "index": 109,
+          "word": "cima",
+          "startSec": 39.925,
+          "endSec": 40.3125,
+          "startFrame": 1198,
+          "endFrame": 1209
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

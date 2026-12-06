@@ -1,0 +1,2156 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe09",
+  "slug": "clipe09",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe09.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 44.736,
+  "durationSeconds": 45.386,
+  "durationInFrames": 1362,
+  "text": "Só que existe um risco que quase todo brasileiro ignora: o risco de deixar cem por cento do seu patrimônio preso em uma única moeda fraca. Historicamente, o real perdeu muito mais valor do que o dólar. Por isso, o terceiro pilar é a proteção global e a escassez absoluta. Parte do patrimônio de quem pensa no longo prazo fica exposta a moedas fortes, como o dólar e empresas globais. Outra pequena fatia vai para reservas de valor escassas que nenhum governo consegue imprimir do nada — historicamente o ouro, e na era digital o Bitcoin, que tem um limite matemático rígido de vinte e um milhões de unidades. Você não precisa apostar tudo em um só lugar; você precisa não depender de um único governo.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Só",
+      "startSec": 0.1,
+      "endSec": 0.4,
+      "startFrame": 3,
+      "endFrame": 12
+    },
+    {
+      "index": 1,
+      "word": "que",
+      "startSec": 0.4125,
+      "endSec": 0.5125,
+      "startFrame": 12,
+      "endFrame": 15
+    },
+    {
+      "index": 2,
+      "word": "existe",
+      "startSec": 0.525,
+      "endSec": 0.9125,
+      "startFrame": 16,
+      "endFrame": 27
+    },
+    {
+      "index": 3,
+      "word": "um",
+      "startSec": 0.925,
+      "endSec": 1.0,
+      "startFrame": 28,
+      "endFrame": 30
+    },
+    {
+      "index": 4,
+      "word": "risco",
+      "startSec": 1.0125,
+      "endSec": 1.3875,
+      "startFrame": 30,
+      "endFrame": 42
+    },
+    {
+      "index": 5,
+      "word": "que",
+      "startSec": 1.4,
+      "endSec": 1.5375,
+      "startFrame": 42,
+      "endFrame": 46
+    },
+    {
+      "index": 6,
+      "word": "quase",
+      "startSec": 1.55,
+      "endSec": 1.9625,
+      "startFrame": 46,
+      "endFrame": 59
+    },
+    {
+      "index": 7,
+      "word": "todo",
+      "startSec": 1.975,
+      "endSec": 2.2625,
+      "startFrame": 59,
+      "endFrame": 68
+    },
+    {
+      "index": 8,
+      "word": "brasileiro",
+      "startSec": 2.275,
+      "endSec": 2.75,
+      "startFrame": 68,
+      "endFrame": 82
+    },
+    {
+      "index": 9,
+      "word": "ignora",
+      "startSec": 2.7625,
+      "endSec": 3.2,
+      "startFrame": 83,
+      "endFrame": 96
+    },
+    {
+      "index": 10,
+      "word": "o",
+      "startSec": 3.5625,
+      "endSec": 3.6625,
+      "startFrame": 107,
+      "endFrame": 110
+    },
+    {
+      "index": 11,
+      "word": "risco",
+      "startSec": 3.675,
+      "endSec": 4.0625,
+      "startFrame": 110,
+      "endFrame": 122
+    },
+    {
+      "index": 12,
+      "word": "de",
+      "startSec": 4.075,
+      "endSec": 4.15,
+      "startFrame": 122,
+      "endFrame": 125
+    },
+    {
+      "index": 13,
+      "word": "deixar",
+      "startSec": 4.1625,
+      "endSec": 4.5125,
+      "startFrame": 125,
+      "endFrame": 135
+    },
+    {
+      "index": 14,
+      "word": "cem",
+      "startSec": 4.525,
+      "endSec": 4.7625,
+      "startFrame": 136,
+      "endFrame": 143
+    },
+    {
+      "index": 15,
+      "word": "por",
+      "startSec": 4.775,
+      "endSec": 4.9375,
+      "startFrame": 143,
+      "endFrame": 148
+    },
+    {
+      "index": 16,
+      "word": "cento",
+      "startSec": 4.95,
+      "endSec": 5.275,
+      "startFrame": 148,
+      "endFrame": 158
+    },
+    {
+      "index": 17,
+      "word": "do",
+      "startSec": 5.2875,
+      "endSec": 5.375,
+      "startFrame": 159,
+      "endFrame": 161
+    },
+    {
+      "index": 18,
+      "word": "seu",
+      "startSec": 5.3875,
+      "endSec": 5.5375,
+      "startFrame": 162,
+      "endFrame": 166
+    },
+    {
+      "index": 19,
+      "word": "patrimônio",
+      "startSec": 5.55,
+      "endSec": 6.1,
+      "startFrame": 166,
+      "endFrame": 183
+    },
+    {
+      "index": 20,
+      "word": "preso",
+      "startSec": 6.1125,
+      "endSec": 6.4625,
+      "startFrame": 183,
+      "endFrame": 194
+    },
+    {
+      "index": 21,
+      "word": "em",
+      "startSec": 6.475,
+      "endSec": 6.5375,
+      "startFrame": 194,
+      "endFrame": 196
+    },
+    {
+      "index": 22,
+      "word": "uma",
+      "startSec": 6.55,
+      "endSec": 6.75,
+      "startFrame": 196,
+      "endFrame": 202
+    },
+    {
+      "index": 23,
+      "word": "única",
+      "startSec": 6.7625,
+      "endSec": 7.1125,
+      "startFrame": 203,
+      "endFrame": 213
+    },
+    {
+      "index": 24,
+      "word": "moeda",
+      "startSec": 7.125,
+      "endSec": 7.5125,
+      "startFrame": 214,
+      "endFrame": 225
+    },
+    {
+      "index": 25,
+      "word": "fraca",
+      "startSec": 7.525,
+      "endSec": 7.9375,
+      "startFrame": 226,
+      "endFrame": 238
+    },
+    {
+      "index": 26,
+      "word": "Historicamente",
+      "startSec": 8.8,
+      "endSec": 9.7125,
+      "startFrame": 264,
+      "endFrame": 291
+    },
+    {
+      "index": 27,
+      "word": "o",
+      "startSec": 9.9375,
+      "endSec": 10.0,
+      "startFrame": 298,
+      "endFrame": 300
+    },
+    {
+      "index": 28,
+      "word": "real",
+      "startSec": 10.0125,
+      "endSec": 10.325,
+      "startFrame": 300,
+      "endFrame": 310
+    },
+    {
+      "index": 29,
+      "word": "perdeu",
+      "startSec": 10.3375,
+      "endSec": 10.7125,
+      "startFrame": 310,
+      "endFrame": 321
+    },
+    {
+      "index": 30,
+      "word": "muito",
+      "startSec": 10.725,
+      "endSec": 11.1375,
+      "startFrame": 322,
+      "endFrame": 334
+    },
+    {
+      "index": 31,
+      "word": "mais",
+      "startSec": 11.15,
+      "endSec": 11.35,
+      "startFrame": 334,
+      "endFrame": 340
+    },
+    {
+      "index": 32,
+      "word": "valor",
+      "startSec": 11.3625,
+      "endSec": 11.7625,
+      "startFrame": 341,
+      "endFrame": 353
+    },
+    {
+      "index": 33,
+      "word": "do",
+      "startSec": 11.775,
+      "endSec": 11.9,
+      "startFrame": 353,
+      "endFrame": 357
+    },
+    {
+      "index": 34,
+      "word": "que",
+      "startSec": 11.9125,
+      "endSec": 12.025,
+      "startFrame": 357,
+      "endFrame": 361
+    },
+    {
+      "index": 35,
+      "word": "o",
+      "startSec": 12.0375,
+      "endSec": 12.1,
+      "startFrame": 361,
+      "endFrame": 363
+    },
+    {
+      "index": 36,
+      "word": "dólar",
+      "startSec": 12.1125,
+      "endSec": 12.4625,
+      "startFrame": 363,
+      "endFrame": 374
+    },
+    {
+      "index": 37,
+      "word": "Por",
+      "startSec": 13.325,
+      "endSec": 13.525,
+      "startFrame": 400,
+      "endFrame": 406
+    },
+    {
+      "index": 38,
+      "word": "isso",
+      "startSec": 13.5375,
+      "endSec": 13.8625,
+      "startFrame": 406,
+      "endFrame": 416
+    },
+    {
+      "index": 39,
+      "word": "o",
+      "startSec": 14.1375,
+      "endSec": 14.225,
+      "startFrame": 424,
+      "endFrame": 427
+    },
+    {
+      "index": 40,
+      "word": "terceiro",
+      "startSec": 14.2375,
+      "endSec": 14.725,
+      "startFrame": 427,
+      "endFrame": 442
+    },
+    {
+      "index": 41,
+      "word": "pilar",
+      "startSec": 14.7375,
+      "endSec": 15.0875,
+      "startFrame": 442,
+      "endFrame": 453
+    },
+    {
+      "index": 42,
+      "word": "é",
+      "startSec": 15.1,
+      "endSec": 15.1625,
+      "startFrame": 453,
+      "endFrame": 455
+    },
+    {
+      "index": 43,
+      "word": "a",
+      "startSec": 15.175,
+      "endSec": 15.225,
+      "startFrame": 455,
+      "endFrame": 457
+    },
+    {
+      "index": 44,
+      "word": "proteção",
+      "startSec": 15.2375,
+      "endSec": 15.7,
+      "startFrame": 457,
+      "endFrame": 471
+    },
+    {
+      "index": 45,
+      "word": "global",
+      "startSec": 15.7125,
+      "endSec": 16.2,
+      "startFrame": 471,
+      "endFrame": 486
+    },
+    {
+      "index": 46,
+      "word": "e",
+      "startSec": 16.2125,
+      "endSec": 16.25,
+      "startFrame": 486,
+      "endFrame": 488
+    },
+    {
+      "index": 47,
+      "word": "a",
+      "startSec": 16.2625,
+      "endSec": 16.3125,
+      "startFrame": 488,
+      "endFrame": 489
+    },
+    {
+      "index": 48,
+      "word": "escassez",
+      "startSec": 16.325,
+      "endSec": 16.825,
+      "startFrame": 490,
+      "endFrame": 505
+    },
+    {
+      "index": 49,
+      "word": "absoluta",
+      "startSec": 16.8375,
+      "endSec": 17.575,
+      "startFrame": 505,
+      "endFrame": 527
+    },
+    {
+      "index": 50,
+      "word": "Parte",
+      "startSec": 18.4375,
+      "endSec": 18.7875,
+      "startFrame": 553,
+      "endFrame": 564
+    },
+    {
+      "index": 51,
+      "word": "do",
+      "startSec": 18.8,
+      "endSec": 18.8875,
+      "startFrame": 564,
+      "endFrame": 567
+    },
+    {
+      "index": 52,
+      "word": "patrimônio",
+      "startSec": 18.9,
+      "endSec": 19.4375,
+      "startFrame": 567,
+      "endFrame": 583
+    },
+    {
+      "index": 53,
+      "word": "de",
+      "startSec": 19.45,
+      "endSec": 19.5625,
+      "startFrame": 584,
+      "endFrame": 587
+    },
+    {
+      "index": 54,
+      "word": "quem",
+      "startSec": 19.575,
+      "endSec": 19.8,
+      "startFrame": 587,
+      "endFrame": 594
+    },
+    {
+      "index": 55,
+      "word": "pensa",
+      "startSec": 19.8125,
+      "endSec": 20.2125,
+      "startFrame": 594,
+      "endFrame": 606
+    },
+    {
+      "index": 56,
+      "word": "no",
+      "startSec": 20.225,
+      "endSec": 20.3125,
+      "startFrame": 607,
+      "endFrame": 609
+    },
+    {
+      "index": 57,
+      "word": "longo",
+      "startSec": 20.325,
+      "endSec": 20.6375,
+      "startFrame": 610,
+      "endFrame": 619
+    },
+    {
+      "index": 58,
+      "word": "prazo",
+      "startSec": 20.65,
+      "endSec": 21.0375,
+      "startFrame": 620,
+      "endFrame": 631
+    },
+    {
+      "index": 59,
+      "word": "fica",
+      "startSec": 21.05,
+      "endSec": 21.2375,
+      "startFrame": 632,
+      "endFrame": 637
+    },
+    {
+      "index": 60,
+      "word": "exposta",
+      "startSec": 21.25,
+      "endSec": 21.6875,
+      "startFrame": 638,
+      "endFrame": 651
+    },
+    {
+      "index": 61,
+      "word": "a",
+      "startSec": 21.7,
+      "endSec": 21.7125,
+      "startFrame": 651,
+      "endFrame": 652
+    },
+    {
+      "index": 62,
+      "word": "moedas",
+      "startSec": 21.725,
+      "endSec": 22.15,
+      "startFrame": 652,
+      "endFrame": 664
+    },
+    {
+      "index": 63,
+      "word": "fortes",
+      "startSec": 22.1625,
+      "endSec": 22.7,
+      "startFrame": 665,
+      "endFrame": 681
+    },
+    {
+      "index": 64,
+      "word": "como",
+      "startSec": 22.9625,
+      "endSec": 23.2125,
+      "startFrame": 689,
+      "endFrame": 696
+    },
+    {
+      "index": 65,
+      "word": "o",
+      "startSec": 23.225,
+      "endSec": 23.2625,
+      "startFrame": 697,
+      "endFrame": 698
+    },
+    {
+      "index": 66,
+      "word": "dólar",
+      "startSec": 23.275,
+      "endSec": 23.625,
+      "startFrame": 698,
+      "endFrame": 709
+    },
+    {
+      "index": 67,
+      "word": "e",
+      "startSec": 23.6375,
+      "endSec": 23.65,
+      "startFrame": 709,
+      "endFrame": 710
+    },
+    {
+      "index": 68,
+      "word": "empresas",
+      "startSec": 23.6625,
+      "endSec": 24.1,
+      "startFrame": 710,
+      "endFrame": 723
+    },
+    {
+      "index": 69,
+      "word": "globais",
+      "startSec": 24.1125,
+      "endSec": 24.7125,
+      "startFrame": 723,
+      "endFrame": 741
+    },
+    {
+      "index": 70,
+      "word": "Outra",
+      "startSec": 25.575,
+      "endSec": 25.9,
+      "startFrame": 767,
+      "endFrame": 777
+    },
+    {
+      "index": 71,
+      "word": "pequena",
+      "startSec": 25.9125,
+      "endSec": 26.2875,
+      "startFrame": 777,
+      "endFrame": 789
+    },
+    {
+      "index": 72,
+      "word": "fatia",
+      "startSec": 26.3,
+      "endSec": 26.7,
+      "startFrame": 789,
+      "endFrame": 801
+    },
+    {
+      "index": 73,
+      "word": "vai",
+      "startSec": 26.7125,
+      "endSec": 26.8625,
+      "startFrame": 801,
+      "endFrame": 806
+    },
+    {
+      "index": 74,
+      "word": "para",
+      "startSec": 26.875,
+      "endSec": 27.0625,
+      "startFrame": 806,
+      "endFrame": 812
+    },
+    {
+      "index": 75,
+      "word": "reservas",
+      "startSec": 27.075,
+      "endSec": 27.625,
+      "startFrame": 812,
+      "endFrame": 829
+    },
+    {
+      "index": 76,
+      "word": "de",
+      "startSec": 27.6375,
+      "endSec": 27.725,
+      "startFrame": 829,
+      "endFrame": 832
+    },
+    {
+      "index": 77,
+      "word": "valor",
+      "startSec": 27.7375,
+      "endSec": 28.025,
+      "startFrame": 832,
+      "endFrame": 841
+    },
+    {
+      "index": 78,
+      "word": "escassas",
+      "startSec": 28.0375,
+      "endSec": 28.55,
+      "startFrame": 841,
+      "endFrame": 856
+    },
+    {
+      "index": 79,
+      "word": "que",
+      "startSec": 28.5625,
+      "endSec": 28.6625,
+      "startFrame": 857,
+      "endFrame": 860
+    },
+    {
+      "index": 80,
+      "word": "nenhum",
+      "startSec": 28.675,
+      "endSec": 28.9625,
+      "startFrame": 860,
+      "endFrame": 869
+    },
+    {
+      "index": 81,
+      "word": "governo",
+      "startSec": 28.975,
+      "endSec": 29.4125,
+      "startFrame": 869,
+      "endFrame": 882
+    },
+    {
+      "index": 82,
+      "word": "consegue",
+      "startSec": 29.425,
+      "endSec": 29.8375,
+      "startFrame": 883,
+      "endFrame": 895
+    },
+    {
+      "index": 83,
+      "word": "imprimir",
+      "startSec": 29.85,
+      "endSec": 30.2625,
+      "startFrame": 896,
+      "endFrame": 908
+    },
+    {
+      "index": 84,
+      "word": "do",
+      "startSec": 30.275,
+      "endSec": 30.3875,
+      "startFrame": 908,
+      "endFrame": 912
+    },
+    {
+      "index": 85,
+      "word": "nada",
+      "startSec": 30.4,
+      "endSec": 30.775,
+      "startFrame": 912,
+      "endFrame": 923
+    },
+    {
+      "index": 86,
+      "word": "historicamente",
+      "startSec": 31.0125,
+      "endSec": 31.725,
+      "startFrame": 930,
+      "endFrame": 952
+    },
+    {
+      "index": 87,
+      "word": "o",
+      "startSec": 31.7375,
+      "endSec": 31.775,
+      "startFrame": 952,
+      "endFrame": 953
+    },
+    {
+      "index": 88,
+      "word": "ouro",
+      "startSec": 31.7875,
+      "endSec": 32.0625,
+      "startFrame": 954,
+      "endFrame": 962
+    },
+    {
+      "index": 89,
+      "word": "e",
+      "startSec": 32.375,
+      "endSec": 32.4625,
+      "startFrame": 971,
+      "endFrame": 974
+    },
+    {
+      "index": 90,
+      "word": "na",
+      "startSec": 32.475,
+      "endSec": 32.5875,
+      "startFrame": 974,
+      "endFrame": 978
+    },
+    {
+      "index": 91,
+      "word": "era",
+      "startSec": 32.6,
+      "endSec": 32.8125,
+      "startFrame": 978,
+      "endFrame": 984
+    },
+    {
+      "index": 92,
+      "word": "digital",
+      "startSec": 32.825,
+      "endSec": 33.325,
+      "startFrame": 985,
+      "endFrame": 1000
+    },
+    {
+      "index": 93,
+      "word": "o",
+      "startSec": 33.3375,
+      "endSec": 33.375,
+      "startFrame": 1000,
+      "endFrame": 1001
+    },
+    {
+      "index": 94,
+      "word": "Bitcoin",
+      "startSec": 33.3875,
+      "endSec": 33.925,
+      "startFrame": 1002,
+      "endFrame": 1018
+    },
+    {
+      "index": 95,
+      "word": "que",
+      "startSec": 34.1625,
+      "endSec": 34.325,
+      "startFrame": 1025,
+      "endFrame": 1030
+    },
+    {
+      "index": 96,
+      "word": "tem",
+      "startSec": 34.3375,
+      "endSec": 34.4875,
+      "startFrame": 1030,
+      "endFrame": 1035
+    },
+    {
+      "index": 97,
+      "word": "um",
+      "startSec": 34.5,
+      "endSec": 34.5875,
+      "startFrame": 1035,
+      "endFrame": 1038
+    },
+    {
+      "index": 98,
+      "word": "limite",
+      "startSec": 34.6,
+      "endSec": 35.0,
+      "startFrame": 1038,
+      "endFrame": 1050
+    },
+    {
+      "index": 99,
+      "word": "matemático",
+      "startSec": 35.0125,
+      "endSec": 35.6375,
+      "startFrame": 1050,
+      "endFrame": 1069
+    },
+    {
+      "index": 100,
+      "word": "rígido",
+      "startSec": 35.65,
+      "endSec": 36.0,
+      "startFrame": 1070,
+      "endFrame": 1080
+    },
+    {
+      "index": 101,
+      "word": "de",
+      "startSec": 36.0125,
+      "endSec": 36.1125,
+      "startFrame": 1080,
+      "endFrame": 1083
+    },
+    {
+      "index": 102,
+      "word": "vinte",
+      "startSec": 36.125,
+      "endSec": 36.4,
+      "startFrame": 1084,
+      "endFrame": 1092
+    },
+    {
+      "index": 103,
+      "word": "e",
+      "startSec": 36.4125,
+      "endSec": 36.425,
+      "startFrame": 1092,
+      "endFrame": 1093
+    },
+    {
+      "index": 104,
+      "word": "um",
+      "startSec": 36.4375,
+      "endSec": 36.5,
+      "startFrame": 1093,
+      "endFrame": 1095
+    },
+    {
+      "index": 105,
+      "word": "milhões",
+      "startSec": 36.5125,
+      "endSec": 37.0,
+      "startFrame": 1095,
+      "endFrame": 1110
+    },
+    {
+      "index": 106,
+      "word": "de",
+      "startSec": 37.0125,
+      "endSec": 37.0875,
+      "startFrame": 1110,
+      "endFrame": 1113
+    },
+    {
+      "index": 107,
+      "word": "unidades",
+      "startSec": 37.1,
+      "endSec": 37.7875,
+      "startFrame": 1113,
+      "endFrame": 1134
+    },
+    {
+      "index": 108,
+      "word": "Você",
+      "startSec": 38.65,
+      "endSec": 38.9625,
+      "startFrame": 1160,
+      "endFrame": 1169
+    },
+    {
+      "index": 109,
+      "word": "não",
+      "startSec": 38.975,
+      "endSec": 39.1,
+      "startFrame": 1169,
+      "endFrame": 1173
+    },
+    {
+      "index": 110,
+      "word": "precisa",
+      "startSec": 39.1125,
+      "endSec": 39.5,
+      "startFrame": 1173,
+      "endFrame": 1185
+    },
+    {
+      "index": 111,
+      "word": "apostar",
+      "startSec": 39.5125,
+      "endSec": 39.975,
+      "startFrame": 1185,
+      "endFrame": 1199
+    },
+    {
+      "index": 112,
+      "word": "tudo",
+      "startSec": 39.9875,
+      "endSec": 40.275,
+      "startFrame": 1200,
+      "endFrame": 1208
+    },
+    {
+      "index": 113,
+      "word": "em",
+      "startSec": 40.2875,
+      "endSec": 40.375,
+      "startFrame": 1209,
+      "endFrame": 1211
+    },
+    {
+      "index": 114,
+      "word": "um",
+      "startSec": 40.3875,
+      "endSec": 40.4875,
+      "startFrame": 1212,
+      "endFrame": 1215
+    },
+    {
+      "index": 115,
+      "word": "só",
+      "startSec": 40.5,
+      "endSec": 40.6875,
+      "startFrame": 1215,
+      "endFrame": 1221
+    },
+    {
+      "index": 116,
+      "word": "lugar",
+      "startSec": 40.7,
+      "endSec": 41.075,
+      "startFrame": 1221,
+      "endFrame": 1232
+    },
+    {
+      "index": 117,
+      "word": "você",
+      "startSec": 41.35,
+      "endSec": 41.6625,
+      "startFrame": 1240,
+      "endFrame": 1250
+    },
+    {
+      "index": 118,
+      "word": "precisa",
+      "startSec": 41.675,
+      "endSec": 42.075,
+      "startFrame": 1250,
+      "endFrame": 1262
+    },
+    {
+      "index": 119,
+      "word": "não",
+      "startSec": 42.0875,
+      "endSec": 42.2375,
+      "startFrame": 1263,
+      "endFrame": 1267
+    },
+    {
+      "index": 120,
+      "word": "depender",
+      "startSec": 42.25,
+      "endSec": 42.725,
+      "startFrame": 1268,
+      "endFrame": 1282
+    },
+    {
+      "index": 121,
+      "word": "de",
+      "startSec": 42.7375,
+      "endSec": 42.85,
+      "startFrame": 1282,
+      "endFrame": 1286
+    },
+    {
+      "index": 122,
+      "word": "um",
+      "startSec": 42.8625,
+      "endSec": 43.0125,
+      "startFrame": 1286,
+      "endFrame": 1290
+    },
+    {
+      "index": 123,
+      "word": "único",
+      "startSec": 43.025,
+      "endSec": 43.325,
+      "startFrame": 1291,
+      "endFrame": 1300
+    },
+    {
+      "index": 124,
+      "word": "governo",
+      "startSec": 43.3375,
+      "endSec": 43.8625,
+      "startFrame": 1300,
+      "endFrame": 1316
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.2,
+      "startFrame": 3,
+      "endFrame": 96,
+      "text": "Só que existe um risco que quase todo brasileiro ignora",
+      "words": [
+        {
+          "index": 0,
+          "word": "Só",
+          "startSec": 0.1,
+          "endSec": 0.4,
+          "startFrame": 3,
+          "endFrame": 12
+        },
+        {
+          "index": 1,
+          "word": "que",
+          "startSec": 0.4125,
+          "endSec": 0.5125,
+          "startFrame": 12,
+          "endFrame": 15
+        },
+        {
+          "index": 2,
+          "word": "existe",
+          "startSec": 0.525,
+          "endSec": 0.9125,
+          "startFrame": 16,
+          "endFrame": 27
+        },
+        {
+          "index": 3,
+          "word": "um",
+          "startSec": 0.925,
+          "endSec": 1.0,
+          "startFrame": 28,
+          "endFrame": 30
+        },
+        {
+          "index": 4,
+          "word": "risco",
+          "startSec": 1.0125,
+          "endSec": 1.3875,
+          "startFrame": 30,
+          "endFrame": 42
+        },
+        {
+          "index": 5,
+          "word": "que",
+          "startSec": 1.4,
+          "endSec": 1.5375,
+          "startFrame": 42,
+          "endFrame": 46
+        },
+        {
+          "index": 6,
+          "word": "quase",
+          "startSec": 1.55,
+          "endSec": 1.9625,
+          "startFrame": 46,
+          "endFrame": 59
+        },
+        {
+          "index": 7,
+          "word": "todo",
+          "startSec": 1.975,
+          "endSec": 2.2625,
+          "startFrame": 59,
+          "endFrame": 68
+        },
+        {
+          "index": 8,
+          "word": "brasileiro",
+          "startSec": 2.275,
+          "endSec": 2.75,
+          "startFrame": 68,
+          "endFrame": 82
+        },
+        {
+          "index": 9,
+          "word": "ignora",
+          "startSec": 2.7625,
+          "endSec": 3.2,
+          "startFrame": 83,
+          "endFrame": 96
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.5625,
+      "endSec": 6.4625,
+      "startFrame": 107,
+      "endFrame": 194,
+      "text": "o risco de deixar cem por cento do seu patrimônio preso",
+      "words": [
+        {
+          "index": 10,
+          "word": "o",
+          "startSec": 3.5625,
+          "endSec": 3.6625,
+          "startFrame": 107,
+          "endFrame": 110
+        },
+        {
+          "index": 11,
+          "word": "risco",
+          "startSec": 3.675,
+          "endSec": 4.0625,
+          "startFrame": 110,
+          "endFrame": 122
+        },
+        {
+          "index": 12,
+          "word": "de",
+          "startSec": 4.075,
+          "endSec": 4.15,
+          "startFrame": 122,
+          "endFrame": 125
+        },
+        {
+          "index": 13,
+          "word": "deixar",
+          "startSec": 4.1625,
+          "endSec": 4.5125,
+          "startFrame": 125,
+          "endFrame": 135
+        },
+        {
+          "index": 14,
+          "word": "cem",
+          "startSec": 4.525,
+          "endSec": 4.7625,
+          "startFrame": 136,
+          "endFrame": 143
+        },
+        {
+          "index": 15,
+          "word": "por",
+          "startSec": 4.775,
+          "endSec": 4.9375,
+          "startFrame": 143,
+          "endFrame": 148
+        },
+        {
+          "index": 16,
+          "word": "cento",
+          "startSec": 4.95,
+          "endSec": 5.275,
+          "startFrame": 148,
+          "endFrame": 158
+        },
+        {
+          "index": 17,
+          "word": "do",
+          "startSec": 5.2875,
+          "endSec": 5.375,
+          "startFrame": 159,
+          "endFrame": 161
+        },
+        {
+          "index": 18,
+          "word": "seu",
+          "startSec": 5.3875,
+          "endSec": 5.5375,
+          "startFrame": 162,
+          "endFrame": 166
+        },
+        {
+          "index": 19,
+          "word": "patrimônio",
+          "startSec": 5.55,
+          "endSec": 6.1,
+          "startFrame": 166,
+          "endFrame": 183
+        },
+        {
+          "index": 20,
+          "word": "preso",
+          "startSec": 6.1125,
+          "endSec": 6.4625,
+          "startFrame": 183,
+          "endFrame": 194
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.475,
+      "endSec": 7.9375,
+      "startFrame": 194,
+      "endFrame": 238,
+      "text": "em uma única moeda fraca",
+      "words": [
+        {
+          "index": 21,
+          "word": "em",
+          "startSec": 6.475,
+          "endSec": 6.5375,
+          "startFrame": 194,
+          "endFrame": 196
+        },
+        {
+          "index": 22,
+          "word": "uma",
+          "startSec": 6.55,
+          "endSec": 6.75,
+          "startFrame": 196,
+          "endFrame": 202
+        },
+        {
+          "index": 23,
+          "word": "única",
+          "startSec": 6.7625,
+          "endSec": 7.1125,
+          "startFrame": 203,
+          "endFrame": 213
+        },
+        {
+          "index": 24,
+          "word": "moeda",
+          "startSec": 7.125,
+          "endSec": 7.5125,
+          "startFrame": 214,
+          "endFrame": 225
+        },
+        {
+          "index": 25,
+          "word": "fraca",
+          "startSec": 7.525,
+          "endSec": 7.9375,
+          "startFrame": 226,
+          "endFrame": 238
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 8.8,
+      "endSec": 12.4625,
+      "startFrame": 264,
+      "endFrame": 374,
+      "text": "Historicamente o real perdeu muito mais valor do que o dólar",
+      "words": [
+        {
+          "index": 26,
+          "word": "Historicamente",
+          "startSec": 8.8,
+          "endSec": 9.7125,
+          "startFrame": 264,
+          "endFrame": 291
+        },
+        {
+          "index": 27,
+          "word": "o",
+          "startSec": 9.9375,
+          "endSec": 10.0,
+          "startFrame": 298,
+          "endFrame": 300
+        },
+        {
+          "index": 28,
+          "word": "real",
+          "startSec": 10.0125,
+          "endSec": 10.325,
+          "startFrame": 300,
+          "endFrame": 310
+        },
+        {
+          "index": 29,
+          "word": "perdeu",
+          "startSec": 10.3375,
+          "endSec": 10.7125,
+          "startFrame": 310,
+          "endFrame": 321
+        },
+        {
+          "index": 30,
+          "word": "muito",
+          "startSec": 10.725,
+          "endSec": 11.1375,
+          "startFrame": 322,
+          "endFrame": 334
+        },
+        {
+          "index": 31,
+          "word": "mais",
+          "startSec": 11.15,
+          "endSec": 11.35,
+          "startFrame": 334,
+          "endFrame": 340
+        },
+        {
+          "index": 32,
+          "word": "valor",
+          "startSec": 11.3625,
+          "endSec": 11.7625,
+          "startFrame": 341,
+          "endFrame": 353
+        },
+        {
+          "index": 33,
+          "word": "do",
+          "startSec": 11.775,
+          "endSec": 11.9,
+          "startFrame": 353,
+          "endFrame": 357
+        },
+        {
+          "index": 34,
+          "word": "que",
+          "startSec": 11.9125,
+          "endSec": 12.025,
+          "startFrame": 357,
+          "endFrame": 361
+        },
+        {
+          "index": 35,
+          "word": "o",
+          "startSec": 12.0375,
+          "endSec": 12.1,
+          "startFrame": 361,
+          "endFrame": 363
+        },
+        {
+          "index": 36,
+          "word": "dólar",
+          "startSec": 12.1125,
+          "endSec": 12.4625,
+          "startFrame": 363,
+          "endFrame": 374
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.325,
+      "endSec": 16.3125,
+      "startFrame": 400,
+      "endFrame": 489,
+      "text": "Por isso o terceiro pilar é a proteção global e a",
+      "words": [
+        {
+          "index": 37,
+          "word": "Por",
+          "startSec": 13.325,
+          "endSec": 13.525,
+          "startFrame": 400,
+          "endFrame": 406
+        },
+        {
+          "index": 38,
+          "word": "isso",
+          "startSec": 13.5375,
+          "endSec": 13.8625,
+          "startFrame": 406,
+          "endFrame": 416
+        },
+        {
+          "index": 39,
+          "word": "o",
+          "startSec": 14.1375,
+          "endSec": 14.225,
+          "startFrame": 424,
+          "endFrame": 427
+        },
+        {
+          "index": 40,
+          "word": "terceiro",
+          "startSec": 14.2375,
+          "endSec": 14.725,
+          "startFrame": 427,
+          "endFrame": 442
+        },
+        {
+          "index": 41,
+          "word": "pilar",
+          "startSec": 14.7375,
+          "endSec": 15.0875,
+          "startFrame": 442,
+          "endFrame": 453
+        },
+        {
+          "index": 42,
+          "word": "é",
+          "startSec": 15.1,
+          "endSec": 15.1625,
+          "startFrame": 453,
+          "endFrame": 455
+        },
+        {
+          "index": 43,
+          "word": "a",
+          "startSec": 15.175,
+          "endSec": 15.225,
+          "startFrame": 455,
+          "endFrame": 457
+        },
+        {
+          "index": 44,
+          "word": "proteção",
+          "startSec": 15.2375,
+          "endSec": 15.7,
+          "startFrame": 457,
+          "endFrame": 471
+        },
+        {
+          "index": 45,
+          "word": "global",
+          "startSec": 15.7125,
+          "endSec": 16.2,
+          "startFrame": 471,
+          "endFrame": 486
+        },
+        {
+          "index": 46,
+          "word": "e",
+          "startSec": 16.2125,
+          "endSec": 16.25,
+          "startFrame": 486,
+          "endFrame": 488
+        },
+        {
+          "index": 47,
+          "word": "a",
+          "startSec": 16.2625,
+          "endSec": 16.3125,
+          "startFrame": 488,
+          "endFrame": 489
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 16.325,
+      "endSec": 17.575,
+      "startFrame": 490,
+      "endFrame": 527,
+      "text": "escassez absoluta",
+      "words": [
+        {
+          "index": 48,
+          "word": "escassez",
+          "startSec": 16.325,
+          "endSec": 16.825,
+          "startFrame": 490,
+          "endFrame": 505
+        },
+        {
+          "index": 49,
+          "word": "absoluta",
+          "startSec": 16.8375,
+          "endSec": 17.575,
+          "startFrame": 505,
+          "endFrame": 527
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.4375,
+      "endSec": 21.6875,
+      "startFrame": 553,
+      "endFrame": 651,
+      "text": "Parte do patrimônio de quem pensa no longo prazo fica exposta",
+      "words": [
+        {
+          "index": 50,
+          "word": "Parte",
+          "startSec": 18.4375,
+          "endSec": 18.7875,
+          "startFrame": 553,
+          "endFrame": 564
+        },
+        {
+          "index": 51,
+          "word": "do",
+          "startSec": 18.8,
+          "endSec": 18.8875,
+          "startFrame": 564,
+          "endFrame": 567
+        },
+        {
+          "index": 52,
+          "word": "patrimônio",
+          "startSec": 18.9,
+          "endSec": 19.4375,
+          "startFrame": 567,
+          "endFrame": 583
+        },
+        {
+          "index": 53,
+          "word": "de",
+          "startSec": 19.45,
+          "endSec": 19.5625,
+          "startFrame": 584,
+          "endFrame": 587
+        },
+        {
+          "index": 54,
+          "word": "quem",
+          "startSec": 19.575,
+          "endSec": 19.8,
+          "startFrame": 587,
+          "endFrame": 594
+        },
+        {
+          "index": 55,
+          "word": "pensa",
+          "startSec": 19.8125,
+          "endSec": 20.2125,
+          "startFrame": 594,
+          "endFrame": 606
+        },
+        {
+          "index": 56,
+          "word": "no",
+          "startSec": 20.225,
+          "endSec": 20.3125,
+          "startFrame": 607,
+          "endFrame": 609
+        },
+        {
+          "index": 57,
+          "word": "longo",
+          "startSec": 20.325,
+          "endSec": 20.6375,
+          "startFrame": 610,
+          "endFrame": 619
+        },
+        {
+          "index": 58,
+          "word": "prazo",
+          "startSec": 20.65,
+          "endSec": 21.0375,
+          "startFrame": 620,
+          "endFrame": 631
+        },
+        {
+          "index": 59,
+          "word": "fica",
+          "startSec": 21.05,
+          "endSec": 21.2375,
+          "startFrame": 632,
+          "endFrame": 637
+        },
+        {
+          "index": 60,
+          "word": "exposta",
+          "startSec": 21.25,
+          "endSec": 21.6875,
+          "startFrame": 638,
+          "endFrame": 651
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.7,
+      "endSec": 24.7125,
+      "startFrame": 651,
+      "endFrame": 741,
+      "text": "a moedas fortes como o dólar e empresas globais",
+      "words": [
+        {
+          "index": 61,
+          "word": "a",
+          "startSec": 21.7,
+          "endSec": 21.7125,
+          "startFrame": 651,
+          "endFrame": 652
+        },
+        {
+          "index": 62,
+          "word": "moedas",
+          "startSec": 21.725,
+          "endSec": 22.15,
+          "startFrame": 652,
+          "endFrame": 664
+        },
+        {
+          "index": 63,
+          "word": "fortes",
+          "startSec": 22.1625,
+          "endSec": 22.7,
+          "startFrame": 665,
+          "endFrame": 681
+        },
+        {
+          "index": 64,
+          "word": "como",
+          "startSec": 22.9625,
+          "endSec": 23.2125,
+          "startFrame": 689,
+          "endFrame": 696
+        },
+        {
+          "index": 65,
+          "word": "o",
+          "startSec": 23.225,
+          "endSec": 23.2625,
+          "startFrame": 697,
+          "endFrame": 698
+        },
+        {
+          "index": 66,
+          "word": "dólar",
+          "startSec": 23.275,
+          "endSec": 23.625,
+          "startFrame": 698,
+          "endFrame": 709
+        },
+        {
+          "index": 67,
+          "word": "e",
+          "startSec": 23.6375,
+          "endSec": 23.65,
+          "startFrame": 709,
+          "endFrame": 710
+        },
+        {
+          "index": 68,
+          "word": "empresas",
+          "startSec": 23.6625,
+          "endSec": 24.1,
+          "startFrame": 710,
+          "endFrame": 723
+        },
+        {
+          "index": 69,
+          "word": "globais",
+          "startSec": 24.1125,
+          "endSec": 24.7125,
+          "startFrame": 723,
+          "endFrame": 741
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.575,
+      "endSec": 28.9625,
+      "startFrame": 767,
+      "endFrame": 869,
+      "text": "Outra pequena fatia vai para reservas de valor escassas que nenhum",
+      "words": [
+        {
+          "index": 70,
+          "word": "Outra",
+          "startSec": 25.575,
+          "endSec": 25.9,
+          "startFrame": 767,
+          "endFrame": 777
+        },
+        {
+          "index": 71,
+          "word": "pequena",
+          "startSec": 25.9125,
+          "endSec": 26.2875,
+          "startFrame": 777,
+          "endFrame": 789
+        },
+        {
+          "index": 72,
+          "word": "fatia",
+          "startSec": 26.3,
+          "endSec": 26.7,
+          "startFrame": 789,
+          "endFrame": 801
+        },
+        {
+          "index": 73,
+          "word": "vai",
+          "startSec": 26.7125,
+          "endSec": 26.8625,
+          "startFrame": 801,
+          "endFrame": 806
+        },
+        {
+          "index": 74,
+          "word": "para",
+          "startSec": 26.875,
+          "endSec": 27.0625,
+          "startFrame": 806,
+          "endFrame": 812
+        },
+        {
+          "index": 75,
+          "word": "reservas",
+          "startSec": 27.075,
+          "endSec": 27.625,
+          "startFrame": 812,
+          "endFrame": 829
+        },
+        {
+          "index": 76,
+          "word": "de",
+          "startSec": 27.6375,
+          "endSec": 27.725,
+          "startFrame": 829,
+          "endFrame": 832
+        },
+        {
+          "index": 77,
+          "word": "valor",
+          "startSec": 27.7375,
+          "endSec": 28.025,
+          "startFrame": 832,
+          "endFrame": 841
+        },
+        {
+          "index": 78,
+          "word": "escassas",
+          "startSec": 28.0375,
+          "endSec": 28.55,
+          "startFrame": 841,
+          "endFrame": 856
+        },
+        {
+          "index": 79,
+          "word": "que",
+          "startSec": 28.5625,
+          "endSec": 28.6625,
+          "startFrame": 857,
+          "endFrame": 860
+        },
+        {
+          "index": 80,
+          "word": "nenhum",
+          "startSec": 28.675,
+          "endSec": 28.9625,
+          "startFrame": 860,
+          "endFrame": 869
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 28.975,
+      "endSec": 32.8125,
+      "startFrame": 869,
+      "endFrame": 984,
+      "text": "governo consegue imprimir do nada historicamente o ouro e na era",
+      "words": [
+        {
+          "index": 81,
+          "word": "governo",
+          "startSec": 28.975,
+          "endSec": 29.4125,
+          "startFrame": 869,
+          "endFrame": 882
+        },
+        {
+          "index": 82,
+          "word": "consegue",
+          "startSec": 29.425,
+          "endSec": 29.8375,
+          "startFrame": 883,
+          "endFrame": 895
+        },
+        {
+          "index": 83,
+          "word": "imprimir",
+          "startSec": 29.85,
+          "endSec": 30.2625,
+          "startFrame": 896,
+          "endFrame": 908
+        },
+        {
+          "index": 84,
+          "word": "do",
+          "startSec": 30.275,
+          "endSec": 30.3875,
+          "startFrame": 908,
+          "endFrame": 912
+        },
+        {
+          "index": 85,
+          "word": "nada",
+          "startSec": 30.4,
+          "endSec": 30.775,
+          "startFrame": 912,
+          "endFrame": 923
+        },
+        {
+          "index": 86,
+          "word": "historicamente",
+          "startSec": 31.0125,
+          "endSec": 31.725,
+          "startFrame": 930,
+          "endFrame": 952
+        },
+        {
+          "index": 87,
+          "word": "o",
+          "startSec": 31.7375,
+          "endSec": 31.775,
+          "startFrame": 952,
+          "endFrame": 953
+        },
+        {
+          "index": 88,
+          "word": "ouro",
+          "startSec": 31.7875,
+          "endSec": 32.0625,
+          "startFrame": 954,
+          "endFrame": 962
+        },
+        {
+          "index": 89,
+          "word": "e",
+          "startSec": 32.375,
+          "endSec": 32.4625,
+          "startFrame": 971,
+          "endFrame": 974
+        },
+        {
+          "index": 90,
+          "word": "na",
+          "startSec": 32.475,
+          "endSec": 32.5875,
+          "startFrame": 974,
+          "endFrame": 978
+        },
+        {
+          "index": 91,
+          "word": "era",
+          "startSec": 32.6,
+          "endSec": 32.8125,
+          "startFrame": 978,
+          "endFrame": 984
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 32.825,
+      "endSec": 36.4,
+      "startFrame": 985,
+      "endFrame": 1092,
+      "text": "digital o Bitcoin que tem um limite matemático rígido de vinte",
+      "words": [
+        {
+          "index": 92,
+          "word": "digital",
+          "startSec": 32.825,
+          "endSec": 33.325,
+          "startFrame": 985,
+          "endFrame": 1000
+        },
+        {
+          "index": 93,
+          "word": "o",
+          "startSec": 33.3375,
+          "endSec": 33.375,
+          "startFrame": 1000,
+          "endFrame": 1001
+        },
+        {
+          "index": 94,
+          "word": "Bitcoin",
+          "startSec": 33.3875,
+          "endSec": 33.925,
+          "startFrame": 1002,
+          "endFrame": 1018
+        },
+        {
+          "index": 95,
+          "word": "que",
+          "startSec": 34.1625,
+          "endSec": 34.325,
+          "startFrame": 1025,
+          "endFrame": 1030
+        },
+        {
+          "index": 96,
+          "word": "tem",
+          "startSec": 34.3375,
+          "endSec": 34.4875,
+          "startFrame": 1030,
+          "endFrame": 1035
+        },
+        {
+          "index": 97,
+          "word": "um",
+          "startSec": 34.5,
+          "endSec": 34.5875,
+          "startFrame": 1035,
+          "endFrame": 1038
+        },
+        {
+          "index": 98,
+          "word": "limite",
+          "startSec": 34.6,
+          "endSec": 35.0,
+          "startFrame": 1038,
+          "endFrame": 1050
+        },
+        {
+          "index": 99,
+          "word": "matemático",
+          "startSec": 35.0125,
+          "endSec": 35.6375,
+          "startFrame": 1050,
+          "endFrame": 1069
+        },
+        {
+          "index": 100,
+          "word": "rígido",
+          "startSec": 35.65,
+          "endSec": 36.0,
+          "startFrame": 1070,
+          "endFrame": 1080
+        },
+        {
+          "index": 101,
+          "word": "de",
+          "startSec": 36.0125,
+          "endSec": 36.1125,
+          "startFrame": 1080,
+          "endFrame": 1083
+        },
+        {
+          "index": 102,
+          "word": "vinte",
+          "startSec": 36.125,
+          "endSec": 36.4,
+          "startFrame": 1084,
+          "endFrame": 1092
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 36.4125,
+      "endSec": 37.7875,
+      "startFrame": 1092,
+      "endFrame": 1134,
+      "text": "e um milhões de unidades",
+      "words": [
+        {
+          "index": 103,
+          "word": "e",
+          "startSec": 36.4125,
+          "endSec": 36.425,
+          "startFrame": 1092,
+          "endFrame": 1093
+        },
+        {
+          "index": 104,
+          "word": "um",
+          "startSec": 36.4375,
+          "endSec": 36.5,
+          "startFrame": 1093,
+          "endFrame": 1095
+        },
+        {
+          "index": 105,
+          "word": "milhões",
+          "startSec": 36.5125,
+          "endSec": 37.0,
+          "startFrame": 1095,
+          "endFrame": 1110
+        },
+        {
+          "index": 106,
+          "word": "de",
+          "startSec": 37.0125,
+          "endSec": 37.0875,
+          "startFrame": 1110,
+          "endFrame": 1113
+        },
+        {
+          "index": 107,
+          "word": "unidades",
+          "startSec": 37.1,
+          "endSec": 37.7875,
+          "startFrame": 1113,
+          "endFrame": 1134
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 38.65,
+      "endSec": 42.075,
+      "startFrame": 1160,
+      "endFrame": 1262,
+      "text": "Você não precisa apostar tudo em um só lugar você precisa",
+      "words": [
+        {
+          "index": 108,
+          "word": "Você",
+          "startSec": 38.65,
+          "endSec": 38.9625,
+          "startFrame": 1160,
+          "endFrame": 1169
+        },
+        {
+          "index": 109,
+          "word": "não",
+          "startSec": 38.975,
+          "endSec": 39.1,
+          "startFrame": 1169,
+          "endFrame": 1173
+        },
+        {
+          "index": 110,
+          "word": "precisa",
+          "startSec": 39.1125,
+          "endSec": 39.5,
+          "startFrame": 1173,
+          "endFrame": 1185
+        },
+        {
+          "index": 111,
+          "word": "apostar",
+          "startSec": 39.5125,
+          "endSec": 39.975,
+          "startFrame": 1185,
+          "endFrame": 1199
+        },
+        {
+          "index": 112,
+          "word": "tudo",
+          "startSec": 39.9875,
+          "endSec": 40.275,
+          "startFrame": 1200,
+          "endFrame": 1208
+        },
+        {
+          "index": 113,
+          "word": "em",
+          "startSec": 40.2875,
+          "endSec": 40.375,
+          "startFrame": 1209,
+          "endFrame": 1211
+        },
+        {
+          "index": 114,
+          "word": "um",
+          "startSec": 40.3875,
+          "endSec": 40.4875,
+          "startFrame": 1212,
+          "endFrame": 1215
+        },
+        {
+          "index": 115,
+          "word": "só",
+          "startSec": 40.5,
+          "endSec": 40.6875,
+          "startFrame": 1215,
+          "endFrame": 1221
+        },
+        {
+          "index": 116,
+          "word": "lugar",
+          "startSec": 40.7,
+          "endSec": 41.075,
+          "startFrame": 1221,
+          "endFrame": 1232
+        },
+        {
+          "index": 117,
+          "word": "você",
+          "startSec": 41.35,
+          "endSec": 41.6625,
+          "startFrame": 1240,
+          "endFrame": 1250
+        },
+        {
+          "index": 118,
+          "word": "precisa",
+          "startSec": 41.675,
+          "endSec": 42.075,
+          "startFrame": 1250,
+          "endFrame": 1262
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 42.0875,
+      "endSec": 43.8625,
+      "startFrame": 1263,
+      "endFrame": 1316,
+      "text": "não depender de um único governo",
+      "words": [
+        {
+          "index": 119,
+          "word": "não",
+          "startSec": 42.0875,
+          "endSec": 42.2375,
+          "startFrame": 1263,
+          "endFrame": 1267
+        },
+        {
+          "index": 120,
+          "word": "depender",
+          "startSec": 42.25,
+          "endSec": 42.725,
+          "startFrame": 1268,
+          "endFrame": 1282
+        },
+        {
+          "index": 121,
+          "word": "de",
+          "startSec": 42.7375,
+          "endSec": 42.85,
+          "startFrame": 1282,
+          "endFrame": 1286
+        },
+        {
+          "index": 122,
+          "word": "um",
+          "startSec": 42.8625,
+          "endSec": 43.0125,
+          "startFrame": 1286,
+          "endFrame": 1290
+        },
+        {
+          "index": 123,
+          "word": "único",
+          "startSec": 43.025,
+          "endSec": 43.325,
+          "startFrame": 1291,
+          "endFrame": 1300
+        },
+        {
+          "index": 124,
+          "word": "governo",
+          "startSec": 43.3375,
+          "endSec": 43.8625,
+          "startFrame": 1300,
+          "endFrame": 1316
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}

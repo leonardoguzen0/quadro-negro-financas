@@ -1,0 +1,1868 @@
+{
+  "clipId": "video02-como-ricos-jogam-o-jogo-Clipe03",
+  "slug": "clipe03",
+  "audioFile": "audio/video02-como-ricos-jogam-o-jogo/clipe03.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 42.264,
+  "durationSeconds": 42.914,
+  "durationInFrames": 1287,
+  "text": "Mas calma: o que exatamente é um ativo? Esquece a definição complicada de contabilidade. No quadro negro da vida real, a regra é brutalmente simples. Ativo é qualquer coisa que coloca dinheiro no seu bolso ou protege o seu poder de compra contra a inflação, mesmo enquanto você dorme. Passivo é qualquer coisa que tira dinheiro do seu bolso todo mês. A armadilha é que a maioria das pessoas compra passivos achando que são ativos — um carro novo financiado, um celular do ano parcelado, uma casa muito maior do que precisa. Enquanto você coleciona boletos, quem joga do lado da máquina coleciona fontes de fluxo de caixa.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Mas",
+      "startSec": 0.1,
+      "endSec": 0.425,
+      "startFrame": 3,
+      "endFrame": 13
+    },
+    {
+      "index": 1,
+      "word": "calma",
+      "startSec": 0.4375,
+      "endSec": 0.825,
+      "startFrame": 13,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 1.125,
+      "endSec": 1.2125,
+      "startFrame": 34,
+      "endFrame": 36
+    },
+    {
+      "index": 3,
+      "word": "que",
+      "startSec": 1.225,
+      "endSec": 1.3625,
+      "startFrame": 37,
+      "endFrame": 41
+    },
+    {
+      "index": 4,
+      "word": "exatamente",
+      "startSec": 1.375,
+      "endSec": 2.0125,
+      "startFrame": 41,
+      "endFrame": 60
+    },
+    {
+      "index": 5,
+      "word": "é",
+      "startSec": 2.025,
+      "endSec": 2.0375,
+      "startFrame": 61,
+      "endFrame": 62
+    },
+    {
+      "index": 6,
+      "word": "um",
+      "startSec": 2.05,
+      "endSec": 2.1625,
+      "startFrame": 61,
+      "endFrame": 65
+    },
+    {
+      "index": 7,
+      "word": "ativo",
+      "startSec": 2.175,
+      "endSec": 2.6375,
+      "startFrame": 65,
+      "endFrame": 79
+    },
+    {
+      "index": 8,
+      "word": "Esquece",
+      "startSec": 3.5,
+      "endSec": 4.05,
+      "startFrame": 105,
+      "endFrame": 122
+    },
+    {
+      "index": 9,
+      "word": "a",
+      "startSec": 4.0625,
+      "endSec": 4.1,
+      "startFrame": 122,
+      "endFrame": 123
+    },
+    {
+      "index": 10,
+      "word": "definição",
+      "startSec": 4.1125,
+      "endSec": 4.6875,
+      "startFrame": 123,
+      "endFrame": 141
+    },
+    {
+      "index": 11,
+      "word": "complicada",
+      "startSec": 4.7,
+      "endSec": 5.3625,
+      "startFrame": 141,
+      "endFrame": 161
+    },
+    {
+      "index": 12,
+      "word": "de",
+      "startSec": 5.375,
+      "endSec": 5.4625,
+      "startFrame": 161,
+      "endFrame": 164
+    },
+    {
+      "index": 13,
+      "word": "contabilidade",
+      "startSec": 5.475,
+      "endSec": 6.375,
+      "startFrame": 164,
+      "endFrame": 191
+    },
+    {
+      "index": 14,
+      "word": "No",
+      "startSec": 7.2375,
+      "endSec": 7.425,
+      "startFrame": 217,
+      "endFrame": 223
+    },
+    {
+      "index": 15,
+      "word": "quadro",
+      "startSec": 7.4375,
+      "endSec": 7.8,
+      "startFrame": 223,
+      "endFrame": 234
+    },
+    {
+      "index": 16,
+      "word": "negro",
+      "startSec": 7.8125,
+      "endSec": 8.1625,
+      "startFrame": 234,
+      "endFrame": 245
+    },
+    {
+      "index": 17,
+      "word": "da",
+      "startSec": 8.175,
+      "endSec": 8.2875,
+      "startFrame": 245,
+      "endFrame": 249
+    },
+    {
+      "index": 18,
+      "word": "vida",
+      "startSec": 8.3,
+      "endSec": 8.55,
+      "startFrame": 249,
+      "endFrame": 256
+    },
+    {
+      "index": 19,
+      "word": "real",
+      "startSec": 8.5625,
+      "endSec": 8.95,
+      "startFrame": 257,
+      "endFrame": 268
+    },
+    {
+      "index": 20,
+      "word": "a",
+      "startSec": 9.15,
+      "endSec": 9.2375,
+      "startFrame": 274,
+      "endFrame": 277
+    },
+    {
+      "index": 21,
+      "word": "regra",
+      "startSec": 9.25,
+      "endSec": 9.6,
+      "startFrame": 278,
+      "endFrame": 288
+    },
+    {
+      "index": 22,
+      "word": "é",
+      "startSec": 9.6125,
+      "endSec": 9.65,
+      "startFrame": 288,
+      "endFrame": 290
+    },
+    {
+      "index": 23,
+      "word": "brutalmente",
+      "startSec": 9.6625,
+      "endSec": 10.2875,
+      "startFrame": 290,
+      "endFrame": 309
+    },
+    {
+      "index": 24,
+      "word": "simples",
+      "startSec": 10.3,
+      "endSec": 10.9375,
+      "startFrame": 309,
+      "endFrame": 328
+    },
+    {
+      "index": 25,
+      "word": "Ativo",
+      "startSec": 11.8,
+      "endSec": 12.325,
+      "startFrame": 354,
+      "endFrame": 370
+    },
+    {
+      "index": 26,
+      "word": "é",
+      "startSec": 12.3375,
+      "endSec": 12.4,
+      "startFrame": 370,
+      "endFrame": 372
+    },
+    {
+      "index": 27,
+      "word": "qualquer",
+      "startSec": 12.4125,
+      "endSec": 12.7875,
+      "startFrame": 372,
+      "endFrame": 384
+    },
+    {
+      "index": 28,
+      "word": "coisa",
+      "startSec": 12.8,
+      "endSec": 13.1625,
+      "startFrame": 384,
+      "endFrame": 395
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "startSec": 13.175,
+      "endSec": 13.2875,
+      "startFrame": 395,
+      "endFrame": 399
+    },
+    {
+      "index": 30,
+      "word": "coloca",
+      "startSec": 13.3,
+      "endSec": 13.725,
+      "startFrame": 399,
+      "endFrame": 412
+    },
+    {
+      "index": 31,
+      "word": "dinheiro",
+      "startSec": 13.7375,
+      "endSec": 14.1,
+      "startFrame": 412,
+      "endFrame": 423
+    },
+    {
+      "index": 32,
+      "word": "no",
+      "startSec": 14.1125,
+      "endSec": 14.2,
+      "startFrame": 423,
+      "endFrame": 426
+    },
+    {
+      "index": 33,
+      "word": "seu",
+      "startSec": 14.2125,
+      "endSec": 14.3875,
+      "startFrame": 426,
+      "endFrame": 432
+    },
+    {
+      "index": 34,
+      "word": "bolso",
+      "startSec": 14.4,
+      "endSec": 14.775,
+      "startFrame": 432,
+      "endFrame": 443
+    },
+    {
+      "index": 35,
+      "word": "ou",
+      "startSec": 14.7875,
+      "endSec": 14.8625,
+      "startFrame": 444,
+      "endFrame": 446
+    },
+    {
+      "index": 36,
+      "word": "protege",
+      "startSec": 14.875,
+      "endSec": 15.3375,
+      "startFrame": 446,
+      "endFrame": 460
+    },
+    {
+      "index": 37,
+      "word": "o",
+      "startSec": 15.35,
+      "endSec": 15.375,
+      "startFrame": 460,
+      "endFrame": 461
+    },
+    {
+      "index": 38,
+      "word": "seu",
+      "startSec": 15.3875,
+      "endSec": 15.5375,
+      "startFrame": 462,
+      "endFrame": 466
+    },
+    {
+      "index": 39,
+      "word": "poder",
+      "startSec": 15.55,
+      "endSec": 15.85,
+      "startFrame": 466,
+      "endFrame": 476
+    },
+    {
+      "index": 40,
+      "word": "de",
+      "startSec": 15.8625,
+      "endSec": 15.975,
+      "startFrame": 476,
+      "endFrame": 479
+    },
+    {
+      "index": 41,
+      "word": "compra",
+      "startSec": 15.9875,
+      "endSec": 16.35,
+      "startFrame": 480,
+      "endFrame": 491
+    },
+    {
+      "index": 42,
+      "word": "contra",
+      "startSec": 16.3625,
+      "endSec": 16.7125,
+      "startFrame": 491,
+      "endFrame": 501
+    },
+    {
+      "index": 43,
+      "word": "a",
+      "startSec": 16.725,
+      "endSec": 16.7375,
+      "startFrame": 502,
+      "endFrame": 503
+    },
+    {
+      "index": 44,
+      "word": "inflação",
+      "startSec": 16.75,
+      "endSec": 17.325,
+      "startFrame": 502,
+      "endFrame": 520
+    },
+    {
+      "index": 45,
+      "word": "mesmo",
+      "startSec": 17.6,
+      "endSec": 17.9625,
+      "startFrame": 528,
+      "endFrame": 539
+    },
+    {
+      "index": 46,
+      "word": "enquanto",
+      "startSec": 17.975,
+      "endSec": 18.3375,
+      "startFrame": 539,
+      "endFrame": 550
+    },
+    {
+      "index": 47,
+      "word": "você",
+      "startSec": 18.35,
+      "endSec": 18.6125,
+      "startFrame": 550,
+      "endFrame": 558
+    },
+    {
+      "index": 48,
+      "word": "dorme",
+      "startSec": 18.625,
+      "endSec": 19.0375,
+      "startFrame": 559,
+      "endFrame": 571
+    },
+    {
+      "index": 49,
+      "word": "Passivo",
+      "startSec": 19.9,
+      "endSec": 20.425,
+      "startFrame": 597,
+      "endFrame": 613
+    },
+    {
+      "index": 50,
+      "word": "é",
+      "startSec": 20.4375,
+      "endSec": 20.5,
+      "startFrame": 613,
+      "endFrame": 615
+    },
+    {
+      "index": 51,
+      "word": "qualquer",
+      "startSec": 20.5125,
+      "endSec": 20.9,
+      "startFrame": 615,
+      "endFrame": 627
+    },
+    {
+      "index": 52,
+      "word": "coisa",
+      "startSec": 20.9125,
+      "endSec": 21.2875,
+      "startFrame": 627,
+      "endFrame": 639
+    },
+    {
+      "index": 53,
+      "word": "que",
+      "startSec": 21.3,
+      "endSec": 21.425,
+      "startFrame": 639,
+      "endFrame": 643
+    },
+    {
+      "index": 54,
+      "word": "tira",
+      "startSec": 21.4375,
+      "endSec": 21.6625,
+      "startFrame": 643,
+      "endFrame": 650
+    },
+    {
+      "index": 55,
+      "word": "dinheiro",
+      "startSec": 21.675,
+      "endSec": 22.075,
+      "startFrame": 650,
+      "endFrame": 662
+    },
+    {
+      "index": 56,
+      "word": "do",
+      "startSec": 22.0875,
+      "endSec": 22.175,
+      "startFrame": 663,
+      "endFrame": 665
+    },
+    {
+      "index": 57,
+      "word": "seu",
+      "startSec": 22.1875,
+      "endSec": 22.375,
+      "startFrame": 666,
+      "endFrame": 671
+    },
+    {
+      "index": 58,
+      "word": "bolso",
+      "startSec": 22.3875,
+      "endSec": 22.7875,
+      "startFrame": 672,
+      "endFrame": 684
+    },
+    {
+      "index": 59,
+      "word": "todo",
+      "startSec": 22.8,
+      "endSec": 23.1125,
+      "startFrame": 684,
+      "endFrame": 693
+    },
+    {
+      "index": 60,
+      "word": "mês",
+      "startSec": 23.125,
+      "endSec": 23.5125,
+      "startFrame": 694,
+      "endFrame": 705
+    },
+    {
+      "index": 61,
+      "word": "A",
+      "startSec": 24.375,
+      "endSec": 24.4875,
+      "startFrame": 731,
+      "endFrame": 735
+    },
+    {
+      "index": 62,
+      "word": "armadilha",
+      "startSec": 24.5,
+      "endSec": 25.0875,
+      "startFrame": 735,
+      "endFrame": 753
+    },
+    {
+      "index": 63,
+      "word": "é",
+      "startSec": 25.1,
+      "endSec": 25.15,
+      "startFrame": 753,
+      "endFrame": 754
+    },
+    {
+      "index": 64,
+      "word": "que",
+      "startSec": 25.1625,
+      "endSec": 25.2625,
+      "startFrame": 755,
+      "endFrame": 758
+    },
+    {
+      "index": 65,
+      "word": "a",
+      "startSec": 25.275,
+      "endSec": 25.3,
+      "startFrame": 758,
+      "endFrame": 759
+    },
+    {
+      "index": 66,
+      "word": "maioria",
+      "startSec": 25.3125,
+      "endSec": 25.675,
+      "startFrame": 759,
+      "endFrame": 770
+    },
+    {
+      "index": 67,
+      "word": "das",
+      "startSec": 25.6875,
+      "endSec": 25.85,
+      "startFrame": 771,
+      "endFrame": 776
+    },
+    {
+      "index": 68,
+      "word": "pessoas",
+      "startSec": 25.8625,
+      "endSec": 26.3,
+      "startFrame": 776,
+      "endFrame": 789
+    },
+    {
+      "index": 69,
+      "word": "compra",
+      "startSec": 26.3125,
+      "endSec": 26.6125,
+      "startFrame": 789,
+      "endFrame": 798
+    },
+    {
+      "index": 70,
+      "word": "passivos",
+      "startSec": 26.625,
+      "endSec": 27.05,
+      "startFrame": 799,
+      "endFrame": 812
+    },
+    {
+      "index": 71,
+      "word": "achando",
+      "startSec": 27.0625,
+      "endSec": 27.4875,
+      "startFrame": 812,
+      "endFrame": 825
+    },
+    {
+      "index": 72,
+      "word": "que",
+      "startSec": 27.5,
+      "endSec": 27.6125,
+      "startFrame": 825,
+      "endFrame": 828
+    },
+    {
+      "index": 73,
+      "word": "são",
+      "startSec": 27.625,
+      "endSec": 27.85,
+      "startFrame": 829,
+      "endFrame": 836
+    },
+    {
+      "index": 74,
+      "word": "ativos",
+      "startSec": 27.8625,
+      "endSec": 28.4,
+      "startFrame": 836,
+      "endFrame": 852
+    },
+    {
+      "index": 75,
+      "word": "um",
+      "startSec": 28.75,
+      "endSec": 28.9,
+      "startFrame": 862,
+      "endFrame": 867
+    },
+    {
+      "index": 76,
+      "word": "carro",
+      "startSec": 28.9125,
+      "endSec": 29.2625,
+      "startFrame": 867,
+      "endFrame": 878
+    },
+    {
+      "index": 77,
+      "word": "novo",
+      "startSec": 29.275,
+      "endSec": 29.625,
+      "startFrame": 878,
+      "endFrame": 889
+    },
+    {
+      "index": 78,
+      "word": "financiado",
+      "startSec": 29.6375,
+      "endSec": 30.325,
+      "startFrame": 889,
+      "endFrame": 910
+    },
+    {
+      "index": 79,
+      "word": "um",
+      "startSec": 30.6375,
+      "endSec": 30.7625,
+      "startFrame": 919,
+      "endFrame": 923
+    },
+    {
+      "index": 80,
+      "word": "celular",
+      "startSec": 30.775,
+      "endSec": 31.3,
+      "startFrame": 923,
+      "endFrame": 939
+    },
+    {
+      "index": 81,
+      "word": "do",
+      "startSec": 31.3125,
+      "endSec": 31.4625,
+      "startFrame": 939,
+      "endFrame": 944
+    },
+    {
+      "index": 82,
+      "word": "ano",
+      "startSec": 31.475,
+      "endSec": 31.65,
+      "startFrame": 944,
+      "endFrame": 950
+    },
+    {
+      "index": 83,
+      "word": "parcelado",
+      "startSec": 31.6625,
+      "endSec": 32.3125,
+      "startFrame": 950,
+      "endFrame": 969
+    },
+    {
+      "index": 84,
+      "word": "uma",
+      "startSec": 32.5875,
+      "endSec": 32.775,
+      "startFrame": 978,
+      "endFrame": 983
+    },
+    {
+      "index": 85,
+      "word": "casa",
+      "startSec": 32.7875,
+      "endSec": 33.1,
+      "startFrame": 984,
+      "endFrame": 993
+    },
+    {
+      "index": 86,
+      "word": "muito",
+      "startSec": 33.1125,
+      "endSec": 33.5125,
+      "startFrame": 993,
+      "endFrame": 1005
+    },
+    {
+      "index": 87,
+      "word": "maior",
+      "startSec": 33.525,
+      "endSec": 33.8625,
+      "startFrame": 1006,
+      "endFrame": 1016
+    },
+    {
+      "index": 88,
+      "word": "do",
+      "startSec": 33.875,
+      "endSec": 34.0,
+      "startFrame": 1016,
+      "endFrame": 1020
+    },
+    {
+      "index": 89,
+      "word": "que",
+      "startSec": 34.0125,
+      "endSec": 34.1125,
+      "startFrame": 1020,
+      "endFrame": 1023
+    },
+    {
+      "index": 90,
+      "word": "precisa",
+      "startSec": 34.125,
+      "endSec": 34.65,
+      "startFrame": 1024,
+      "endFrame": 1040
+    },
+    {
+      "index": 91,
+      "word": "Enquanto",
+      "startSec": 35.5125,
+      "endSec": 36.0125,
+      "startFrame": 1065,
+      "endFrame": 1080
+    },
+    {
+      "index": 92,
+      "word": "você",
+      "startSec": 36.025,
+      "endSec": 36.2875,
+      "startFrame": 1081,
+      "endFrame": 1089
+    },
+    {
+      "index": 93,
+      "word": "coleciona",
+      "startSec": 36.3,
+      "endSec": 36.8625,
+      "startFrame": 1089,
+      "endFrame": 1106
+    },
+    {
+      "index": 94,
+      "word": "boletos",
+      "startSec": 36.875,
+      "endSec": 37.4625,
+      "startFrame": 1106,
+      "endFrame": 1124
+    },
+    {
+      "index": 95,
+      "word": "quem",
+      "startSec": 37.7,
+      "endSec": 37.925,
+      "startFrame": 1131,
+      "endFrame": 1138
+    },
+    {
+      "index": 96,
+      "word": "joga",
+      "startSec": 37.9375,
+      "endSec": 38.3125,
+      "startFrame": 1138,
+      "endFrame": 1149
+    },
+    {
+      "index": 97,
+      "word": "do",
+      "startSec": 38.325,
+      "endSec": 38.425,
+      "startFrame": 1150,
+      "endFrame": 1153
+    },
+    {
+      "index": 98,
+      "word": "lado",
+      "startSec": 38.4375,
+      "endSec": 38.7375,
+      "startFrame": 1153,
+      "endFrame": 1162
+    },
+    {
+      "index": 99,
+      "word": "da",
+      "startSec": 38.75,
+      "endSec": 38.8375,
+      "startFrame": 1162,
+      "endFrame": 1165
+    },
+    {
+      "index": 100,
+      "word": "máquina",
+      "startSec": 38.85,
+      "endSec": 39.225,
+      "startFrame": 1166,
+      "endFrame": 1177
+    },
+    {
+      "index": 101,
+      "word": "coleciona",
+      "startSec": 39.2375,
+      "endSec": 39.8375,
+      "startFrame": 1177,
+      "endFrame": 1195
+    },
+    {
+      "index": 102,
+      "word": "fontes",
+      "startSec": 39.85,
+      "endSec": 40.275,
+      "startFrame": 1196,
+      "endFrame": 1208
+    },
+    {
+      "index": 103,
+      "word": "de",
+      "startSec": 40.2875,
+      "endSec": 40.4,
+      "startFrame": 1209,
+      "endFrame": 1212
+    },
+    {
+      "index": 104,
+      "word": "fluxo",
+      "startSec": 40.4125,
+      "endSec": 40.8125,
+      "startFrame": 1212,
+      "endFrame": 1224
+    },
+    {
+      "index": 105,
+      "word": "de",
+      "startSec": 40.825,
+      "endSec": 40.9375,
+      "startFrame": 1225,
+      "endFrame": 1228
+    },
+    {
+      "index": 106,
+      "word": "caixa",
+      "startSec": 40.95,
+      "endSec": 41.4,
+      "startFrame": 1228,
+      "endFrame": 1242
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.6375,
+      "startFrame": 3,
+      "endFrame": 79,
+      "text": "Mas calma o que exatamente é um ativo",
+      "words": [
+        {
+          "index": 0,
+          "word": "Mas",
+          "startSec": 0.1,
+          "endSec": 0.425,
+          "startFrame": 3,
+          "endFrame": 13
+        },
+        {
+          "index": 1,
+          "word": "calma",
+          "startSec": 0.4375,
+          "endSec": 0.825,
+          "startFrame": 13,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 1.125,
+          "endSec": 1.2125,
+          "startFrame": 34,
+          "endFrame": 36
+        },
+        {
+          "index": 3,
+          "word": "que",
+          "startSec": 1.225,
+          "endSec": 1.3625,
+          "startFrame": 37,
+          "endFrame": 41
+        },
+        {
+          "index": 4,
+          "word": "exatamente",
+          "startSec": 1.375,
+          "endSec": 2.0125,
+          "startFrame": 41,
+          "endFrame": 60
+        },
+        {
+          "index": 5,
+          "word": "é",
+          "startSec": 2.025,
+          "endSec": 2.0375,
+          "startFrame": 61,
+          "endFrame": 62
+        },
+        {
+          "index": 6,
+          "word": "um",
+          "startSec": 2.05,
+          "endSec": 2.1625,
+          "startFrame": 61,
+          "endFrame": 65
+        },
+        {
+          "index": 7,
+          "word": "ativo",
+          "startSec": 2.175,
+          "endSec": 2.6375,
+          "startFrame": 65,
+          "endFrame": 79
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.5,
+      "endSec": 6.375,
+      "startFrame": 105,
+      "endFrame": 191,
+      "text": "Esquece a definição complicada de contabilidade",
+      "words": [
+        {
+          "index": 8,
+          "word": "Esquece",
+          "startSec": 3.5,
+          "endSec": 4.05,
+          "startFrame": 105,
+          "endFrame": 122
+        },
+        {
+          "index": 9,
+          "word": "a",
+          "startSec": 4.0625,
+          "endSec": 4.1,
+          "startFrame": 122,
+          "endFrame": 123
+        },
+        {
+          "index": 10,
+          "word": "definição",
+          "startSec": 4.1125,
+          "endSec": 4.6875,
+          "startFrame": 123,
+          "endFrame": 141
+        },
+        {
+          "index": 11,
+          "word": "complicada",
+          "startSec": 4.7,
+          "endSec": 5.3625,
+          "startFrame": 141,
+          "endFrame": 161
+        },
+        {
+          "index": 12,
+          "word": "de",
+          "startSec": 5.375,
+          "endSec": 5.4625,
+          "startFrame": 161,
+          "endFrame": 164
+        },
+        {
+          "index": 13,
+          "word": "contabilidade",
+          "startSec": 5.475,
+          "endSec": 6.375,
+          "startFrame": 164,
+          "endFrame": 191
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.2375,
+      "endSec": 10.9375,
+      "startFrame": 217,
+      "endFrame": 328,
+      "text": "No quadro negro da vida real a regra é brutalmente simples",
+      "words": [
+        {
+          "index": 14,
+          "word": "No",
+          "startSec": 7.2375,
+          "endSec": 7.425,
+          "startFrame": 217,
+          "endFrame": 223
+        },
+        {
+          "index": 15,
+          "word": "quadro",
+          "startSec": 7.4375,
+          "endSec": 7.8,
+          "startFrame": 223,
+          "endFrame": 234
+        },
+        {
+          "index": 16,
+          "word": "negro",
+          "startSec": 7.8125,
+          "endSec": 8.1625,
+          "startFrame": 234,
+          "endFrame": 245
+        },
+        {
+          "index": 17,
+          "word": "da",
+          "startSec": 8.175,
+          "endSec": 8.2875,
+          "startFrame": 245,
+          "endFrame": 249
+        },
+        {
+          "index": 18,
+          "word": "vida",
+          "startSec": 8.3,
+          "endSec": 8.55,
+          "startFrame": 249,
+          "endFrame": 256
+        },
+        {
+          "index": 19,
+          "word": "real",
+          "startSec": 8.5625,
+          "endSec": 8.95,
+          "startFrame": 257,
+          "endFrame": 268
+        },
+        {
+          "index": 20,
+          "word": "a",
+          "startSec": 9.15,
+          "endSec": 9.2375,
+          "startFrame": 274,
+          "endFrame": 277
+        },
+        {
+          "index": 21,
+          "word": "regra",
+          "startSec": 9.25,
+          "endSec": 9.6,
+          "startFrame": 278,
+          "endFrame": 288
+        },
+        {
+          "index": 22,
+          "word": "é",
+          "startSec": 9.6125,
+          "endSec": 9.65,
+          "startFrame": 288,
+          "endFrame": 290
+        },
+        {
+          "index": 23,
+          "word": "brutalmente",
+          "startSec": 9.6625,
+          "endSec": 10.2875,
+          "startFrame": 290,
+          "endFrame": 309
+        },
+        {
+          "index": 24,
+          "word": "simples",
+          "startSec": 10.3,
+          "endSec": 10.9375,
+          "startFrame": 309,
+          "endFrame": 328
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 11.8,
+      "endSec": 14.8625,
+      "startFrame": 354,
+      "endFrame": 446,
+      "text": "Ativo é qualquer coisa que coloca dinheiro no seu bolso ou",
+      "words": [
+        {
+          "index": 25,
+          "word": "Ativo",
+          "startSec": 11.8,
+          "endSec": 12.325,
+          "startFrame": 354,
+          "endFrame": 370
+        },
+        {
+          "index": 26,
+          "word": "é",
+          "startSec": 12.3375,
+          "endSec": 12.4,
+          "startFrame": 370,
+          "endFrame": 372
+        },
+        {
+          "index": 27,
+          "word": "qualquer",
+          "startSec": 12.4125,
+          "endSec": 12.7875,
+          "startFrame": 372,
+          "endFrame": 384
+        },
+        {
+          "index": 28,
+          "word": "coisa",
+          "startSec": 12.8,
+          "endSec": 13.1625,
+          "startFrame": 384,
+          "endFrame": 395
+        },
+        {
+          "index": 29,
+          "word": "que",
+          "startSec": 13.175,
+          "endSec": 13.2875,
+          "startFrame": 395,
+          "endFrame": 399
+        },
+        {
+          "index": 30,
+          "word": "coloca",
+          "startSec": 13.3,
+          "endSec": 13.725,
+          "startFrame": 399,
+          "endFrame": 412
+        },
+        {
+          "index": 31,
+          "word": "dinheiro",
+          "startSec": 13.7375,
+          "endSec": 14.1,
+          "startFrame": 412,
+          "endFrame": 423
+        },
+        {
+          "index": 32,
+          "word": "no",
+          "startSec": 14.1125,
+          "endSec": 14.2,
+          "startFrame": 423,
+          "endFrame": 426
+        },
+        {
+          "index": 33,
+          "word": "seu",
+          "startSec": 14.2125,
+          "endSec": 14.3875,
+          "startFrame": 426,
+          "endFrame": 432
+        },
+        {
+          "index": 34,
+          "word": "bolso",
+          "startSec": 14.4,
+          "endSec": 14.775,
+          "startFrame": 432,
+          "endFrame": 443
+        },
+        {
+          "index": 35,
+          "word": "ou",
+          "startSec": 14.7875,
+          "endSec": 14.8625,
+          "startFrame": 444,
+          "endFrame": 446
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 14.875,
+      "endSec": 18.3375,
+      "startFrame": 446,
+      "endFrame": 550,
+      "text": "protege o seu poder de compra contra a inflação mesmo enquanto",
+      "words": [
+        {
+          "index": 36,
+          "word": "protege",
+          "startSec": 14.875,
+          "endSec": 15.3375,
+          "startFrame": 446,
+          "endFrame": 460
+        },
+        {
+          "index": 37,
+          "word": "o",
+          "startSec": 15.35,
+          "endSec": 15.375,
+          "startFrame": 460,
+          "endFrame": 461
+        },
+        {
+          "index": 38,
+          "word": "seu",
+          "startSec": 15.3875,
+          "endSec": 15.5375,
+          "startFrame": 462,
+          "endFrame": 466
+        },
+        {
+          "index": 39,
+          "word": "poder",
+          "startSec": 15.55,
+          "endSec": 15.85,
+          "startFrame": 466,
+          "endFrame": 476
+        },
+        {
+          "index": 40,
+          "word": "de",
+          "startSec": 15.8625,
+          "endSec": 15.975,
+          "startFrame": 476,
+          "endFrame": 479
+        },
+        {
+          "index": 41,
+          "word": "compra",
+          "startSec": 15.9875,
+          "endSec": 16.35,
+          "startFrame": 480,
+          "endFrame": 491
+        },
+        {
+          "index": 42,
+          "word": "contra",
+          "startSec": 16.3625,
+          "endSec": 16.7125,
+          "startFrame": 491,
+          "endFrame": 501
+        },
+        {
+          "index": 43,
+          "word": "a",
+          "startSec": 16.725,
+          "endSec": 16.7375,
+          "startFrame": 502,
+          "endFrame": 503
+        },
+        {
+          "index": 44,
+          "word": "inflação",
+          "startSec": 16.75,
+          "endSec": 17.325,
+          "startFrame": 502,
+          "endFrame": 520
+        },
+        {
+          "index": 45,
+          "word": "mesmo",
+          "startSec": 17.6,
+          "endSec": 17.9625,
+          "startFrame": 528,
+          "endFrame": 539
+        },
+        {
+          "index": 46,
+          "word": "enquanto",
+          "startSec": 17.975,
+          "endSec": 18.3375,
+          "startFrame": 539,
+          "endFrame": 550
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 18.35,
+      "endSec": 19.0375,
+      "startFrame": 550,
+      "endFrame": 571,
+      "text": "você dorme",
+      "words": [
+        {
+          "index": 47,
+          "word": "você",
+          "startSec": 18.35,
+          "endSec": 18.6125,
+          "startFrame": 550,
+          "endFrame": 558
+        },
+        {
+          "index": 48,
+          "word": "dorme",
+          "startSec": 18.625,
+          "endSec": 19.0375,
+          "startFrame": 559,
+          "endFrame": 571
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.9,
+      "endSec": 23.1125,
+      "startFrame": 597,
+      "endFrame": 693,
+      "text": "Passivo é qualquer coisa que tira dinheiro do seu bolso todo",
+      "words": [
+        {
+          "index": 49,
+          "word": "Passivo",
+          "startSec": 19.9,
+          "endSec": 20.425,
+          "startFrame": 597,
+          "endFrame": 613
+        },
+        {
+          "index": 50,
+          "word": "é",
+          "startSec": 20.4375,
+          "endSec": 20.5,
+          "startFrame": 613,
+          "endFrame": 615
+        },
+        {
+          "index": 51,
+          "word": "qualquer",
+          "startSec": 20.5125,
+          "endSec": 20.9,
+          "startFrame": 615,
+          "endFrame": 627
+        },
+        {
+          "index": 52,
+          "word": "coisa",
+          "startSec": 20.9125,
+          "endSec": 21.2875,
+          "startFrame": 627,
+          "endFrame": 639
+        },
+        {
+          "index": 53,
+          "word": "que",
+          "startSec": 21.3,
+          "endSec": 21.425,
+          "startFrame": 639,
+          "endFrame": 643
+        },
+        {
+          "index": 54,
+          "word": "tira",
+          "startSec": 21.4375,
+          "endSec": 21.6625,
+          "startFrame": 643,
+          "endFrame": 650
+        },
+        {
+          "index": 55,
+          "word": "dinheiro",
+          "startSec": 21.675,
+          "endSec": 22.075,
+          "startFrame": 650,
+          "endFrame": 662
+        },
+        {
+          "index": 56,
+          "word": "do",
+          "startSec": 22.0875,
+          "endSec": 22.175,
+          "startFrame": 663,
+          "endFrame": 665
+        },
+        {
+          "index": 57,
+          "word": "seu",
+          "startSec": 22.1875,
+          "endSec": 22.375,
+          "startFrame": 666,
+          "endFrame": 671
+        },
+        {
+          "index": 58,
+          "word": "bolso",
+          "startSec": 22.3875,
+          "endSec": 22.7875,
+          "startFrame": 672,
+          "endFrame": 684
+        },
+        {
+          "index": 59,
+          "word": "todo",
+          "startSec": 22.8,
+          "endSec": 23.1125,
+          "startFrame": 684,
+          "endFrame": 693
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 23.125,
+      "endSec": 23.5125,
+      "startFrame": 694,
+      "endFrame": 705,
+      "text": "mês",
+      "words": [
+        {
+          "index": 60,
+          "word": "mês",
+          "startSec": 23.125,
+          "endSec": 23.5125,
+          "startFrame": 694,
+          "endFrame": 705
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.375,
+      "endSec": 27.4875,
+      "startFrame": 731,
+      "endFrame": 825,
+      "text": "A armadilha é que a maioria das pessoas compra passivos achando",
+      "words": [
+        {
+          "index": 61,
+          "word": "A",
+          "startSec": 24.375,
+          "endSec": 24.4875,
+          "startFrame": 731,
+          "endFrame": 735
+        },
+        {
+          "index": 62,
+          "word": "armadilha",
+          "startSec": 24.5,
+          "endSec": 25.0875,
+          "startFrame": 735,
+          "endFrame": 753
+        },
+        {
+          "index": 63,
+          "word": "é",
+          "startSec": 25.1,
+          "endSec": 25.15,
+          "startFrame": 753,
+          "endFrame": 754
+        },
+        {
+          "index": 64,
+          "word": "que",
+          "startSec": 25.1625,
+          "endSec": 25.2625,
+          "startFrame": 755,
+          "endFrame": 758
+        },
+        {
+          "index": 65,
+          "word": "a",
+          "startSec": 25.275,
+          "endSec": 25.3,
+          "startFrame": 758,
+          "endFrame": 759
+        },
+        {
+          "index": 66,
+          "word": "maioria",
+          "startSec": 25.3125,
+          "endSec": 25.675,
+          "startFrame": 759,
+          "endFrame": 770
+        },
+        {
+          "index": 67,
+          "word": "das",
+          "startSec": 25.6875,
+          "endSec": 25.85,
+          "startFrame": 771,
+          "endFrame": 776
+        },
+        {
+          "index": 68,
+          "word": "pessoas",
+          "startSec": 25.8625,
+          "endSec": 26.3,
+          "startFrame": 776,
+          "endFrame": 789
+        },
+        {
+          "index": 69,
+          "word": "compra",
+          "startSec": 26.3125,
+          "endSec": 26.6125,
+          "startFrame": 789,
+          "endFrame": 798
+        },
+        {
+          "index": 70,
+          "word": "passivos",
+          "startSec": 26.625,
+          "endSec": 27.05,
+          "startFrame": 799,
+          "endFrame": 812
+        },
+        {
+          "index": 71,
+          "word": "achando",
+          "startSec": 27.0625,
+          "endSec": 27.4875,
+          "startFrame": 812,
+          "endFrame": 825
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 27.5,
+      "endSec": 28.4,
+      "startFrame": 825,
+      "endFrame": 852,
+      "text": "que são ativos",
+      "words": [
+        {
+          "index": 72,
+          "word": "que",
+          "startSec": 27.5,
+          "endSec": 27.6125,
+          "startFrame": 825,
+          "endFrame": 828
+        },
+        {
+          "index": 73,
+          "word": "são",
+          "startSec": 27.625,
+          "endSec": 27.85,
+          "startFrame": 829,
+          "endFrame": 836
+        },
+        {
+          "index": 74,
+          "word": "ativos",
+          "startSec": 27.8625,
+          "endSec": 28.4,
+          "startFrame": 836,
+          "endFrame": 852
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 28.75,
+      "endSec": 33.1,
+      "startFrame": 862,
+      "endFrame": 993,
+      "text": "um carro novo financiado um celular do ano parcelado uma casa",
+      "words": [
+        {
+          "index": 75,
+          "word": "um",
+          "startSec": 28.75,
+          "endSec": 28.9,
+          "startFrame": 862,
+          "endFrame": 867
+        },
+        {
+          "index": 76,
+          "word": "carro",
+          "startSec": 28.9125,
+          "endSec": 29.2625,
+          "startFrame": 867,
+          "endFrame": 878
+        },
+        {
+          "index": 77,
+          "word": "novo",
+          "startSec": 29.275,
+          "endSec": 29.625,
+          "startFrame": 878,
+          "endFrame": 889
+        },
+        {
+          "index": 78,
+          "word": "financiado",
+          "startSec": 29.6375,
+          "endSec": 30.325,
+          "startFrame": 889,
+          "endFrame": 910
+        },
+        {
+          "index": 79,
+          "word": "um",
+          "startSec": 30.6375,
+          "endSec": 30.7625,
+          "startFrame": 919,
+          "endFrame": 923
+        },
+        {
+          "index": 80,
+          "word": "celular",
+          "startSec": 30.775,
+          "endSec": 31.3,
+          "startFrame": 923,
+          "endFrame": 939
+        },
+        {
+          "index": 81,
+          "word": "do",
+          "startSec": 31.3125,
+          "endSec": 31.4625,
+          "startFrame": 939,
+          "endFrame": 944
+        },
+        {
+          "index": 82,
+          "word": "ano",
+          "startSec": 31.475,
+          "endSec": 31.65,
+          "startFrame": 944,
+          "endFrame": 950
+        },
+        {
+          "index": 83,
+          "word": "parcelado",
+          "startSec": 31.6625,
+          "endSec": 32.3125,
+          "startFrame": 950,
+          "endFrame": 969
+        },
+        {
+          "index": 84,
+          "word": "uma",
+          "startSec": 32.5875,
+          "endSec": 32.775,
+          "startFrame": 978,
+          "endFrame": 983
+        },
+        {
+          "index": 85,
+          "word": "casa",
+          "startSec": 32.7875,
+          "endSec": 33.1,
+          "startFrame": 984,
+          "endFrame": 993
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 33.1125,
+      "endSec": 34.65,
+      "startFrame": 993,
+      "endFrame": 1040,
+      "text": "muito maior do que precisa",
+      "words": [
+        {
+          "index": 86,
+          "word": "muito",
+          "startSec": 33.1125,
+          "endSec": 33.5125,
+          "startFrame": 993,
+          "endFrame": 1005
+        },
+        {
+          "index": 87,
+          "word": "maior",
+          "startSec": 33.525,
+          "endSec": 33.8625,
+          "startFrame": 1006,
+          "endFrame": 1016
+        },
+        {
+          "index": 88,
+          "word": "do",
+          "startSec": 33.875,
+          "endSec": 34.0,
+          "startFrame": 1016,
+          "endFrame": 1020
+        },
+        {
+          "index": 89,
+          "word": "que",
+          "startSec": 34.0125,
+          "endSec": 34.1125,
+          "startFrame": 1020,
+          "endFrame": 1023
+        },
+        {
+          "index": 90,
+          "word": "precisa",
+          "startSec": 34.125,
+          "endSec": 34.65,
+          "startFrame": 1024,
+          "endFrame": 1040
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 35.5125,
+      "endSec": 39.8375,
+      "startFrame": 1065,
+      "endFrame": 1195,
+      "text": "Enquanto você coleciona boletos quem joga do lado da máquina coleciona",
+      "words": [
+        {
+          "index": 91,
+          "word": "Enquanto",
+          "startSec": 35.5125,
+          "endSec": 36.0125,
+          "startFrame": 1065,
+          "endFrame": 1080
+        },
+        {
+          "index": 92,
+          "word": "você",
+          "startSec": 36.025,
+          "endSec": 36.2875,
+          "startFrame": 1081,
+          "endFrame": 1089
+        },
+        {
+          "index": 93,
+          "word": "coleciona",
+          "startSec": 36.3,
+          "endSec": 36.8625,
+          "startFrame": 1089,
+          "endFrame": 1106
+        },
+        {
+          "index": 94,
+          "word": "boletos",
+          "startSec": 36.875,
+          "endSec": 37.4625,
+          "startFrame": 1106,
+          "endFrame": 1124
+        },
+        {
+          "index": 95,
+          "word": "quem",
+          "startSec": 37.7,
+          "endSec": 37.925,
+          "startFrame": 1131,
+          "endFrame": 1138
+        },
+        {
+          "index": 96,
+          "word": "joga",
+          "startSec": 37.9375,
+          "endSec": 38.3125,
+          "startFrame": 1138,
+          "endFrame": 1149
+        },
+        {
+          "index": 97,
+          "word": "do",
+          "startSec": 38.325,
+          "endSec": 38.425,
+          "startFrame": 1150,
+          "endFrame": 1153
+        },
+        {
+          "index": 98,
+          "word": "lado",
+          "startSec": 38.4375,
+          "endSec": 38.7375,
+          "startFrame": 1153,
+          "endFrame": 1162
+        },
+        {
+          "index": 99,
+          "word": "da",
+          "startSec": 38.75,
+          "endSec": 38.8375,
+          "startFrame": 1162,
+          "endFrame": 1165
+        },
+        {
+          "index": 100,
+          "word": "máquina",
+          "startSec": 38.85,
+          "endSec": 39.225,
+          "startFrame": 1166,
+          "endFrame": 1177
+        },
+        {
+          "index": 101,
+          "word": "coleciona",
+          "startSec": 39.2375,
+          "endSec": 39.8375,
+          "startFrame": 1177,
+          "endFrame": 1195
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 39.85,
+      "endSec": 41.4,
+      "startFrame": 1196,
+      "endFrame": 1242,
+      "text": "fontes de fluxo de caixa",
+      "words": [
+        {
+          "index": 102,
+          "word": "fontes",
+          "startSec": 39.85,
+          "endSec": 40.275,
+          "startFrame": 1196,
+          "endFrame": 1208
+        },
+        {
+          "index": 103,
+          "word": "de",
+          "startSec": 40.2875,
+          "endSec": 40.4,
+          "startFrame": 1209,
+          "endFrame": 1212
+        },
+        {
+          "index": 104,
+          "word": "fluxo",
+          "startSec": 40.4125,
+          "endSec": 40.8125,
+          "startFrame": 1212,
+          "endFrame": 1224
+        },
+        {
+          "index": 105,
+          "word": "de",
+          "startSec": 40.825,
+          "endSec": 40.9375,
+          "startFrame": 1225,
+          "endFrame": 1228
+        },
+        {
+          "index": 106,
+          "word": "caixa",
+          "startSec": 40.95,
+          "endSec": 41.4,
+          "startFrame": 1228,
+          "endFrame": 1242
+        }
+      ]
+    }
+  ],
+  "videoId": "video02-como-ricos-jogam-o-jogo"
+}
