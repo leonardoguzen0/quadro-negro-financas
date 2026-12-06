@@ -25,10 +25,12 @@ import argparse
 import asyncio
 import json
 import re
+import socket
 import sys
 from pathlib import Path
 from typing import Any
 
+import aiohttp
 import edge_tts
 
 DEFAULT_VOICE = "pt-BR-AntonioNeural"
@@ -246,6 +248,7 @@ async def synthesize_clip(
     for attempt in range(1, 7):
         audio_chunks = bytearray()
         words = []
+        connector = aiohttp.TCPConnector(family=socket.AF_INET)
         try:
             communicate = edge_tts.Communicate(
                 text=text,
@@ -253,6 +256,7 @@ async def synthesize_clip(
                 rate=rate,
                 pitch=pitch,
                 boundary="WordBoundary",
+                connector=connector,
             )
             async for chunk in communicate.stream():
                 chunk_type = chunk.get("type")
@@ -287,6 +291,8 @@ async def synthesize_clip(
             last_error = exc
             if attempt < 6:
                 await asyncio.sleep(2.0 * attempt)
+        finally:
+            await connector.close()
 
     if last_error is not None:
         raise last_error
@@ -555,6 +561,8 @@ async def main_async(args: argparse.Namespace) -> int:
 
 
 def main() -> int:
+    if sys.platform == "win32":
+        asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
     parser = build_arg_parser()
     args = parser.parse_args()
     return asyncio.run(main_async(args))

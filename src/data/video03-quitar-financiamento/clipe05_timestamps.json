@@ -1,0 +1,1756 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe05",
+  "slug": "clipe05",
+  "audioFile": "audio/video03-quitar-financiamento/clipe05.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 39.072,
+  "durationSeconds": 39.572,
+  "durationInFrames": 1187,
+  "text": "Mas é exatamente aqui que a matemática que te esmaga vira a sua maior arma. Porque existe uma lei federal — o artigo 52, parágrafo segundo do Código de Defesa do Consumidor — que garante um direito que poucos brasileiros usam: você pode antecipar parcelas futuras com redução proporcional de todos os juros. E pensa comigo: a parcela número 60, aquela que você só pagaria daqui a 5 anos, tem 5 anos inteiros de juros compostos empilhados em cima dela. Se você paga ela hoje, esses 5 anos de tempo simplesmente deixam de existir. E o banco é obrigado por lei a arrancar esses juros fora.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Mas",
+      "startSec": 0.1,
+      "endSec": 0.3125,
+      "startFrame": 3,
+      "endFrame": 9
+    },
+    {
+      "index": 1,
+      "word": "é",
+      "startSec": 0.325,
+      "endSec": 0.4875,
+      "startFrame": 10,
+      "endFrame": 15
+    },
+    {
+      "index": 2,
+      "word": "exatamente",
+      "startSec": 0.5,
+      "endSec": 1.125,
+      "startFrame": 15,
+      "endFrame": 34
+    },
+    {
+      "index": 3,
+      "word": "aqui",
+      "startSec": 1.1375,
+      "endSec": 1.3375,
+      "startFrame": 34,
+      "endFrame": 40
+    },
+    {
+      "index": 4,
+      "word": "que",
+      "startSec": 1.35,
+      "endSec": 1.4125,
+      "startFrame": 40,
+      "endFrame": 42
+    },
+    {
+      "index": 5,
+      "word": "a",
+      "startSec": 1.425,
+      "endSec": 1.45,
+      "startFrame": 43,
+      "endFrame": 44
+    },
+    {
+      "index": 6,
+      "word": "matemática",
+      "startSec": 1.4625,
+      "endSec": 2.125,
+      "startFrame": 44,
+      "endFrame": 64
+    },
+    {
+      "index": 7,
+      "word": "que",
+      "startSec": 2.1375,
+      "endSec": 2.2375,
+      "startFrame": 64,
+      "endFrame": 67
+    },
+    {
+      "index": 8,
+      "word": "te",
+      "startSec": 2.25,
+      "endSec": 2.325,
+      "startFrame": 68,
+      "endFrame": 70
+    },
+    {
+      "index": 9,
+      "word": "esmaga",
+      "startSec": 2.3375,
+      "endSec": 2.775,
+      "startFrame": 70,
+      "endFrame": 83
+    },
+    {
+      "index": 10,
+      "word": "vira",
+      "startSec": 2.7875,
+      "endSec": 3.025,
+      "startFrame": 84,
+      "endFrame": 91
+    },
+    {
+      "index": 11,
+      "word": "a",
+      "startSec": 3.0375,
+      "endSec": 3.0625,
+      "startFrame": 91,
+      "endFrame": 92
+    },
+    {
+      "index": 12,
+      "word": "sua",
+      "startSec": 3.075,
+      "endSec": 3.2875,
+      "startFrame": 92,
+      "endFrame": 99
+    },
+    {
+      "index": 13,
+      "word": "maior",
+      "startSec": 3.3,
+      "endSec": 3.625,
+      "startFrame": 99,
+      "endFrame": 109
+    },
+    {
+      "index": 14,
+      "word": "arma",
+      "startSec": 3.6375,
+      "endSec": 4.0,
+      "startFrame": 109,
+      "endFrame": 120
+    },
+    {
+      "index": 15,
+      "word": "Porque",
+      "startSec": 4.8625,
+      "endSec": 5.1875,
+      "startFrame": 146,
+      "endFrame": 156
+    },
+    {
+      "index": 16,
+      "word": "existe",
+      "startSec": 5.2,
+      "endSec": 5.6125,
+      "startFrame": 156,
+      "endFrame": 168
+    },
+    {
+      "index": 17,
+      "word": "uma",
+      "startSec": 5.625,
+      "endSec": 5.75,
+      "startFrame": 169,
+      "endFrame": 172
+    },
+    {
+      "index": 18,
+      "word": "lei",
+      "startSec": 5.7625,
+      "endSec": 5.95,
+      "startFrame": 173,
+      "endFrame": 178
+    },
+    {
+      "index": 19,
+      "word": "federal",
+      "startSec": 5.9625,
+      "endSec": 6.475,
+      "startFrame": 179,
+      "endFrame": 194
+    },
+    {
+      "index": 20,
+      "word": "o",
+      "startSec": 6.725,
+      "endSec": 6.7875,
+      "startFrame": 202,
+      "endFrame": 204
+    },
+    {
+      "index": 21,
+      "word": "artigo",
+      "startSec": 6.8,
+      "endSec": 7.2,
+      "startFrame": 204,
+      "endFrame": 216
+    },
+    {
+      "index": 22,
+      "word": "52",
+      "startSec": 7.2125,
+      "endSec": 8.0625,
+      "startFrame": 216,
+      "endFrame": 242
+    },
+    {
+      "index": 23,
+      "word": "parágrafo",
+      "startSec": 8.3,
+      "endSec": 8.8625,
+      "startFrame": 249,
+      "endFrame": 266
+    },
+    {
+      "index": 24,
+      "word": "segundo",
+      "startSec": 8.875,
+      "endSec": 9.275,
+      "startFrame": 266,
+      "endFrame": 278
+    },
+    {
+      "index": 25,
+      "word": "do",
+      "startSec": 9.2875,
+      "endSec": 9.4,
+      "startFrame": 279,
+      "endFrame": 282
+    },
+    {
+      "index": 26,
+      "word": "Código",
+      "startSec": 9.4125,
+      "endSec": 9.8,
+      "startFrame": 282,
+      "endFrame": 294
+    },
+    {
+      "index": 27,
+      "word": "de",
+      "startSec": 9.8125,
+      "endSec": 9.8875,
+      "startFrame": 294,
+      "endFrame": 297
+    },
+    {
+      "index": 28,
+      "word": "Defesa",
+      "startSec": 9.9,
+      "endSec": 10.3375,
+      "startFrame": 297,
+      "endFrame": 310
+    },
+    {
+      "index": 29,
+      "word": "do",
+      "startSec": 10.35,
+      "endSec": 10.4375,
+      "startFrame": 310,
+      "endFrame": 313
+    },
+    {
+      "index": 30,
+      "word": "Consumidor",
+      "startSec": 10.45,
+      "endSec": 11.05,
+      "startFrame": 314,
+      "endFrame": 332
+    },
+    {
+      "index": 31,
+      "word": "que",
+      "startSec": 11.3,
+      "endSec": 11.425,
+      "startFrame": 339,
+      "endFrame": 343
+    },
+    {
+      "index": 32,
+      "word": "garante",
+      "startSec": 11.4375,
+      "endSec": 11.875,
+      "startFrame": 343,
+      "endFrame": 356
+    },
+    {
+      "index": 33,
+      "word": "um",
+      "startSec": 11.8875,
+      "endSec": 11.9625,
+      "startFrame": 357,
+      "endFrame": 359
+    },
+    {
+      "index": 34,
+      "word": "direito",
+      "startSec": 11.975,
+      "endSec": 12.3625,
+      "startFrame": 359,
+      "endFrame": 371
+    },
+    {
+      "index": 35,
+      "word": "que",
+      "startSec": 12.375,
+      "endSec": 12.4875,
+      "startFrame": 371,
+      "endFrame": 375
+    },
+    {
+      "index": 36,
+      "word": "poucos",
+      "startSec": 12.5,
+      "endSec": 12.825,
+      "startFrame": 375,
+      "endFrame": 385
+    },
+    {
+      "index": 37,
+      "word": "brasileiros",
+      "startSec": 12.8375,
+      "endSec": 13.3875,
+      "startFrame": 385,
+      "endFrame": 402
+    },
+    {
+      "index": 38,
+      "word": "usam",
+      "startSec": 13.4,
+      "endSec": 13.75,
+      "startFrame": 402,
+      "endFrame": 412
+    },
+    {
+      "index": 39,
+      "word": "você",
+      "startSec": 14.15,
+      "endSec": 14.4125,
+      "startFrame": 424,
+      "endFrame": 432
+    },
+    {
+      "index": 40,
+      "word": "pode",
+      "startSec": 14.425,
+      "endSec": 14.7,
+      "startFrame": 433,
+      "endFrame": 441
+    },
+    {
+      "index": 41,
+      "word": "antecipar",
+      "startSec": 14.7125,
+      "endSec": 15.1875,
+      "startFrame": 441,
+      "endFrame": 456
+    },
+    {
+      "index": 42,
+      "word": "parcelas",
+      "startSec": 15.2,
+      "endSec": 15.675,
+      "startFrame": 456,
+      "endFrame": 470
+    },
+    {
+      "index": 43,
+      "word": "futuras",
+      "startSec": 15.6875,
+      "endSec": 16.175,
+      "startFrame": 471,
+      "endFrame": 485
+    },
+    {
+      "index": 44,
+      "word": "com",
+      "startSec": 16.1875,
+      "endSec": 16.325,
+      "startFrame": 486,
+      "endFrame": 490
+    },
+    {
+      "index": 45,
+      "word": "redução",
+      "startSec": 16.3375,
+      "endSec": 16.8125,
+      "startFrame": 490,
+      "endFrame": 504
+    },
+    {
+      "index": 46,
+      "word": "proporcional",
+      "startSec": 16.825,
+      "endSec": 17.425,
+      "startFrame": 505,
+      "endFrame": 523
+    },
+    {
+      "index": 47,
+      "word": "de",
+      "startSec": 17.4375,
+      "endSec": 17.5875,
+      "startFrame": 523,
+      "endFrame": 528
+    },
+    {
+      "index": 48,
+      "word": "todos",
+      "startSec": 17.6,
+      "endSec": 17.925,
+      "startFrame": 528,
+      "endFrame": 538
+    },
+    {
+      "index": 49,
+      "word": "os",
+      "startSec": 17.9375,
+      "endSec": 18.1,
+      "startFrame": 538,
+      "endFrame": 543
+    },
+    {
+      "index": 50,
+      "word": "juros",
+      "startSec": 18.1125,
+      "endSec": 18.575,
+      "startFrame": 543,
+      "endFrame": 557
+    },
+    {
+      "index": 51,
+      "word": "E",
+      "startSec": 19.4375,
+      "endSec": 19.5625,
+      "startFrame": 583,
+      "endFrame": 587
+    },
+    {
+      "index": 52,
+      "word": "pensa",
+      "startSec": 19.575,
+      "endSec": 19.9375,
+      "startFrame": 587,
+      "endFrame": 598
+    },
+    {
+      "index": 53,
+      "word": "comigo",
+      "startSec": 19.95,
+      "endSec": 20.4125,
+      "startFrame": 598,
+      "endFrame": 612
+    },
+    {
+      "index": 54,
+      "word": "a",
+      "startSec": 20.6875,
+      "endSec": 20.7625,
+      "startFrame": 621,
+      "endFrame": 623
+    },
+    {
+      "index": 55,
+      "word": "parcela",
+      "startSec": 20.775,
+      "endSec": 21.2375,
+      "startFrame": 623,
+      "endFrame": 637
+    },
+    {
+      "index": 56,
+      "word": "número 60",
+      "startSec": 21.25,
+      "endSec": 22.175,
+      "startFrame": 638,
+      "endFrame": 665
+    },
+    {
+      "index": 57,
+      "word": "aquela",
+      "startSec": 22.4,
+      "endSec": 22.7,
+      "startFrame": 672,
+      "endFrame": 681
+    },
+    {
+      "index": 58,
+      "word": "que",
+      "startSec": 22.7125,
+      "endSec": 22.825,
+      "startFrame": 681,
+      "endFrame": 685
+    },
+    {
+      "index": 59,
+      "word": "você",
+      "startSec": 22.8375,
+      "endSec": 23.0875,
+      "startFrame": 685,
+      "endFrame": 693
+    },
+    {
+      "index": 60,
+      "word": "só",
+      "startSec": 23.1,
+      "endSec": 23.2625,
+      "startFrame": 693,
+      "endFrame": 698
+    },
+    {
+      "index": 61,
+      "word": "pagaria",
+      "startSec": 23.275,
+      "endSec": 23.725,
+      "startFrame": 698,
+      "endFrame": 712
+    },
+    {
+      "index": 62,
+      "word": "daqui",
+      "startSec": 23.7375,
+      "endSec": 23.975,
+      "startFrame": 712,
+      "endFrame": 719
+    },
+    {
+      "index": 63,
+      "word": "a",
+      "startSec": 23.9875,
+      "endSec": 24.05,
+      "startFrame": 720,
+      "endFrame": 722
+    },
+    {
+      "index": 64,
+      "word": "5 anos",
+      "startSec": 24.0625,
+      "endSec": 24.775,
+      "startFrame": 722,
+      "endFrame": 743
+    },
+    {
+      "index": 65,
+      "word": "tem",
+      "startSec": 25.0375,
+      "endSec": 25.1875,
+      "startFrame": 751,
+      "endFrame": 756
+    },
+    {
+      "index": 66,
+      "word": "5 anos",
+      "startSec": 25.2,
+      "endSec": 25.825,
+      "startFrame": 756,
+      "endFrame": 775
+    },
+    {
+      "index": 67,
+      "word": "inteiros",
+      "startSec": 25.8375,
+      "endSec": 26.325,
+      "startFrame": 775,
+      "endFrame": 790
+    },
+    {
+      "index": 68,
+      "word": "de",
+      "startSec": 26.3375,
+      "endSec": 26.4125,
+      "startFrame": 790,
+      "endFrame": 792
+    },
+    {
+      "index": 69,
+      "word": "juros",
+      "startSec": 26.425,
+      "endSec": 26.8125,
+      "startFrame": 793,
+      "endFrame": 804
+    },
+    {
+      "index": 70,
+      "word": "compostos",
+      "startSec": 26.825,
+      "endSec": 27.375,
+      "startFrame": 805,
+      "endFrame": 821
+    },
+    {
+      "index": 71,
+      "word": "empilhados",
+      "startSec": 27.3875,
+      "endSec": 27.9625,
+      "startFrame": 822,
+      "endFrame": 839
+    },
+    {
+      "index": 72,
+      "word": "em",
+      "startSec": 27.975,
+      "endSec": 28.15,
+      "startFrame": 839,
+      "endFrame": 844
+    },
+    {
+      "index": 73,
+      "word": "cima",
+      "startSec": 28.1625,
+      "endSec": 28.4625,
+      "startFrame": 845,
+      "endFrame": 854
+    },
+    {
+      "index": 74,
+      "word": "dela",
+      "startSec": 28.475,
+      "endSec": 28.8,
+      "startFrame": 854,
+      "endFrame": 864
+    },
+    {
+      "index": 75,
+      "word": "Se",
+      "startSec": 29.6625,
+      "endSec": 29.8625,
+      "startFrame": 890,
+      "endFrame": 896
+    },
+    {
+      "index": 76,
+      "word": "você",
+      "startSec": 29.875,
+      "endSec": 30.1375,
+      "startFrame": 896,
+      "endFrame": 904
+    },
+    {
+      "index": 77,
+      "word": "paga",
+      "startSec": 30.15,
+      "endSec": 30.4375,
+      "startFrame": 904,
+      "endFrame": 913
+    },
+    {
+      "index": 78,
+      "word": "ela",
+      "startSec": 30.45,
+      "endSec": 30.65,
+      "startFrame": 914,
+      "endFrame": 920
+    },
+    {
+      "index": 79,
+      "word": "hoje",
+      "startSec": 30.6625,
+      "endSec": 31.025,
+      "startFrame": 920,
+      "endFrame": 931
+    },
+    {
+      "index": 80,
+      "word": "esses",
+      "startSec": 31.2125,
+      "endSec": 31.475,
+      "startFrame": 936,
+      "endFrame": 944
+    },
+    {
+      "index": 81,
+      "word": "5 anos",
+      "startSec": 31.4875,
+      "endSec": 32.0875,
+      "startFrame": 945,
+      "endFrame": 963
+    },
+    {
+      "index": 82,
+      "word": "de",
+      "startSec": 32.1,
+      "endSec": 32.2125,
+      "startFrame": 963,
+      "endFrame": 966
+    },
+    {
+      "index": 83,
+      "word": "tempo",
+      "startSec": 32.225,
+      "endSec": 32.525,
+      "startFrame": 967,
+      "endFrame": 976
+    },
+    {
+      "index": 84,
+      "word": "simplesmente",
+      "startSec": 32.5375,
+      "endSec": 33.3125,
+      "startFrame": 976,
+      "endFrame": 999
+    },
+    {
+      "index": 85,
+      "word": "deixam",
+      "startSec": 33.325,
+      "endSec": 33.6375,
+      "startFrame": 1000,
+      "endFrame": 1009
+    },
+    {
+      "index": 86,
+      "word": "de",
+      "startSec": 33.65,
+      "endSec": 33.725,
+      "startFrame": 1010,
+      "endFrame": 1012
+    },
+    {
+      "index": 87,
+      "word": "existir",
+      "startSec": 33.7375,
+      "endSec": 34.2375,
+      "startFrame": 1012,
+      "endFrame": 1027
+    },
+    {
+      "index": 88,
+      "word": "E",
+      "startSec": 35.1,
+      "endSec": 35.225,
+      "startFrame": 1053,
+      "endFrame": 1057
+    },
+    {
+      "index": 89,
+      "word": "o",
+      "startSec": 35.2375,
+      "endSec": 35.3125,
+      "startFrame": 1057,
+      "endFrame": 1059
+    },
+    {
+      "index": 90,
+      "word": "banco",
+      "startSec": 35.325,
+      "endSec": 35.7625,
+      "startFrame": 1060,
+      "endFrame": 1073
+    },
+    {
+      "index": 91,
+      "word": "é",
+      "startSec": 35.775,
+      "endSec": 35.8375,
+      "startFrame": 1073,
+      "endFrame": 1075
+    },
+    {
+      "index": 92,
+      "word": "obrigado",
+      "startSec": 35.85,
+      "endSec": 36.3875,
+      "startFrame": 1076,
+      "endFrame": 1092
+    },
+    {
+      "index": 93,
+      "word": "por",
+      "startSec": 36.4,
+      "endSec": 36.5625,
+      "startFrame": 1092,
+      "endFrame": 1097
+    },
+    {
+      "index": 94,
+      "word": "lei",
+      "startSec": 36.575,
+      "endSec": 36.7625,
+      "startFrame": 1097,
+      "endFrame": 1103
+    },
+    {
+      "index": 95,
+      "word": "a",
+      "startSec": 36.775,
+      "endSec": 36.8,
+      "startFrame": 1103,
+      "endFrame": 1104
+    },
+    {
+      "index": 96,
+      "word": "arrancar",
+      "startSec": 36.8125,
+      "endSec": 37.2375,
+      "startFrame": 1104,
+      "endFrame": 1117
+    },
+    {
+      "index": 97,
+      "word": "esses",
+      "startSec": 37.25,
+      "endSec": 37.475,
+      "startFrame": 1118,
+      "endFrame": 1124
+    },
+    {
+      "index": 98,
+      "word": "juros",
+      "startSec": 37.4875,
+      "endSec": 37.8125,
+      "startFrame": 1125,
+      "endFrame": 1134
+    },
+    {
+      "index": 99,
+      "word": "fora",
+      "startSec": 37.825,
+      "endSec": 38.2,
+      "startFrame": 1135,
+      "endFrame": 1146
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.025,
+      "startFrame": 3,
+      "endFrame": 91,
+      "text": "Mas é exatamente aqui que a matemática que te esmaga vira",
+      "words": [
+        {
+          "index": 0,
+          "word": "Mas",
+          "startSec": 0.1,
+          "endSec": 0.3125,
+          "startFrame": 3,
+          "endFrame": 9
+        },
+        {
+          "index": 1,
+          "word": "é",
+          "startSec": 0.325,
+          "endSec": 0.4875,
+          "startFrame": 10,
+          "endFrame": 15
+        },
+        {
+          "index": 2,
+          "word": "exatamente",
+          "startSec": 0.5,
+          "endSec": 1.125,
+          "startFrame": 15,
+          "endFrame": 34
+        },
+        {
+          "index": 3,
+          "word": "aqui",
+          "startSec": 1.1375,
+          "endSec": 1.3375,
+          "startFrame": 34,
+          "endFrame": 40
+        },
+        {
+          "index": 4,
+          "word": "que",
+          "startSec": 1.35,
+          "endSec": 1.4125,
+          "startFrame": 40,
+          "endFrame": 42
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "startSec": 1.425,
+          "endSec": 1.45,
+          "startFrame": 43,
+          "endFrame": 44
+        },
+        {
+          "index": 6,
+          "word": "matemática",
+          "startSec": 1.4625,
+          "endSec": 2.125,
+          "startFrame": 44,
+          "endFrame": 64
+        },
+        {
+          "index": 7,
+          "word": "que",
+          "startSec": 2.1375,
+          "endSec": 2.2375,
+          "startFrame": 64,
+          "endFrame": 67
+        },
+        {
+          "index": 8,
+          "word": "te",
+          "startSec": 2.25,
+          "endSec": 2.325,
+          "startFrame": 68,
+          "endFrame": 70
+        },
+        {
+          "index": 9,
+          "word": "esmaga",
+          "startSec": 2.3375,
+          "endSec": 2.775,
+          "startFrame": 70,
+          "endFrame": 83
+        },
+        {
+          "index": 10,
+          "word": "vira",
+          "startSec": 2.7875,
+          "endSec": 3.025,
+          "startFrame": 84,
+          "endFrame": 91
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.0375,
+      "endSec": 4.0,
+      "startFrame": 91,
+      "endFrame": 120,
+      "text": "a sua maior arma",
+      "words": [
+        {
+          "index": 11,
+          "word": "a",
+          "startSec": 3.0375,
+          "endSec": 3.0625,
+          "startFrame": 91,
+          "endFrame": 92
+        },
+        {
+          "index": 12,
+          "word": "sua",
+          "startSec": 3.075,
+          "endSec": 3.2875,
+          "startFrame": 92,
+          "endFrame": 99
+        },
+        {
+          "index": 13,
+          "word": "maior",
+          "startSec": 3.3,
+          "endSec": 3.625,
+          "startFrame": 99,
+          "endFrame": 109
+        },
+        {
+          "index": 14,
+          "word": "arma",
+          "startSec": 3.6375,
+          "endSec": 4.0,
+          "startFrame": 109,
+          "endFrame": 120
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 4.8625,
+      "endSec": 9.4,
+      "startFrame": 146,
+      "endFrame": 282,
+      "text": "Porque existe uma lei federal o artigo 52 parágrafo segundo do",
+      "words": [
+        {
+          "index": 15,
+          "word": "Porque",
+          "startSec": 4.8625,
+          "endSec": 5.1875,
+          "startFrame": 146,
+          "endFrame": 156
+        },
+        {
+          "index": 16,
+          "word": "existe",
+          "startSec": 5.2,
+          "endSec": 5.6125,
+          "startFrame": 156,
+          "endFrame": 168
+        },
+        {
+          "index": 17,
+          "word": "uma",
+          "startSec": 5.625,
+          "endSec": 5.75,
+          "startFrame": 169,
+          "endFrame": 172
+        },
+        {
+          "index": 18,
+          "word": "lei",
+          "startSec": 5.7625,
+          "endSec": 5.95,
+          "startFrame": 173,
+          "endFrame": 178
+        },
+        {
+          "index": 19,
+          "word": "federal",
+          "startSec": 5.9625,
+          "endSec": 6.475,
+          "startFrame": 179,
+          "endFrame": 194
+        },
+        {
+          "index": 20,
+          "word": "o",
+          "startSec": 6.725,
+          "endSec": 6.7875,
+          "startFrame": 202,
+          "endFrame": 204
+        },
+        {
+          "index": 21,
+          "word": "artigo",
+          "startSec": 6.8,
+          "endSec": 7.2,
+          "startFrame": 204,
+          "endFrame": 216
+        },
+        {
+          "index": 22,
+          "word": "52",
+          "startSec": 7.2125,
+          "endSec": 8.0625,
+          "startFrame": 216,
+          "endFrame": 242
+        },
+        {
+          "index": 23,
+          "word": "parágrafo",
+          "startSec": 8.3,
+          "endSec": 8.8625,
+          "startFrame": 249,
+          "endFrame": 266
+        },
+        {
+          "index": 24,
+          "word": "segundo",
+          "startSec": 8.875,
+          "endSec": 9.275,
+          "startFrame": 266,
+          "endFrame": 278
+        },
+        {
+          "index": 25,
+          "word": "do",
+          "startSec": 9.2875,
+          "endSec": 9.4,
+          "startFrame": 279,
+          "endFrame": 282
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 9.4125,
+      "endSec": 12.825,
+      "startFrame": 282,
+      "endFrame": 385,
+      "text": "Código de Defesa do Consumidor que garante um direito que poucos",
+      "words": [
+        {
+          "index": 26,
+          "word": "Código",
+          "startSec": 9.4125,
+          "endSec": 9.8,
+          "startFrame": 282,
+          "endFrame": 294
+        },
+        {
+          "index": 27,
+          "word": "de",
+          "startSec": 9.8125,
+          "endSec": 9.8875,
+          "startFrame": 294,
+          "endFrame": 297
+        },
+        {
+          "index": 28,
+          "word": "Defesa",
+          "startSec": 9.9,
+          "endSec": 10.3375,
+          "startFrame": 297,
+          "endFrame": 310
+        },
+        {
+          "index": 29,
+          "word": "do",
+          "startSec": 10.35,
+          "endSec": 10.4375,
+          "startFrame": 310,
+          "endFrame": 313
+        },
+        {
+          "index": 30,
+          "word": "Consumidor",
+          "startSec": 10.45,
+          "endSec": 11.05,
+          "startFrame": 314,
+          "endFrame": 332
+        },
+        {
+          "index": 31,
+          "word": "que",
+          "startSec": 11.3,
+          "endSec": 11.425,
+          "startFrame": 339,
+          "endFrame": 343
+        },
+        {
+          "index": 32,
+          "word": "garante",
+          "startSec": 11.4375,
+          "endSec": 11.875,
+          "startFrame": 343,
+          "endFrame": 356
+        },
+        {
+          "index": 33,
+          "word": "um",
+          "startSec": 11.8875,
+          "endSec": 11.9625,
+          "startFrame": 357,
+          "endFrame": 359
+        },
+        {
+          "index": 34,
+          "word": "direito",
+          "startSec": 11.975,
+          "endSec": 12.3625,
+          "startFrame": 359,
+          "endFrame": 371
+        },
+        {
+          "index": 35,
+          "word": "que",
+          "startSec": 12.375,
+          "endSec": 12.4875,
+          "startFrame": 371,
+          "endFrame": 375
+        },
+        {
+          "index": 36,
+          "word": "poucos",
+          "startSec": 12.5,
+          "endSec": 12.825,
+          "startFrame": 375,
+          "endFrame": 385
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 12.8375,
+      "endSec": 13.75,
+      "startFrame": 385,
+      "endFrame": 412,
+      "text": "brasileiros usam",
+      "words": [
+        {
+          "index": 37,
+          "word": "brasileiros",
+          "startSec": 12.8375,
+          "endSec": 13.3875,
+          "startFrame": 385,
+          "endFrame": 402
+        },
+        {
+          "index": 38,
+          "word": "usam",
+          "startSec": 13.4,
+          "endSec": 13.75,
+          "startFrame": 402,
+          "endFrame": 412
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 14.15,
+      "endSec": 18.1,
+      "startFrame": 424,
+      "endFrame": 543,
+      "text": "você pode antecipar parcelas futuras com redução proporcional de todos os",
+      "words": [
+        {
+          "index": 39,
+          "word": "você",
+          "startSec": 14.15,
+          "endSec": 14.4125,
+          "startFrame": 424,
+          "endFrame": 432
+        },
+        {
+          "index": 40,
+          "word": "pode",
+          "startSec": 14.425,
+          "endSec": 14.7,
+          "startFrame": 433,
+          "endFrame": 441
+        },
+        {
+          "index": 41,
+          "word": "antecipar",
+          "startSec": 14.7125,
+          "endSec": 15.1875,
+          "startFrame": 441,
+          "endFrame": 456
+        },
+        {
+          "index": 42,
+          "word": "parcelas",
+          "startSec": 15.2,
+          "endSec": 15.675,
+          "startFrame": 456,
+          "endFrame": 470
+        },
+        {
+          "index": 43,
+          "word": "futuras",
+          "startSec": 15.6875,
+          "endSec": 16.175,
+          "startFrame": 471,
+          "endFrame": 485
+        },
+        {
+          "index": 44,
+          "word": "com",
+          "startSec": 16.1875,
+          "endSec": 16.325,
+          "startFrame": 486,
+          "endFrame": 490
+        },
+        {
+          "index": 45,
+          "word": "redução",
+          "startSec": 16.3375,
+          "endSec": 16.8125,
+          "startFrame": 490,
+          "endFrame": 504
+        },
+        {
+          "index": 46,
+          "word": "proporcional",
+          "startSec": 16.825,
+          "endSec": 17.425,
+          "startFrame": 505,
+          "endFrame": 523
+        },
+        {
+          "index": 47,
+          "word": "de",
+          "startSec": 17.4375,
+          "endSec": 17.5875,
+          "startFrame": 523,
+          "endFrame": 528
+        },
+        {
+          "index": 48,
+          "word": "todos",
+          "startSec": 17.6,
+          "endSec": 17.925,
+          "startFrame": 528,
+          "endFrame": 538
+        },
+        {
+          "index": 49,
+          "word": "os",
+          "startSec": 17.9375,
+          "endSec": 18.1,
+          "startFrame": 538,
+          "endFrame": 543
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.1125,
+      "endSec": 18.575,
+      "startFrame": 543,
+      "endFrame": 557,
+      "text": "juros",
+      "words": [
+        {
+          "index": 50,
+          "word": "juros",
+          "startSec": 18.1125,
+          "endSec": 18.575,
+          "startFrame": 543,
+          "endFrame": 557
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 19.4375,
+      "endSec": 23.725,
+      "startFrame": 583,
+      "endFrame": 712,
+      "text": "E pensa comigo a parcela número 60 aquela que você só pagaria",
+      "words": [
+        {
+          "index": 51,
+          "word": "E",
+          "startSec": 19.4375,
+          "endSec": 19.5625,
+          "startFrame": 583,
+          "endFrame": 587
+        },
+        {
+          "index": 52,
+          "word": "pensa",
+          "startSec": 19.575,
+          "endSec": 19.9375,
+          "startFrame": 587,
+          "endFrame": 598
+        },
+        {
+          "index": 53,
+          "word": "comigo",
+          "startSec": 19.95,
+          "endSec": 20.4125,
+          "startFrame": 598,
+          "endFrame": 612
+        },
+        {
+          "index": 54,
+          "word": "a",
+          "startSec": 20.6875,
+          "endSec": 20.7625,
+          "startFrame": 621,
+          "endFrame": 623
+        },
+        {
+          "index": 55,
+          "word": "parcela",
+          "startSec": 20.775,
+          "endSec": 21.2375,
+          "startFrame": 623,
+          "endFrame": 637
+        },
+        {
+          "index": 56,
+          "word": "número 60",
+          "startSec": 21.25,
+          "endSec": 22.175,
+          "startFrame": 638,
+          "endFrame": 665
+        },
+        {
+          "index": 57,
+          "word": "aquela",
+          "startSec": 22.4,
+          "endSec": 22.7,
+          "startFrame": 672,
+          "endFrame": 681
+        },
+        {
+          "index": 58,
+          "word": "que",
+          "startSec": 22.7125,
+          "endSec": 22.825,
+          "startFrame": 681,
+          "endFrame": 685
+        },
+        {
+          "index": 59,
+          "word": "você",
+          "startSec": 22.8375,
+          "endSec": 23.0875,
+          "startFrame": 685,
+          "endFrame": 693
+        },
+        {
+          "index": 60,
+          "word": "só",
+          "startSec": 23.1,
+          "endSec": 23.2625,
+          "startFrame": 693,
+          "endFrame": 698
+        },
+        {
+          "index": 61,
+          "word": "pagaria",
+          "startSec": 23.275,
+          "endSec": 23.725,
+          "startFrame": 698,
+          "endFrame": 712
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 23.7375,
+      "endSec": 28.15,
+      "startFrame": 712,
+      "endFrame": 844,
+      "text": "daqui a 5 anos tem 5 anos inteiros de juros compostos empilhados em",
+      "words": [
+        {
+          "index": 62,
+          "word": "daqui",
+          "startSec": 23.7375,
+          "endSec": 23.975,
+          "startFrame": 712,
+          "endFrame": 719
+        },
+        {
+          "index": 63,
+          "word": "a",
+          "startSec": 23.9875,
+          "endSec": 24.05,
+          "startFrame": 720,
+          "endFrame": 722
+        },
+        {
+          "index": 64,
+          "word": "5 anos",
+          "startSec": 24.0625,
+          "endSec": 24.775,
+          "startFrame": 722,
+          "endFrame": 743
+        },
+        {
+          "index": 65,
+          "word": "tem",
+          "startSec": 25.0375,
+          "endSec": 25.1875,
+          "startFrame": 751,
+          "endFrame": 756
+        },
+        {
+          "index": 66,
+          "word": "5 anos",
+          "startSec": 25.2,
+          "endSec": 25.825,
+          "startFrame": 756,
+          "endFrame": 775
+        },
+        {
+          "index": 67,
+          "word": "inteiros",
+          "startSec": 25.8375,
+          "endSec": 26.325,
+          "startFrame": 775,
+          "endFrame": 790
+        },
+        {
+          "index": 68,
+          "word": "de",
+          "startSec": 26.3375,
+          "endSec": 26.4125,
+          "startFrame": 790,
+          "endFrame": 792
+        },
+        {
+          "index": 69,
+          "word": "juros",
+          "startSec": 26.425,
+          "endSec": 26.8125,
+          "startFrame": 793,
+          "endFrame": 804
+        },
+        {
+          "index": 70,
+          "word": "compostos",
+          "startSec": 26.825,
+          "endSec": 27.375,
+          "startFrame": 805,
+          "endFrame": 821
+        },
+        {
+          "index": 71,
+          "word": "empilhados",
+          "startSec": 27.3875,
+          "endSec": 27.9625,
+          "startFrame": 822,
+          "endFrame": 839
+        },
+        {
+          "index": 72,
+          "word": "em",
+          "startSec": 27.975,
+          "endSec": 28.15,
+          "startFrame": 839,
+          "endFrame": 844
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 28.1625,
+      "endSec": 28.8,
+      "startFrame": 845,
+      "endFrame": 864,
+      "text": "cima dela",
+      "words": [
+        {
+          "index": 73,
+          "word": "cima",
+          "startSec": 28.1625,
+          "endSec": 28.4625,
+          "startFrame": 845,
+          "endFrame": 854
+        },
+        {
+          "index": 74,
+          "word": "dela",
+          "startSec": 28.475,
+          "endSec": 28.8,
+          "startFrame": 854,
+          "endFrame": 864
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 29.6625,
+      "endSec": 33.6375,
+      "startFrame": 890,
+      "endFrame": 1009,
+      "text": "Se você paga ela hoje esses 5 anos de tempo simplesmente deixam",
+      "words": [
+        {
+          "index": 75,
+          "word": "Se",
+          "startSec": 29.6625,
+          "endSec": 29.8625,
+          "startFrame": 890,
+          "endFrame": 896
+        },
+        {
+          "index": 76,
+          "word": "você",
+          "startSec": 29.875,
+          "endSec": 30.1375,
+          "startFrame": 896,
+          "endFrame": 904
+        },
+        {
+          "index": 77,
+          "word": "paga",
+          "startSec": 30.15,
+          "endSec": 30.4375,
+          "startFrame": 904,
+          "endFrame": 913
+        },
+        {
+          "index": 78,
+          "word": "ela",
+          "startSec": 30.45,
+          "endSec": 30.65,
+          "startFrame": 914,
+          "endFrame": 920
+        },
+        {
+          "index": 79,
+          "word": "hoje",
+          "startSec": 30.6625,
+          "endSec": 31.025,
+          "startFrame": 920,
+          "endFrame": 931
+        },
+        {
+          "index": 80,
+          "word": "esses",
+          "startSec": 31.2125,
+          "endSec": 31.475,
+          "startFrame": 936,
+          "endFrame": 944
+        },
+        {
+          "index": 81,
+          "word": "5 anos",
+          "startSec": 31.4875,
+          "endSec": 32.0875,
+          "startFrame": 945,
+          "endFrame": 963
+        },
+        {
+          "index": 82,
+          "word": "de",
+          "startSec": 32.1,
+          "endSec": 32.2125,
+          "startFrame": 963,
+          "endFrame": 966
+        },
+        {
+          "index": 83,
+          "word": "tempo",
+          "startSec": 32.225,
+          "endSec": 32.525,
+          "startFrame": 967,
+          "endFrame": 976
+        },
+        {
+          "index": 84,
+          "word": "simplesmente",
+          "startSec": 32.5375,
+          "endSec": 33.3125,
+          "startFrame": 976,
+          "endFrame": 999
+        },
+        {
+          "index": 85,
+          "word": "deixam",
+          "startSec": 33.325,
+          "endSec": 33.6375,
+          "startFrame": 1000,
+          "endFrame": 1009
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 33.65,
+      "endSec": 34.2375,
+      "startFrame": 1010,
+      "endFrame": 1027,
+      "text": "de existir",
+      "words": [
+        {
+          "index": 86,
+          "word": "de",
+          "startSec": 33.65,
+          "endSec": 33.725,
+          "startFrame": 1010,
+          "endFrame": 1012
+        },
+        {
+          "index": 87,
+          "word": "existir",
+          "startSec": 33.7375,
+          "endSec": 34.2375,
+          "startFrame": 1012,
+          "endFrame": 1027
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 35.1,
+      "endSec": 37.8125,
+      "startFrame": 1053,
+      "endFrame": 1134,
+      "text": "E o banco é obrigado por lei a arrancar esses juros",
+      "words": [
+        {
+          "index": 88,
+          "word": "E",
+          "startSec": 35.1,
+          "endSec": 35.225,
+          "startFrame": 1053,
+          "endFrame": 1057
+        },
+        {
+          "index": 89,
+          "word": "o",
+          "startSec": 35.2375,
+          "endSec": 35.3125,
+          "startFrame": 1057,
+          "endFrame": 1059
+        },
+        {
+          "index": 90,
+          "word": "banco",
+          "startSec": 35.325,
+          "endSec": 35.7625,
+          "startFrame": 1060,
+          "endFrame": 1073
+        },
+        {
+          "index": 91,
+          "word": "é",
+          "startSec": 35.775,
+          "endSec": 35.8375,
+          "startFrame": 1073,
+          "endFrame": 1075
+        },
+        {
+          "index": 92,
+          "word": "obrigado",
+          "startSec": 35.85,
+          "endSec": 36.3875,
+          "startFrame": 1076,
+          "endFrame": 1092
+        },
+        {
+          "index": 93,
+          "word": "por",
+          "startSec": 36.4,
+          "endSec": 36.5625,
+          "startFrame": 1092,
+          "endFrame": 1097
+        },
+        {
+          "index": 94,
+          "word": "lei",
+          "startSec": 36.575,
+          "endSec": 36.7625,
+          "startFrame": 1097,
+          "endFrame": 1103
+        },
+        {
+          "index": 95,
+          "word": "a",
+          "startSec": 36.775,
+          "endSec": 36.8,
+          "startFrame": 1103,
+          "endFrame": 1104
+        },
+        {
+          "index": 96,
+          "word": "arrancar",
+          "startSec": 36.8125,
+          "endSec": 37.2375,
+          "startFrame": 1104,
+          "endFrame": 1117
+        },
+        {
+          "index": 97,
+          "word": "esses",
+          "startSec": 37.25,
+          "endSec": 37.475,
+          "startFrame": 1118,
+          "endFrame": 1124
+        },
+        {
+          "index": 98,
+          "word": "juros",
+          "startSec": 37.4875,
+          "endSec": 37.8125,
+          "startFrame": 1125,
+          "endFrame": 1134
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 37.825,
+      "endSec": 38.2,
+      "startFrame": 1135,
+      "endFrame": 1146,
+      "text": "fora",
+      "words": [
+        {
+          "index": 99,
+          "word": "fora",
+          "startSec": 37.825,
+          "endSec": 38.2,
+          "startFrame": 1135,
+          "endFrame": 1146
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

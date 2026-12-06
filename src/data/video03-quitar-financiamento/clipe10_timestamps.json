@@ -1,0 +1,2272 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe10",
+  "slug": "clipe10",
+  "audioFile": "audio/video03-quitar-financiamento/clipe10.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 52.488,
+  "durationSeconds": 52.988,
+  "durationInFrames": 1590,
+  "text": "Agora vamos matar as três desculpas que travam 90% das pessoas. Primeira objeção: \"Mas não é melhor eu guardar esse dinheiro extra numa reserva de emergência ou num CDB?\" Vamos olhar pra matemática fria. O seu financiamento está sugando de 2% a 3% ao mês do seu bolso — isso dá entre 27% e mais de 40% de juros ao ano. Enquanto isso, a poupança ou um CDB seguro rende perto de 1% ao mês. Ou seja, cada real parado rendendo 1% enquanto você paga 2% de dívida está literalmente te fazendo perder dinheiro todo mês. Qual é o jeito inteligente? Mantém uma reserva de emergência enxuta — algo em torno de dois ou três mil reais pra um imprevisto urgente — e joga todo o dinheiro que passar disso pra destruir o financiamento.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.5375,
+      "startFrame": 3,
+      "endFrame": 16
+    },
+    {
+      "index": 1,
+      "word": "vamos",
+      "startSec": 0.55,
+      "endSec": 0.8375,
+      "startFrame": 16,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "matar",
+      "startSec": 0.85,
+      "endSec": 1.2375,
+      "startFrame": 26,
+      "endFrame": 37
+    },
+    {
+      "index": 3,
+      "word": "as",
+      "startSec": 1.25,
+      "endSec": 1.4125,
+      "startFrame": 38,
+      "endFrame": 42
+    },
+    {
+      "index": 4,
+      "word": "três",
+      "startSec": 1.425,
+      "endSec": 1.6875,
+      "startFrame": 43,
+      "endFrame": 51
+    },
+    {
+      "index": 5,
+      "word": "desculpas",
+      "startSec": 1.7,
+      "endSec": 2.2625,
+      "startFrame": 51,
+      "endFrame": 68
+    },
+    {
+      "index": 6,
+      "word": "que",
+      "startSec": 2.275,
+      "endSec": 2.4,
+      "startFrame": 68,
+      "endFrame": 72
+    },
+    {
+      "index": 7,
+      "word": "travam",
+      "startSec": 2.4125,
+      "endSec": 2.7625,
+      "startFrame": 72,
+      "endFrame": 83
+    },
+    {
+      "index": 8,
+      "word": "90%",
+      "startSec": 2.775,
+      "endSec": 3.775,
+      "startFrame": 83,
+      "endFrame": 113
+    },
+    {
+      "index": 9,
+      "word": "das",
+      "startSec": 3.7875,
+      "endSec": 3.95,
+      "startFrame": 114,
+      "endFrame": 118
+    },
+    {
+      "index": 10,
+      "word": "pessoas",
+      "startSec": 3.9625,
+      "endSec": 4.6,
+      "startFrame": 119,
+      "endFrame": 138
+    },
+    {
+      "index": 11,
+      "word": "Primeira",
+      "startSec": 5.4625,
+      "endSec": 5.825,
+      "startFrame": 164,
+      "endFrame": 175
+    },
+    {
+      "index": 12,
+      "word": "objeção",
+      "startSec": 5.8375,
+      "endSec": 6.4375,
+      "startFrame": 175,
+      "endFrame": 193
+    },
+    {
+      "index": 13,
+      "word": "Mas",
+      "startSec": 6.75,
+      "endSec": 6.9625,
+      "startFrame": 202,
+      "endFrame": 209
+    },
+    {
+      "index": 14,
+      "word": "não",
+      "startSec": 6.975,
+      "endSec": 7.125,
+      "startFrame": 209,
+      "endFrame": 214
+    },
+    {
+      "index": 15,
+      "word": "é",
+      "startSec": 7.1375,
+      "endSec": 7.2,
+      "startFrame": 214,
+      "endFrame": 216
+    },
+    {
+      "index": 16,
+      "word": "melhor",
+      "startSec": 7.2125,
+      "endSec": 7.5125,
+      "startFrame": 216,
+      "endFrame": 225
+    },
+    {
+      "index": 17,
+      "word": "eu",
+      "startSec": 7.525,
+      "endSec": 7.5875,
+      "startFrame": 226,
+      "endFrame": 228
+    },
+    {
+      "index": 18,
+      "word": "guardar",
+      "startSec": 7.6,
+      "endSec": 8.0375,
+      "startFrame": 228,
+      "endFrame": 241
+    },
+    {
+      "index": 19,
+      "word": "esse",
+      "startSec": 8.05,
+      "endSec": 8.225,
+      "startFrame": 242,
+      "endFrame": 247
+    },
+    {
+      "index": 20,
+      "word": "dinheiro",
+      "startSec": 8.2375,
+      "endSec": 8.6,
+      "startFrame": 247,
+      "endFrame": 258
+    },
+    {
+      "index": 21,
+      "word": "extra",
+      "startSec": 8.6125,
+      "endSec": 8.9,
+      "startFrame": 258,
+      "endFrame": 267
+    },
+    {
+      "index": 22,
+      "word": "numa",
+      "startSec": 8.9125,
+      "endSec": 9.1,
+      "startFrame": 267,
+      "endFrame": 273
+    },
+    {
+      "index": 23,
+      "word": "reserva",
+      "startSec": 9.1125,
+      "endSec": 9.625,
+      "startFrame": 273,
+      "endFrame": 289
+    },
+    {
+      "index": 24,
+      "word": "de",
+      "startSec": 9.6375,
+      "endSec": 9.7125,
+      "startFrame": 289,
+      "endFrame": 291
+    },
+    {
+      "index": 25,
+      "word": "emergência",
+      "startSec": 9.725,
+      "endSec": 10.45,
+      "startFrame": 292,
+      "endFrame": 314
+    },
+    {
+      "index": 26,
+      "word": "ou",
+      "startSec": 10.4625,
+      "endSec": 10.5625,
+      "startFrame": 314,
+      "endFrame": 317
+    },
+    {
+      "index": 27,
+      "word": "num",
+      "startSec": 10.575,
+      "endSec": 10.7125,
+      "startFrame": 317,
+      "endFrame": 321
+    },
+    {
+      "index": 28,
+      "word": "CDB",
+      "startSec": 10.725,
+      "endSec": 11.2375,
+      "startFrame": 322,
+      "endFrame": 337
+    },
+    {
+      "index": 29,
+      "word": "Vamos",
+      "startSec": 12.1,
+      "endSec": 12.3875,
+      "startFrame": 363,
+      "endFrame": 372
+    },
+    {
+      "index": 30,
+      "word": "olhar",
+      "startSec": 12.4,
+      "endSec": 12.7625,
+      "startFrame": 372,
+      "endFrame": 383
+    },
+    {
+      "index": 31,
+      "word": "pra",
+      "startSec": 12.775,
+      "endSec": 12.925,
+      "startFrame": 383,
+      "endFrame": 388
+    },
+    {
+      "index": 32,
+      "word": "matemática",
+      "startSec": 12.9375,
+      "endSec": 13.6625,
+      "startFrame": 388,
+      "endFrame": 410
+    },
+    {
+      "index": 33,
+      "word": "fria",
+      "startSec": 13.675,
+      "endSec": 14.05,
+      "startFrame": 410,
+      "endFrame": 422
+    },
+    {
+      "index": 34,
+      "word": "O",
+      "startSec": 14.9125,
+      "endSec": 15.025,
+      "startFrame": 447,
+      "endFrame": 451
+    },
+    {
+      "index": 35,
+      "word": "seu",
+      "startSec": 15.0375,
+      "endSec": 15.2375,
+      "startFrame": 451,
+      "endFrame": 457
+    },
+    {
+      "index": 36,
+      "word": "financiamento",
+      "startSec": 15.25,
+      "endSec": 16.0,
+      "startFrame": 458,
+      "endFrame": 480
+    },
+    {
+      "index": 37,
+      "word": "está",
+      "startSec": 16.0125,
+      "endSec": 16.2,
+      "startFrame": 480,
+      "endFrame": 486
+    },
+    {
+      "index": 38,
+      "word": "sugando",
+      "startSec": 16.2125,
+      "endSec": 16.65,
+      "startFrame": 486,
+      "endFrame": 499
+    },
+    {
+      "index": 39,
+      "word": "de",
+      "startSec": 16.6625,
+      "endSec": 16.775,
+      "startFrame": 500,
+      "endFrame": 503
+    },
+    {
+      "index": 40,
+      "word": "2%",
+      "startSec": 16.7875,
+      "endSec": 17.5375,
+      "startFrame": 504,
+      "endFrame": 526
+    },
+    {
+      "index": 41,
+      "word": "a",
+      "startSec": 17.55,
+      "endSec": 17.6125,
+      "startFrame": 526,
+      "endFrame": 528
+    },
+    {
+      "index": 42,
+      "word": "3%",
+      "startSec": 17.625,
+      "endSec": 18.3875,
+      "startFrame": 529,
+      "endFrame": 552
+    },
+    {
+      "index": 43,
+      "word": "ao",
+      "startSec": 18.4,
+      "endSec": 18.4875,
+      "startFrame": 552,
+      "endFrame": 555
+    },
+    {
+      "index": 44,
+      "word": "mês",
+      "startSec": 18.5,
+      "endSec": 18.775,
+      "startFrame": 555,
+      "endFrame": 563
+    },
+    {
+      "index": 45,
+      "word": "do",
+      "startSec": 18.7875,
+      "endSec": 18.9,
+      "startFrame": 564,
+      "endFrame": 567
+    },
+    {
+      "index": 46,
+      "word": "seu",
+      "startSec": 18.9125,
+      "endSec": 19.1125,
+      "startFrame": 567,
+      "endFrame": 573
+    },
+    {
+      "index": 47,
+      "word": "bolso",
+      "startSec": 19.125,
+      "endSec": 19.5625,
+      "startFrame": 574,
+      "endFrame": 587
+    },
+    {
+      "index": 48,
+      "word": "isso",
+      "startSec": 19.875,
+      "endSec": 20.125,
+      "startFrame": 596,
+      "endFrame": 604
+    },
+    {
+      "index": 49,
+      "word": "dá",
+      "startSec": 20.1375,
+      "endSec": 20.2875,
+      "startFrame": 604,
+      "endFrame": 609
+    },
+    {
+      "index": 50,
+      "word": "entre",
+      "startSec": 20.3,
+      "endSec": 20.525,
+      "startFrame": 609,
+      "endFrame": 616
+    },
+    {
+      "index": 51,
+      "word": "27%",
+      "startSec": 20.5375,
+      "endSec": 21.625,
+      "startFrame": 616,
+      "endFrame": 649
+    },
+    {
+      "index": 52,
+      "word": "e",
+      "startSec": 21.6375,
+      "endSec": 21.675,
+      "startFrame": 649,
+      "endFrame": 650
+    },
+    {
+      "index": 53,
+      "word": "mais",
+      "startSec": 21.6875,
+      "endSec": 21.9875,
+      "startFrame": 651,
+      "endFrame": 660
+    },
+    {
+      "index": 54,
+      "word": "de",
+      "startSec": 22.0,
+      "endSec": 22.0875,
+      "startFrame": 660,
+      "endFrame": 663
+    },
+    {
+      "index": 55,
+      "word": "40%",
+      "startSec": 22.1,
+      "endSec": 22.975,
+      "startFrame": 663,
+      "endFrame": 689
+    },
+    {
+      "index": 56,
+      "word": "de",
+      "startSec": 22.9875,
+      "endSec": 23.0625,
+      "startFrame": 690,
+      "endFrame": 692
+    },
+    {
+      "index": 57,
+      "word": "juros",
+      "startSec": 23.075,
+      "endSec": 23.3875,
+      "startFrame": 692,
+      "endFrame": 702
+    },
+    {
+      "index": 58,
+      "word": "ao",
+      "startSec": 23.4,
+      "endSec": 23.65,
+      "startFrame": 702,
+      "endFrame": 710
+    },
+    {
+      "index": 59,
+      "word": "ano",
+      "startSec": 23.6625,
+      "endSec": 23.925,
+      "startFrame": 710,
+      "endFrame": 718
+    },
+    {
+      "index": 60,
+      "word": "Enquanto",
+      "startSec": 24.7875,
+      "endSec": 25.325,
+      "startFrame": 744,
+      "endFrame": 760
+    },
+    {
+      "index": 61,
+      "word": "isso",
+      "startSec": 25.3375,
+      "endSec": 25.6625,
+      "startFrame": 760,
+      "endFrame": 770
+    },
+    {
+      "index": 62,
+      "word": "a",
+      "startSec": 25.875,
+      "endSec": 25.95,
+      "startFrame": 776,
+      "endFrame": 778
+    },
+    {
+      "index": 63,
+      "word": "poupança",
+      "startSec": 25.9625,
+      "endSec": 26.5375,
+      "startFrame": 779,
+      "endFrame": 796
+    },
+    {
+      "index": 64,
+      "word": "ou",
+      "startSec": 26.55,
+      "endSec": 26.6,
+      "startFrame": 796,
+      "endFrame": 798
+    },
+    {
+      "index": 65,
+      "word": "um",
+      "startSec": 26.6125,
+      "endSec": 26.6875,
+      "startFrame": 798,
+      "endFrame": 801
+    },
+    {
+      "index": 66,
+      "word": "CDB",
+      "startSec": 26.7,
+      "endSec": 27.0875,
+      "startFrame": 801,
+      "endFrame": 813
+    },
+    {
+      "index": 67,
+      "word": "seguro",
+      "startSec": 27.1,
+      "endSec": 27.55,
+      "startFrame": 813,
+      "endFrame": 826
+    },
+    {
+      "index": 68,
+      "word": "rende",
+      "startSec": 27.5625,
+      "endSec": 27.8625,
+      "startFrame": 827,
+      "endFrame": 836
+    },
+    {
+      "index": 69,
+      "word": "perto",
+      "startSec": 27.875,
+      "endSec": 28.225,
+      "startFrame": 836,
+      "endFrame": 847
+    },
+    {
+      "index": 70,
+      "word": "de",
+      "startSec": 28.2375,
+      "endSec": 28.325,
+      "startFrame": 847,
+      "endFrame": 850
+    },
+    {
+      "index": 71,
+      "word": "1%",
+      "startSec": 28.3375,
+      "endSec": 28.9625,
+      "startFrame": 850,
+      "endFrame": 869
+    },
+    {
+      "index": 72,
+      "word": "ao",
+      "startSec": 28.975,
+      "endSec": 29.05,
+      "startFrame": 869,
+      "endFrame": 872
+    },
+    {
+      "index": 73,
+      "word": "mês",
+      "startSec": 29.0625,
+      "endSec": 29.45,
+      "startFrame": 872,
+      "endFrame": 884
+    },
+    {
+      "index": 74,
+      "word": "Ou",
+      "startSec": 30.3125,
+      "endSec": 30.475,
+      "startFrame": 909,
+      "endFrame": 914
+    },
+    {
+      "index": 75,
+      "word": "seja",
+      "startSec": 30.4875,
+      "endSec": 30.925,
+      "startFrame": 915,
+      "endFrame": 928
+    },
+    {
+      "index": 76,
+      "word": "cada",
+      "startSec": 31.1875,
+      "endSec": 31.45,
+      "startFrame": 936,
+      "endFrame": 944
+    },
+    {
+      "index": 77,
+      "word": "real",
+      "startSec": 31.4625,
+      "endSec": 31.75,
+      "startFrame": 944,
+      "endFrame": 952
+    },
+    {
+      "index": 78,
+      "word": "parado",
+      "startSec": 31.7625,
+      "endSec": 32.1875,
+      "startFrame": 953,
+      "endFrame": 966
+    },
+    {
+      "index": 79,
+      "word": "rendendo",
+      "startSec": 32.2,
+      "endSec": 32.625,
+      "startFrame": 966,
+      "endFrame": 979
+    },
+    {
+      "index": 80,
+      "word": "1%",
+      "startSec": 32.6375,
+      "endSec": 33.2375,
+      "startFrame": 979,
+      "endFrame": 997
+    },
+    {
+      "index": 81,
+      "word": "enquanto",
+      "startSec": 33.25,
+      "endSec": 33.5625,
+      "startFrame": 998,
+      "endFrame": 1007
+    },
+    {
+      "index": 82,
+      "word": "você",
+      "startSec": 33.575,
+      "endSec": 33.825,
+      "startFrame": 1007,
+      "endFrame": 1015
+    },
+    {
+      "index": 83,
+      "word": "paga",
+      "startSec": 33.8375,
+      "endSec": 34.1375,
+      "startFrame": 1015,
+      "endFrame": 1024
+    },
+    {
+      "index": 84,
+      "word": "2%",
+      "startSec": 34.15,
+      "endSec": 34.95,
+      "startFrame": 1024,
+      "endFrame": 1048
+    },
+    {
+      "index": 85,
+      "word": "de",
+      "startSec": 34.9625,
+      "endSec": 35.0625,
+      "startFrame": 1049,
+      "endFrame": 1052
+    },
+    {
+      "index": 86,
+      "word": "dívida",
+      "startSec": 35.075,
+      "endSec": 35.375,
+      "startFrame": 1052,
+      "endFrame": 1061
+    },
+    {
+      "index": 87,
+      "word": "está",
+      "startSec": 35.3875,
+      "endSec": 35.5625,
+      "startFrame": 1062,
+      "endFrame": 1067
+    },
+    {
+      "index": 88,
+      "word": "literalmente",
+      "startSec": 35.575,
+      "endSec": 36.2625,
+      "startFrame": 1067,
+      "endFrame": 1088
+    },
+    {
+      "index": 89,
+      "word": "te",
+      "startSec": 36.275,
+      "endSec": 36.375,
+      "startFrame": 1088,
+      "endFrame": 1091
+    },
+    {
+      "index": 90,
+      "word": "fazendo",
+      "startSec": 36.3875,
+      "endSec": 36.775,
+      "startFrame": 1092,
+      "endFrame": 1103
+    },
+    {
+      "index": 91,
+      "word": "perder",
+      "startSec": 36.7875,
+      "endSec": 37.1375,
+      "startFrame": 1104,
+      "endFrame": 1114
+    },
+    {
+      "index": 92,
+      "word": "dinheiro",
+      "startSec": 37.15,
+      "endSec": 37.625,
+      "startFrame": 1114,
+      "endFrame": 1129
+    },
+    {
+      "index": 93,
+      "word": "todo",
+      "startSec": 37.6375,
+      "endSec": 37.925,
+      "startFrame": 1129,
+      "endFrame": 1138
+    },
+    {
+      "index": 94,
+      "word": "mês",
+      "startSec": 37.9375,
+      "endSec": 38.325,
+      "startFrame": 1138,
+      "endFrame": 1150
+    },
+    {
+      "index": 95,
+      "word": "Qual",
+      "startSec": 39.1875,
+      "endSec": 39.5,
+      "startFrame": 1176,
+      "endFrame": 1185
+    },
+    {
+      "index": 96,
+      "word": "é",
+      "startSec": 39.5125,
+      "endSec": 39.6,
+      "startFrame": 1185,
+      "endFrame": 1188
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 39.6125,
+      "endSec": 39.6875,
+      "startFrame": 1188,
+      "endFrame": 1191
+    },
+    {
+      "index": 98,
+      "word": "jeito",
+      "startSec": 39.7,
+      "endSec": 40.0125,
+      "startFrame": 1191,
+      "endFrame": 1200
+    },
+    {
+      "index": 99,
+      "word": "inteligente",
+      "startSec": 40.025,
+      "endSec": 40.7875,
+      "startFrame": 1201,
+      "endFrame": 1224
+    },
+    {
+      "index": 100,
+      "word": "Mantém",
+      "startSec": 41.65,
+      "endSec": 42.1,
+      "startFrame": 1250,
+      "endFrame": 1263
+    },
+    {
+      "index": 101,
+      "word": "uma",
+      "startSec": 42.1125,
+      "endSec": 42.25,
+      "startFrame": 1263,
+      "endFrame": 1268
+    },
+    {
+      "index": 102,
+      "word": "reserva",
+      "startSec": 42.2625,
+      "endSec": 42.8125,
+      "startFrame": 1268,
+      "endFrame": 1284
+    },
+    {
+      "index": 103,
+      "word": "de",
+      "startSec": 42.825,
+      "endSec": 42.9,
+      "startFrame": 1285,
+      "endFrame": 1287
+    },
+    {
+      "index": 104,
+      "word": "emergência",
+      "startSec": 42.9125,
+      "endSec": 43.45,
+      "startFrame": 1287,
+      "endFrame": 1304
+    },
+    {
+      "index": 105,
+      "word": "enxuta",
+      "startSec": 43.4625,
+      "endSec": 43.95,
+      "startFrame": 1304,
+      "endFrame": 1318
+    },
+    {
+      "index": 106,
+      "word": "algo",
+      "startSec": 44.2625,
+      "endSec": 44.4625,
+      "startFrame": 1328,
+      "endFrame": 1334
+    },
+    {
+      "index": 107,
+      "word": "em",
+      "startSec": 44.475,
+      "endSec": 44.575,
+      "startFrame": 1334,
+      "endFrame": 1337
+    },
+    {
+      "index": 108,
+      "word": "torno",
+      "startSec": 44.5875,
+      "endSec": 44.9125,
+      "startFrame": 1338,
+      "endFrame": 1347
+    },
+    {
+      "index": 109,
+      "word": "de",
+      "startSec": 44.925,
+      "endSec": 45.05,
+      "startFrame": 1348,
+      "endFrame": 1352
+    },
+    {
+      "index": 110,
+      "word": "dois",
+      "startSec": 45.0625,
+      "endSec": 45.3125,
+      "startFrame": 1352,
+      "endFrame": 1359
+    },
+    {
+      "index": 111,
+      "word": "ou",
+      "startSec": 45.325,
+      "endSec": 45.4875,
+      "startFrame": 1360,
+      "endFrame": 1365
+    },
+    {
+      "index": 112,
+      "word": "três",
+      "startSec": 45.5,
+      "endSec": 45.7625,
+      "startFrame": 1365,
+      "endFrame": 1373
+    },
+    {
+      "index": 113,
+      "word": "mil",
+      "startSec": 45.775,
+      "endSec": 45.925,
+      "startFrame": 1373,
+      "endFrame": 1378
+    },
+    {
+      "index": 114,
+      "word": "reais",
+      "startSec": 45.9375,
+      "endSec": 46.3375,
+      "startFrame": 1378,
+      "endFrame": 1390
+    },
+    {
+      "index": 115,
+      "word": "pra",
+      "startSec": 46.35,
+      "endSec": 46.4875,
+      "startFrame": 1390,
+      "endFrame": 1395
+    },
+    {
+      "index": 116,
+      "word": "um",
+      "startSec": 46.5,
+      "endSec": 46.5875,
+      "startFrame": 1395,
+      "endFrame": 1398
+    },
+    {
+      "index": 117,
+      "word": "imprevisto",
+      "startSec": 46.6,
+      "endSec": 47.0875,
+      "startFrame": 1398,
+      "endFrame": 1413
+    },
+    {
+      "index": 118,
+      "word": "urgente",
+      "startSec": 47.1,
+      "endSec": 47.6,
+      "startFrame": 1413,
+      "endFrame": 1428
+    },
+    {
+      "index": 119,
+      "word": "e",
+      "startSec": 47.9625,
+      "endSec": 48.0375,
+      "startFrame": 1439,
+      "endFrame": 1441
+    },
+    {
+      "index": 120,
+      "word": "joga",
+      "startSec": 48.05,
+      "endSec": 48.475,
+      "startFrame": 1442,
+      "endFrame": 1454
+    },
+    {
+      "index": 121,
+      "word": "todo",
+      "startSec": 48.4875,
+      "endSec": 48.7875,
+      "startFrame": 1455,
+      "endFrame": 1464
+    },
+    {
+      "index": 122,
+      "word": "o",
+      "startSec": 48.8,
+      "endSec": 48.825,
+      "startFrame": 1464,
+      "endFrame": 1465
+    },
+    {
+      "index": 123,
+      "word": "dinheiro",
+      "startSec": 48.8375,
+      "endSec": 49.225,
+      "startFrame": 1465,
+      "endFrame": 1477
+    },
+    {
+      "index": 124,
+      "word": "que",
+      "startSec": 49.2375,
+      "endSec": 49.35,
+      "startFrame": 1477,
+      "endFrame": 1480
+    },
+    {
+      "index": 125,
+      "word": "passar",
+      "startSec": 49.3625,
+      "endSec": 49.7375,
+      "startFrame": 1481,
+      "endFrame": 1492
+    },
+    {
+      "index": 126,
+      "word": "disso",
+      "startSec": 49.75,
+      "endSec": 50.1125,
+      "startFrame": 1492,
+      "endFrame": 1503
+    },
+    {
+      "index": 127,
+      "word": "pra",
+      "startSec": 50.125,
+      "endSec": 50.2625,
+      "startFrame": 1504,
+      "endFrame": 1508
+    },
+    {
+      "index": 128,
+      "word": "destruir",
+      "startSec": 50.275,
+      "endSec": 50.7375,
+      "startFrame": 1508,
+      "endFrame": 1522
+    },
+    {
+      "index": 129,
+      "word": "o",
+      "startSec": 50.75,
+      "endSec": 50.7875,
+      "startFrame": 1522,
+      "endFrame": 1524
+    },
+    {
+      "index": 130,
+      "word": "financiamento",
+      "startSec": 50.8,
+      "endSec": 51.6125,
+      "startFrame": 1524,
+      "endFrame": 1548
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 4.6,
+      "startFrame": 3,
+      "endFrame": 138,
+      "text": "Agora vamos matar as três desculpas que travam 90% das pessoas",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.5375,
+          "startFrame": 3,
+          "endFrame": 16
+        },
+        {
+          "index": 1,
+          "word": "vamos",
+          "startSec": 0.55,
+          "endSec": 0.8375,
+          "startFrame": 16,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "matar",
+          "startSec": 0.85,
+          "endSec": 1.2375,
+          "startFrame": 26,
+          "endFrame": 37
+        },
+        {
+          "index": 3,
+          "word": "as",
+          "startSec": 1.25,
+          "endSec": 1.4125,
+          "startFrame": 38,
+          "endFrame": 42
+        },
+        {
+          "index": 4,
+          "word": "três",
+          "startSec": 1.425,
+          "endSec": 1.6875,
+          "startFrame": 43,
+          "endFrame": 51
+        },
+        {
+          "index": 5,
+          "word": "desculpas",
+          "startSec": 1.7,
+          "endSec": 2.2625,
+          "startFrame": 51,
+          "endFrame": 68
+        },
+        {
+          "index": 6,
+          "word": "que",
+          "startSec": 2.275,
+          "endSec": 2.4,
+          "startFrame": 68,
+          "endFrame": 72
+        },
+        {
+          "index": 7,
+          "word": "travam",
+          "startSec": 2.4125,
+          "endSec": 2.7625,
+          "startFrame": 72,
+          "endFrame": 83
+        },
+        {
+          "index": 8,
+          "word": "90%",
+          "startSec": 2.775,
+          "endSec": 3.775,
+          "startFrame": 83,
+          "endFrame": 113
+        },
+        {
+          "index": 9,
+          "word": "das",
+          "startSec": 3.7875,
+          "endSec": 3.95,
+          "startFrame": 114,
+          "endFrame": 118
+        },
+        {
+          "index": 10,
+          "word": "pessoas",
+          "startSec": 3.9625,
+          "endSec": 4.6,
+          "startFrame": 119,
+          "endFrame": 138
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 5.4625,
+      "endSec": 8.9,
+      "startFrame": 164,
+      "endFrame": 267,
+      "text": "Primeira objeção Mas não é melhor eu guardar esse dinheiro extra",
+      "words": [
+        {
+          "index": 11,
+          "word": "Primeira",
+          "startSec": 5.4625,
+          "endSec": 5.825,
+          "startFrame": 164,
+          "endFrame": 175
+        },
+        {
+          "index": 12,
+          "word": "objeção",
+          "startSec": 5.8375,
+          "endSec": 6.4375,
+          "startFrame": 175,
+          "endFrame": 193
+        },
+        {
+          "index": 13,
+          "word": "Mas",
+          "startSec": 6.75,
+          "endSec": 6.9625,
+          "startFrame": 202,
+          "endFrame": 209
+        },
+        {
+          "index": 14,
+          "word": "não",
+          "startSec": 6.975,
+          "endSec": 7.125,
+          "startFrame": 209,
+          "endFrame": 214
+        },
+        {
+          "index": 15,
+          "word": "é",
+          "startSec": 7.1375,
+          "endSec": 7.2,
+          "startFrame": 214,
+          "endFrame": 216
+        },
+        {
+          "index": 16,
+          "word": "melhor",
+          "startSec": 7.2125,
+          "endSec": 7.5125,
+          "startFrame": 216,
+          "endFrame": 225
+        },
+        {
+          "index": 17,
+          "word": "eu",
+          "startSec": 7.525,
+          "endSec": 7.5875,
+          "startFrame": 226,
+          "endFrame": 228
+        },
+        {
+          "index": 18,
+          "word": "guardar",
+          "startSec": 7.6,
+          "endSec": 8.0375,
+          "startFrame": 228,
+          "endFrame": 241
+        },
+        {
+          "index": 19,
+          "word": "esse",
+          "startSec": 8.05,
+          "endSec": 8.225,
+          "startFrame": 242,
+          "endFrame": 247
+        },
+        {
+          "index": 20,
+          "word": "dinheiro",
+          "startSec": 8.2375,
+          "endSec": 8.6,
+          "startFrame": 247,
+          "endFrame": 258
+        },
+        {
+          "index": 21,
+          "word": "extra",
+          "startSec": 8.6125,
+          "endSec": 8.9,
+          "startFrame": 258,
+          "endFrame": 267
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 8.9125,
+      "endSec": 11.2375,
+      "startFrame": 267,
+      "endFrame": 337,
+      "text": "numa reserva de emergência ou num CDB",
+      "words": [
+        {
+          "index": 22,
+          "word": "numa",
+          "startSec": 8.9125,
+          "endSec": 9.1,
+          "startFrame": 267,
+          "endFrame": 273
+        },
+        {
+          "index": 23,
+          "word": "reserva",
+          "startSec": 9.1125,
+          "endSec": 9.625,
+          "startFrame": 273,
+          "endFrame": 289
+        },
+        {
+          "index": 24,
+          "word": "de",
+          "startSec": 9.6375,
+          "endSec": 9.7125,
+          "startFrame": 289,
+          "endFrame": 291
+        },
+        {
+          "index": 25,
+          "word": "emergência",
+          "startSec": 9.725,
+          "endSec": 10.45,
+          "startFrame": 292,
+          "endFrame": 314
+        },
+        {
+          "index": 26,
+          "word": "ou",
+          "startSec": 10.4625,
+          "endSec": 10.5625,
+          "startFrame": 314,
+          "endFrame": 317
+        },
+        {
+          "index": 27,
+          "word": "num",
+          "startSec": 10.575,
+          "endSec": 10.7125,
+          "startFrame": 317,
+          "endFrame": 321
+        },
+        {
+          "index": 28,
+          "word": "CDB",
+          "startSec": 10.725,
+          "endSec": 11.2375,
+          "startFrame": 322,
+          "endFrame": 337
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 12.1,
+      "endSec": 14.05,
+      "startFrame": 363,
+      "endFrame": 422,
+      "text": "Vamos olhar pra matemática fria",
+      "words": [
+        {
+          "index": 29,
+          "word": "Vamos",
+          "startSec": 12.1,
+          "endSec": 12.3875,
+          "startFrame": 363,
+          "endFrame": 372
+        },
+        {
+          "index": 30,
+          "word": "olhar",
+          "startSec": 12.4,
+          "endSec": 12.7625,
+          "startFrame": 372,
+          "endFrame": 383
+        },
+        {
+          "index": 31,
+          "word": "pra",
+          "startSec": 12.775,
+          "endSec": 12.925,
+          "startFrame": 383,
+          "endFrame": 388
+        },
+        {
+          "index": 32,
+          "word": "matemática",
+          "startSec": 12.9375,
+          "endSec": 13.6625,
+          "startFrame": 388,
+          "endFrame": 410
+        },
+        {
+          "index": 33,
+          "word": "fria",
+          "startSec": 13.675,
+          "endSec": 14.05,
+          "startFrame": 410,
+          "endFrame": 422
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 14.9125,
+      "endSec": 18.775,
+      "startFrame": 447,
+      "endFrame": 563,
+      "text": "O seu financiamento está sugando de 2% a 3% ao mês",
+      "words": [
+        {
+          "index": 34,
+          "word": "O",
+          "startSec": 14.9125,
+          "endSec": 15.025,
+          "startFrame": 447,
+          "endFrame": 451
+        },
+        {
+          "index": 35,
+          "word": "seu",
+          "startSec": 15.0375,
+          "endSec": 15.2375,
+          "startFrame": 451,
+          "endFrame": 457
+        },
+        {
+          "index": 36,
+          "word": "financiamento",
+          "startSec": 15.25,
+          "endSec": 16.0,
+          "startFrame": 458,
+          "endFrame": 480
+        },
+        {
+          "index": 37,
+          "word": "está",
+          "startSec": 16.0125,
+          "endSec": 16.2,
+          "startFrame": 480,
+          "endFrame": 486
+        },
+        {
+          "index": 38,
+          "word": "sugando",
+          "startSec": 16.2125,
+          "endSec": 16.65,
+          "startFrame": 486,
+          "endFrame": 499
+        },
+        {
+          "index": 39,
+          "word": "de",
+          "startSec": 16.6625,
+          "endSec": 16.775,
+          "startFrame": 500,
+          "endFrame": 503
+        },
+        {
+          "index": 40,
+          "word": "2%",
+          "startSec": 16.7875,
+          "endSec": 17.5375,
+          "startFrame": 504,
+          "endFrame": 526
+        },
+        {
+          "index": 41,
+          "word": "a",
+          "startSec": 17.55,
+          "endSec": 17.6125,
+          "startFrame": 526,
+          "endFrame": 528
+        },
+        {
+          "index": 42,
+          "word": "3%",
+          "startSec": 17.625,
+          "endSec": 18.3875,
+          "startFrame": 529,
+          "endFrame": 552
+        },
+        {
+          "index": 43,
+          "word": "ao",
+          "startSec": 18.4,
+          "endSec": 18.4875,
+          "startFrame": 552,
+          "endFrame": 555
+        },
+        {
+          "index": 44,
+          "word": "mês",
+          "startSec": 18.5,
+          "endSec": 18.775,
+          "startFrame": 555,
+          "endFrame": 563
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 18.7875,
+      "endSec": 22.975,
+      "startFrame": 564,
+      "endFrame": 689,
+      "text": "do seu bolso isso dá entre 27% e mais de 40%",
+      "words": [
+        {
+          "index": 45,
+          "word": "do",
+          "startSec": 18.7875,
+          "endSec": 18.9,
+          "startFrame": 564,
+          "endFrame": 567
+        },
+        {
+          "index": 46,
+          "word": "seu",
+          "startSec": 18.9125,
+          "endSec": 19.1125,
+          "startFrame": 567,
+          "endFrame": 573
+        },
+        {
+          "index": 47,
+          "word": "bolso",
+          "startSec": 19.125,
+          "endSec": 19.5625,
+          "startFrame": 574,
+          "endFrame": 587
+        },
+        {
+          "index": 48,
+          "word": "isso",
+          "startSec": 19.875,
+          "endSec": 20.125,
+          "startFrame": 596,
+          "endFrame": 604
+        },
+        {
+          "index": 49,
+          "word": "dá",
+          "startSec": 20.1375,
+          "endSec": 20.2875,
+          "startFrame": 604,
+          "endFrame": 609
+        },
+        {
+          "index": 50,
+          "word": "entre",
+          "startSec": 20.3,
+          "endSec": 20.525,
+          "startFrame": 609,
+          "endFrame": 616
+        },
+        {
+          "index": 51,
+          "word": "27%",
+          "startSec": 20.5375,
+          "endSec": 21.625,
+          "startFrame": 616,
+          "endFrame": 649
+        },
+        {
+          "index": 52,
+          "word": "e",
+          "startSec": 21.6375,
+          "endSec": 21.675,
+          "startFrame": 649,
+          "endFrame": 650
+        },
+        {
+          "index": 53,
+          "word": "mais",
+          "startSec": 21.6875,
+          "endSec": 21.9875,
+          "startFrame": 651,
+          "endFrame": 660
+        },
+        {
+          "index": 54,
+          "word": "de",
+          "startSec": 22.0,
+          "endSec": 22.0875,
+          "startFrame": 660,
+          "endFrame": 663
+        },
+        {
+          "index": 55,
+          "word": "40%",
+          "startSec": 22.1,
+          "endSec": 22.975,
+          "startFrame": 663,
+          "endFrame": 689
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 22.9875,
+      "endSec": 23.925,
+      "startFrame": 690,
+      "endFrame": 718,
+      "text": "de juros ao ano",
+      "words": [
+        {
+          "index": 56,
+          "word": "de",
+          "startSec": 22.9875,
+          "endSec": 23.0625,
+          "startFrame": 690,
+          "endFrame": 692
+        },
+        {
+          "index": 57,
+          "word": "juros",
+          "startSec": 23.075,
+          "endSec": 23.3875,
+          "startFrame": 692,
+          "endFrame": 702
+        },
+        {
+          "index": 58,
+          "word": "ao",
+          "startSec": 23.4,
+          "endSec": 23.65,
+          "startFrame": 702,
+          "endFrame": 710
+        },
+        {
+          "index": 59,
+          "word": "ano",
+          "startSec": 23.6625,
+          "endSec": 23.925,
+          "startFrame": 710,
+          "endFrame": 718
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 24.7875,
+      "endSec": 28.325,
+      "startFrame": 744,
+      "endFrame": 850,
+      "text": "Enquanto isso a poupança ou um CDB seguro rende perto de",
+      "words": [
+        {
+          "index": 60,
+          "word": "Enquanto",
+          "startSec": 24.7875,
+          "endSec": 25.325,
+          "startFrame": 744,
+          "endFrame": 760
+        },
+        {
+          "index": 61,
+          "word": "isso",
+          "startSec": 25.3375,
+          "endSec": 25.6625,
+          "startFrame": 760,
+          "endFrame": 770
+        },
+        {
+          "index": 62,
+          "word": "a",
+          "startSec": 25.875,
+          "endSec": 25.95,
+          "startFrame": 776,
+          "endFrame": 778
+        },
+        {
+          "index": 63,
+          "word": "poupança",
+          "startSec": 25.9625,
+          "endSec": 26.5375,
+          "startFrame": 779,
+          "endFrame": 796
+        },
+        {
+          "index": 64,
+          "word": "ou",
+          "startSec": 26.55,
+          "endSec": 26.6,
+          "startFrame": 796,
+          "endFrame": 798
+        },
+        {
+          "index": 65,
+          "word": "um",
+          "startSec": 26.6125,
+          "endSec": 26.6875,
+          "startFrame": 798,
+          "endFrame": 801
+        },
+        {
+          "index": 66,
+          "word": "CDB",
+          "startSec": 26.7,
+          "endSec": 27.0875,
+          "startFrame": 801,
+          "endFrame": 813
+        },
+        {
+          "index": 67,
+          "word": "seguro",
+          "startSec": 27.1,
+          "endSec": 27.55,
+          "startFrame": 813,
+          "endFrame": 826
+        },
+        {
+          "index": 68,
+          "word": "rende",
+          "startSec": 27.5625,
+          "endSec": 27.8625,
+          "startFrame": 827,
+          "endFrame": 836
+        },
+        {
+          "index": 69,
+          "word": "perto",
+          "startSec": 27.875,
+          "endSec": 28.225,
+          "startFrame": 836,
+          "endFrame": 847
+        },
+        {
+          "index": 70,
+          "word": "de",
+          "startSec": 28.2375,
+          "endSec": 28.325,
+          "startFrame": 847,
+          "endFrame": 850
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 28.3375,
+      "endSec": 29.45,
+      "startFrame": 850,
+      "endFrame": 884,
+      "text": "1% ao mês",
+      "words": [
+        {
+          "index": 71,
+          "word": "1%",
+          "startSec": 28.3375,
+          "endSec": 28.9625,
+          "startFrame": 850,
+          "endFrame": 869
+        },
+        {
+          "index": 72,
+          "word": "ao",
+          "startSec": 28.975,
+          "endSec": 29.05,
+          "startFrame": 869,
+          "endFrame": 872
+        },
+        {
+          "index": 73,
+          "word": "mês",
+          "startSec": 29.0625,
+          "endSec": 29.45,
+          "startFrame": 872,
+          "endFrame": 884
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 30.3125,
+      "endSec": 34.95,
+      "startFrame": 909,
+      "endFrame": 1048,
+      "text": "Ou seja cada real parado rendendo 1% enquanto você paga 2%",
+      "words": [
+        {
+          "index": 74,
+          "word": "Ou",
+          "startSec": 30.3125,
+          "endSec": 30.475,
+          "startFrame": 909,
+          "endFrame": 914
+        },
+        {
+          "index": 75,
+          "word": "seja",
+          "startSec": 30.4875,
+          "endSec": 30.925,
+          "startFrame": 915,
+          "endFrame": 928
+        },
+        {
+          "index": 76,
+          "word": "cada",
+          "startSec": 31.1875,
+          "endSec": 31.45,
+          "startFrame": 936,
+          "endFrame": 944
+        },
+        {
+          "index": 77,
+          "word": "real",
+          "startSec": 31.4625,
+          "endSec": 31.75,
+          "startFrame": 944,
+          "endFrame": 952
+        },
+        {
+          "index": 78,
+          "word": "parado",
+          "startSec": 31.7625,
+          "endSec": 32.1875,
+          "startFrame": 953,
+          "endFrame": 966
+        },
+        {
+          "index": 79,
+          "word": "rendendo",
+          "startSec": 32.2,
+          "endSec": 32.625,
+          "startFrame": 966,
+          "endFrame": 979
+        },
+        {
+          "index": 80,
+          "word": "1%",
+          "startSec": 32.6375,
+          "endSec": 33.2375,
+          "startFrame": 979,
+          "endFrame": 997
+        },
+        {
+          "index": 81,
+          "word": "enquanto",
+          "startSec": 33.25,
+          "endSec": 33.5625,
+          "startFrame": 998,
+          "endFrame": 1007
+        },
+        {
+          "index": 82,
+          "word": "você",
+          "startSec": 33.575,
+          "endSec": 33.825,
+          "startFrame": 1007,
+          "endFrame": 1015
+        },
+        {
+          "index": 83,
+          "word": "paga",
+          "startSec": 33.8375,
+          "endSec": 34.1375,
+          "startFrame": 1015,
+          "endFrame": 1024
+        },
+        {
+          "index": 84,
+          "word": "2%",
+          "startSec": 34.15,
+          "endSec": 34.95,
+          "startFrame": 1024,
+          "endFrame": 1048
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 34.9625,
+      "endSec": 38.325,
+      "startFrame": 1049,
+      "endFrame": 1150,
+      "text": "de dívida está literalmente te fazendo perder dinheiro todo mês",
+      "words": [
+        {
+          "index": 85,
+          "word": "de",
+          "startSec": 34.9625,
+          "endSec": 35.0625,
+          "startFrame": 1049,
+          "endFrame": 1052
+        },
+        {
+          "index": 86,
+          "word": "dívida",
+          "startSec": 35.075,
+          "endSec": 35.375,
+          "startFrame": 1052,
+          "endFrame": 1061
+        },
+        {
+          "index": 87,
+          "word": "está",
+          "startSec": 35.3875,
+          "endSec": 35.5625,
+          "startFrame": 1062,
+          "endFrame": 1067
+        },
+        {
+          "index": 88,
+          "word": "literalmente",
+          "startSec": 35.575,
+          "endSec": 36.2625,
+          "startFrame": 1067,
+          "endFrame": 1088
+        },
+        {
+          "index": 89,
+          "word": "te",
+          "startSec": 36.275,
+          "endSec": 36.375,
+          "startFrame": 1088,
+          "endFrame": 1091
+        },
+        {
+          "index": 90,
+          "word": "fazendo",
+          "startSec": 36.3875,
+          "endSec": 36.775,
+          "startFrame": 1092,
+          "endFrame": 1103
+        },
+        {
+          "index": 91,
+          "word": "perder",
+          "startSec": 36.7875,
+          "endSec": 37.1375,
+          "startFrame": 1104,
+          "endFrame": 1114
+        },
+        {
+          "index": 92,
+          "word": "dinheiro",
+          "startSec": 37.15,
+          "endSec": 37.625,
+          "startFrame": 1114,
+          "endFrame": 1129
+        },
+        {
+          "index": 93,
+          "word": "todo",
+          "startSec": 37.6375,
+          "endSec": 37.925,
+          "startFrame": 1129,
+          "endFrame": 1138
+        },
+        {
+          "index": 94,
+          "word": "mês",
+          "startSec": 37.9375,
+          "endSec": 38.325,
+          "startFrame": 1138,
+          "endFrame": 1150
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 39.1875,
+      "endSec": 40.7875,
+      "startFrame": 1176,
+      "endFrame": 1224,
+      "text": "Qual é o jeito inteligente",
+      "words": [
+        {
+          "index": 95,
+          "word": "Qual",
+          "startSec": 39.1875,
+          "endSec": 39.5,
+          "startFrame": 1176,
+          "endFrame": 1185
+        },
+        {
+          "index": 96,
+          "word": "é",
+          "startSec": 39.5125,
+          "endSec": 39.6,
+          "startFrame": 1185,
+          "endFrame": 1188
+        },
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 39.6125,
+          "endSec": 39.6875,
+          "startFrame": 1188,
+          "endFrame": 1191
+        },
+        {
+          "index": 98,
+          "word": "jeito",
+          "startSec": 39.7,
+          "endSec": 40.0125,
+          "startFrame": 1191,
+          "endFrame": 1200
+        },
+        {
+          "index": 99,
+          "word": "inteligente",
+          "startSec": 40.025,
+          "endSec": 40.7875,
+          "startFrame": 1201,
+          "endFrame": 1224
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 41.65,
+      "endSec": 45.3125,
+      "startFrame": 1250,
+      "endFrame": 1359,
+      "text": "Mantém uma reserva de emergência enxuta algo em torno de dois",
+      "words": [
+        {
+          "index": 100,
+          "word": "Mantém",
+          "startSec": 41.65,
+          "endSec": 42.1,
+          "startFrame": 1250,
+          "endFrame": 1263
+        },
+        {
+          "index": 101,
+          "word": "uma",
+          "startSec": 42.1125,
+          "endSec": 42.25,
+          "startFrame": 1263,
+          "endFrame": 1268
+        },
+        {
+          "index": 102,
+          "word": "reserva",
+          "startSec": 42.2625,
+          "endSec": 42.8125,
+          "startFrame": 1268,
+          "endFrame": 1284
+        },
+        {
+          "index": 103,
+          "word": "de",
+          "startSec": 42.825,
+          "endSec": 42.9,
+          "startFrame": 1285,
+          "endFrame": 1287
+        },
+        {
+          "index": 104,
+          "word": "emergência",
+          "startSec": 42.9125,
+          "endSec": 43.45,
+          "startFrame": 1287,
+          "endFrame": 1304
+        },
+        {
+          "index": 105,
+          "word": "enxuta",
+          "startSec": 43.4625,
+          "endSec": 43.95,
+          "startFrame": 1304,
+          "endFrame": 1318
+        },
+        {
+          "index": 106,
+          "word": "algo",
+          "startSec": 44.2625,
+          "endSec": 44.4625,
+          "startFrame": 1328,
+          "endFrame": 1334
+        },
+        {
+          "index": 107,
+          "word": "em",
+          "startSec": 44.475,
+          "endSec": 44.575,
+          "startFrame": 1334,
+          "endFrame": 1337
+        },
+        {
+          "index": 108,
+          "word": "torno",
+          "startSec": 44.5875,
+          "endSec": 44.9125,
+          "startFrame": 1338,
+          "endFrame": 1347
+        },
+        {
+          "index": 109,
+          "word": "de",
+          "startSec": 44.925,
+          "endSec": 45.05,
+          "startFrame": 1348,
+          "endFrame": 1352
+        },
+        {
+          "index": 110,
+          "word": "dois",
+          "startSec": 45.0625,
+          "endSec": 45.3125,
+          "startFrame": 1352,
+          "endFrame": 1359
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 45.325,
+      "endSec": 47.6,
+      "startFrame": 1360,
+      "endFrame": 1428,
+      "text": "ou três mil reais pra um imprevisto urgente",
+      "words": [
+        {
+          "index": 111,
+          "word": "ou",
+          "startSec": 45.325,
+          "endSec": 45.4875,
+          "startFrame": 1360,
+          "endFrame": 1365
+        },
+        {
+          "index": 112,
+          "word": "três",
+          "startSec": 45.5,
+          "endSec": 45.7625,
+          "startFrame": 1365,
+          "endFrame": 1373
+        },
+        {
+          "index": 113,
+          "word": "mil",
+          "startSec": 45.775,
+          "endSec": 45.925,
+          "startFrame": 1373,
+          "endFrame": 1378
+        },
+        {
+          "index": 114,
+          "word": "reais",
+          "startSec": 45.9375,
+          "endSec": 46.3375,
+          "startFrame": 1378,
+          "endFrame": 1390
+        },
+        {
+          "index": 115,
+          "word": "pra",
+          "startSec": 46.35,
+          "endSec": 46.4875,
+          "startFrame": 1390,
+          "endFrame": 1395
+        },
+        {
+          "index": 116,
+          "word": "um",
+          "startSec": 46.5,
+          "endSec": 46.5875,
+          "startFrame": 1395,
+          "endFrame": 1398
+        },
+        {
+          "index": 117,
+          "word": "imprevisto",
+          "startSec": 46.6,
+          "endSec": 47.0875,
+          "startFrame": 1398,
+          "endFrame": 1413
+        },
+        {
+          "index": 118,
+          "word": "urgente",
+          "startSec": 47.1,
+          "endSec": 47.6,
+          "startFrame": 1413,
+          "endFrame": 1428
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 47.9625,
+      "endSec": 50.7875,
+      "startFrame": 1439,
+      "endFrame": 1524,
+      "text": "e joga todo o dinheiro que passar disso pra destruir o",
+      "words": [
+        {
+          "index": 119,
+          "word": "e",
+          "startSec": 47.9625,
+          "endSec": 48.0375,
+          "startFrame": 1439,
+          "endFrame": 1441
+        },
+        {
+          "index": 120,
+          "word": "joga",
+          "startSec": 48.05,
+          "endSec": 48.475,
+          "startFrame": 1442,
+          "endFrame": 1454
+        },
+        {
+          "index": 121,
+          "word": "todo",
+          "startSec": 48.4875,
+          "endSec": 48.7875,
+          "startFrame": 1455,
+          "endFrame": 1464
+        },
+        {
+          "index": 122,
+          "word": "o",
+          "startSec": 48.8,
+          "endSec": 48.825,
+          "startFrame": 1464,
+          "endFrame": 1465
+        },
+        {
+          "index": 123,
+          "word": "dinheiro",
+          "startSec": 48.8375,
+          "endSec": 49.225,
+          "startFrame": 1465,
+          "endFrame": 1477
+        },
+        {
+          "index": 124,
+          "word": "que",
+          "startSec": 49.2375,
+          "endSec": 49.35,
+          "startFrame": 1477,
+          "endFrame": 1480
+        },
+        {
+          "index": 125,
+          "word": "passar",
+          "startSec": 49.3625,
+          "endSec": 49.7375,
+          "startFrame": 1481,
+          "endFrame": 1492
+        },
+        {
+          "index": 126,
+          "word": "disso",
+          "startSec": 49.75,
+          "endSec": 50.1125,
+          "startFrame": 1492,
+          "endFrame": 1503
+        },
+        {
+          "index": 127,
+          "word": "pra",
+          "startSec": 50.125,
+          "endSec": 50.2625,
+          "startFrame": 1504,
+          "endFrame": 1508
+        },
+        {
+          "index": 128,
+          "word": "destruir",
+          "startSec": 50.275,
+          "endSec": 50.7375,
+          "startFrame": 1508,
+          "endFrame": 1522
+        },
+        {
+          "index": 129,
+          "word": "o",
+          "startSec": 50.75,
+          "endSec": 50.7875,
+          "startFrame": 1522,
+          "endFrame": 1524
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 50.8,
+      "endSec": 51.6125,
+      "startFrame": 1524,
+      "endFrame": 1548,
+      "text": "financiamento",
+      "words": [
+        {
+          "index": 130,
+          "word": "financiamento",
+          "startSec": 50.8,
+          "endSec": 51.6125,
+          "startFrame": 1524,
+          "endFrame": 1548
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

@@ -9,7 +9,8 @@ import {
   useVideoConfig,
 } from 'remotion';
 import rough from 'roughjs';
-import { Chalkboard, ChalkboardBackgroundKey } from './Chalkboard';
+import { Chalkboard } from './Chalkboard';
+import { ChalkBackgroundSource } from './ChalkBackground';
 import {
   CHALK_COLORS,
   CHALK_FONTS,
@@ -431,12 +432,26 @@ export const ChalkCaption: React.FC<{
 export const ChalkClipShell: React.FC<{
   timestamps: ClipAudioTimestamps;
   chapterTag: string;
-  background?: ChalkboardBackgroundKey | 'auto';
+  background?: ChalkBackgroundSource | 'auto';
+  switchToBackground?: ChalkBackgroundSource;
+  switchBackgroundAt?: number;
+  backgroundTransitionFrames?: number;
   children: React.ReactNode;
-}> = ({ timestamps, chapterTag, background = 'auto', children }) => {
+}> = ({
+  timestamps,
+  chapterTag,
+  background = 'auto',
+  switchToBackground,
+  switchBackgroundAt,
+  backgroundTransitionFrames = 10,
+  children,
+}) => {
   return (
     <Chalkboard
       background={background}
+      switchToBackground={switchToBackground}
+      switchBackgroundAt={switchBackgroundAt}
+      backgroundTransitionFrames={backgroundTransitionFrames}
       context={chapterTag}
       showFrame
       showChalkDust={false}

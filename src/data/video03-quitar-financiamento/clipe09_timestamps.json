@@ -1,0 +1,2294 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe09",
+  "slug": "clipe09",
+  "audioFile": "audio/video03-quitar-financiamento/clipe09.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 50.664,
+  "durationSeconds": 51.164,
+  "durationInFrames": 1535,
+  "text": "Lembra do aviso que eu te dei no começo do vídeo? Chegou a hora dele. Em vários bancos — principalmente em financiamentos de imóveis ou contratos mais novos — quando você clica em amortizar, aparecem dois botões: \"Reduzir o valor da parcela\" ou \"Reduzir o prazo\". Presta muita atenção nisso: nunca clique em reduzir o valor da parcela se o seu objetivo é pagar menos juros. Quando você reduz o valor da parcela, o banco continua mantendo a dívida viva pelos mesmos 5 anos, cobrando juros todo santo mês. Quando você escolhe reduzir o prazo — ou antecipar as últimas parcelas de trás pra frente — você encurta o tempo em que os juros compostos conseguem agir sobre o seu dinheiro. A diferença entre esses dois botões pode custar facilmente mais de dez mil reais no seu bolso.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Lembra",
+      "startSec": 0.1,
+      "endSec": 0.5,
+      "startFrame": 3,
+      "endFrame": 15
+    },
+    {
+      "index": 1,
+      "word": "do",
+      "startSec": 0.5125,
+      "endSec": 0.625,
+      "startFrame": 15,
+      "endFrame": 19
+    },
+    {
+      "index": 2,
+      "word": "aviso",
+      "startSec": 0.6375,
+      "endSec": 1.0375,
+      "startFrame": 19,
+      "endFrame": 31
+    },
+    {
+      "index": 3,
+      "word": "que",
+      "startSec": 1.05,
+      "endSec": 1.1375,
+      "startFrame": 32,
+      "endFrame": 34
+    },
+    {
+      "index": 4,
+      "word": "eu",
+      "startSec": 1.15,
+      "endSec": 1.2375,
+      "startFrame": 34,
+      "endFrame": 37
+    },
+    {
+      "index": 5,
+      "word": "te",
+      "startSec": 1.25,
+      "endSec": 1.375,
+      "startFrame": 38,
+      "endFrame": 41
+    },
+    {
+      "index": 6,
+      "word": "dei",
+      "startSec": 1.3875,
+      "endSec": 1.5625,
+      "startFrame": 42,
+      "endFrame": 47
+    },
+    {
+      "index": 7,
+      "word": "no",
+      "startSec": 1.575,
+      "endSec": 1.675,
+      "startFrame": 47,
+      "endFrame": 50
+    },
+    {
+      "index": 8,
+      "word": "começo",
+      "startSec": 1.6875,
+      "endSec": 2.1625,
+      "startFrame": 51,
+      "endFrame": 65
+    },
+    {
+      "index": 9,
+      "word": "do",
+      "startSec": 2.175,
+      "endSec": 2.3,
+      "startFrame": 65,
+      "endFrame": 69
+    },
+    {
+      "index": 10,
+      "word": "vídeo",
+      "startSec": 2.3125,
+      "endSec": 2.7125,
+      "startFrame": 69,
+      "endFrame": 81
+    },
+    {
+      "index": 11,
+      "word": "Chegou",
+      "startSec": 3.575,
+      "endSec": 4.0875,
+      "startFrame": 107,
+      "endFrame": 123
+    },
+    {
+      "index": 12,
+      "word": "a",
+      "startSec": 4.1,
+      "endSec": 4.175,
+      "startFrame": 123,
+      "endFrame": 125
+    },
+    {
+      "index": 13,
+      "word": "hora",
+      "startSec": 4.1875,
+      "endSec": 4.45,
+      "startFrame": 126,
+      "endFrame": 134
+    },
+    {
+      "index": 14,
+      "word": "dele",
+      "startSec": 4.4625,
+      "endSec": 4.8375,
+      "startFrame": 134,
+      "endFrame": 145
+    },
+    {
+      "index": 15,
+      "word": "Em",
+      "startSec": 5.7,
+      "endSec": 5.9,
+      "startFrame": 171,
+      "endFrame": 177
+    },
+    {
+      "index": 16,
+      "word": "vários",
+      "startSec": 5.9125,
+      "endSec": 6.2875,
+      "startFrame": 177,
+      "endFrame": 189
+    },
+    {
+      "index": 17,
+      "word": "bancos",
+      "startSec": 6.3,
+      "endSec": 6.775,
+      "startFrame": 189,
+      "endFrame": 203
+    },
+    {
+      "index": 18,
+      "word": "principalmente",
+      "startSec": 7.0,
+      "endSec": 7.775,
+      "startFrame": 210,
+      "endFrame": 233
+    },
+    {
+      "index": 19,
+      "word": "em",
+      "startSec": 7.7875,
+      "endSec": 7.825,
+      "startFrame": 234,
+      "endFrame": 235
+    },
+    {
+      "index": 20,
+      "word": "financiamentos",
+      "startSec": 7.8375,
+      "endSec": 8.6875,
+      "startFrame": 235,
+      "endFrame": 261
+    },
+    {
+      "index": 21,
+      "word": "de",
+      "startSec": 8.7,
+      "endSec": 8.775,
+      "startFrame": 261,
+      "endFrame": 263
+    },
+    {
+      "index": 22,
+      "word": "imóveis",
+      "startSec": 8.7875,
+      "endSec": 9.2,
+      "startFrame": 264,
+      "endFrame": 276
+    },
+    {
+      "index": 23,
+      "word": "ou",
+      "startSec": 9.2125,
+      "endSec": 9.35,
+      "startFrame": 276,
+      "endFrame": 280
+    },
+    {
+      "index": 24,
+      "word": "contratos",
+      "startSec": 9.3625,
+      "endSec": 9.925,
+      "startFrame": 281,
+      "endFrame": 298
+    },
+    {
+      "index": 25,
+      "word": "mais",
+      "startSec": 9.9375,
+      "endSec": 10.1625,
+      "startFrame": 298,
+      "endFrame": 305
+    },
+    {
+      "index": 26,
+      "word": "novos",
+      "startSec": 10.175,
+      "endSec": 10.6375,
+      "startFrame": 305,
+      "endFrame": 319
+    },
+    {
+      "index": 27,
+      "word": "quando",
+      "startSec": 10.8875,
+      "endSec": 11.1125,
+      "startFrame": 327,
+      "endFrame": 333
+    },
+    {
+      "index": 28,
+      "word": "você",
+      "startSec": 11.125,
+      "endSec": 11.4375,
+      "startFrame": 334,
+      "endFrame": 343
+    },
+    {
+      "index": 29,
+      "word": "clica",
+      "startSec": 11.45,
+      "endSec": 11.7875,
+      "startFrame": 344,
+      "endFrame": 354
+    },
+    {
+      "index": 30,
+      "word": "em",
+      "startSec": 11.8,
+      "endSec": 11.875,
+      "startFrame": 354,
+      "endFrame": 356
+    },
+    {
+      "index": 31,
+      "word": "amortizar",
+      "startSec": 11.8875,
+      "endSec": 12.5125,
+      "startFrame": 357,
+      "endFrame": 375
+    },
+    {
+      "index": 32,
+      "word": "aparecem",
+      "startSec": 12.825,
+      "endSec": 13.325,
+      "startFrame": 385,
+      "endFrame": 400
+    },
+    {
+      "index": 33,
+      "word": "dois",
+      "startSec": 13.3375,
+      "endSec": 13.575,
+      "startFrame": 400,
+      "endFrame": 407
+    },
+    {
+      "index": 34,
+      "word": "botões",
+      "startSec": 13.5875,
+      "endSec": 14.15,
+      "startFrame": 408,
+      "endFrame": 424
+    },
+    {
+      "index": 35,
+      "word": "Reduzir",
+      "startSec": 14.3875,
+      "endSec": 14.85,
+      "startFrame": 432,
+      "endFrame": 446
+    },
+    {
+      "index": 36,
+      "word": "o",
+      "startSec": 14.8625,
+      "endSec": 14.8875,
+      "startFrame": 446,
+      "endFrame": 447
+    },
+    {
+      "index": 37,
+      "word": "valor",
+      "startSec": 14.9,
+      "endSec": 15.275,
+      "startFrame": 447,
+      "endFrame": 458
+    },
+    {
+      "index": 38,
+      "word": "da",
+      "startSec": 15.2875,
+      "endSec": 15.4,
+      "startFrame": 459,
+      "endFrame": 462
+    },
+    {
+      "index": 39,
+      "word": "parcela",
+      "startSec": 15.4125,
+      "endSec": 15.925,
+      "startFrame": 462,
+      "endFrame": 478
+    },
+    {
+      "index": 40,
+      "word": "ou",
+      "startSec": 15.975,
+      "endSec": 16.1125,
+      "startFrame": 479,
+      "endFrame": 483
+    },
+    {
+      "index": 41,
+      "word": "Reduzir",
+      "startSec": 16.15,
+      "endSec": 16.625,
+      "startFrame": 484,
+      "endFrame": 499
+    },
+    {
+      "index": 42,
+      "word": "o",
+      "startSec": 16.6375,
+      "endSec": 16.7,
+      "startFrame": 499,
+      "endFrame": 501
+    },
+    {
+      "index": 43,
+      "word": "prazo",
+      "startSec": 16.7125,
+      "endSec": 17.1125,
+      "startFrame": 501,
+      "endFrame": 513
+    },
+    {
+      "index": 44,
+      "word": "Presta",
+      "startSec": 17.975,
+      "endSec": 18.325,
+      "startFrame": 539,
+      "endFrame": 550
+    },
+    {
+      "index": 45,
+      "word": "muita",
+      "startSec": 18.3375,
+      "endSec": 18.6875,
+      "startFrame": 550,
+      "endFrame": 561
+    },
+    {
+      "index": 46,
+      "word": "atenção",
+      "startSec": 18.7,
+      "endSec": 19.1625,
+      "startFrame": 561,
+      "endFrame": 575
+    },
+    {
+      "index": 47,
+      "word": "nisso",
+      "startSec": 19.175,
+      "endSec": 19.5375,
+      "startFrame": 575,
+      "endFrame": 586
+    },
+    {
+      "index": 48,
+      "word": "nunca",
+      "startSec": 19.9,
+      "endSec": 20.225,
+      "startFrame": 597,
+      "endFrame": 607
+    },
+    {
+      "index": 49,
+      "word": "clique",
+      "startSec": 20.2375,
+      "endSec": 20.5375,
+      "startFrame": 607,
+      "endFrame": 616
+    },
+    {
+      "index": 50,
+      "word": "em",
+      "startSec": 20.55,
+      "endSec": 20.6125,
+      "startFrame": 616,
+      "endFrame": 618
+    },
+    {
+      "index": 51,
+      "word": "reduzir",
+      "startSec": 20.625,
+      "endSec": 21.0625,
+      "startFrame": 619,
+      "endFrame": 632
+    },
+    {
+      "index": 52,
+      "word": "o",
+      "startSec": 21.075,
+      "endSec": 21.1,
+      "startFrame": 632,
+      "endFrame": 633
+    },
+    {
+      "index": 53,
+      "word": "valor",
+      "startSec": 21.1125,
+      "endSec": 21.45,
+      "startFrame": 633,
+      "endFrame": 644
+    },
+    {
+      "index": 54,
+      "word": "da",
+      "startSec": 21.4625,
+      "endSec": 21.5625,
+      "startFrame": 644,
+      "endFrame": 647
+    },
+    {
+      "index": 55,
+      "word": "parcela",
+      "startSec": 21.575,
+      "endSec": 22.0375,
+      "startFrame": 647,
+      "endFrame": 661
+    },
+    {
+      "index": 56,
+      "word": "se",
+      "startSec": 22.05,
+      "endSec": 22.15,
+      "startFrame": 662,
+      "endFrame": 664
+    },
+    {
+      "index": 57,
+      "word": "o",
+      "startSec": 22.1625,
+      "endSec": 22.1875,
+      "startFrame": 665,
+      "endFrame": 666
+    },
+    {
+      "index": 58,
+      "word": "seu",
+      "startSec": 22.2,
+      "endSec": 22.35,
+      "startFrame": 666,
+      "endFrame": 670
+    },
+    {
+      "index": 59,
+      "word": "objetivo",
+      "startSec": 22.3625,
+      "endSec": 22.9625,
+      "startFrame": 671,
+      "endFrame": 689
+    },
+    {
+      "index": 60,
+      "word": "é",
+      "startSec": 22.975,
+      "endSec": 23.0125,
+      "startFrame": 689,
+      "endFrame": 690
+    },
+    {
+      "index": 61,
+      "word": "pagar",
+      "startSec": 23.025,
+      "endSec": 23.375,
+      "startFrame": 691,
+      "endFrame": 701
+    },
+    {
+      "index": 62,
+      "word": "menos",
+      "startSec": 23.3875,
+      "endSec": 23.7625,
+      "startFrame": 702,
+      "endFrame": 713
+    },
+    {
+      "index": 63,
+      "word": "juros",
+      "startSec": 23.775,
+      "endSec": 24.25,
+      "startFrame": 713,
+      "endFrame": 728
+    },
+    {
+      "index": 64,
+      "word": "Quando",
+      "startSec": 25.1125,
+      "endSec": 25.4125,
+      "startFrame": 753,
+      "endFrame": 762
+    },
+    {
+      "index": 65,
+      "word": "você",
+      "startSec": 25.425,
+      "endSec": 25.7,
+      "startFrame": 763,
+      "endFrame": 771
+    },
+    {
+      "index": 66,
+      "word": "reduz",
+      "startSec": 25.7125,
+      "endSec": 26.0375,
+      "startFrame": 771,
+      "endFrame": 781
+    },
+    {
+      "index": 67,
+      "word": "o",
+      "startSec": 26.05,
+      "endSec": 26.1375,
+      "startFrame": 782,
+      "endFrame": 784
+    },
+    {
+      "index": 68,
+      "word": "valor",
+      "startSec": 26.15,
+      "endSec": 26.5,
+      "startFrame": 784,
+      "endFrame": 795
+    },
+    {
+      "index": 69,
+      "word": "da",
+      "startSec": 26.5125,
+      "endSec": 26.6125,
+      "startFrame": 795,
+      "endFrame": 798
+    },
+    {
+      "index": 70,
+      "word": "parcela",
+      "startSec": 26.625,
+      "endSec": 27.1625,
+      "startFrame": 799,
+      "endFrame": 815
+    },
+    {
+      "index": 71,
+      "word": "o",
+      "startSec": 27.4875,
+      "endSec": 27.5875,
+      "startFrame": 825,
+      "endFrame": 828
+    },
+    {
+      "index": 72,
+      "word": "banco",
+      "startSec": 27.6,
+      "endSec": 27.975,
+      "startFrame": 828,
+      "endFrame": 839
+    },
+    {
+      "index": 73,
+      "word": "continua",
+      "startSec": 27.9875,
+      "endSec": 28.5125,
+      "startFrame": 840,
+      "endFrame": 855
+    },
+    {
+      "index": 74,
+      "word": "mantendo",
+      "startSec": 28.525,
+      "endSec": 28.925,
+      "startFrame": 856,
+      "endFrame": 868
+    },
+    {
+      "index": 75,
+      "word": "a",
+      "startSec": 28.9375,
+      "endSec": 29.0,
+      "startFrame": 868,
+      "endFrame": 870
+    },
+    {
+      "index": 76,
+      "word": "dívida",
+      "startSec": 29.0125,
+      "endSec": 29.3625,
+      "startFrame": 870,
+      "endFrame": 881
+    },
+    {
+      "index": 77,
+      "word": "viva",
+      "startSec": 29.375,
+      "endSec": 29.7,
+      "startFrame": 881,
+      "endFrame": 891
+    },
+    {
+      "index": 78,
+      "word": "pelos",
+      "startSec": 29.7125,
+      "endSec": 29.9875,
+      "startFrame": 891,
+      "endFrame": 900
+    },
+    {
+      "index": 79,
+      "word": "mesmos",
+      "startSec": 30.0,
+      "endSec": 30.425,
+      "startFrame": 900,
+      "endFrame": 913
+    },
+    {
+      "index": 80,
+      "word": "5 anos",
+      "startSec": 30.4375,
+      "endSec": 31.15,
+      "startFrame": 913,
+      "endFrame": 934
+    },
+    {
+      "index": 81,
+      "word": "cobrando",
+      "startSec": 31.4375,
+      "endSec": 31.925,
+      "startFrame": 943,
+      "endFrame": 958
+    },
+    {
+      "index": 82,
+      "word": "juros",
+      "startSec": 31.9375,
+      "endSec": 32.325,
+      "startFrame": 958,
+      "endFrame": 970
+    },
+    {
+      "index": 83,
+      "word": "todo",
+      "startSec": 32.3375,
+      "endSec": 32.6625,
+      "startFrame": 970,
+      "endFrame": 980
+    },
+    {
+      "index": 84,
+      "word": "santo",
+      "startSec": 32.675,
+      "endSec": 33.0375,
+      "startFrame": 980,
+      "endFrame": 991
+    },
+    {
+      "index": 85,
+      "word": "mês",
+      "startSec": 33.05,
+      "endSec": 33.45,
+      "startFrame": 991,
+      "endFrame": 1004
+    },
+    {
+      "index": 86,
+      "word": "Quando",
+      "startSec": 34.3125,
+      "endSec": 34.6,
+      "startFrame": 1029,
+      "endFrame": 1038
+    },
+    {
+      "index": 87,
+      "word": "você",
+      "startSec": 34.6125,
+      "endSec": 34.8625,
+      "startFrame": 1038,
+      "endFrame": 1046
+    },
+    {
+      "index": 88,
+      "word": "escolhe",
+      "startSec": 34.875,
+      "endSec": 35.275,
+      "startFrame": 1046,
+      "endFrame": 1058
+    },
+    {
+      "index": 89,
+      "word": "reduzir",
+      "startSec": 35.2875,
+      "endSec": 35.725,
+      "startFrame": 1059,
+      "endFrame": 1072
+    },
+    {
+      "index": 90,
+      "word": "o",
+      "startSec": 35.7375,
+      "endSec": 35.8,
+      "startFrame": 1072,
+      "endFrame": 1074
+    },
+    {
+      "index": 91,
+      "word": "prazo",
+      "startSec": 35.8125,
+      "endSec": 36.225,
+      "startFrame": 1074,
+      "endFrame": 1087
+    },
+    {
+      "index": 92,
+      "word": "ou",
+      "startSec": 36.45,
+      "endSec": 36.575,
+      "startFrame": 1094,
+      "endFrame": 1097
+    },
+    {
+      "index": 93,
+      "word": "antecipar",
+      "startSec": 36.5875,
+      "endSec": 37.1125,
+      "startFrame": 1098,
+      "endFrame": 1113
+    },
+    {
+      "index": 94,
+      "word": "as",
+      "startSec": 37.125,
+      "endSec": 37.175,
+      "startFrame": 1114,
+      "endFrame": 1115
+    },
+    {
+      "index": 95,
+      "word": "últimas",
+      "startSec": 37.1875,
+      "endSec": 37.6125,
+      "startFrame": 1116,
+      "endFrame": 1128
+    },
+    {
+      "index": 96,
+      "word": "parcelas",
+      "startSec": 37.625,
+      "endSec": 38.15,
+      "startFrame": 1129,
+      "endFrame": 1144
+    },
+    {
+      "index": 97,
+      "word": "de",
+      "startSec": 38.1625,
+      "endSec": 38.2625,
+      "startFrame": 1145,
+      "endFrame": 1148
+    },
+    {
+      "index": 98,
+      "word": "trás",
+      "startSec": 38.275,
+      "endSec": 38.5125,
+      "startFrame": 1148,
+      "endFrame": 1155
+    },
+    {
+      "index": 99,
+      "word": "pra",
+      "startSec": 38.525,
+      "endSec": 38.675,
+      "startFrame": 1156,
+      "endFrame": 1160
+    },
+    {
+      "index": 100,
+      "word": "frente",
+      "startSec": 38.6875,
+      "endSec": 39.1,
+      "startFrame": 1161,
+      "endFrame": 1173
+    },
+    {
+      "index": 101,
+      "word": "você",
+      "startSec": 39.4125,
+      "endSec": 39.6625,
+      "startFrame": 1182,
+      "endFrame": 1190
+    },
+    {
+      "index": 102,
+      "word": "encurta",
+      "startSec": 39.675,
+      "endSec": 40.1375,
+      "startFrame": 1190,
+      "endFrame": 1204
+    },
+    {
+      "index": 103,
+      "word": "o",
+      "startSec": 40.15,
+      "endSec": 40.2,
+      "startFrame": 1204,
+      "endFrame": 1206
+    },
+    {
+      "index": 104,
+      "word": "tempo",
+      "startSec": 40.2125,
+      "endSec": 40.525,
+      "startFrame": 1206,
+      "endFrame": 1216
+    },
+    {
+      "index": 105,
+      "word": "em",
+      "startSec": 40.5375,
+      "endSec": 40.575,
+      "startFrame": 1216,
+      "endFrame": 1217
+    },
+    {
+      "index": 106,
+      "word": "que",
+      "startSec": 40.5875,
+      "endSec": 40.675,
+      "startFrame": 1218,
+      "endFrame": 1220
+    },
+    {
+      "index": 107,
+      "word": "os",
+      "startSec": 40.6875,
+      "endSec": 40.775,
+      "startFrame": 1221,
+      "endFrame": 1223
+    },
+    {
+      "index": 108,
+      "word": "juros",
+      "startSec": 40.7875,
+      "endSec": 41.125,
+      "startFrame": 1224,
+      "endFrame": 1234
+    },
+    {
+      "index": 109,
+      "word": "compostos",
+      "startSec": 41.1375,
+      "endSec": 41.7875,
+      "startFrame": 1234,
+      "endFrame": 1254
+    },
+    {
+      "index": 110,
+      "word": "conseguem",
+      "startSec": 41.8,
+      "endSec": 42.35,
+      "startFrame": 1254,
+      "endFrame": 1270
+    },
+    {
+      "index": 111,
+      "word": "agir",
+      "startSec": 42.3625,
+      "endSec": 42.6875,
+      "startFrame": 1271,
+      "endFrame": 1281
+    },
+    {
+      "index": 112,
+      "word": "sobre",
+      "startSec": 42.7,
+      "endSec": 42.95,
+      "startFrame": 1281,
+      "endFrame": 1288
+    },
+    {
+      "index": 113,
+      "word": "o",
+      "startSec": 42.9625,
+      "endSec": 43.0,
+      "startFrame": 1289,
+      "endFrame": 1290
+    },
+    {
+      "index": 114,
+      "word": "seu",
+      "startSec": 43.0125,
+      "endSec": 43.225,
+      "startFrame": 1290,
+      "endFrame": 1297
+    },
+    {
+      "index": 115,
+      "word": "dinheiro",
+      "startSec": 43.2375,
+      "endSec": 43.675,
+      "startFrame": 1297,
+      "endFrame": 1310
+    },
+    {
+      "index": 116,
+      "word": "A",
+      "startSec": 44.5375,
+      "endSec": 44.65,
+      "startFrame": 1336,
+      "endFrame": 1340
+    },
+    {
+      "index": 117,
+      "word": "diferença",
+      "startSec": 44.6625,
+      "endSec": 45.275,
+      "startFrame": 1340,
+      "endFrame": 1358
+    },
+    {
+      "index": 118,
+      "word": "entre",
+      "startSec": 45.2875,
+      "endSec": 45.525,
+      "startFrame": 1359,
+      "endFrame": 1366
+    },
+    {
+      "index": 119,
+      "word": "esses",
+      "startSec": 45.5375,
+      "endSec": 45.8,
+      "startFrame": 1366,
+      "endFrame": 1374
+    },
+    {
+      "index": 120,
+      "word": "dois",
+      "startSec": 45.8125,
+      "endSec": 46.0,
+      "startFrame": 1374,
+      "endFrame": 1380
+    },
+    {
+      "index": 121,
+      "word": "botões",
+      "startSec": 46.0125,
+      "endSec": 46.4875,
+      "startFrame": 1380,
+      "endFrame": 1395
+    },
+    {
+      "index": 122,
+      "word": "pode",
+      "startSec": 46.5,
+      "endSec": 46.725,
+      "startFrame": 1395,
+      "endFrame": 1402
+    },
+    {
+      "index": 123,
+      "word": "custar",
+      "startSec": 46.7375,
+      "endSec": 47.1375,
+      "startFrame": 1402,
+      "endFrame": 1414
+    },
+    {
+      "index": 124,
+      "word": "facilmente",
+      "startSec": 47.15,
+      "endSec": 47.75,
+      "startFrame": 1414,
+      "endFrame": 1432
+    },
+    {
+      "index": 125,
+      "word": "mais",
+      "startSec": 47.7625,
+      "endSec": 48.05,
+      "startFrame": 1433,
+      "endFrame": 1442
+    },
+    {
+      "index": 126,
+      "word": "de",
+      "startSec": 48.0625,
+      "endSec": 48.1625,
+      "startFrame": 1442,
+      "endFrame": 1445
+    },
+    {
+      "index": 127,
+      "word": "dez",
+      "startSec": 48.175,
+      "endSec": 48.4625,
+      "startFrame": 1445,
+      "endFrame": 1454
+    },
+    {
+      "index": 128,
+      "word": "mil",
+      "startSec": 48.475,
+      "endSec": 48.65,
+      "startFrame": 1454,
+      "endFrame": 1460
+    },
+    {
+      "index": 129,
+      "word": "reais",
+      "startSec": 48.6625,
+      "endSec": 49.05,
+      "startFrame": 1460,
+      "endFrame": 1472
+    },
+    {
+      "index": 130,
+      "word": "no",
+      "startSec": 49.0625,
+      "endSec": 49.15,
+      "startFrame": 1472,
+      "endFrame": 1474
+    },
+    {
+      "index": 131,
+      "word": "seu",
+      "startSec": 49.1625,
+      "endSec": 49.375,
+      "startFrame": 1475,
+      "endFrame": 1481
+    },
+    {
+      "index": 132,
+      "word": "bolso",
+      "startSec": 49.3875,
+      "endSec": 49.8,
+      "startFrame": 1482,
+      "endFrame": 1494
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 2.7125,
+      "startFrame": 3,
+      "endFrame": 81,
+      "text": "Lembra do aviso que eu te dei no começo do vídeo",
+      "words": [
+        {
+          "index": 0,
+          "word": "Lembra",
+          "startSec": 0.1,
+          "endSec": 0.5,
+          "startFrame": 3,
+          "endFrame": 15
+        },
+        {
+          "index": 1,
+          "word": "do",
+          "startSec": 0.5125,
+          "endSec": 0.625,
+          "startFrame": 15,
+          "endFrame": 19
+        },
+        {
+          "index": 2,
+          "word": "aviso",
+          "startSec": 0.6375,
+          "endSec": 1.0375,
+          "startFrame": 19,
+          "endFrame": 31
+        },
+        {
+          "index": 3,
+          "word": "que",
+          "startSec": 1.05,
+          "endSec": 1.1375,
+          "startFrame": 32,
+          "endFrame": 34
+        },
+        {
+          "index": 4,
+          "word": "eu",
+          "startSec": 1.15,
+          "endSec": 1.2375,
+          "startFrame": 34,
+          "endFrame": 37
+        },
+        {
+          "index": 5,
+          "word": "te",
+          "startSec": 1.25,
+          "endSec": 1.375,
+          "startFrame": 38,
+          "endFrame": 41
+        },
+        {
+          "index": 6,
+          "word": "dei",
+          "startSec": 1.3875,
+          "endSec": 1.5625,
+          "startFrame": 42,
+          "endFrame": 47
+        },
+        {
+          "index": 7,
+          "word": "no",
+          "startSec": 1.575,
+          "endSec": 1.675,
+          "startFrame": 47,
+          "endFrame": 50
+        },
+        {
+          "index": 8,
+          "word": "começo",
+          "startSec": 1.6875,
+          "endSec": 2.1625,
+          "startFrame": 51,
+          "endFrame": 65
+        },
+        {
+          "index": 9,
+          "word": "do",
+          "startSec": 2.175,
+          "endSec": 2.3,
+          "startFrame": 65,
+          "endFrame": 69
+        },
+        {
+          "index": 10,
+          "word": "vídeo",
+          "startSec": 2.3125,
+          "endSec": 2.7125,
+          "startFrame": 69,
+          "endFrame": 81
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.575,
+      "endSec": 4.8375,
+      "startFrame": 107,
+      "endFrame": 145,
+      "text": "Chegou a hora dele",
+      "words": [
+        {
+          "index": 11,
+          "word": "Chegou",
+          "startSec": 3.575,
+          "endSec": 4.0875,
+          "startFrame": 107,
+          "endFrame": 123
+        },
+        {
+          "index": 12,
+          "word": "a",
+          "startSec": 4.1,
+          "endSec": 4.175,
+          "startFrame": 123,
+          "endFrame": 125
+        },
+        {
+          "index": 13,
+          "word": "hora",
+          "startSec": 4.1875,
+          "endSec": 4.45,
+          "startFrame": 126,
+          "endFrame": 134
+        },
+        {
+          "index": 14,
+          "word": "dele",
+          "startSec": 4.4625,
+          "endSec": 4.8375,
+          "startFrame": 134,
+          "endFrame": 145
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 5.7,
+      "endSec": 10.1625,
+      "startFrame": 171,
+      "endFrame": 305,
+      "text": "Em vários bancos principalmente em financiamentos de imóveis ou contratos mais",
+      "words": [
+        {
+          "index": 15,
+          "word": "Em",
+          "startSec": 5.7,
+          "endSec": 5.9,
+          "startFrame": 171,
+          "endFrame": 177
+        },
+        {
+          "index": 16,
+          "word": "vários",
+          "startSec": 5.9125,
+          "endSec": 6.2875,
+          "startFrame": 177,
+          "endFrame": 189
+        },
+        {
+          "index": 17,
+          "word": "bancos",
+          "startSec": 6.3,
+          "endSec": 6.775,
+          "startFrame": 189,
+          "endFrame": 203
+        },
+        {
+          "index": 18,
+          "word": "principalmente",
+          "startSec": 7.0,
+          "endSec": 7.775,
+          "startFrame": 210,
+          "endFrame": 233
+        },
+        {
+          "index": 19,
+          "word": "em",
+          "startSec": 7.7875,
+          "endSec": 7.825,
+          "startFrame": 234,
+          "endFrame": 235
+        },
+        {
+          "index": 20,
+          "word": "financiamentos",
+          "startSec": 7.8375,
+          "endSec": 8.6875,
+          "startFrame": 235,
+          "endFrame": 261
+        },
+        {
+          "index": 21,
+          "word": "de",
+          "startSec": 8.7,
+          "endSec": 8.775,
+          "startFrame": 261,
+          "endFrame": 263
+        },
+        {
+          "index": 22,
+          "word": "imóveis",
+          "startSec": 8.7875,
+          "endSec": 9.2,
+          "startFrame": 264,
+          "endFrame": 276
+        },
+        {
+          "index": 23,
+          "word": "ou",
+          "startSec": 9.2125,
+          "endSec": 9.35,
+          "startFrame": 276,
+          "endFrame": 280
+        },
+        {
+          "index": 24,
+          "word": "contratos",
+          "startSec": 9.3625,
+          "endSec": 9.925,
+          "startFrame": 281,
+          "endFrame": 298
+        },
+        {
+          "index": 25,
+          "word": "mais",
+          "startSec": 9.9375,
+          "endSec": 10.1625,
+          "startFrame": 298,
+          "endFrame": 305
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.175,
+      "endSec": 14.8875,
+      "startFrame": 305,
+      "endFrame": 447,
+      "text": "novos quando você clica em amortizar aparecem dois botões Reduzir o",
+      "words": [
+        {
+          "index": 26,
+          "word": "novos",
+          "startSec": 10.175,
+          "endSec": 10.6375,
+          "startFrame": 305,
+          "endFrame": 319
+        },
+        {
+          "index": 27,
+          "word": "quando",
+          "startSec": 10.8875,
+          "endSec": 11.1125,
+          "startFrame": 327,
+          "endFrame": 333
+        },
+        {
+          "index": 28,
+          "word": "você",
+          "startSec": 11.125,
+          "endSec": 11.4375,
+          "startFrame": 334,
+          "endFrame": 343
+        },
+        {
+          "index": 29,
+          "word": "clica",
+          "startSec": 11.45,
+          "endSec": 11.7875,
+          "startFrame": 344,
+          "endFrame": 354
+        },
+        {
+          "index": 30,
+          "word": "em",
+          "startSec": 11.8,
+          "endSec": 11.875,
+          "startFrame": 354,
+          "endFrame": 356
+        },
+        {
+          "index": 31,
+          "word": "amortizar",
+          "startSec": 11.8875,
+          "endSec": 12.5125,
+          "startFrame": 357,
+          "endFrame": 375
+        },
+        {
+          "index": 32,
+          "word": "aparecem",
+          "startSec": 12.825,
+          "endSec": 13.325,
+          "startFrame": 385,
+          "endFrame": 400
+        },
+        {
+          "index": 33,
+          "word": "dois",
+          "startSec": 13.3375,
+          "endSec": 13.575,
+          "startFrame": 400,
+          "endFrame": 407
+        },
+        {
+          "index": 34,
+          "word": "botões",
+          "startSec": 13.5875,
+          "endSec": 14.15,
+          "startFrame": 408,
+          "endFrame": 424
+        },
+        {
+          "index": 35,
+          "word": "Reduzir",
+          "startSec": 14.3875,
+          "endSec": 14.85,
+          "startFrame": 432,
+          "endFrame": 446
+        },
+        {
+          "index": 36,
+          "word": "o",
+          "startSec": 14.8625,
+          "endSec": 14.8875,
+          "startFrame": 446,
+          "endFrame": 447
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 14.9,
+      "endSec": 17.1125,
+      "startFrame": 447,
+      "endFrame": 513,
+      "text": "valor da parcela ou Reduzir o prazo",
+      "words": [
+        {
+          "index": 37,
+          "word": "valor",
+          "startSec": 14.9,
+          "endSec": 15.275,
+          "startFrame": 447,
+          "endFrame": 458
+        },
+        {
+          "index": 38,
+          "word": "da",
+          "startSec": 15.2875,
+          "endSec": 15.4,
+          "startFrame": 459,
+          "endFrame": 462
+        },
+        {
+          "index": 39,
+          "word": "parcela",
+          "startSec": 15.4125,
+          "endSec": 15.925,
+          "startFrame": 462,
+          "endFrame": 478
+        },
+        {
+          "index": 40,
+          "word": "ou",
+          "startSec": 15.975,
+          "endSec": 16.1125,
+          "startFrame": 479,
+          "endFrame": 483
+        },
+        {
+          "index": 41,
+          "word": "Reduzir",
+          "startSec": 16.15,
+          "endSec": 16.625,
+          "startFrame": 484,
+          "endFrame": 499
+        },
+        {
+          "index": 42,
+          "word": "o",
+          "startSec": 16.6375,
+          "endSec": 16.7,
+          "startFrame": 499,
+          "endFrame": 501
+        },
+        {
+          "index": 43,
+          "word": "prazo",
+          "startSec": 16.7125,
+          "endSec": 17.1125,
+          "startFrame": 501,
+          "endFrame": 513
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 17.975,
+      "endSec": 19.5375,
+      "startFrame": 539,
+      "endFrame": 586,
+      "text": "Presta muita atenção nisso",
+      "words": [
+        {
+          "index": 44,
+          "word": "Presta",
+          "startSec": 17.975,
+          "endSec": 18.325,
+          "startFrame": 539,
+          "endFrame": 550
+        },
+        {
+          "index": 45,
+          "word": "muita",
+          "startSec": 18.3375,
+          "endSec": 18.6875,
+          "startFrame": 550,
+          "endFrame": 561
+        },
+        {
+          "index": 46,
+          "word": "atenção",
+          "startSec": 18.7,
+          "endSec": 19.1625,
+          "startFrame": 561,
+          "endFrame": 575
+        },
+        {
+          "index": 47,
+          "word": "nisso",
+          "startSec": 19.175,
+          "endSec": 19.5375,
+          "startFrame": 575,
+          "endFrame": 586
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.9,
+      "endSec": 22.35,
+      "startFrame": 597,
+      "endFrame": 670,
+      "text": "nunca clique em reduzir o valor da parcela se o seu",
+      "words": [
+        {
+          "index": 48,
+          "word": "nunca",
+          "startSec": 19.9,
+          "endSec": 20.225,
+          "startFrame": 597,
+          "endFrame": 607
+        },
+        {
+          "index": 49,
+          "word": "clique",
+          "startSec": 20.2375,
+          "endSec": 20.5375,
+          "startFrame": 607,
+          "endFrame": 616
+        },
+        {
+          "index": 50,
+          "word": "em",
+          "startSec": 20.55,
+          "endSec": 20.6125,
+          "startFrame": 616,
+          "endFrame": 618
+        },
+        {
+          "index": 51,
+          "word": "reduzir",
+          "startSec": 20.625,
+          "endSec": 21.0625,
+          "startFrame": 619,
+          "endFrame": 632
+        },
+        {
+          "index": 52,
+          "word": "o",
+          "startSec": 21.075,
+          "endSec": 21.1,
+          "startFrame": 632,
+          "endFrame": 633
+        },
+        {
+          "index": 53,
+          "word": "valor",
+          "startSec": 21.1125,
+          "endSec": 21.45,
+          "startFrame": 633,
+          "endFrame": 644
+        },
+        {
+          "index": 54,
+          "word": "da",
+          "startSec": 21.4625,
+          "endSec": 21.5625,
+          "startFrame": 644,
+          "endFrame": 647
+        },
+        {
+          "index": 55,
+          "word": "parcela",
+          "startSec": 21.575,
+          "endSec": 22.0375,
+          "startFrame": 647,
+          "endFrame": 661
+        },
+        {
+          "index": 56,
+          "word": "se",
+          "startSec": 22.05,
+          "endSec": 22.15,
+          "startFrame": 662,
+          "endFrame": 664
+        },
+        {
+          "index": 57,
+          "word": "o",
+          "startSec": 22.1625,
+          "endSec": 22.1875,
+          "startFrame": 665,
+          "endFrame": 666
+        },
+        {
+          "index": 58,
+          "word": "seu",
+          "startSec": 22.2,
+          "endSec": 22.35,
+          "startFrame": 666,
+          "endFrame": 670
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 22.3625,
+      "endSec": 24.25,
+      "startFrame": 671,
+      "endFrame": 728,
+      "text": "objetivo é pagar menos juros",
+      "words": [
+        {
+          "index": 59,
+          "word": "objetivo",
+          "startSec": 22.3625,
+          "endSec": 22.9625,
+          "startFrame": 671,
+          "endFrame": 689
+        },
+        {
+          "index": 60,
+          "word": "é",
+          "startSec": 22.975,
+          "endSec": 23.0125,
+          "startFrame": 689,
+          "endFrame": 690
+        },
+        {
+          "index": 61,
+          "word": "pagar",
+          "startSec": 23.025,
+          "endSec": 23.375,
+          "startFrame": 691,
+          "endFrame": 701
+        },
+        {
+          "index": 62,
+          "word": "menos",
+          "startSec": 23.3875,
+          "endSec": 23.7625,
+          "startFrame": 702,
+          "endFrame": 713
+        },
+        {
+          "index": 63,
+          "word": "juros",
+          "startSec": 23.775,
+          "endSec": 24.25,
+          "startFrame": 713,
+          "endFrame": 728
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.1125,
+      "endSec": 28.925,
+      "startFrame": 753,
+      "endFrame": 868,
+      "text": "Quando você reduz o valor da parcela o banco continua mantendo",
+      "words": [
+        {
+          "index": 64,
+          "word": "Quando",
+          "startSec": 25.1125,
+          "endSec": 25.4125,
+          "startFrame": 753,
+          "endFrame": 762
+        },
+        {
+          "index": 65,
+          "word": "você",
+          "startSec": 25.425,
+          "endSec": 25.7,
+          "startFrame": 763,
+          "endFrame": 771
+        },
+        {
+          "index": 66,
+          "word": "reduz",
+          "startSec": 25.7125,
+          "endSec": 26.0375,
+          "startFrame": 771,
+          "endFrame": 781
+        },
+        {
+          "index": 67,
+          "word": "o",
+          "startSec": 26.05,
+          "endSec": 26.1375,
+          "startFrame": 782,
+          "endFrame": 784
+        },
+        {
+          "index": 68,
+          "word": "valor",
+          "startSec": 26.15,
+          "endSec": 26.5,
+          "startFrame": 784,
+          "endFrame": 795
+        },
+        {
+          "index": 69,
+          "word": "da",
+          "startSec": 26.5125,
+          "endSec": 26.6125,
+          "startFrame": 795,
+          "endFrame": 798
+        },
+        {
+          "index": 70,
+          "word": "parcela",
+          "startSec": 26.625,
+          "endSec": 27.1625,
+          "startFrame": 799,
+          "endFrame": 815
+        },
+        {
+          "index": 71,
+          "word": "o",
+          "startSec": 27.4875,
+          "endSec": 27.5875,
+          "startFrame": 825,
+          "endFrame": 828
+        },
+        {
+          "index": 72,
+          "word": "banco",
+          "startSec": 27.6,
+          "endSec": 27.975,
+          "startFrame": 828,
+          "endFrame": 839
+        },
+        {
+          "index": 73,
+          "word": "continua",
+          "startSec": 27.9875,
+          "endSec": 28.5125,
+          "startFrame": 840,
+          "endFrame": 855
+        },
+        {
+          "index": 74,
+          "word": "mantendo",
+          "startSec": 28.525,
+          "endSec": 28.925,
+          "startFrame": 856,
+          "endFrame": 868
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 28.9375,
+      "endSec": 33.45,
+      "startFrame": 868,
+      "endFrame": 1004,
+      "text": "a dívida viva pelos mesmos 5 anos cobrando juros todo santo mês",
+      "words": [
+        {
+          "index": 75,
+          "word": "a",
+          "startSec": 28.9375,
+          "endSec": 29.0,
+          "startFrame": 868,
+          "endFrame": 870
+        },
+        {
+          "index": 76,
+          "word": "dívida",
+          "startSec": 29.0125,
+          "endSec": 29.3625,
+          "startFrame": 870,
+          "endFrame": 881
+        },
+        {
+          "index": 77,
+          "word": "viva",
+          "startSec": 29.375,
+          "endSec": 29.7,
+          "startFrame": 881,
+          "endFrame": 891
+        },
+        {
+          "index": 78,
+          "word": "pelos",
+          "startSec": 29.7125,
+          "endSec": 29.9875,
+          "startFrame": 891,
+          "endFrame": 900
+        },
+        {
+          "index": 79,
+          "word": "mesmos",
+          "startSec": 30.0,
+          "endSec": 30.425,
+          "startFrame": 900,
+          "endFrame": 913
+        },
+        {
+          "index": 80,
+          "word": "5 anos",
+          "startSec": 30.4375,
+          "endSec": 31.15,
+          "startFrame": 913,
+          "endFrame": 934
+        },
+        {
+          "index": 81,
+          "word": "cobrando",
+          "startSec": 31.4375,
+          "endSec": 31.925,
+          "startFrame": 943,
+          "endFrame": 958
+        },
+        {
+          "index": 82,
+          "word": "juros",
+          "startSec": 31.9375,
+          "endSec": 32.325,
+          "startFrame": 958,
+          "endFrame": 970
+        },
+        {
+          "index": 83,
+          "word": "todo",
+          "startSec": 32.3375,
+          "endSec": 32.6625,
+          "startFrame": 970,
+          "endFrame": 980
+        },
+        {
+          "index": 84,
+          "word": "santo",
+          "startSec": 32.675,
+          "endSec": 33.0375,
+          "startFrame": 980,
+          "endFrame": 991
+        },
+        {
+          "index": 85,
+          "word": "mês",
+          "startSec": 33.05,
+          "endSec": 33.45,
+          "startFrame": 991,
+          "endFrame": 1004
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 34.3125,
+      "endSec": 38.15,
+      "startFrame": 1029,
+      "endFrame": 1144,
+      "text": "Quando você escolhe reduzir o prazo ou antecipar as últimas parcelas",
+      "words": [
+        {
+          "index": 86,
+          "word": "Quando",
+          "startSec": 34.3125,
+          "endSec": 34.6,
+          "startFrame": 1029,
+          "endFrame": 1038
+        },
+        {
+          "index": 87,
+          "word": "você",
+          "startSec": 34.6125,
+          "endSec": 34.8625,
+          "startFrame": 1038,
+          "endFrame": 1046
+        },
+        {
+          "index": 88,
+          "word": "escolhe",
+          "startSec": 34.875,
+          "endSec": 35.275,
+          "startFrame": 1046,
+          "endFrame": 1058
+        },
+        {
+          "index": 89,
+          "word": "reduzir",
+          "startSec": 35.2875,
+          "endSec": 35.725,
+          "startFrame": 1059,
+          "endFrame": 1072
+        },
+        {
+          "index": 90,
+          "word": "o",
+          "startSec": 35.7375,
+          "endSec": 35.8,
+          "startFrame": 1072,
+          "endFrame": 1074
+        },
+        {
+          "index": 91,
+          "word": "prazo",
+          "startSec": 35.8125,
+          "endSec": 36.225,
+          "startFrame": 1074,
+          "endFrame": 1087
+        },
+        {
+          "index": 92,
+          "word": "ou",
+          "startSec": 36.45,
+          "endSec": 36.575,
+          "startFrame": 1094,
+          "endFrame": 1097
+        },
+        {
+          "index": 93,
+          "word": "antecipar",
+          "startSec": 36.5875,
+          "endSec": 37.1125,
+          "startFrame": 1098,
+          "endFrame": 1113
+        },
+        {
+          "index": 94,
+          "word": "as",
+          "startSec": 37.125,
+          "endSec": 37.175,
+          "startFrame": 1114,
+          "endFrame": 1115
+        },
+        {
+          "index": 95,
+          "word": "últimas",
+          "startSec": 37.1875,
+          "endSec": 37.6125,
+          "startFrame": 1116,
+          "endFrame": 1128
+        },
+        {
+          "index": 96,
+          "word": "parcelas",
+          "startSec": 37.625,
+          "endSec": 38.15,
+          "startFrame": 1129,
+          "endFrame": 1144
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 38.1625,
+      "endSec": 40.775,
+      "startFrame": 1145,
+      "endFrame": 1223,
+      "text": "de trás pra frente você encurta o tempo em que os",
+      "words": [
+        {
+          "index": 97,
+          "word": "de",
+          "startSec": 38.1625,
+          "endSec": 38.2625,
+          "startFrame": 1145,
+          "endFrame": 1148
+        },
+        {
+          "index": 98,
+          "word": "trás",
+          "startSec": 38.275,
+          "endSec": 38.5125,
+          "startFrame": 1148,
+          "endFrame": 1155
+        },
+        {
+          "index": 99,
+          "word": "pra",
+          "startSec": 38.525,
+          "endSec": 38.675,
+          "startFrame": 1156,
+          "endFrame": 1160
+        },
+        {
+          "index": 100,
+          "word": "frente",
+          "startSec": 38.6875,
+          "endSec": 39.1,
+          "startFrame": 1161,
+          "endFrame": 1173
+        },
+        {
+          "index": 101,
+          "word": "você",
+          "startSec": 39.4125,
+          "endSec": 39.6625,
+          "startFrame": 1182,
+          "endFrame": 1190
+        },
+        {
+          "index": 102,
+          "word": "encurta",
+          "startSec": 39.675,
+          "endSec": 40.1375,
+          "startFrame": 1190,
+          "endFrame": 1204
+        },
+        {
+          "index": 103,
+          "word": "o",
+          "startSec": 40.15,
+          "endSec": 40.2,
+          "startFrame": 1204,
+          "endFrame": 1206
+        },
+        {
+          "index": 104,
+          "word": "tempo",
+          "startSec": 40.2125,
+          "endSec": 40.525,
+          "startFrame": 1206,
+          "endFrame": 1216
+        },
+        {
+          "index": 105,
+          "word": "em",
+          "startSec": 40.5375,
+          "endSec": 40.575,
+          "startFrame": 1216,
+          "endFrame": 1217
+        },
+        {
+          "index": 106,
+          "word": "que",
+          "startSec": 40.5875,
+          "endSec": 40.675,
+          "startFrame": 1218,
+          "endFrame": 1220
+        },
+        {
+          "index": 107,
+          "word": "os",
+          "startSec": 40.6875,
+          "endSec": 40.775,
+          "startFrame": 1221,
+          "endFrame": 1223
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 40.7875,
+      "endSec": 43.675,
+      "startFrame": 1224,
+      "endFrame": 1310,
+      "text": "juros compostos conseguem agir sobre o seu dinheiro",
+      "words": [
+        {
+          "index": 108,
+          "word": "juros",
+          "startSec": 40.7875,
+          "endSec": 41.125,
+          "startFrame": 1224,
+          "endFrame": 1234
+        },
+        {
+          "index": 109,
+          "word": "compostos",
+          "startSec": 41.1375,
+          "endSec": 41.7875,
+          "startFrame": 1234,
+          "endFrame": 1254
+        },
+        {
+          "index": 110,
+          "word": "conseguem",
+          "startSec": 41.8,
+          "endSec": 42.35,
+          "startFrame": 1254,
+          "endFrame": 1270
+        },
+        {
+          "index": 111,
+          "word": "agir",
+          "startSec": 42.3625,
+          "endSec": 42.6875,
+          "startFrame": 1271,
+          "endFrame": 1281
+        },
+        {
+          "index": 112,
+          "word": "sobre",
+          "startSec": 42.7,
+          "endSec": 42.95,
+          "startFrame": 1281,
+          "endFrame": 1288
+        },
+        {
+          "index": 113,
+          "word": "o",
+          "startSec": 42.9625,
+          "endSec": 43.0,
+          "startFrame": 1289,
+          "endFrame": 1290
+        },
+        {
+          "index": 114,
+          "word": "seu",
+          "startSec": 43.0125,
+          "endSec": 43.225,
+          "startFrame": 1290,
+          "endFrame": 1297
+        },
+        {
+          "index": 115,
+          "word": "dinheiro",
+          "startSec": 43.2375,
+          "endSec": 43.675,
+          "startFrame": 1297,
+          "endFrame": 1310
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 44.5375,
+      "endSec": 48.1625,
+      "startFrame": 1336,
+      "endFrame": 1445,
+      "text": "A diferença entre esses dois botões pode custar facilmente mais de",
+      "words": [
+        {
+          "index": 116,
+          "word": "A",
+          "startSec": 44.5375,
+          "endSec": 44.65,
+          "startFrame": 1336,
+          "endFrame": 1340
+        },
+        {
+          "index": 117,
+          "word": "diferença",
+          "startSec": 44.6625,
+          "endSec": 45.275,
+          "startFrame": 1340,
+          "endFrame": 1358
+        },
+        {
+          "index": 118,
+          "word": "entre",
+          "startSec": 45.2875,
+          "endSec": 45.525,
+          "startFrame": 1359,
+          "endFrame": 1366
+        },
+        {
+          "index": 119,
+          "word": "esses",
+          "startSec": 45.5375,
+          "endSec": 45.8,
+          "startFrame": 1366,
+          "endFrame": 1374
+        },
+        {
+          "index": 120,
+          "word": "dois",
+          "startSec": 45.8125,
+          "endSec": 46.0,
+          "startFrame": 1374,
+          "endFrame": 1380
+        },
+        {
+          "index": 121,
+          "word": "botões",
+          "startSec": 46.0125,
+          "endSec": 46.4875,
+          "startFrame": 1380,
+          "endFrame": 1395
+        },
+        {
+          "index": 122,
+          "word": "pode",
+          "startSec": 46.5,
+          "endSec": 46.725,
+          "startFrame": 1395,
+          "endFrame": 1402
+        },
+        {
+          "index": 123,
+          "word": "custar",
+          "startSec": 46.7375,
+          "endSec": 47.1375,
+          "startFrame": 1402,
+          "endFrame": 1414
+        },
+        {
+          "index": 124,
+          "word": "facilmente",
+          "startSec": 47.15,
+          "endSec": 47.75,
+          "startFrame": 1414,
+          "endFrame": 1432
+        },
+        {
+          "index": 125,
+          "word": "mais",
+          "startSec": 47.7625,
+          "endSec": 48.05,
+          "startFrame": 1433,
+          "endFrame": 1442
+        },
+        {
+          "index": 126,
+          "word": "de",
+          "startSec": 48.0625,
+          "endSec": 48.1625,
+          "startFrame": 1442,
+          "endFrame": 1445
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 48.175,
+      "endSec": 49.8,
+      "startFrame": 1445,
+      "endFrame": 1494,
+      "text": "dez mil reais no seu bolso",
+      "words": [
+        {
+          "index": 127,
+          "word": "dez",
+          "startSec": 48.175,
+          "endSec": 48.4625,
+          "startFrame": 1445,
+          "endFrame": 1454
+        },
+        {
+          "index": 128,
+          "word": "mil",
+          "startSec": 48.475,
+          "endSec": 48.65,
+          "startFrame": 1454,
+          "endFrame": 1460
+        },
+        {
+          "index": 129,
+          "word": "reais",
+          "startSec": 48.6625,
+          "endSec": 49.05,
+          "startFrame": 1460,
+          "endFrame": 1472
+        },
+        {
+          "index": 130,
+          "word": "no",
+          "startSec": 49.0625,
+          "endSec": 49.15,
+          "startFrame": 1472,
+          "endFrame": 1474
+        },
+        {
+          "index": 131,
+          "word": "seu",
+          "startSec": 49.1625,
+          "endSec": 49.375,
+          "startFrame": 1475,
+          "endFrame": 1481
+        },
+        {
+          "index": 132,
+          "word": "bolso",
+          "startSec": 49.3875,
+          "endSec": 49.8,
+          "startFrame": 1482,
+          "endFrame": 1494
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

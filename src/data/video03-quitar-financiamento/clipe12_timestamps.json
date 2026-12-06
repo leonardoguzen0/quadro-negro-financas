@@ -1,0 +1,2484 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe12",
+  "slug": "clipe12",
+  "audioFile": "audio/video03-quitar-financiamento/clipe12.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 56.496,
+  "durationSeconds": 56.996,
+  "durationInFrames": 1710,
+  "text": "E aí vem a terceira objeção — a mais honesta de todas: \"Eu mal consigo pagar a parcela normal, de onde eu vou tirar 300 ou 500 reais extras?\". Eu sei que o custo de vida tá pesado. Mas olha o segredo psicológico: quando você fala \"preciso economizar dinheiro\", seu cérebro ignora, porque é vago. Quando você olha pro app e vê \"se eu arrumar 351 reais esse mês, eu apago uma dívida de 1.151 reais\", seu cérebro entra em modo caçador. Você olha pra casa e vê um eletrônico parado pra vender. Cancela dois streamings que nem abre. Troca dois finais de semana de delivery por comida em casa. Faz um bico ou uma hora extra. E quando cai o décimo terceiro, férias ou PLR? Em vez de torrar tudo, você dá um golpe de nocaute e arranca seis ou oito parcelas de uma vez só.",
+  "words": [
+    {
+      "index": 0,
+      "word": "E",
+      "startSec": 0.1,
+      "endSec": 0.2375,
+      "startFrame": 3,
+      "endFrame": 7
+    },
+    {
+      "index": 1,
+      "word": "aí",
+      "startSec": 0.25,
+      "endSec": 0.5125,
+      "startFrame": 8,
+      "endFrame": 15
+    },
+    {
+      "index": 2,
+      "word": "vem",
+      "startSec": 0.525,
+      "endSec": 0.75,
+      "startFrame": 16,
+      "endFrame": 22
+    },
+    {
+      "index": 3,
+      "word": "a",
+      "startSec": 0.7625,
+      "endSec": 0.8125,
+      "startFrame": 23,
+      "endFrame": 24
+    },
+    {
+      "index": 4,
+      "word": "terceira",
+      "startSec": 0.825,
+      "endSec": 1.2125,
+      "startFrame": 25,
+      "endFrame": 36
+    },
+    {
+      "index": 5,
+      "word": "objeção",
+      "startSec": 1.225,
+      "endSec": 1.775,
+      "startFrame": 37,
+      "endFrame": 53
+    },
+    {
+      "index": 6,
+      "word": "a",
+      "startSec": 2.0,
+      "endSec": 2.0625,
+      "startFrame": 60,
+      "endFrame": 62
+    },
+    {
+      "index": 7,
+      "word": "mais",
+      "startSec": 2.075,
+      "endSec": 2.2875,
+      "startFrame": 62,
+      "endFrame": 69
+    },
+    {
+      "index": 8,
+      "word": "honesta",
+      "startSec": 2.3,
+      "endSec": 2.75,
+      "startFrame": 69,
+      "endFrame": 82
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "startSec": 2.7625,
+      "endSec": 2.9125,
+      "startFrame": 83,
+      "endFrame": 87
+    },
+    {
+      "index": 10,
+      "word": "todas",
+      "startSec": 2.925,
+      "endSec": 3.3375,
+      "startFrame": 88,
+      "endFrame": 100
+    },
+    {
+      "index": 11,
+      "word": "Eu",
+      "startSec": 3.6,
+      "endSec": 3.725,
+      "startFrame": 108,
+      "endFrame": 112
+    },
+    {
+      "index": 12,
+      "word": "mal",
+      "startSec": 3.7375,
+      "endSec": 3.9375,
+      "startFrame": 112,
+      "endFrame": 118
+    },
+    {
+      "index": 13,
+      "word": "consigo",
+      "startSec": 3.95,
+      "endSec": 4.3875,
+      "startFrame": 118,
+      "endFrame": 132
+    },
+    {
+      "index": 14,
+      "word": "pagar",
+      "startSec": 4.4,
+      "endSec": 4.675,
+      "startFrame": 132,
+      "endFrame": 140
+    },
+    {
+      "index": 15,
+      "word": "a",
+      "startSec": 4.6875,
+      "endSec": 4.7375,
+      "startFrame": 141,
+      "endFrame": 142
+    },
+    {
+      "index": 16,
+      "word": "parcela",
+      "startSec": 4.75,
+      "endSec": 5.1375,
+      "startFrame": 142,
+      "endFrame": 154
+    },
+    {
+      "index": 17,
+      "word": "normal",
+      "startSec": 5.15,
+      "endSec": 5.6125,
+      "startFrame": 154,
+      "endFrame": 168
+    },
+    {
+      "index": 18,
+      "word": "de",
+      "startSec": 5.95,
+      "endSec": 6.1125,
+      "startFrame": 178,
+      "endFrame": 183
+    },
+    {
+      "index": 19,
+      "word": "onde",
+      "startSec": 6.125,
+      "endSec": 6.375,
+      "startFrame": 184,
+      "endFrame": 191
+    },
+    {
+      "index": 20,
+      "word": "eu",
+      "startSec": 6.3875,
+      "endSec": 6.4625,
+      "startFrame": 192,
+      "endFrame": 194
+    },
+    {
+      "index": 21,
+      "word": "vou",
+      "startSec": 6.475,
+      "endSec": 6.6375,
+      "startFrame": 194,
+      "endFrame": 199
+    },
+    {
+      "index": 22,
+      "word": "tirar",
+      "startSec": 6.65,
+      "endSec": 6.9375,
+      "startFrame": 200,
+      "endFrame": 208
+    },
+    {
+      "index": 23,
+      "word": "300 ou",
+      "startSec": 6.95,
+      "endSec": 7.7,
+      "startFrame": 208,
+      "endFrame": 231
+    },
+    {
+      "index": 24,
+      "word": "500 reais",
+      "startSec": 7.7125,
+      "endSec": 8.625,
+      "startFrame": 231,
+      "endFrame": 259
+    },
+    {
+      "index": 25,
+      "word": "extras",
+      "startSec": 8.6375,
+      "endSec": 9.2125,
+      "startFrame": 259,
+      "endFrame": 276
+    },
+    {
+      "index": 26,
+      "word": "Eu",
+      "startSec": 10.075,
+      "endSec": 10.2375,
+      "startFrame": 302,
+      "endFrame": 307
+    },
+    {
+      "index": 27,
+      "word": "sei",
+      "startSec": 10.25,
+      "endSec": 10.55,
+      "startFrame": 308,
+      "endFrame": 316
+    },
+    {
+      "index": 28,
+      "word": "que",
+      "startSec": 10.5625,
+      "endSec": 10.6375,
+      "startFrame": 317,
+      "endFrame": 319
+    },
+    {
+      "index": 29,
+      "word": "o",
+      "startSec": 10.65,
+      "endSec": 10.725,
+      "startFrame": 320,
+      "endFrame": 322
+    },
+    {
+      "index": 30,
+      "word": "custo",
+      "startSec": 10.7375,
+      "endSec": 11.1,
+      "startFrame": 322,
+      "endFrame": 333
+    },
+    {
+      "index": 31,
+      "word": "de",
+      "startSec": 11.1125,
+      "endSec": 11.2,
+      "startFrame": 333,
+      "endFrame": 336
+    },
+    {
+      "index": 32,
+      "word": "vida",
+      "startSec": 11.2125,
+      "endSec": 11.5125,
+      "startFrame": 336,
+      "endFrame": 345
+    },
+    {
+      "index": 33,
+      "word": "tá",
+      "startSec": 11.525,
+      "endSec": 11.625,
+      "startFrame": 346,
+      "endFrame": 349
+    },
+    {
+      "index": 34,
+      "word": "pesado",
+      "startSec": 11.6375,
+      "endSec": 12.1875,
+      "startFrame": 349,
+      "endFrame": 366
+    },
+    {
+      "index": 35,
+      "word": "Mas",
+      "startSec": 13.05,
+      "endSec": 13.2625,
+      "startFrame": 392,
+      "endFrame": 398
+    },
+    {
+      "index": 36,
+      "word": "olha",
+      "startSec": 13.275,
+      "endSec": 13.6375,
+      "startFrame": 398,
+      "endFrame": 409
+    },
+    {
+      "index": 37,
+      "word": "o",
+      "startSec": 13.65,
+      "endSec": 13.675,
+      "startFrame": 410,
+      "endFrame": 411
+    },
+    {
+      "index": 38,
+      "word": "segredo",
+      "startSec": 13.6875,
+      "endSec": 14.1375,
+      "startFrame": 411,
+      "endFrame": 424
+    },
+    {
+      "index": 39,
+      "word": "psicológico",
+      "startSec": 14.15,
+      "endSec": 14.95,
+      "startFrame": 424,
+      "endFrame": 448
+    },
+    {
+      "index": 40,
+      "word": "quando",
+      "startSec": 15.3,
+      "endSec": 15.525,
+      "startFrame": 459,
+      "endFrame": 466
+    },
+    {
+      "index": 41,
+      "word": "você",
+      "startSec": 15.5375,
+      "endSec": 15.7625,
+      "startFrame": 466,
+      "endFrame": 473
+    },
+    {
+      "index": 42,
+      "word": "fala",
+      "startSec": 15.775,
+      "endSec": 16.075,
+      "startFrame": 473,
+      "endFrame": 482
+    },
+    {
+      "index": 43,
+      "word": "preciso",
+      "startSec": 16.1,
+      "endSec": 16.5,
+      "startFrame": 483,
+      "endFrame": 495
+    },
+    {
+      "index": 44,
+      "word": "economizar",
+      "startSec": 16.5125,
+      "endSec": 17.1125,
+      "startFrame": 495,
+      "endFrame": 513
+    },
+    {
+      "index": 45,
+      "word": "dinheiro",
+      "startSec": 17.125,
+      "endSec": 17.55,
+      "startFrame": 514,
+      "endFrame": 526
+    },
+    {
+      "index": 46,
+      "word": "seu",
+      "startSec": 17.875,
+      "endSec": 18.05,
+      "startFrame": 536,
+      "endFrame": 542
+    },
+    {
+      "index": 47,
+      "word": "cérebro",
+      "startSec": 18.0625,
+      "endSec": 18.475,
+      "startFrame": 542,
+      "endFrame": 554
+    },
+    {
+      "index": 48,
+      "word": "ignora",
+      "startSec": 18.4875,
+      "endSec": 18.925,
+      "startFrame": 555,
+      "endFrame": 568
+    },
+    {
+      "index": 49,
+      "word": "porque",
+      "startSec": 19.1375,
+      "endSec": 19.4375,
+      "startFrame": 574,
+      "endFrame": 583
+    },
+    {
+      "index": 50,
+      "word": "é",
+      "startSec": 19.45,
+      "endSec": 19.55,
+      "startFrame": 584,
+      "endFrame": 586
+    },
+    {
+      "index": 51,
+      "word": "vago",
+      "startSec": 19.5625,
+      "endSec": 19.925,
+      "startFrame": 587,
+      "endFrame": 598
+    },
+    {
+      "index": 52,
+      "word": "Quando",
+      "startSec": 20.7875,
+      "endSec": 21.05,
+      "startFrame": 624,
+      "endFrame": 632
+    },
+    {
+      "index": 53,
+      "word": "você",
+      "startSec": 21.0625,
+      "endSec": 21.3625,
+      "startFrame": 632,
+      "endFrame": 641
+    },
+    {
+      "index": 54,
+      "word": "olha",
+      "startSec": 21.375,
+      "endSec": 21.6375,
+      "startFrame": 641,
+      "endFrame": 649
+    },
+    {
+      "index": 55,
+      "word": "pro",
+      "startSec": 21.65,
+      "endSec": 21.8125,
+      "startFrame": 650,
+      "endFrame": 654
+    },
+    {
+      "index": 56,
+      "word": "app",
+      "startSec": 21.825,
+      "endSec": 22.1,
+      "startFrame": 655,
+      "endFrame": 663
+    },
+    {
+      "index": 57,
+      "word": "e",
+      "startSec": 22.1125,
+      "endSec": 22.1625,
+      "startFrame": 663,
+      "endFrame": 665
+    },
+    {
+      "index": 58,
+      "word": "vê",
+      "startSec": 22.175,
+      "endSec": 22.3875,
+      "startFrame": 665,
+      "endFrame": 672
+    },
+    {
+      "index": 59,
+      "word": "se",
+      "startSec": 22.475,
+      "endSec": 22.6125,
+      "startFrame": 674,
+      "endFrame": 678
+    },
+    {
+      "index": 60,
+      "word": "eu",
+      "startSec": 22.625,
+      "endSec": 22.7375,
+      "startFrame": 679,
+      "endFrame": 682
+    },
+    {
+      "index": 61,
+      "word": "arrumar",
+      "startSec": 22.75,
+      "endSec": 23.1875,
+      "startFrame": 682,
+      "endFrame": 696
+    },
+    {
+      "index": 62,
+      "word": "351 reais",
+      "startSec": 23.2,
+      "endSec": 24.775,
+      "startFrame": 696,
+      "endFrame": 743
+    },
+    {
+      "index": 63,
+      "word": "esse",
+      "startSec": 24.7875,
+      "endSec": 25.0625,
+      "startFrame": 744,
+      "endFrame": 752
+    },
+    {
+      "index": 64,
+      "word": "mês",
+      "startSec": 25.075,
+      "endSec": 25.4,
+      "startFrame": 752,
+      "endFrame": 762
+    },
+    {
+      "index": 65,
+      "word": "eu",
+      "startSec": 25.675,
+      "endSec": 25.7875,
+      "startFrame": 770,
+      "endFrame": 774
+    },
+    {
+      "index": 66,
+      "word": "apago",
+      "startSec": 25.8,
+      "endSec": 26.1625,
+      "startFrame": 774,
+      "endFrame": 785
+    },
+    {
+      "index": 67,
+      "word": "uma",
+      "startSec": 26.175,
+      "endSec": 26.325,
+      "startFrame": 785,
+      "endFrame": 790
+    },
+    {
+      "index": 68,
+      "word": "dívida",
+      "startSec": 26.3375,
+      "endSec": 26.7125,
+      "startFrame": 790,
+      "endFrame": 801
+    },
+    {
+      "index": 69,
+      "word": "de",
+      "startSec": 26.725,
+      "endSec": 26.8375,
+      "startFrame": 802,
+      "endFrame": 805
+    },
+    {
+      "index": 70,
+      "word": "1.151",
+      "startSec": 26.85,
+      "endSec": 28.05,
+      "startFrame": 806,
+      "endFrame": 842
+    },
+    {
+      "index": 71,
+      "word": "reais",
+      "startSec": 28.0625,
+      "endSec": 28.5375,
+      "startFrame": 842,
+      "endFrame": 856
+    },
+    {
+      "index": 72,
+      "word": "seu",
+      "startSec": 28.7875,
+      "endSec": 28.975,
+      "startFrame": 864,
+      "endFrame": 869
+    },
+    {
+      "index": 73,
+      "word": "cérebro",
+      "startSec": 28.9875,
+      "endSec": 29.5125,
+      "startFrame": 870,
+      "endFrame": 885
+    },
+    {
+      "index": 74,
+      "word": "entra",
+      "startSec": 29.525,
+      "endSec": 29.75,
+      "startFrame": 886,
+      "endFrame": 892
+    },
+    {
+      "index": 75,
+      "word": "em",
+      "startSec": 29.7625,
+      "endSec": 29.8375,
+      "startFrame": 893,
+      "endFrame": 895
+    },
+    {
+      "index": 76,
+      "word": "modo",
+      "startSec": 29.85,
+      "endSec": 30.15,
+      "startFrame": 896,
+      "endFrame": 904
+    },
+    {
+      "index": 77,
+      "word": "caçador",
+      "startSec": 30.1625,
+      "endSec": 30.675,
+      "startFrame": 905,
+      "endFrame": 920
+    },
+    {
+      "index": 78,
+      "word": "Você",
+      "startSec": 31.5375,
+      "endSec": 31.925,
+      "startFrame": 946,
+      "endFrame": 958
+    },
+    {
+      "index": 79,
+      "word": "olha",
+      "startSec": 31.9375,
+      "endSec": 32.25,
+      "startFrame": 958,
+      "endFrame": 968
+    },
+    {
+      "index": 80,
+      "word": "pra",
+      "startSec": 32.2625,
+      "endSec": 32.425,
+      "startFrame": 968,
+      "endFrame": 973
+    },
+    {
+      "index": 81,
+      "word": "casa",
+      "startSec": 32.4375,
+      "endSec": 32.8125,
+      "startFrame": 973,
+      "endFrame": 984
+    },
+    {
+      "index": 82,
+      "word": "e",
+      "startSec": 32.825,
+      "endSec": 32.8875,
+      "startFrame": 985,
+      "endFrame": 987
+    },
+    {
+      "index": 83,
+      "word": "vê",
+      "startSec": 32.9,
+      "endSec": 33.0625,
+      "startFrame": 987,
+      "endFrame": 992
+    },
+    {
+      "index": 84,
+      "word": "um",
+      "startSec": 33.075,
+      "endSec": 33.25,
+      "startFrame": 992,
+      "endFrame": 998
+    },
+    {
+      "index": 85,
+      "word": "eletrônico",
+      "startSec": 33.2625,
+      "endSec": 33.8125,
+      "startFrame": 998,
+      "endFrame": 1014
+    },
+    {
+      "index": 86,
+      "word": "parado",
+      "startSec": 33.825,
+      "endSec": 34.2625,
+      "startFrame": 1015,
+      "endFrame": 1028
+    },
+    {
+      "index": 87,
+      "word": "pra",
+      "startSec": 34.275,
+      "endSec": 34.4125,
+      "startFrame": 1028,
+      "endFrame": 1032
+    },
+    {
+      "index": 88,
+      "word": "vender",
+      "startSec": 34.425,
+      "endSec": 34.8125,
+      "startFrame": 1033,
+      "endFrame": 1044
+    },
+    {
+      "index": 89,
+      "word": "Cancela",
+      "startSec": 35.675,
+      "endSec": 36.2875,
+      "startFrame": 1070,
+      "endFrame": 1089
+    },
+    {
+      "index": 90,
+      "word": "dois",
+      "startSec": 36.3,
+      "endSec": 36.625,
+      "startFrame": 1089,
+      "endFrame": 1099
+    },
+    {
+      "index": 91,
+      "word": "streamings",
+      "startSec": 36.6375,
+      "endSec": 37.15,
+      "startFrame": 1099,
+      "endFrame": 1114
+    },
+    {
+      "index": 92,
+      "word": "que",
+      "startSec": 37.1625,
+      "endSec": 37.2875,
+      "startFrame": 1115,
+      "endFrame": 1119
+    },
+    {
+      "index": 93,
+      "word": "nem",
+      "startSec": 37.3,
+      "endSec": 37.525,
+      "startFrame": 1119,
+      "endFrame": 1126
+    },
+    {
+      "index": 94,
+      "word": "abre",
+      "startSec": 37.5375,
+      "endSec": 37.8875,
+      "startFrame": 1126,
+      "endFrame": 1137
+    },
+    {
+      "index": 95,
+      "word": "Troca",
+      "startSec": 38.75,
+      "endSec": 39.125,
+      "startFrame": 1162,
+      "endFrame": 1174
+    },
+    {
+      "index": 96,
+      "word": "dois",
+      "startSec": 39.1375,
+      "endSec": 39.3625,
+      "startFrame": 1174,
+      "endFrame": 1181
+    },
+    {
+      "index": 97,
+      "word": "finais",
+      "startSec": 39.375,
+      "endSec": 39.725,
+      "startFrame": 1181,
+      "endFrame": 1192
+    },
+    {
+      "index": 98,
+      "word": "de",
+      "startSec": 39.7375,
+      "endSec": 39.825,
+      "startFrame": 1192,
+      "endFrame": 1195
+    },
+    {
+      "index": 99,
+      "word": "semana",
+      "startSec": 39.8375,
+      "endSec": 40.2625,
+      "startFrame": 1195,
+      "endFrame": 1208
+    },
+    {
+      "index": 100,
+      "word": "de",
+      "startSec": 40.275,
+      "endSec": 40.3625,
+      "startFrame": 1208,
+      "endFrame": 1211
+    },
+    {
+      "index": 101,
+      "word": "delivery",
+      "startSec": 40.375,
+      "endSec": 40.825,
+      "startFrame": 1211,
+      "endFrame": 1225
+    },
+    {
+      "index": 102,
+      "word": "por",
+      "startSec": 40.8375,
+      "endSec": 40.975,
+      "startFrame": 1225,
+      "endFrame": 1229
+    },
+    {
+      "index": 103,
+      "word": "comida",
+      "startSec": 40.9875,
+      "endSec": 41.375,
+      "startFrame": 1230,
+      "endFrame": 1241
+    },
+    {
+      "index": 104,
+      "word": "em",
+      "startSec": 41.3875,
+      "endSec": 41.475,
+      "startFrame": 1242,
+      "endFrame": 1244
+    },
+    {
+      "index": 105,
+      "word": "casa",
+      "startSec": 41.4875,
+      "endSec": 41.8875,
+      "startFrame": 1245,
+      "endFrame": 1257
+    },
+    {
+      "index": 106,
+      "word": "Faz",
+      "startSec": 42.75,
+      "endSec": 43.0125,
+      "startFrame": 1282,
+      "endFrame": 1290
+    },
+    {
+      "index": 107,
+      "word": "um",
+      "startSec": 43.025,
+      "endSec": 43.2125,
+      "startFrame": 1291,
+      "endFrame": 1296
+    },
+    {
+      "index": 108,
+      "word": "bico",
+      "startSec": 43.225,
+      "endSec": 43.5875,
+      "startFrame": 1297,
+      "endFrame": 1308
+    },
+    {
+      "index": 109,
+      "word": "ou",
+      "startSec": 43.6,
+      "endSec": 43.7,
+      "startFrame": 1308,
+      "endFrame": 1311
+    },
+    {
+      "index": 110,
+      "word": "uma",
+      "startSec": 43.7125,
+      "endSec": 43.9125,
+      "startFrame": 1311,
+      "endFrame": 1317
+    },
+    {
+      "index": 111,
+      "word": "hora",
+      "startSec": 43.925,
+      "endSec": 44.1875,
+      "startFrame": 1318,
+      "endFrame": 1326
+    },
+    {
+      "index": 112,
+      "word": "extra",
+      "startSec": 44.2,
+      "endSec": 44.625,
+      "startFrame": 1326,
+      "endFrame": 1339
+    },
+    {
+      "index": 113,
+      "word": "E",
+      "startSec": 45.4875,
+      "endSec": 45.6,
+      "startFrame": 1365,
+      "endFrame": 1368
+    },
+    {
+      "index": 114,
+      "word": "quando",
+      "startSec": 45.6125,
+      "endSec": 45.9625,
+      "startFrame": 1368,
+      "endFrame": 1379
+    },
+    {
+      "index": 115,
+      "word": "cai",
+      "startSec": 45.975,
+      "endSec": 46.225,
+      "startFrame": 1379,
+      "endFrame": 1387
+    },
+    {
+      "index": 116,
+      "word": "o",
+      "startSec": 46.2375,
+      "endSec": 46.2875,
+      "startFrame": 1387,
+      "endFrame": 1389
+    },
+    {
+      "index": 117,
+      "word": "décimo",
+      "startSec": 46.3,
+      "endSec": 46.725,
+      "startFrame": 1389,
+      "endFrame": 1402
+    },
+    {
+      "index": 118,
+      "word": "terceiro",
+      "startSec": 46.7375,
+      "endSec": 47.2375,
+      "startFrame": 1402,
+      "endFrame": 1417
+    },
+    {
+      "index": 119,
+      "word": "férias",
+      "startSec": 47.5375,
+      "endSec": 47.9125,
+      "startFrame": 1426,
+      "endFrame": 1437
+    },
+    {
+      "index": 120,
+      "word": "ou",
+      "startSec": 47.925,
+      "endSec": 48.125,
+      "startFrame": 1438,
+      "endFrame": 1444
+    },
+    {
+      "index": 121,
+      "word": "PLR",
+      "startSec": 48.1375,
+      "endSec": 48.9625,
+      "startFrame": 1444,
+      "endFrame": 1469
+    },
+    {
+      "index": 122,
+      "word": "Em",
+      "startSec": 49.825,
+      "endSec": 50.025,
+      "startFrame": 1495,
+      "endFrame": 1501
+    },
+    {
+      "index": 123,
+      "word": "vez",
+      "startSec": 50.0375,
+      "endSec": 50.3125,
+      "startFrame": 1501,
+      "endFrame": 1509
+    },
+    {
+      "index": 124,
+      "word": "de",
+      "startSec": 50.325,
+      "endSec": 50.4375,
+      "startFrame": 1510,
+      "endFrame": 1513
+    },
+    {
+      "index": 125,
+      "word": "torrar",
+      "startSec": 50.45,
+      "endSec": 50.7625,
+      "startFrame": 1514,
+      "endFrame": 1523
+    },
+    {
+      "index": 126,
+      "word": "tudo",
+      "startSec": 50.775,
+      "endSec": 51.1,
+      "startFrame": 1523,
+      "endFrame": 1533
+    },
+    {
+      "index": 127,
+      "word": "você",
+      "startSec": 51.45,
+      "endSec": 51.725,
+      "startFrame": 1544,
+      "endFrame": 1552
+    },
+    {
+      "index": 128,
+      "word": "dá",
+      "startSec": 51.7375,
+      "endSec": 51.8375,
+      "startFrame": 1552,
+      "endFrame": 1555
+    },
+    {
+      "index": 129,
+      "word": "um",
+      "startSec": 51.85,
+      "endSec": 51.975,
+      "startFrame": 1556,
+      "endFrame": 1559
+    },
+    {
+      "index": 130,
+      "word": "golpe",
+      "startSec": 51.9875,
+      "endSec": 52.3,
+      "startFrame": 1560,
+      "endFrame": 1569
+    },
+    {
+      "index": 131,
+      "word": "de",
+      "startSec": 52.3125,
+      "endSec": 52.3875,
+      "startFrame": 1569,
+      "endFrame": 1572
+    },
+    {
+      "index": 132,
+      "word": "nocaute",
+      "startSec": 52.4,
+      "endSec": 52.9125,
+      "startFrame": 1572,
+      "endFrame": 1587
+    },
+    {
+      "index": 133,
+      "word": "e",
+      "startSec": 52.925,
+      "endSec": 52.95,
+      "startFrame": 1588,
+      "endFrame": 1589
+    },
+    {
+      "index": 134,
+      "word": "arranca",
+      "startSec": 52.9625,
+      "endSec": 53.4,
+      "startFrame": 1589,
+      "endFrame": 1602
+    },
+    {
+      "index": 135,
+      "word": "seis",
+      "startSec": 53.4125,
+      "endSec": 53.7,
+      "startFrame": 1602,
+      "endFrame": 1611
+    },
+    {
+      "index": 136,
+      "word": "ou",
+      "startSec": 53.7125,
+      "endSec": 53.9125,
+      "startFrame": 1611,
+      "endFrame": 1617
+    },
+    {
+      "index": 137,
+      "word": "oito",
+      "startSec": 53.925,
+      "endSec": 54.225,
+      "startFrame": 1618,
+      "endFrame": 1627
+    },
+    {
+      "index": 138,
+      "word": "parcelas",
+      "startSec": 54.2375,
+      "endSec": 54.7875,
+      "startFrame": 1627,
+      "endFrame": 1644
+    },
+    {
+      "index": 139,
+      "word": "de",
+      "startSec": 54.8,
+      "endSec": 54.875,
+      "startFrame": 1644,
+      "endFrame": 1646
+    },
+    {
+      "index": 140,
+      "word": "uma",
+      "startSec": 54.8875,
+      "endSec": 55.0625,
+      "startFrame": 1647,
+      "endFrame": 1652
+    },
+    {
+      "index": 141,
+      "word": "vez",
+      "startSec": 55.075,
+      "endSec": 55.35,
+      "startFrame": 1652,
+      "endFrame": 1660
+    },
+    {
+      "index": 142,
+      "word": "só",
+      "startSec": 55.3625,
+      "endSec": 55.6125,
+      "startFrame": 1661,
+      "endFrame": 1668
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.3375,
+      "startFrame": 3,
+      "endFrame": 100,
+      "text": "E aí vem a terceira objeção a mais honesta de todas",
+      "words": [
+        {
+          "index": 0,
+          "word": "E",
+          "startSec": 0.1,
+          "endSec": 0.2375,
+          "startFrame": 3,
+          "endFrame": 7
+        },
+        {
+          "index": 1,
+          "word": "aí",
+          "startSec": 0.25,
+          "endSec": 0.5125,
+          "startFrame": 8,
+          "endFrame": 15
+        },
+        {
+          "index": 2,
+          "word": "vem",
+          "startSec": 0.525,
+          "endSec": 0.75,
+          "startFrame": 16,
+          "endFrame": 22
+        },
+        {
+          "index": 3,
+          "word": "a",
+          "startSec": 0.7625,
+          "endSec": 0.8125,
+          "startFrame": 23,
+          "endFrame": 24
+        },
+        {
+          "index": 4,
+          "word": "terceira",
+          "startSec": 0.825,
+          "endSec": 1.2125,
+          "startFrame": 25,
+          "endFrame": 36
+        },
+        {
+          "index": 5,
+          "word": "objeção",
+          "startSec": 1.225,
+          "endSec": 1.775,
+          "startFrame": 37,
+          "endFrame": 53
+        },
+        {
+          "index": 6,
+          "word": "a",
+          "startSec": 2.0,
+          "endSec": 2.0625,
+          "startFrame": 60,
+          "endFrame": 62
+        },
+        {
+          "index": 7,
+          "word": "mais",
+          "startSec": 2.075,
+          "endSec": 2.2875,
+          "startFrame": 62,
+          "endFrame": 69
+        },
+        {
+          "index": 8,
+          "word": "honesta",
+          "startSec": 2.3,
+          "endSec": 2.75,
+          "startFrame": 69,
+          "endFrame": 82
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "startSec": 2.7625,
+          "endSec": 2.9125,
+          "startFrame": 83,
+          "endFrame": 87
+        },
+        {
+          "index": 10,
+          "word": "todas",
+          "startSec": 2.925,
+          "endSec": 3.3375,
+          "startFrame": 88,
+          "endFrame": 100
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.6,
+      "endSec": 6.6375,
+      "startFrame": 108,
+      "endFrame": 199,
+      "text": "Eu mal consigo pagar a parcela normal de onde eu vou",
+      "words": [
+        {
+          "index": 11,
+          "word": "Eu",
+          "startSec": 3.6,
+          "endSec": 3.725,
+          "startFrame": 108,
+          "endFrame": 112
+        },
+        {
+          "index": 12,
+          "word": "mal",
+          "startSec": 3.7375,
+          "endSec": 3.9375,
+          "startFrame": 112,
+          "endFrame": 118
+        },
+        {
+          "index": 13,
+          "word": "consigo",
+          "startSec": 3.95,
+          "endSec": 4.3875,
+          "startFrame": 118,
+          "endFrame": 132
+        },
+        {
+          "index": 14,
+          "word": "pagar",
+          "startSec": 4.4,
+          "endSec": 4.675,
+          "startFrame": 132,
+          "endFrame": 140
+        },
+        {
+          "index": 15,
+          "word": "a",
+          "startSec": 4.6875,
+          "endSec": 4.7375,
+          "startFrame": 141,
+          "endFrame": 142
+        },
+        {
+          "index": 16,
+          "word": "parcela",
+          "startSec": 4.75,
+          "endSec": 5.1375,
+          "startFrame": 142,
+          "endFrame": 154
+        },
+        {
+          "index": 17,
+          "word": "normal",
+          "startSec": 5.15,
+          "endSec": 5.6125,
+          "startFrame": 154,
+          "endFrame": 168
+        },
+        {
+          "index": 18,
+          "word": "de",
+          "startSec": 5.95,
+          "endSec": 6.1125,
+          "startFrame": 178,
+          "endFrame": 183
+        },
+        {
+          "index": 19,
+          "word": "onde",
+          "startSec": 6.125,
+          "endSec": 6.375,
+          "startFrame": 184,
+          "endFrame": 191
+        },
+        {
+          "index": 20,
+          "word": "eu",
+          "startSec": 6.3875,
+          "endSec": 6.4625,
+          "startFrame": 192,
+          "endFrame": 194
+        },
+        {
+          "index": 21,
+          "word": "vou",
+          "startSec": 6.475,
+          "endSec": 6.6375,
+          "startFrame": 194,
+          "endFrame": 199
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.65,
+      "endSec": 9.2125,
+      "startFrame": 200,
+      "endFrame": 276,
+      "text": "tirar 300 ou 500 reais extras",
+      "words": [
+        {
+          "index": 22,
+          "word": "tirar",
+          "startSec": 6.65,
+          "endSec": 6.9375,
+          "startFrame": 200,
+          "endFrame": 208
+        },
+        {
+          "index": 23,
+          "word": "300 ou",
+          "startSec": 6.95,
+          "endSec": 7.7,
+          "startFrame": 208,
+          "endFrame": 231
+        },
+        {
+          "index": 24,
+          "word": "500 reais",
+          "startSec": 7.7125,
+          "endSec": 8.625,
+          "startFrame": 231,
+          "endFrame": 259
+        },
+        {
+          "index": 25,
+          "word": "extras",
+          "startSec": 8.6375,
+          "endSec": 9.2125,
+          "startFrame": 259,
+          "endFrame": 276
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.075,
+      "endSec": 12.1875,
+      "startFrame": 302,
+      "endFrame": 366,
+      "text": "Eu sei que o custo de vida tá pesado",
+      "words": [
+        {
+          "index": 26,
+          "word": "Eu",
+          "startSec": 10.075,
+          "endSec": 10.2375,
+          "startFrame": 302,
+          "endFrame": 307
+        },
+        {
+          "index": 27,
+          "word": "sei",
+          "startSec": 10.25,
+          "endSec": 10.55,
+          "startFrame": 308,
+          "endFrame": 316
+        },
+        {
+          "index": 28,
+          "word": "que",
+          "startSec": 10.5625,
+          "endSec": 10.6375,
+          "startFrame": 317,
+          "endFrame": 319
+        },
+        {
+          "index": 29,
+          "word": "o",
+          "startSec": 10.65,
+          "endSec": 10.725,
+          "startFrame": 320,
+          "endFrame": 322
+        },
+        {
+          "index": 30,
+          "word": "custo",
+          "startSec": 10.7375,
+          "endSec": 11.1,
+          "startFrame": 322,
+          "endFrame": 333
+        },
+        {
+          "index": 31,
+          "word": "de",
+          "startSec": 11.1125,
+          "endSec": 11.2,
+          "startFrame": 333,
+          "endFrame": 336
+        },
+        {
+          "index": 32,
+          "word": "vida",
+          "startSec": 11.2125,
+          "endSec": 11.5125,
+          "startFrame": 336,
+          "endFrame": 345
+        },
+        {
+          "index": 33,
+          "word": "tá",
+          "startSec": 11.525,
+          "endSec": 11.625,
+          "startFrame": 346,
+          "endFrame": 349
+        },
+        {
+          "index": 34,
+          "word": "pesado",
+          "startSec": 11.6375,
+          "endSec": 12.1875,
+          "startFrame": 349,
+          "endFrame": 366
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.05,
+      "endSec": 14.95,
+      "startFrame": 392,
+      "endFrame": 448,
+      "text": "Mas olha o segredo psicológico",
+      "words": [
+        {
+          "index": 35,
+          "word": "Mas",
+          "startSec": 13.05,
+          "endSec": 13.2625,
+          "startFrame": 392,
+          "endFrame": 398
+        },
+        {
+          "index": 36,
+          "word": "olha",
+          "startSec": 13.275,
+          "endSec": 13.6375,
+          "startFrame": 398,
+          "endFrame": 409
+        },
+        {
+          "index": 37,
+          "word": "o",
+          "startSec": 13.65,
+          "endSec": 13.675,
+          "startFrame": 410,
+          "endFrame": 411
+        },
+        {
+          "index": 38,
+          "word": "segredo",
+          "startSec": 13.6875,
+          "endSec": 14.1375,
+          "startFrame": 411,
+          "endFrame": 424
+        },
+        {
+          "index": 39,
+          "word": "psicológico",
+          "startSec": 14.15,
+          "endSec": 14.95,
+          "startFrame": 424,
+          "endFrame": 448
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.3,
+      "endSec": 19.55,
+      "startFrame": 459,
+      "endFrame": 586,
+      "text": "quando você fala preciso economizar dinheiro seu cérebro ignora porque é",
+      "words": [
+        {
+          "index": 40,
+          "word": "quando",
+          "startSec": 15.3,
+          "endSec": 15.525,
+          "startFrame": 459,
+          "endFrame": 466
+        },
+        {
+          "index": 41,
+          "word": "você",
+          "startSec": 15.5375,
+          "endSec": 15.7625,
+          "startFrame": 466,
+          "endFrame": 473
+        },
+        {
+          "index": 42,
+          "word": "fala",
+          "startSec": 15.775,
+          "endSec": 16.075,
+          "startFrame": 473,
+          "endFrame": 482
+        },
+        {
+          "index": 43,
+          "word": "preciso",
+          "startSec": 16.1,
+          "endSec": 16.5,
+          "startFrame": 483,
+          "endFrame": 495
+        },
+        {
+          "index": 44,
+          "word": "economizar",
+          "startSec": 16.5125,
+          "endSec": 17.1125,
+          "startFrame": 495,
+          "endFrame": 513
+        },
+        {
+          "index": 45,
+          "word": "dinheiro",
+          "startSec": 17.125,
+          "endSec": 17.55,
+          "startFrame": 514,
+          "endFrame": 526
+        },
+        {
+          "index": 46,
+          "word": "seu",
+          "startSec": 17.875,
+          "endSec": 18.05,
+          "startFrame": 536,
+          "endFrame": 542
+        },
+        {
+          "index": 47,
+          "word": "cérebro",
+          "startSec": 18.0625,
+          "endSec": 18.475,
+          "startFrame": 542,
+          "endFrame": 554
+        },
+        {
+          "index": 48,
+          "word": "ignora",
+          "startSec": 18.4875,
+          "endSec": 18.925,
+          "startFrame": 555,
+          "endFrame": 568
+        },
+        {
+          "index": 49,
+          "word": "porque",
+          "startSec": 19.1375,
+          "endSec": 19.4375,
+          "startFrame": 574,
+          "endFrame": 583
+        },
+        {
+          "index": 50,
+          "word": "é",
+          "startSec": 19.45,
+          "endSec": 19.55,
+          "startFrame": 584,
+          "endFrame": 586
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 19.5625,
+      "endSec": 19.925,
+      "startFrame": 587,
+      "endFrame": 598,
+      "text": "vago",
+      "words": [
+        {
+          "index": 51,
+          "word": "vago",
+          "startSec": 19.5625,
+          "endSec": 19.925,
+          "startFrame": 587,
+          "endFrame": 598
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 20.7875,
+      "endSec": 24.775,
+      "startFrame": 624,
+      "endFrame": 743,
+      "text": "Quando você olha pro app e vê se eu arrumar 351 reais",
+      "words": [
+        {
+          "index": 52,
+          "word": "Quando",
+          "startSec": 20.7875,
+          "endSec": 21.05,
+          "startFrame": 624,
+          "endFrame": 632
+        },
+        {
+          "index": 53,
+          "word": "você",
+          "startSec": 21.0625,
+          "endSec": 21.3625,
+          "startFrame": 632,
+          "endFrame": 641
+        },
+        {
+          "index": 54,
+          "word": "olha",
+          "startSec": 21.375,
+          "endSec": 21.6375,
+          "startFrame": 641,
+          "endFrame": 649
+        },
+        {
+          "index": 55,
+          "word": "pro",
+          "startSec": 21.65,
+          "endSec": 21.8125,
+          "startFrame": 650,
+          "endFrame": 654
+        },
+        {
+          "index": 56,
+          "word": "app",
+          "startSec": 21.825,
+          "endSec": 22.1,
+          "startFrame": 655,
+          "endFrame": 663
+        },
+        {
+          "index": 57,
+          "word": "e",
+          "startSec": 22.1125,
+          "endSec": 22.1625,
+          "startFrame": 663,
+          "endFrame": 665
+        },
+        {
+          "index": 58,
+          "word": "vê",
+          "startSec": 22.175,
+          "endSec": 22.3875,
+          "startFrame": 665,
+          "endFrame": 672
+        },
+        {
+          "index": 59,
+          "word": "se",
+          "startSec": 22.475,
+          "endSec": 22.6125,
+          "startFrame": 674,
+          "endFrame": 678
+        },
+        {
+          "index": 60,
+          "word": "eu",
+          "startSec": 22.625,
+          "endSec": 22.7375,
+          "startFrame": 679,
+          "endFrame": 682
+        },
+        {
+          "index": 61,
+          "word": "arrumar",
+          "startSec": 22.75,
+          "endSec": 23.1875,
+          "startFrame": 682,
+          "endFrame": 696
+        },
+        {
+          "index": 62,
+          "word": "351 reais",
+          "startSec": 23.2,
+          "endSec": 24.775,
+          "startFrame": 696,
+          "endFrame": 743
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.7875,
+      "endSec": 29.5125,
+      "startFrame": 744,
+      "endFrame": 885,
+      "text": "esse mês eu apago uma dívida de 1.151 reais seu cérebro",
+      "words": [
+        {
+          "index": 63,
+          "word": "esse",
+          "startSec": 24.7875,
+          "endSec": 25.0625,
+          "startFrame": 744,
+          "endFrame": 752
+        },
+        {
+          "index": 64,
+          "word": "mês",
+          "startSec": 25.075,
+          "endSec": 25.4,
+          "startFrame": 752,
+          "endFrame": 762
+        },
+        {
+          "index": 65,
+          "word": "eu",
+          "startSec": 25.675,
+          "endSec": 25.7875,
+          "startFrame": 770,
+          "endFrame": 774
+        },
+        {
+          "index": 66,
+          "word": "apago",
+          "startSec": 25.8,
+          "endSec": 26.1625,
+          "startFrame": 774,
+          "endFrame": 785
+        },
+        {
+          "index": 67,
+          "word": "uma",
+          "startSec": 26.175,
+          "endSec": 26.325,
+          "startFrame": 785,
+          "endFrame": 790
+        },
+        {
+          "index": 68,
+          "word": "dívida",
+          "startSec": 26.3375,
+          "endSec": 26.7125,
+          "startFrame": 790,
+          "endFrame": 801
+        },
+        {
+          "index": 69,
+          "word": "de",
+          "startSec": 26.725,
+          "endSec": 26.8375,
+          "startFrame": 802,
+          "endFrame": 805
+        },
+        {
+          "index": 70,
+          "word": "1.151",
+          "startSec": 26.85,
+          "endSec": 28.05,
+          "startFrame": 806,
+          "endFrame": 842
+        },
+        {
+          "index": 71,
+          "word": "reais",
+          "startSec": 28.0625,
+          "endSec": 28.5375,
+          "startFrame": 842,
+          "endFrame": 856
+        },
+        {
+          "index": 72,
+          "word": "seu",
+          "startSec": 28.7875,
+          "endSec": 28.975,
+          "startFrame": 864,
+          "endFrame": 869
+        },
+        {
+          "index": 73,
+          "word": "cérebro",
+          "startSec": 28.9875,
+          "endSec": 29.5125,
+          "startFrame": 870,
+          "endFrame": 885
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.525,
+      "endSec": 30.675,
+      "startFrame": 886,
+      "endFrame": 920,
+      "text": "entra em modo caçador",
+      "words": [
+        {
+          "index": 74,
+          "word": "entra",
+          "startSec": 29.525,
+          "endSec": 29.75,
+          "startFrame": 886,
+          "endFrame": 892
+        },
+        {
+          "index": 75,
+          "word": "em",
+          "startSec": 29.7625,
+          "endSec": 29.8375,
+          "startFrame": 893,
+          "endFrame": 895
+        },
+        {
+          "index": 76,
+          "word": "modo",
+          "startSec": 29.85,
+          "endSec": 30.15,
+          "startFrame": 896,
+          "endFrame": 904
+        },
+        {
+          "index": 77,
+          "word": "caçador",
+          "startSec": 30.1625,
+          "endSec": 30.675,
+          "startFrame": 905,
+          "endFrame": 920
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.5375,
+      "endSec": 34.8125,
+      "startFrame": 946,
+      "endFrame": 1044,
+      "text": "Você olha pra casa e vê um eletrônico parado pra vender",
+      "words": [
+        {
+          "index": 78,
+          "word": "Você",
+          "startSec": 31.5375,
+          "endSec": 31.925,
+          "startFrame": 946,
+          "endFrame": 958
+        },
+        {
+          "index": 79,
+          "word": "olha",
+          "startSec": 31.9375,
+          "endSec": 32.25,
+          "startFrame": 958,
+          "endFrame": 968
+        },
+        {
+          "index": 80,
+          "word": "pra",
+          "startSec": 32.2625,
+          "endSec": 32.425,
+          "startFrame": 968,
+          "endFrame": 973
+        },
+        {
+          "index": 81,
+          "word": "casa",
+          "startSec": 32.4375,
+          "endSec": 32.8125,
+          "startFrame": 973,
+          "endFrame": 984
+        },
+        {
+          "index": 82,
+          "word": "e",
+          "startSec": 32.825,
+          "endSec": 32.8875,
+          "startFrame": 985,
+          "endFrame": 987
+        },
+        {
+          "index": 83,
+          "word": "vê",
+          "startSec": 32.9,
+          "endSec": 33.0625,
+          "startFrame": 987,
+          "endFrame": 992
+        },
+        {
+          "index": 84,
+          "word": "um",
+          "startSec": 33.075,
+          "endSec": 33.25,
+          "startFrame": 992,
+          "endFrame": 998
+        },
+        {
+          "index": 85,
+          "word": "eletrônico",
+          "startSec": 33.2625,
+          "endSec": 33.8125,
+          "startFrame": 998,
+          "endFrame": 1014
+        },
+        {
+          "index": 86,
+          "word": "parado",
+          "startSec": 33.825,
+          "endSec": 34.2625,
+          "startFrame": 1015,
+          "endFrame": 1028
+        },
+        {
+          "index": 87,
+          "word": "pra",
+          "startSec": 34.275,
+          "endSec": 34.4125,
+          "startFrame": 1028,
+          "endFrame": 1032
+        },
+        {
+          "index": 88,
+          "word": "vender",
+          "startSec": 34.425,
+          "endSec": 34.8125,
+          "startFrame": 1033,
+          "endFrame": 1044
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 35.675,
+      "endSec": 37.8875,
+      "startFrame": 1070,
+      "endFrame": 1137,
+      "text": "Cancela dois streamings que nem abre",
+      "words": [
+        {
+          "index": 89,
+          "word": "Cancela",
+          "startSec": 35.675,
+          "endSec": 36.2875,
+          "startFrame": 1070,
+          "endFrame": 1089
+        },
+        {
+          "index": 90,
+          "word": "dois",
+          "startSec": 36.3,
+          "endSec": 36.625,
+          "startFrame": 1089,
+          "endFrame": 1099
+        },
+        {
+          "index": 91,
+          "word": "streamings",
+          "startSec": 36.6375,
+          "endSec": 37.15,
+          "startFrame": 1099,
+          "endFrame": 1114
+        },
+        {
+          "index": 92,
+          "word": "que",
+          "startSec": 37.1625,
+          "endSec": 37.2875,
+          "startFrame": 1115,
+          "endFrame": 1119
+        },
+        {
+          "index": 93,
+          "word": "nem",
+          "startSec": 37.3,
+          "endSec": 37.525,
+          "startFrame": 1119,
+          "endFrame": 1126
+        },
+        {
+          "index": 94,
+          "word": "abre",
+          "startSec": 37.5375,
+          "endSec": 37.8875,
+          "startFrame": 1126,
+          "endFrame": 1137
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 38.75,
+      "endSec": 41.8875,
+      "startFrame": 1162,
+      "endFrame": 1257,
+      "text": "Troca dois finais de semana de delivery por comida em casa",
+      "words": [
+        {
+          "index": 95,
+          "word": "Troca",
+          "startSec": 38.75,
+          "endSec": 39.125,
+          "startFrame": 1162,
+          "endFrame": 1174
+        },
+        {
+          "index": 96,
+          "word": "dois",
+          "startSec": 39.1375,
+          "endSec": 39.3625,
+          "startFrame": 1174,
+          "endFrame": 1181
+        },
+        {
+          "index": 97,
+          "word": "finais",
+          "startSec": 39.375,
+          "endSec": 39.725,
+          "startFrame": 1181,
+          "endFrame": 1192
+        },
+        {
+          "index": 98,
+          "word": "de",
+          "startSec": 39.7375,
+          "endSec": 39.825,
+          "startFrame": 1192,
+          "endFrame": 1195
+        },
+        {
+          "index": 99,
+          "word": "semana",
+          "startSec": 39.8375,
+          "endSec": 40.2625,
+          "startFrame": 1195,
+          "endFrame": 1208
+        },
+        {
+          "index": 100,
+          "word": "de",
+          "startSec": 40.275,
+          "endSec": 40.3625,
+          "startFrame": 1208,
+          "endFrame": 1211
+        },
+        {
+          "index": 101,
+          "word": "delivery",
+          "startSec": 40.375,
+          "endSec": 40.825,
+          "startFrame": 1211,
+          "endFrame": 1225
+        },
+        {
+          "index": 102,
+          "word": "por",
+          "startSec": 40.8375,
+          "endSec": 40.975,
+          "startFrame": 1225,
+          "endFrame": 1229
+        },
+        {
+          "index": 103,
+          "word": "comida",
+          "startSec": 40.9875,
+          "endSec": 41.375,
+          "startFrame": 1230,
+          "endFrame": 1241
+        },
+        {
+          "index": 104,
+          "word": "em",
+          "startSec": 41.3875,
+          "endSec": 41.475,
+          "startFrame": 1242,
+          "endFrame": 1244
+        },
+        {
+          "index": 105,
+          "word": "casa",
+          "startSec": 41.4875,
+          "endSec": 41.8875,
+          "startFrame": 1245,
+          "endFrame": 1257
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 42.75,
+      "endSec": 44.625,
+      "startFrame": 1282,
+      "endFrame": 1339,
+      "text": "Faz um bico ou uma hora extra",
+      "words": [
+        {
+          "index": 106,
+          "word": "Faz",
+          "startSec": 42.75,
+          "endSec": 43.0125,
+          "startFrame": 1282,
+          "endFrame": 1290
+        },
+        {
+          "index": 107,
+          "word": "um",
+          "startSec": 43.025,
+          "endSec": 43.2125,
+          "startFrame": 1291,
+          "endFrame": 1296
+        },
+        {
+          "index": 108,
+          "word": "bico",
+          "startSec": 43.225,
+          "endSec": 43.5875,
+          "startFrame": 1297,
+          "endFrame": 1308
+        },
+        {
+          "index": 109,
+          "word": "ou",
+          "startSec": 43.6,
+          "endSec": 43.7,
+          "startFrame": 1308,
+          "endFrame": 1311
+        },
+        {
+          "index": 110,
+          "word": "uma",
+          "startSec": 43.7125,
+          "endSec": 43.9125,
+          "startFrame": 1311,
+          "endFrame": 1317
+        },
+        {
+          "index": 111,
+          "word": "hora",
+          "startSec": 43.925,
+          "endSec": 44.1875,
+          "startFrame": 1318,
+          "endFrame": 1326
+        },
+        {
+          "index": 112,
+          "word": "extra",
+          "startSec": 44.2,
+          "endSec": 44.625,
+          "startFrame": 1326,
+          "endFrame": 1339
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 45.4875,
+      "endSec": 48.9625,
+      "startFrame": 1365,
+      "endFrame": 1469,
+      "text": "E quando cai o décimo terceiro férias ou PLR",
+      "words": [
+        {
+          "index": 113,
+          "word": "E",
+          "startSec": 45.4875,
+          "endSec": 45.6,
+          "startFrame": 1365,
+          "endFrame": 1368
+        },
+        {
+          "index": 114,
+          "word": "quando",
+          "startSec": 45.6125,
+          "endSec": 45.9625,
+          "startFrame": 1368,
+          "endFrame": 1379
+        },
+        {
+          "index": 115,
+          "word": "cai",
+          "startSec": 45.975,
+          "endSec": 46.225,
+          "startFrame": 1379,
+          "endFrame": 1387
+        },
+        {
+          "index": 116,
+          "word": "o",
+          "startSec": 46.2375,
+          "endSec": 46.2875,
+          "startFrame": 1387,
+          "endFrame": 1389
+        },
+        {
+          "index": 117,
+          "word": "décimo",
+          "startSec": 46.3,
+          "endSec": 46.725,
+          "startFrame": 1389,
+          "endFrame": 1402
+        },
+        {
+          "index": 118,
+          "word": "terceiro",
+          "startSec": 46.7375,
+          "endSec": 47.2375,
+          "startFrame": 1402,
+          "endFrame": 1417
+        },
+        {
+          "index": 119,
+          "word": "férias",
+          "startSec": 47.5375,
+          "endSec": 47.9125,
+          "startFrame": 1426,
+          "endFrame": 1437
+        },
+        {
+          "index": 120,
+          "word": "ou",
+          "startSec": 47.925,
+          "endSec": 48.125,
+          "startFrame": 1438,
+          "endFrame": 1444
+        },
+        {
+          "index": 121,
+          "word": "PLR",
+          "startSec": 48.1375,
+          "endSec": 48.9625,
+          "startFrame": 1444,
+          "endFrame": 1469
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 49.825,
+      "endSec": 51.1,
+      "startFrame": 1495,
+      "endFrame": 1533,
+      "text": "Em vez de torrar tudo",
+      "words": [
+        {
+          "index": 122,
+          "word": "Em",
+          "startSec": 49.825,
+          "endSec": 50.025,
+          "startFrame": 1495,
+          "endFrame": 1501
+        },
+        {
+          "index": 123,
+          "word": "vez",
+          "startSec": 50.0375,
+          "endSec": 50.3125,
+          "startFrame": 1501,
+          "endFrame": 1509
+        },
+        {
+          "index": 124,
+          "word": "de",
+          "startSec": 50.325,
+          "endSec": 50.4375,
+          "startFrame": 1510,
+          "endFrame": 1513
+        },
+        {
+          "index": 125,
+          "word": "torrar",
+          "startSec": 50.45,
+          "endSec": 50.7625,
+          "startFrame": 1514,
+          "endFrame": 1523
+        },
+        {
+          "index": 126,
+          "word": "tudo",
+          "startSec": 50.775,
+          "endSec": 51.1,
+          "startFrame": 1523,
+          "endFrame": 1533
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startSec": 51.45,
+      "endSec": 54.225,
+      "startFrame": 1544,
+      "endFrame": 1627,
+      "text": "você dá um golpe de nocaute e arranca seis ou oito",
+      "words": [
+        {
+          "index": 127,
+          "word": "você",
+          "startSec": 51.45,
+          "endSec": 51.725,
+          "startFrame": 1544,
+          "endFrame": 1552
+        },
+        {
+          "index": 128,
+          "word": "dá",
+          "startSec": 51.7375,
+          "endSec": 51.8375,
+          "startFrame": 1552,
+          "endFrame": 1555
+        },
+        {
+          "index": 129,
+          "word": "um",
+          "startSec": 51.85,
+          "endSec": 51.975,
+          "startFrame": 1556,
+          "endFrame": 1559
+        },
+        {
+          "index": 130,
+          "word": "golpe",
+          "startSec": 51.9875,
+          "endSec": 52.3,
+          "startFrame": 1560,
+          "endFrame": 1569
+        },
+        {
+          "index": 131,
+          "word": "de",
+          "startSec": 52.3125,
+          "endSec": 52.3875,
+          "startFrame": 1569,
+          "endFrame": 1572
+        },
+        {
+          "index": 132,
+          "word": "nocaute",
+          "startSec": 52.4,
+          "endSec": 52.9125,
+          "startFrame": 1572,
+          "endFrame": 1587
+        },
+        {
+          "index": 133,
+          "word": "e",
+          "startSec": 52.925,
+          "endSec": 52.95,
+          "startFrame": 1588,
+          "endFrame": 1589
+        },
+        {
+          "index": 134,
+          "word": "arranca",
+          "startSec": 52.9625,
+          "endSec": 53.4,
+          "startFrame": 1589,
+          "endFrame": 1602
+        },
+        {
+          "index": 135,
+          "word": "seis",
+          "startSec": 53.4125,
+          "endSec": 53.7,
+          "startFrame": 1602,
+          "endFrame": 1611
+        },
+        {
+          "index": 136,
+          "word": "ou",
+          "startSec": 53.7125,
+          "endSec": 53.9125,
+          "startFrame": 1611,
+          "endFrame": 1617
+        },
+        {
+          "index": 137,
+          "word": "oito",
+          "startSec": 53.925,
+          "endSec": 54.225,
+          "startFrame": 1618,
+          "endFrame": 1627
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startSec": 54.2375,
+      "endSec": 55.6125,
+      "startFrame": 1627,
+      "endFrame": 1668,
+      "text": "parcelas de uma vez só",
+      "words": [
+        {
+          "index": 138,
+          "word": "parcelas",
+          "startSec": 54.2375,
+          "endSec": 54.7875,
+          "startFrame": 1627,
+          "endFrame": 1644
+        },
+        {
+          "index": 139,
+          "word": "de",
+          "startSec": 54.8,
+          "endSec": 54.875,
+          "startFrame": 1644,
+          "endFrame": 1646
+        },
+        {
+          "index": 140,
+          "word": "uma",
+          "startSec": 54.8875,
+          "endSec": 55.0625,
+          "startFrame": 1647,
+          "endFrame": 1652
+        },
+        {
+          "index": 141,
+          "word": "vez",
+          "startSec": 55.075,
+          "endSec": 55.35,
+          "startFrame": 1652,
+          "endFrame": 1660
+        },
+        {
+          "index": 142,
+          "word": "só",
+          "startSec": 55.3625,
+          "endSec": 55.6125,
+          "startFrame": 1661,
+          "endFrame": 1668
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

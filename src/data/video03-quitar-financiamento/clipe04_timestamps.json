@@ -1,0 +1,1932 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe04",
+  "slug": "clipe04",
+  "audioFile": "audio/video03-quitar-financiamento/clipe04.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 50.904,
+  "durationSeconds": 51.404,
+  "durationInFrames": 1542,
+  "text": "Olha o raio-x da sua primeira parcela de 1.151 reais a uma taxa comum de 2% ao mês. Quando o boleto cai na sua conta e você paga, exatamente 800 reais vão direto pro lucro do banco em forma de juros puros. Sabe quanto realmente abateu da sua dívida do carro? Míseros 351 reais. Você tirou mais de mil e cem reais do bolso, e a sua dívida caiu só 351. No mês 2, quase a mesma coisa: 793 reais de juros e 358 de carro. No mês 3, 786 de juros e 365 de carro. Durante quase metade do contrato, você está basicamente trabalhando pra engordar o caixa do banco, quase sem comprar o seu próprio carro.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Olha",
+      "startSec": 0.1,
+      "endSec": 0.35,
+      "startFrame": 3,
+      "endFrame": 10
+    },
+    {
+      "index": 1,
+      "word": "o",
+      "startSec": 0.3625,
+      "endSec": 0.3875,
+      "startFrame": 11,
+      "endFrame": 12
+    },
+    {
+      "index": 2,
+      "word": "raio-x",
+      "startSec": 0.4,
+      "endSec": 0.9,
+      "startFrame": 12,
+      "endFrame": 27
+    },
+    {
+      "index": 3,
+      "word": "da",
+      "startSec": 0.9125,
+      "endSec": 1.0,
+      "startFrame": 27,
+      "endFrame": 30
+    },
+    {
+      "index": 4,
+      "word": "sua",
+      "startSec": 1.0125,
+      "endSec": 1.225,
+      "startFrame": 30,
+      "endFrame": 37
+    },
+    {
+      "index": 5,
+      "word": "primeira",
+      "startSec": 1.2375,
+      "endSec": 1.5625,
+      "startFrame": 37,
+      "endFrame": 47
+    },
+    {
+      "index": 6,
+      "word": "parcela",
+      "startSec": 1.575,
+      "endSec": 2.0625,
+      "startFrame": 47,
+      "endFrame": 62
+    },
+    {
+      "index": 7,
+      "word": "de",
+      "startSec": 2.075,
+      "endSec": 2.175,
+      "startFrame": 62,
+      "endFrame": 65
+    },
+    {
+      "index": 8,
+      "word": "1.151 reais",
+      "startSec": 2.1875,
+      "endSec": 3.7125,
+      "startFrame": 66,
+      "endFrame": 111
+    },
+    {
+      "index": 9,
+      "word": "a",
+      "startSec": 3.725,
+      "endSec": 3.8375,
+      "startFrame": 112,
+      "endFrame": 115
+    },
+    {
+      "index": 10,
+      "word": "uma",
+      "startSec": 3.85,
+      "endSec": 4.0125,
+      "startFrame": 116,
+      "endFrame": 120
+    },
+    {
+      "index": 11,
+      "word": "taxa",
+      "startSec": 4.025,
+      "endSec": 4.3625,
+      "startFrame": 121,
+      "endFrame": 131
+    },
+    {
+      "index": 12,
+      "word": "comum",
+      "startSec": 4.375,
+      "endSec": 4.7,
+      "startFrame": 131,
+      "endFrame": 141
+    },
+    {
+      "index": 13,
+      "word": "de",
+      "startSec": 4.7125,
+      "endSec": 4.8375,
+      "startFrame": 141,
+      "endFrame": 145
+    },
+    {
+      "index": 14,
+      "word": "2%",
+      "startSec": 4.85,
+      "endSec": 5.675,
+      "startFrame": 146,
+      "endFrame": 170
+    },
+    {
+      "index": 15,
+      "word": "ao",
+      "startSec": 5.6875,
+      "endSec": 5.7625,
+      "startFrame": 171,
+      "endFrame": 173
+    },
+    {
+      "index": 16,
+      "word": "mês",
+      "startSec": 5.775,
+      "endSec": 6.15,
+      "startFrame": 173,
+      "endFrame": 184
+    },
+    {
+      "index": 17,
+      "word": "Quando",
+      "startSec": 7.0125,
+      "endSec": 7.2625,
+      "startFrame": 210,
+      "endFrame": 218
+    },
+    {
+      "index": 18,
+      "word": "o",
+      "startSec": 7.275,
+      "endSec": 7.3,
+      "startFrame": 218,
+      "endFrame": 219
+    },
+    {
+      "index": 19,
+      "word": "boleto",
+      "startSec": 7.3125,
+      "endSec": 7.7625,
+      "startFrame": 219,
+      "endFrame": 233
+    },
+    {
+      "index": 20,
+      "word": "cai",
+      "startSec": 7.775,
+      "endSec": 7.9625,
+      "startFrame": 233,
+      "endFrame": 239
+    },
+    {
+      "index": 21,
+      "word": "na",
+      "startSec": 7.975,
+      "endSec": 8.075,
+      "startFrame": 239,
+      "endFrame": 242
+    },
+    {
+      "index": 22,
+      "word": "sua",
+      "startSec": 8.0875,
+      "endSec": 8.325,
+      "startFrame": 243,
+      "endFrame": 250
+    },
+    {
+      "index": 23,
+      "word": "conta",
+      "startSec": 8.3375,
+      "endSec": 8.6375,
+      "startFrame": 250,
+      "endFrame": 259
+    },
+    {
+      "index": 24,
+      "word": "e",
+      "startSec": 8.65,
+      "endSec": 8.675,
+      "startFrame": 260,
+      "endFrame": 261
+    },
+    {
+      "index": 25,
+      "word": "você",
+      "startSec": 8.6875,
+      "endSec": 8.95,
+      "startFrame": 261,
+      "endFrame": 268
+    },
+    {
+      "index": 26,
+      "word": "paga",
+      "startSec": 8.9625,
+      "endSec": 9.3625,
+      "startFrame": 269,
+      "endFrame": 281
+    },
+    {
+      "index": 27,
+      "word": "exatamente",
+      "startSec": 9.625,
+      "endSec": 10.225,
+      "startFrame": 289,
+      "endFrame": 307
+    },
+    {
+      "index": 28,
+      "word": "800 reais",
+      "startSec": 10.2375,
+      "endSec": 11.2125,
+      "startFrame": 307,
+      "endFrame": 336
+    },
+    {
+      "index": 29,
+      "word": "vão",
+      "startSec": 11.225,
+      "endSec": 11.4,
+      "startFrame": 337,
+      "endFrame": 342
+    },
+    {
+      "index": 30,
+      "word": "direto",
+      "startSec": 11.4125,
+      "endSec": 11.8,
+      "startFrame": 342,
+      "endFrame": 354
+    },
+    {
+      "index": 31,
+      "word": "pro",
+      "startSec": 11.8125,
+      "endSec": 11.9625,
+      "startFrame": 354,
+      "endFrame": 359
+    },
+    {
+      "index": 32,
+      "word": "lucro",
+      "startSec": 11.975,
+      "endSec": 12.325,
+      "startFrame": 359,
+      "endFrame": 370
+    },
+    {
+      "index": 33,
+      "word": "do",
+      "startSec": 12.3375,
+      "endSec": 12.4375,
+      "startFrame": 370,
+      "endFrame": 373
+    },
+    {
+      "index": 34,
+      "word": "banco",
+      "startSec": 12.45,
+      "endSec": 12.85,
+      "startFrame": 374,
+      "endFrame": 386
+    },
+    {
+      "index": 35,
+      "word": "em",
+      "startSec": 12.8625,
+      "endSec": 12.9375,
+      "startFrame": 386,
+      "endFrame": 388
+    },
+    {
+      "index": 36,
+      "word": "forma",
+      "startSec": 12.95,
+      "endSec": 13.325,
+      "startFrame": 388,
+      "endFrame": 400
+    },
+    {
+      "index": 37,
+      "word": "de",
+      "startSec": 13.3375,
+      "endSec": 13.425,
+      "startFrame": 400,
+      "endFrame": 403
+    },
+    {
+      "index": 38,
+      "word": "juros",
+      "startSec": 13.4375,
+      "endSec": 13.8,
+      "startFrame": 403,
+      "endFrame": 414
+    },
+    {
+      "index": 39,
+      "word": "puros",
+      "startSec": 13.8125,
+      "endSec": 14.2875,
+      "startFrame": 414,
+      "endFrame": 429
+    },
+    {
+      "index": 40,
+      "word": "Sabe",
+      "startSec": 15.15,
+      "endSec": 15.5125,
+      "startFrame": 454,
+      "endFrame": 465
+    },
+    {
+      "index": 41,
+      "word": "quanto",
+      "startSec": 15.525,
+      "endSec": 15.825,
+      "startFrame": 466,
+      "endFrame": 475
+    },
+    {
+      "index": 42,
+      "word": "realmente",
+      "startSec": 15.8375,
+      "endSec": 16.3625,
+      "startFrame": 475,
+      "endFrame": 491
+    },
+    {
+      "index": 43,
+      "word": "abateu",
+      "startSec": 16.375,
+      "endSec": 16.75,
+      "startFrame": 491,
+      "endFrame": 502
+    },
+    {
+      "index": 44,
+      "word": "da",
+      "startSec": 16.7625,
+      "endSec": 16.8625,
+      "startFrame": 503,
+      "endFrame": 506
+    },
+    {
+      "index": 45,
+      "word": "sua",
+      "startSec": 16.875,
+      "endSec": 17.175,
+      "startFrame": 506,
+      "endFrame": 515
+    },
+    {
+      "index": 46,
+      "word": "dívida",
+      "startSec": 17.1875,
+      "endSec": 17.5625,
+      "startFrame": 516,
+      "endFrame": 527
+    },
+    {
+      "index": 47,
+      "word": "do",
+      "startSec": 17.575,
+      "endSec": 17.6875,
+      "startFrame": 527,
+      "endFrame": 531
+    },
+    {
+      "index": 48,
+      "word": "carro",
+      "startSec": 17.7,
+      "endSec": 18.075,
+      "startFrame": 531,
+      "endFrame": 542
+    },
+    {
+      "index": 49,
+      "word": "Míseros",
+      "startSec": 18.9375,
+      "endSec": 19.475,
+      "startFrame": 568,
+      "endFrame": 584
+    },
+    {
+      "index": 50,
+      "word": "351 reais",
+      "startSec": 19.4875,
+      "endSec": 21.35,
+      "startFrame": 585,
+      "endFrame": 640
+    },
+    {
+      "index": 51,
+      "word": "Você",
+      "startSec": 22.2125,
+      "endSec": 22.5375,
+      "startFrame": 666,
+      "endFrame": 676
+    },
+    {
+      "index": 52,
+      "word": "tirou",
+      "startSec": 22.55,
+      "endSec": 22.8375,
+      "startFrame": 676,
+      "endFrame": 685
+    },
+    {
+      "index": 53,
+      "word": "mais",
+      "startSec": 22.85,
+      "endSec": 23.1625,
+      "startFrame": 686,
+      "endFrame": 695
+    },
+    {
+      "index": 54,
+      "word": "de",
+      "startSec": 23.175,
+      "endSec": 23.275,
+      "startFrame": 695,
+      "endFrame": 698
+    },
+    {
+      "index": 55,
+      "word": "mil",
+      "startSec": 23.2875,
+      "endSec": 23.4875,
+      "startFrame": 699,
+      "endFrame": 705
+    },
+    {
+      "index": 56,
+      "word": "e",
+      "startSec": 23.5,
+      "endSec": 23.5625,
+      "startFrame": 705,
+      "endFrame": 707
+    },
+    {
+      "index": 57,
+      "word": "cem",
+      "startSec": 23.575,
+      "endSec": 23.8,
+      "startFrame": 707,
+      "endFrame": 714
+    },
+    {
+      "index": 58,
+      "word": "reais",
+      "startSec": 23.8125,
+      "endSec": 24.1875,
+      "startFrame": 714,
+      "endFrame": 726
+    },
+    {
+      "index": 59,
+      "word": "do",
+      "startSec": 24.2,
+      "endSec": 24.3125,
+      "startFrame": 726,
+      "endFrame": 729
+    },
+    {
+      "index": 60,
+      "word": "bolso",
+      "startSec": 24.325,
+      "endSec": 24.725,
+      "startFrame": 730,
+      "endFrame": 742
+    },
+    {
+      "index": 61,
+      "word": "e",
+      "startSec": 25.0375,
+      "endSec": 25.1375,
+      "startFrame": 751,
+      "endFrame": 754
+    },
+    {
+      "index": 62,
+      "word": "a",
+      "startSec": 25.15,
+      "endSec": 25.2125,
+      "startFrame": 754,
+      "endFrame": 756
+    },
+    {
+      "index": 63,
+      "word": "sua",
+      "startSec": 25.225,
+      "endSec": 25.4875,
+      "startFrame": 757,
+      "endFrame": 765
+    },
+    {
+      "index": 64,
+      "word": "dívida",
+      "startSec": 25.5,
+      "endSec": 25.9125,
+      "startFrame": 765,
+      "endFrame": 777
+    },
+    {
+      "index": 65,
+      "word": "caiu",
+      "startSec": 25.925,
+      "endSec": 26.2375,
+      "startFrame": 778,
+      "endFrame": 787
+    },
+    {
+      "index": 66,
+      "word": "só",
+      "startSec": 26.25,
+      "endSec": 26.4375,
+      "startFrame": 788,
+      "endFrame": 793
+    },
+    {
+      "index": 67,
+      "word": "351",
+      "startSec": 26.45,
+      "endSec": 27.825,
+      "startFrame": 794,
+      "endFrame": 835
+    },
+    {
+      "index": 68,
+      "word": "No",
+      "startSec": 28.6875,
+      "endSec": 28.8375,
+      "startFrame": 861,
+      "endFrame": 865
+    },
+    {
+      "index": 69,
+      "word": "mês",
+      "startSec": 28.85,
+      "endSec": 29.15,
+      "startFrame": 866,
+      "endFrame": 874
+    },
+    {
+      "index": 70,
+      "word": "2",
+      "startSec": 29.1625,
+      "endSec": 29.5375,
+      "startFrame": 875,
+      "endFrame": 886
+    },
+    {
+      "index": 71,
+      "word": "quase",
+      "startSec": 29.7875,
+      "endSec": 30.125,
+      "startFrame": 894,
+      "endFrame": 904
+    },
+    {
+      "index": 72,
+      "word": "a",
+      "startSec": 30.1375,
+      "endSec": 30.1875,
+      "startFrame": 904,
+      "endFrame": 906
+    },
+    {
+      "index": 73,
+      "word": "mesma",
+      "startSec": 30.2,
+      "endSec": 30.5625,
+      "startFrame": 906,
+      "endFrame": 917
+    },
+    {
+      "index": 74,
+      "word": "coisa",
+      "startSec": 30.575,
+      "endSec": 30.9625,
+      "startFrame": 917,
+      "endFrame": 929
+    },
+    {
+      "index": 75,
+      "word": "793 reais",
+      "startSec": 31.275,
+      "endSec": 33.0625,
+      "startFrame": 938,
+      "endFrame": 992
+    },
+    {
+      "index": 76,
+      "word": "de",
+      "startSec": 33.075,
+      "endSec": 33.1625,
+      "startFrame": 992,
+      "endFrame": 995
+    },
+    {
+      "index": 77,
+      "word": "juros",
+      "startSec": 33.175,
+      "endSec": 33.5125,
+      "startFrame": 995,
+      "endFrame": 1005
+    },
+    {
+      "index": 78,
+      "word": "e",
+      "startSec": 33.525,
+      "endSec": 33.65,
+      "startFrame": 1006,
+      "endFrame": 1010
+    },
+    {
+      "index": 79,
+      "word": "358 de",
+      "startSec": 33.6625,
+      "endSec": 35.1125,
+      "startFrame": 1010,
+      "endFrame": 1053
+    },
+    {
+      "index": 80,
+      "word": "carro",
+      "startSec": 35.125,
+      "endSec": 35.525,
+      "startFrame": 1054,
+      "endFrame": 1066
+    },
+    {
+      "index": 81,
+      "word": "No",
+      "startSec": 36.3875,
+      "endSec": 36.5375,
+      "startFrame": 1092,
+      "endFrame": 1096
+    },
+    {
+      "index": 82,
+      "word": "mês",
+      "startSec": 36.55,
+      "endSec": 36.8375,
+      "startFrame": 1096,
+      "endFrame": 1105
+    },
+    {
+      "index": 83,
+      "word": "3",
+      "startSec": 36.85,
+      "endSec": 37.275,
+      "startFrame": 1106,
+      "endFrame": 1118
+    },
+    {
+      "index": 84,
+      "word": "786 de",
+      "startSec": 37.5625,
+      "endSec": 39.0625,
+      "startFrame": 1127,
+      "endFrame": 1172
+    },
+    {
+      "index": 85,
+      "word": "juros",
+      "startSec": 39.075,
+      "endSec": 39.425,
+      "startFrame": 1172,
+      "endFrame": 1183
+    },
+    {
+      "index": 86,
+      "word": "e",
+      "startSec": 39.4375,
+      "endSec": 39.575,
+      "startFrame": 1183,
+      "endFrame": 1187
+    },
+    {
+      "index": 87,
+      "word": "365 de",
+      "startSec": 39.5875,
+      "endSec": 41.0875,
+      "startFrame": 1188,
+      "endFrame": 1233
+    },
+    {
+      "index": 88,
+      "word": "carro",
+      "startSec": 41.1,
+      "endSec": 41.5,
+      "startFrame": 1233,
+      "endFrame": 1245
+    },
+    {
+      "index": 89,
+      "word": "Durante",
+      "startSec": 42.3625,
+      "endSec": 42.8625,
+      "startFrame": 1271,
+      "endFrame": 1286
+    },
+    {
+      "index": 90,
+      "word": "quase",
+      "startSec": 42.875,
+      "endSec": 43.2,
+      "startFrame": 1286,
+      "endFrame": 1296
+    },
+    {
+      "index": 91,
+      "word": "metade",
+      "startSec": 43.2125,
+      "endSec": 43.65,
+      "startFrame": 1296,
+      "endFrame": 1310
+    },
+    {
+      "index": 92,
+      "word": "do",
+      "startSec": 43.6625,
+      "endSec": 43.7625,
+      "startFrame": 1310,
+      "endFrame": 1313
+    },
+    {
+      "index": 93,
+      "word": "contrato",
+      "startSec": 43.775,
+      "endSec": 44.3125,
+      "startFrame": 1313,
+      "endFrame": 1329
+    },
+    {
+      "index": 94,
+      "word": "você",
+      "startSec": 44.625,
+      "endSec": 44.875,
+      "startFrame": 1339,
+      "endFrame": 1346
+    },
+    {
+      "index": 95,
+      "word": "está",
+      "startSec": 44.8875,
+      "endSec": 45.1,
+      "startFrame": 1347,
+      "endFrame": 1353
+    },
+    {
+      "index": 96,
+      "word": "basicamente",
+      "startSec": 45.1125,
+      "endSec": 45.75,
+      "startFrame": 1353,
+      "endFrame": 1372
+    },
+    {
+      "index": 97,
+      "word": "trabalhando",
+      "startSec": 45.7625,
+      "endSec": 46.275,
+      "startFrame": 1373,
+      "endFrame": 1388
+    },
+    {
+      "index": 98,
+      "word": "pra",
+      "startSec": 46.2875,
+      "endSec": 46.425,
+      "startFrame": 1389,
+      "endFrame": 1393
+    },
+    {
+      "index": 99,
+      "word": "engordar",
+      "startSec": 46.4375,
+      "endSec": 46.875,
+      "startFrame": 1393,
+      "endFrame": 1406
+    },
+    {
+      "index": 100,
+      "word": "o",
+      "startSec": 46.8875,
+      "endSec": 46.9625,
+      "startFrame": 1407,
+      "endFrame": 1409
+    },
+    {
+      "index": 101,
+      "word": "caixa",
+      "startSec": 46.975,
+      "endSec": 47.2875,
+      "startFrame": 1409,
+      "endFrame": 1419
+    },
+    {
+      "index": 102,
+      "word": "do",
+      "startSec": 47.3,
+      "endSec": 47.4,
+      "startFrame": 1419,
+      "endFrame": 1422
+    },
+    {
+      "index": 103,
+      "word": "banco",
+      "startSec": 47.4125,
+      "endSec": 47.8,
+      "startFrame": 1422,
+      "endFrame": 1434
+    },
+    {
+      "index": 104,
+      "word": "quase",
+      "startSec": 48.05,
+      "endSec": 48.425,
+      "startFrame": 1442,
+      "endFrame": 1453
+    },
+    {
+      "index": 105,
+      "word": "sem",
+      "startSec": 48.4375,
+      "endSec": 48.625,
+      "startFrame": 1453,
+      "endFrame": 1459
+    },
+    {
+      "index": 106,
+      "word": "comprar",
+      "startSec": 48.6375,
+      "endSec": 49.025,
+      "startFrame": 1459,
+      "endFrame": 1471
+    },
+    {
+      "index": 107,
+      "word": "o",
+      "startSec": 49.0375,
+      "endSec": 49.075,
+      "startFrame": 1471,
+      "endFrame": 1472
+    },
+    {
+      "index": 108,
+      "word": "seu",
+      "startSec": 49.0875,
+      "endSec": 49.275,
+      "startFrame": 1473,
+      "endFrame": 1478
+    },
+    {
+      "index": 109,
+      "word": "próprio",
+      "startSec": 49.2875,
+      "endSec": 49.65,
+      "startFrame": 1479,
+      "endFrame": 1490
+    },
+    {
+      "index": 110,
+      "word": "carro",
+      "startSec": 49.6625,
+      "endSec": 50.025,
+      "startFrame": 1490,
+      "endFrame": 1501
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 4.0125,
+      "startFrame": 3,
+      "endFrame": 120,
+      "text": "Olha o raio-x da sua primeira parcela de 1.151 reais a uma",
+      "words": [
+        {
+          "index": 0,
+          "word": "Olha",
+          "startSec": 0.1,
+          "endSec": 0.35,
+          "startFrame": 3,
+          "endFrame": 10
+        },
+        {
+          "index": 1,
+          "word": "o",
+          "startSec": 0.3625,
+          "endSec": 0.3875,
+          "startFrame": 11,
+          "endFrame": 12
+        },
+        {
+          "index": 2,
+          "word": "raio-x",
+          "startSec": 0.4,
+          "endSec": 0.9,
+          "startFrame": 12,
+          "endFrame": 27
+        },
+        {
+          "index": 3,
+          "word": "da",
+          "startSec": 0.9125,
+          "endSec": 1.0,
+          "startFrame": 27,
+          "endFrame": 30
+        },
+        {
+          "index": 4,
+          "word": "sua",
+          "startSec": 1.0125,
+          "endSec": 1.225,
+          "startFrame": 30,
+          "endFrame": 37
+        },
+        {
+          "index": 5,
+          "word": "primeira",
+          "startSec": 1.2375,
+          "endSec": 1.5625,
+          "startFrame": 37,
+          "endFrame": 47
+        },
+        {
+          "index": 6,
+          "word": "parcela",
+          "startSec": 1.575,
+          "endSec": 2.0625,
+          "startFrame": 47,
+          "endFrame": 62
+        },
+        {
+          "index": 7,
+          "word": "de",
+          "startSec": 2.075,
+          "endSec": 2.175,
+          "startFrame": 62,
+          "endFrame": 65
+        },
+        {
+          "index": 8,
+          "word": "1.151 reais",
+          "startSec": 2.1875,
+          "endSec": 3.7125,
+          "startFrame": 66,
+          "endFrame": 111
+        },
+        {
+          "index": 9,
+          "word": "a",
+          "startSec": 3.725,
+          "endSec": 3.8375,
+          "startFrame": 112,
+          "endFrame": 115
+        },
+        {
+          "index": 10,
+          "word": "uma",
+          "startSec": 3.85,
+          "endSec": 4.0125,
+          "startFrame": 116,
+          "endFrame": 120
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 4.025,
+      "endSec": 6.15,
+      "startFrame": 121,
+      "endFrame": 184,
+      "text": "taxa comum de 2% ao mês",
+      "words": [
+        {
+          "index": 11,
+          "word": "taxa",
+          "startSec": 4.025,
+          "endSec": 4.3625,
+          "startFrame": 121,
+          "endFrame": 131
+        },
+        {
+          "index": 12,
+          "word": "comum",
+          "startSec": 4.375,
+          "endSec": 4.7,
+          "startFrame": 131,
+          "endFrame": 141
+        },
+        {
+          "index": 13,
+          "word": "de",
+          "startSec": 4.7125,
+          "endSec": 4.8375,
+          "startFrame": 141,
+          "endFrame": 145
+        },
+        {
+          "index": 14,
+          "word": "2%",
+          "startSec": 4.85,
+          "endSec": 5.675,
+          "startFrame": 146,
+          "endFrame": 170
+        },
+        {
+          "index": 15,
+          "word": "ao",
+          "startSec": 5.6875,
+          "endSec": 5.7625,
+          "startFrame": 171,
+          "endFrame": 173
+        },
+        {
+          "index": 16,
+          "word": "mês",
+          "startSec": 5.775,
+          "endSec": 6.15,
+          "startFrame": 173,
+          "endFrame": 184
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 7.0125,
+      "endSec": 10.225,
+      "startFrame": 210,
+      "endFrame": 307,
+      "text": "Quando o boleto cai na sua conta e você paga exatamente",
+      "words": [
+        {
+          "index": 17,
+          "word": "Quando",
+          "startSec": 7.0125,
+          "endSec": 7.2625,
+          "startFrame": 210,
+          "endFrame": 218
+        },
+        {
+          "index": 18,
+          "word": "o",
+          "startSec": 7.275,
+          "endSec": 7.3,
+          "startFrame": 218,
+          "endFrame": 219
+        },
+        {
+          "index": 19,
+          "word": "boleto",
+          "startSec": 7.3125,
+          "endSec": 7.7625,
+          "startFrame": 219,
+          "endFrame": 233
+        },
+        {
+          "index": 20,
+          "word": "cai",
+          "startSec": 7.775,
+          "endSec": 7.9625,
+          "startFrame": 233,
+          "endFrame": 239
+        },
+        {
+          "index": 21,
+          "word": "na",
+          "startSec": 7.975,
+          "endSec": 8.075,
+          "startFrame": 239,
+          "endFrame": 242
+        },
+        {
+          "index": 22,
+          "word": "sua",
+          "startSec": 8.0875,
+          "endSec": 8.325,
+          "startFrame": 243,
+          "endFrame": 250
+        },
+        {
+          "index": 23,
+          "word": "conta",
+          "startSec": 8.3375,
+          "endSec": 8.6375,
+          "startFrame": 250,
+          "endFrame": 259
+        },
+        {
+          "index": 24,
+          "word": "e",
+          "startSec": 8.65,
+          "endSec": 8.675,
+          "startFrame": 260,
+          "endFrame": 261
+        },
+        {
+          "index": 25,
+          "word": "você",
+          "startSec": 8.6875,
+          "endSec": 8.95,
+          "startFrame": 261,
+          "endFrame": 268
+        },
+        {
+          "index": 26,
+          "word": "paga",
+          "startSec": 8.9625,
+          "endSec": 9.3625,
+          "startFrame": 269,
+          "endFrame": 281
+        },
+        {
+          "index": 27,
+          "word": "exatamente",
+          "startSec": 9.625,
+          "endSec": 10.225,
+          "startFrame": 289,
+          "endFrame": 307
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.2375,
+      "endSec": 13.8,
+      "startFrame": 307,
+      "endFrame": 414,
+      "text": "800 reais vão direto pro lucro do banco em forma de juros",
+      "words": [
+        {
+          "index": 28,
+          "word": "800 reais",
+          "startSec": 10.2375,
+          "endSec": 11.2125,
+          "startFrame": 307,
+          "endFrame": 336
+        },
+        {
+          "index": 29,
+          "word": "vão",
+          "startSec": 11.225,
+          "endSec": 11.4,
+          "startFrame": 337,
+          "endFrame": 342
+        },
+        {
+          "index": 30,
+          "word": "direto",
+          "startSec": 11.4125,
+          "endSec": 11.8,
+          "startFrame": 342,
+          "endFrame": 354
+        },
+        {
+          "index": 31,
+          "word": "pro",
+          "startSec": 11.8125,
+          "endSec": 11.9625,
+          "startFrame": 354,
+          "endFrame": 359
+        },
+        {
+          "index": 32,
+          "word": "lucro",
+          "startSec": 11.975,
+          "endSec": 12.325,
+          "startFrame": 359,
+          "endFrame": 370
+        },
+        {
+          "index": 33,
+          "word": "do",
+          "startSec": 12.3375,
+          "endSec": 12.4375,
+          "startFrame": 370,
+          "endFrame": 373
+        },
+        {
+          "index": 34,
+          "word": "banco",
+          "startSec": 12.45,
+          "endSec": 12.85,
+          "startFrame": 374,
+          "endFrame": 386
+        },
+        {
+          "index": 35,
+          "word": "em",
+          "startSec": 12.8625,
+          "endSec": 12.9375,
+          "startFrame": 386,
+          "endFrame": 388
+        },
+        {
+          "index": 36,
+          "word": "forma",
+          "startSec": 12.95,
+          "endSec": 13.325,
+          "startFrame": 388,
+          "endFrame": 400
+        },
+        {
+          "index": 37,
+          "word": "de",
+          "startSec": 13.3375,
+          "endSec": 13.425,
+          "startFrame": 400,
+          "endFrame": 403
+        },
+        {
+          "index": 38,
+          "word": "juros",
+          "startSec": 13.4375,
+          "endSec": 13.8,
+          "startFrame": 403,
+          "endFrame": 414
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 13.8125,
+      "endSec": 14.2875,
+      "startFrame": 414,
+      "endFrame": 429,
+      "text": "puros",
+      "words": [
+        {
+          "index": 39,
+          "word": "puros",
+          "startSec": 13.8125,
+          "endSec": 14.2875,
+          "startFrame": 414,
+          "endFrame": 429
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.15,
+      "endSec": 18.075,
+      "startFrame": 454,
+      "endFrame": 542,
+      "text": "Sabe quanto realmente abateu da sua dívida do carro",
+      "words": [
+        {
+          "index": 40,
+          "word": "Sabe",
+          "startSec": 15.15,
+          "endSec": 15.5125,
+          "startFrame": 454,
+          "endFrame": 465
+        },
+        {
+          "index": 41,
+          "word": "quanto",
+          "startSec": 15.525,
+          "endSec": 15.825,
+          "startFrame": 466,
+          "endFrame": 475
+        },
+        {
+          "index": 42,
+          "word": "realmente",
+          "startSec": 15.8375,
+          "endSec": 16.3625,
+          "startFrame": 475,
+          "endFrame": 491
+        },
+        {
+          "index": 43,
+          "word": "abateu",
+          "startSec": 16.375,
+          "endSec": 16.75,
+          "startFrame": 491,
+          "endFrame": 502
+        },
+        {
+          "index": 44,
+          "word": "da",
+          "startSec": 16.7625,
+          "endSec": 16.8625,
+          "startFrame": 503,
+          "endFrame": 506
+        },
+        {
+          "index": 45,
+          "word": "sua",
+          "startSec": 16.875,
+          "endSec": 17.175,
+          "startFrame": 506,
+          "endFrame": 515
+        },
+        {
+          "index": 46,
+          "word": "dívida",
+          "startSec": 17.1875,
+          "endSec": 17.5625,
+          "startFrame": 516,
+          "endFrame": 527
+        },
+        {
+          "index": 47,
+          "word": "do",
+          "startSec": 17.575,
+          "endSec": 17.6875,
+          "startFrame": 527,
+          "endFrame": 531
+        },
+        {
+          "index": 48,
+          "word": "carro",
+          "startSec": 17.7,
+          "endSec": 18.075,
+          "startFrame": 531,
+          "endFrame": 542
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.9375,
+      "endSec": 21.35,
+      "startFrame": 568,
+      "endFrame": 640,
+      "text": "Míseros 351 reais",
+      "words": [
+        {
+          "index": 49,
+          "word": "Míseros",
+          "startSec": 18.9375,
+          "endSec": 19.475,
+          "startFrame": 568,
+          "endFrame": 584
+        },
+        {
+          "index": 50,
+          "word": "351 reais",
+          "startSec": 19.4875,
+          "endSec": 21.35,
+          "startFrame": 585,
+          "endFrame": 640
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 22.2125,
+      "endSec": 25.1375,
+      "startFrame": 666,
+      "endFrame": 754,
+      "text": "Você tirou mais de mil e cem reais do bolso e",
+      "words": [
+        {
+          "index": 51,
+          "word": "Você",
+          "startSec": 22.2125,
+          "endSec": 22.5375,
+          "startFrame": 666,
+          "endFrame": 676
+        },
+        {
+          "index": 52,
+          "word": "tirou",
+          "startSec": 22.55,
+          "endSec": 22.8375,
+          "startFrame": 676,
+          "endFrame": 685
+        },
+        {
+          "index": 53,
+          "word": "mais",
+          "startSec": 22.85,
+          "endSec": 23.1625,
+          "startFrame": 686,
+          "endFrame": 695
+        },
+        {
+          "index": 54,
+          "word": "de",
+          "startSec": 23.175,
+          "endSec": 23.275,
+          "startFrame": 695,
+          "endFrame": 698
+        },
+        {
+          "index": 55,
+          "word": "mil",
+          "startSec": 23.2875,
+          "endSec": 23.4875,
+          "startFrame": 699,
+          "endFrame": 705
+        },
+        {
+          "index": 56,
+          "word": "e",
+          "startSec": 23.5,
+          "endSec": 23.5625,
+          "startFrame": 705,
+          "endFrame": 707
+        },
+        {
+          "index": 57,
+          "word": "cem",
+          "startSec": 23.575,
+          "endSec": 23.8,
+          "startFrame": 707,
+          "endFrame": 714
+        },
+        {
+          "index": 58,
+          "word": "reais",
+          "startSec": 23.8125,
+          "endSec": 24.1875,
+          "startFrame": 714,
+          "endFrame": 726
+        },
+        {
+          "index": 59,
+          "word": "do",
+          "startSec": 24.2,
+          "endSec": 24.3125,
+          "startFrame": 726,
+          "endFrame": 729
+        },
+        {
+          "index": 60,
+          "word": "bolso",
+          "startSec": 24.325,
+          "endSec": 24.725,
+          "startFrame": 730,
+          "endFrame": 742
+        },
+        {
+          "index": 61,
+          "word": "e",
+          "startSec": 25.0375,
+          "endSec": 25.1375,
+          "startFrame": 751,
+          "endFrame": 754
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.15,
+      "endSec": 27.825,
+      "startFrame": 754,
+      "endFrame": 835,
+      "text": "a sua dívida caiu só 351",
+      "words": [
+        {
+          "index": 62,
+          "word": "a",
+          "startSec": 25.15,
+          "endSec": 25.2125,
+          "startFrame": 754,
+          "endFrame": 756
+        },
+        {
+          "index": 63,
+          "word": "sua",
+          "startSec": 25.225,
+          "endSec": 25.4875,
+          "startFrame": 757,
+          "endFrame": 765
+        },
+        {
+          "index": 64,
+          "word": "dívida",
+          "startSec": 25.5,
+          "endSec": 25.9125,
+          "startFrame": 765,
+          "endFrame": 777
+        },
+        {
+          "index": 65,
+          "word": "caiu",
+          "startSec": 25.925,
+          "endSec": 26.2375,
+          "startFrame": 778,
+          "endFrame": 787
+        },
+        {
+          "index": 66,
+          "word": "só",
+          "startSec": 26.25,
+          "endSec": 26.4375,
+          "startFrame": 788,
+          "endFrame": 793
+        },
+        {
+          "index": 67,
+          "word": "351",
+          "startSec": 26.45,
+          "endSec": 27.825,
+          "startFrame": 794,
+          "endFrame": 835
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 28.6875,
+      "endSec": 33.65,
+      "startFrame": 861,
+      "endFrame": 1010,
+      "text": "No mês 2 quase a mesma coisa 793 reais de juros e",
+      "words": [
+        {
+          "index": 68,
+          "word": "No",
+          "startSec": 28.6875,
+          "endSec": 28.8375,
+          "startFrame": 861,
+          "endFrame": 865
+        },
+        {
+          "index": 69,
+          "word": "mês",
+          "startSec": 28.85,
+          "endSec": 29.15,
+          "startFrame": 866,
+          "endFrame": 874
+        },
+        {
+          "index": 70,
+          "word": "2",
+          "startSec": 29.1625,
+          "endSec": 29.5375,
+          "startFrame": 875,
+          "endFrame": 886
+        },
+        {
+          "index": 71,
+          "word": "quase",
+          "startSec": 29.7875,
+          "endSec": 30.125,
+          "startFrame": 894,
+          "endFrame": 904
+        },
+        {
+          "index": 72,
+          "word": "a",
+          "startSec": 30.1375,
+          "endSec": 30.1875,
+          "startFrame": 904,
+          "endFrame": 906
+        },
+        {
+          "index": 73,
+          "word": "mesma",
+          "startSec": 30.2,
+          "endSec": 30.5625,
+          "startFrame": 906,
+          "endFrame": 917
+        },
+        {
+          "index": 74,
+          "word": "coisa",
+          "startSec": 30.575,
+          "endSec": 30.9625,
+          "startFrame": 917,
+          "endFrame": 929
+        },
+        {
+          "index": 75,
+          "word": "793 reais",
+          "startSec": 31.275,
+          "endSec": 33.0625,
+          "startFrame": 938,
+          "endFrame": 992
+        },
+        {
+          "index": 76,
+          "word": "de",
+          "startSec": 33.075,
+          "endSec": 33.1625,
+          "startFrame": 992,
+          "endFrame": 995
+        },
+        {
+          "index": 77,
+          "word": "juros",
+          "startSec": 33.175,
+          "endSec": 33.5125,
+          "startFrame": 995,
+          "endFrame": 1005
+        },
+        {
+          "index": 78,
+          "word": "e",
+          "startSec": 33.525,
+          "endSec": 33.65,
+          "startFrame": 1006,
+          "endFrame": 1010
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 33.6625,
+      "endSec": 35.525,
+      "startFrame": 1010,
+      "endFrame": 1066,
+      "text": "358 de carro",
+      "words": [
+        {
+          "index": 79,
+          "word": "358 de",
+          "startSec": 33.6625,
+          "endSec": 35.1125,
+          "startFrame": 1010,
+          "endFrame": 1053
+        },
+        {
+          "index": 80,
+          "word": "carro",
+          "startSec": 35.125,
+          "endSec": 35.525,
+          "startFrame": 1054,
+          "endFrame": 1066
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 36.3875,
+      "endSec": 41.5,
+      "startFrame": 1092,
+      "endFrame": 1245,
+      "text": "No mês 3 786 de juros e 365 de carro",
+      "words": [
+        {
+          "index": 81,
+          "word": "No",
+          "startSec": 36.3875,
+          "endSec": 36.5375,
+          "startFrame": 1092,
+          "endFrame": 1096
+        },
+        {
+          "index": 82,
+          "word": "mês",
+          "startSec": 36.55,
+          "endSec": 36.8375,
+          "startFrame": 1096,
+          "endFrame": 1105
+        },
+        {
+          "index": 83,
+          "word": "3",
+          "startSec": 36.85,
+          "endSec": 37.275,
+          "startFrame": 1106,
+          "endFrame": 1118
+        },
+        {
+          "index": 84,
+          "word": "786 de",
+          "startSec": 37.5625,
+          "endSec": 39.0625,
+          "startFrame": 1127,
+          "endFrame": 1172
+        },
+        {
+          "index": 85,
+          "word": "juros",
+          "startSec": 39.075,
+          "endSec": 39.425,
+          "startFrame": 1172,
+          "endFrame": 1183
+        },
+        {
+          "index": 86,
+          "word": "e",
+          "startSec": 39.4375,
+          "endSec": 39.575,
+          "startFrame": 1183,
+          "endFrame": 1187
+        },
+        {
+          "index": 87,
+          "word": "365 de",
+          "startSec": 39.5875,
+          "endSec": 41.0875,
+          "startFrame": 1188,
+          "endFrame": 1233
+        },
+        {
+          "index": 88,
+          "word": "carro",
+          "startSec": 41.1,
+          "endSec": 41.5,
+          "startFrame": 1233,
+          "endFrame": 1245
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 42.3625,
+      "endSec": 46.875,
+      "startFrame": 1271,
+      "endFrame": 1406,
+      "text": "Durante quase metade do contrato você está basicamente trabalhando pra engordar",
+      "words": [
+        {
+          "index": 89,
+          "word": "Durante",
+          "startSec": 42.3625,
+          "endSec": 42.8625,
+          "startFrame": 1271,
+          "endFrame": 1286
+        },
+        {
+          "index": 90,
+          "word": "quase",
+          "startSec": 42.875,
+          "endSec": 43.2,
+          "startFrame": 1286,
+          "endFrame": 1296
+        },
+        {
+          "index": 91,
+          "word": "metade",
+          "startSec": 43.2125,
+          "endSec": 43.65,
+          "startFrame": 1296,
+          "endFrame": 1310
+        },
+        {
+          "index": 92,
+          "word": "do",
+          "startSec": 43.6625,
+          "endSec": 43.7625,
+          "startFrame": 1310,
+          "endFrame": 1313
+        },
+        {
+          "index": 93,
+          "word": "contrato",
+          "startSec": 43.775,
+          "endSec": 44.3125,
+          "startFrame": 1313,
+          "endFrame": 1329
+        },
+        {
+          "index": 94,
+          "word": "você",
+          "startSec": 44.625,
+          "endSec": 44.875,
+          "startFrame": 1339,
+          "endFrame": 1346
+        },
+        {
+          "index": 95,
+          "word": "está",
+          "startSec": 44.8875,
+          "endSec": 45.1,
+          "startFrame": 1347,
+          "endFrame": 1353
+        },
+        {
+          "index": 96,
+          "word": "basicamente",
+          "startSec": 45.1125,
+          "endSec": 45.75,
+          "startFrame": 1353,
+          "endFrame": 1372
+        },
+        {
+          "index": 97,
+          "word": "trabalhando",
+          "startSec": 45.7625,
+          "endSec": 46.275,
+          "startFrame": 1373,
+          "endFrame": 1388
+        },
+        {
+          "index": 98,
+          "word": "pra",
+          "startSec": 46.2875,
+          "endSec": 46.425,
+          "startFrame": 1389,
+          "endFrame": 1393
+        },
+        {
+          "index": 99,
+          "word": "engordar",
+          "startSec": 46.4375,
+          "endSec": 46.875,
+          "startFrame": 1393,
+          "endFrame": 1406
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 46.8875,
+      "endSec": 50.025,
+      "startFrame": 1407,
+      "endFrame": 1501,
+      "text": "o caixa do banco quase sem comprar o seu próprio carro",
+      "words": [
+        {
+          "index": 100,
+          "word": "o",
+          "startSec": 46.8875,
+          "endSec": 46.9625,
+          "startFrame": 1407,
+          "endFrame": 1409
+        },
+        {
+          "index": 101,
+          "word": "caixa",
+          "startSec": 46.975,
+          "endSec": 47.2875,
+          "startFrame": 1409,
+          "endFrame": 1419
+        },
+        {
+          "index": 102,
+          "word": "do",
+          "startSec": 47.3,
+          "endSec": 47.4,
+          "startFrame": 1419,
+          "endFrame": 1422
+        },
+        {
+          "index": 103,
+          "word": "banco",
+          "startSec": 47.4125,
+          "endSec": 47.8,
+          "startFrame": 1422,
+          "endFrame": 1434
+        },
+        {
+          "index": 104,
+          "word": "quase",
+          "startSec": 48.05,
+          "endSec": 48.425,
+          "startFrame": 1442,
+          "endFrame": 1453
+        },
+        {
+          "index": 105,
+          "word": "sem",
+          "startSec": 48.4375,
+          "endSec": 48.625,
+          "startFrame": 1453,
+          "endFrame": 1459
+        },
+        {
+          "index": 106,
+          "word": "comprar",
+          "startSec": 48.6375,
+          "endSec": 49.025,
+          "startFrame": 1459,
+          "endFrame": 1471
+        },
+        {
+          "index": 107,
+          "word": "o",
+          "startSec": 49.0375,
+          "endSec": 49.075,
+          "startFrame": 1471,
+          "endFrame": 1472
+        },
+        {
+          "index": 108,
+          "word": "seu",
+          "startSec": 49.0875,
+          "endSec": 49.275,
+          "startFrame": 1473,
+          "endFrame": 1478
+        },
+        {
+          "index": 109,
+          "word": "próprio",
+          "startSec": 49.2875,
+          "endSec": 49.65,
+          "startFrame": 1479,
+          "endFrame": 1490
+        },
+        {
+          "index": 110,
+          "word": "carro",
+          "startSec": 49.6625,
+          "endSec": 50.025,
+          "startFrame": 1490,
+          "endFrame": 1501
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

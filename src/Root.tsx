@@ -56,8 +56,32 @@ import {
   Video02Thumb03,
 } from './clips/video02-como-ricos-jogam-o-jogo/Thumbnails';
 
+// Vídeo 03: Como Quitar um Financiamento de 5 Anos em 1 Ano (16 clipes + 3 thumbnails)
+import { Clipe01 as V3Clipe01, VIDEO03_CLIPE01_FRAMES } from './clips/video03-quitar-financiamento/Clipe01';
+import { Clipe02 as V3Clipe02, VIDEO03_CLIPE02_FRAMES } from './clips/video03-quitar-financiamento/Clipe02';
+import { Clipe03 as V3Clipe03, VIDEO03_CLIPE03_FRAMES } from './clips/video03-quitar-financiamento/Clipe03';
+import { Clipe04 as V3Clipe04, VIDEO03_CLIPE04_FRAMES } from './clips/video03-quitar-financiamento/Clipe04';
+import { Clipe05 as V3Clipe05, VIDEO03_CLIPE05_FRAMES } from './clips/video03-quitar-financiamento/Clipe05';
+import { Clipe06 as V3Clipe06, VIDEO03_CLIPE06_FRAMES } from './clips/video03-quitar-financiamento/Clipe06';
+import { Clipe07 as V3Clipe07, VIDEO03_CLIPE07_FRAMES } from './clips/video03-quitar-financiamento/Clipe07';
+import { Clipe08 as V3Clipe08, VIDEO03_CLIPE08_FRAMES } from './clips/video03-quitar-financiamento/Clipe08';
+import { Clipe09 as V3Clipe09, VIDEO03_CLIPE09_FRAMES } from './clips/video03-quitar-financiamento/Clipe09';
+import { Clipe10 as V3Clipe10, VIDEO03_CLIPE10_FRAMES } from './clips/video03-quitar-financiamento/Clipe10';
+import { Clipe11 as V3Clipe11, VIDEO03_CLIPE11_FRAMES } from './clips/video03-quitar-financiamento/Clipe11';
+import { Clipe12 as V3Clipe12, VIDEO03_CLIPE12_FRAMES } from './clips/video03-quitar-financiamento/Clipe12';
+import { Clipe13 as V3Clipe13, VIDEO03_CLIPE13_FRAMES } from './clips/video03-quitar-financiamento/Clipe13';
+import { Clipe14 as V3Clipe14, VIDEO03_CLIPE14_FRAMES } from './clips/video03-quitar-financiamento/Clipe14';
+import { Clipe15 as V3Clipe15, VIDEO03_CLIPE15_FRAMES } from './clips/video03-quitar-financiamento/Clipe15';
+import { Clipe16 as V3Clipe16, VIDEO03_CLIPE16_FRAMES } from './clips/video03-quitar-financiamento/Clipe16';
+import {
+  Video03Thumb01,
+  Video03Thumb02,
+  Video03Thumb03,
+} from './clips/video03-quitar-financiamento/Thumbnails';
+
 const VIDEO01_ID = 'video01-verdade-sobre-dinheiro';
 const VIDEO02_ID = 'video02-como-ricos-jogam-o-jogo';
+const VIDEO03_ID = 'video03-quitar-financiamento';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -121,6 +145,29 @@ export const RemotionRoot: React.FC = () => {
       <Still id={`${VIDEO02_ID}-Thumb01`} component={Video02Thumb01} width={1280} height={720} />
       <Still id={`${VIDEO02_ID}-Thumb02`} component={Video02Thumb02} width={1280} height={720} />
       <Still id={`${VIDEO02_ID}-Thumb03`} component={Video02Thumb03} width={1280} height={720} />
+
+      {/* Vídeo 03: Clipes 01 a 16 (1920x1080, 30fps) */}
+      <Composition id={`${VIDEO03_ID}-Clipe01`} component={V3Clipe01} durationInFrames={VIDEO03_CLIPE01_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe02`} component={V3Clipe02} durationInFrames={VIDEO03_CLIPE02_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe03`} component={V3Clipe03} durationInFrames={VIDEO03_CLIPE03_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe04`} component={V3Clipe04} durationInFrames={VIDEO03_CLIPE04_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe05`} component={V3Clipe05} durationInFrames={VIDEO03_CLIPE05_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe06`} component={V3Clipe06} durationInFrames={VIDEO03_CLIPE06_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe07`} component={V3Clipe07} durationInFrames={VIDEO03_CLIPE07_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe08`} component={V3Clipe08} durationInFrames={VIDEO03_CLIPE08_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe09`} component={V3Clipe09} durationInFrames={VIDEO03_CLIPE09_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe10`} component={V3Clipe10} durationInFrames={VIDEO03_CLIPE10_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe11`} component={V3Clipe11} durationInFrames={VIDEO03_CLIPE11_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe12`} component={V3Clipe12} durationInFrames={VIDEO03_CLIPE12_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe13`} component={V3Clipe13} durationInFrames={VIDEO03_CLIPE13_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe14`} component={V3Clipe14} durationInFrames={VIDEO03_CLIPE14_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe15`} component={V3Clipe15} durationInFrames={VIDEO03_CLIPE15_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+      <Composition id={`${VIDEO03_ID}-Clipe16`} component={V3Clipe16} durationInFrames={VIDEO03_CLIPE16_FRAMES} fps={VIDEO_CONFIG.fps} width={VIDEO_CONFIG.width} height={VIDEO_CONFIG.height} />
+
+      {/* Vídeo 03: 3 Thumbnails CTR (1280x720) */}
+      <Still id={`${VIDEO03_ID}-Thumb01`} component={Video03Thumb01} width={1280} height={720} />
+      <Still id={`${VIDEO03_ID}-Thumb02`} component={Video03Thumb02} width={1280} height={720} />
+      <Still id={`${VIDEO03_ID}-Thumb03`} component={Video03Thumb03} width={1280} height={720} />
     </>
   );
 };

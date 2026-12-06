@@ -1,0 +1,2044 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe03",
+  "slug": "clipe03",
+  "audioFile": "audio/video03-quitar-financiamento/clipe03.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 43.368,
+  "durationSeconds": 43.868,
+  "durationInFrames": 1316,
+  "text": "Se você já pagou 15 ou 20 parcelas do seu carro ou da sua moto, olhou pro saldo devedor e pensou: \"Espera aí, por que eu ainda devo quase tudo o que eu peguei?\", a culpa não é sua. É que quase todo mundo acha que financiamento funciona igual compra parcelada: pega 40 mil, divide em 60 pedaços iguais e coloca um jurinho em cima. Só que o sistema bancário brasileiro não funciona assim. Quase todo financiamento de veículo aqui usa uma fórmula chamada Tabela Price. E a Tabela Price foi desenhada com uma precisão cirúrgica para uma única missão: fazer o banco receber o máximo de juros possível nos primeiros meses, enquanto a sua dívida real quase não sai do lugar.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Se",
+      "startSec": 0.1,
+      "endSec": 0.3,
+      "startFrame": 3,
+      "endFrame": 9
+    },
+    {
+      "index": 1,
+      "word": "você",
+      "startSec": 0.3125,
+      "endSec": 0.575,
+      "startFrame": 9,
+      "endFrame": 17
+    },
+    {
+      "index": 2,
+      "word": "já",
+      "startSec": 0.5875,
+      "endSec": 0.7,
+      "startFrame": 18,
+      "endFrame": 21
+    },
+    {
+      "index": 3,
+      "word": "pagou",
+      "startSec": 0.7125,
+      "endSec": 1.05,
+      "startFrame": 21,
+      "endFrame": 32
+    },
+    {
+      "index": 4,
+      "word": "15 ou",
+      "startSec": 1.0625,
+      "endSec": 1.5625,
+      "startFrame": 32,
+      "endFrame": 47
+    },
+    {
+      "index": 5,
+      "word": "20 parcelas",
+      "startSec": 1.575,
+      "endSec": 2.375,
+      "startFrame": 47,
+      "endFrame": 71
+    },
+    {
+      "index": 6,
+      "word": "do",
+      "startSec": 2.3875,
+      "endSec": 2.4875,
+      "startFrame": 72,
+      "endFrame": 75
+    },
+    {
+      "index": 7,
+      "word": "seu",
+      "startSec": 2.5,
+      "endSec": 2.7,
+      "startFrame": 75,
+      "endFrame": 81
+    },
+    {
+      "index": 8,
+      "word": "carro",
+      "startSec": 2.7125,
+      "endSec": 3.0375,
+      "startFrame": 81,
+      "endFrame": 91
+    },
+    {
+      "index": 9,
+      "word": "ou",
+      "startSec": 3.05,
+      "endSec": 3.1625,
+      "startFrame": 92,
+      "endFrame": 95
+    },
+    {
+      "index": 10,
+      "word": "da",
+      "startSec": 3.175,
+      "endSec": 3.275,
+      "startFrame": 95,
+      "endFrame": 98
+    },
+    {
+      "index": 11,
+      "word": "sua",
+      "startSec": 3.2875,
+      "endSec": 3.55,
+      "startFrame": 99,
+      "endFrame": 106
+    },
+    {
+      "index": 12,
+      "word": "moto",
+      "startSec": 3.5625,
+      "endSec": 3.95,
+      "startFrame": 107,
+      "endFrame": 118
+    },
+    {
+      "index": 13,
+      "word": "olhou",
+      "startSec": 4.2875,
+      "endSec": 4.5625,
+      "startFrame": 129,
+      "endFrame": 137
+    },
+    {
+      "index": 14,
+      "word": "pro",
+      "startSec": 4.575,
+      "endSec": 4.7125,
+      "startFrame": 137,
+      "endFrame": 141
+    },
+    {
+      "index": 15,
+      "word": "saldo",
+      "startSec": 4.725,
+      "endSec": 5.0875,
+      "startFrame": 142,
+      "endFrame": 153
+    },
+    {
+      "index": 16,
+      "word": "devedor",
+      "startSec": 5.1,
+      "endSec": 5.55,
+      "startFrame": 153,
+      "endFrame": 166
+    },
+    {
+      "index": 17,
+      "word": "e",
+      "startSec": 5.5625,
+      "endSec": 5.6125,
+      "startFrame": 167,
+      "endFrame": 168
+    },
+    {
+      "index": 18,
+      "word": "pensou",
+      "startSec": 5.625,
+      "endSec": 6.1375,
+      "startFrame": 169,
+      "endFrame": 184
+    },
+    {
+      "index": 19,
+      "word": "Espera",
+      "startSec": 6.5125,
+      "endSec": 6.825,
+      "startFrame": 195,
+      "endFrame": 205
+    },
+    {
+      "index": 20,
+      "word": "aí",
+      "startSec": 6.8375,
+      "endSec": 7.0625,
+      "startFrame": 205,
+      "endFrame": 212
+    },
+    {
+      "index": 21,
+      "word": "por",
+      "startSec": 7.325,
+      "endSec": 7.5,
+      "startFrame": 220,
+      "endFrame": 225
+    },
+    {
+      "index": 22,
+      "word": "que",
+      "startSec": 7.5125,
+      "endSec": 7.6375,
+      "startFrame": 225,
+      "endFrame": 229
+    },
+    {
+      "index": 23,
+      "word": "eu",
+      "startSec": 7.65,
+      "endSec": 7.7875,
+      "startFrame": 230,
+      "endFrame": 234
+    },
+    {
+      "index": 24,
+      "word": "ainda",
+      "startSec": 7.8,
+      "endSec": 8.05,
+      "startFrame": 234,
+      "endFrame": 242
+    },
+    {
+      "index": 25,
+      "word": "devo",
+      "startSec": 8.0625,
+      "endSec": 8.3,
+      "startFrame": 242,
+      "endFrame": 249
+    },
+    {
+      "index": 26,
+      "word": "quase",
+      "startSec": 8.3125,
+      "endSec": 8.725,
+      "startFrame": 249,
+      "endFrame": 262
+    },
+    {
+      "index": 27,
+      "word": "tudo",
+      "startSec": 8.7375,
+      "endSec": 9.025,
+      "startFrame": 262,
+      "endFrame": 271
+    },
+    {
+      "index": 28,
+      "word": "o",
+      "startSec": 9.0375,
+      "endSec": 9.0625,
+      "startFrame": 271,
+      "endFrame": 272
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "startSec": 9.075,
+      "endSec": 9.1375,
+      "startFrame": 272,
+      "endFrame": 274
+    },
+    {
+      "index": 30,
+      "word": "eu",
+      "startSec": 9.15,
+      "endSec": 9.2125,
+      "startFrame": 274,
+      "endFrame": 276
+    },
+    {
+      "index": 31,
+      "word": "peguei",
+      "startSec": 9.225,
+      "endSec": 9.6,
+      "startFrame": 277,
+      "endFrame": 288
+    },
+    {
+      "index": 32,
+      "word": "a",
+      "startSec": 9.8375,
+      "endSec": 9.9375,
+      "startFrame": 295,
+      "endFrame": 298
+    },
+    {
+      "index": 33,
+      "word": "culpa",
+      "startSec": 9.95,
+      "endSec": 10.3,
+      "startFrame": 298,
+      "endFrame": 309
+    },
+    {
+      "index": 34,
+      "word": "não",
+      "startSec": 10.3125,
+      "endSec": 10.5,
+      "startFrame": 309,
+      "endFrame": 315
+    },
+    {
+      "index": 35,
+      "word": "é",
+      "startSec": 10.5125,
+      "endSec": 10.575,
+      "startFrame": 315,
+      "endFrame": 317
+    },
+    {
+      "index": 36,
+      "word": "sua",
+      "startSec": 10.5875,
+      "endSec": 11.0125,
+      "startFrame": 318,
+      "endFrame": 330
+    },
+    {
+      "index": 37,
+      "word": "É",
+      "startSec": 11.875,
+      "endSec": 12.0,
+      "startFrame": 356,
+      "endFrame": 360
+    },
+    {
+      "index": 38,
+      "word": "que",
+      "startSec": 12.0125,
+      "endSec": 12.15,
+      "startFrame": 360,
+      "endFrame": 364
+    },
+    {
+      "index": 39,
+      "word": "quase",
+      "startSec": 12.1625,
+      "endSec": 12.5625,
+      "startFrame": 365,
+      "endFrame": 377
+    },
+    {
+      "index": 40,
+      "word": "todo",
+      "startSec": 12.575,
+      "endSec": 12.8625,
+      "startFrame": 377,
+      "endFrame": 386
+    },
+    {
+      "index": 41,
+      "word": "mundo",
+      "startSec": 12.875,
+      "endSec": 13.1625,
+      "startFrame": 386,
+      "endFrame": 395
+    },
+    {
+      "index": 42,
+      "word": "acha",
+      "startSec": 13.175,
+      "endSec": 13.45,
+      "startFrame": 395,
+      "endFrame": 404
+    },
+    {
+      "index": 43,
+      "word": "que",
+      "startSec": 13.4625,
+      "endSec": 13.575,
+      "startFrame": 404,
+      "endFrame": 407
+    },
+    {
+      "index": 44,
+      "word": "financiamento",
+      "startSec": 13.5875,
+      "endSec": 14.375,
+      "startFrame": 408,
+      "endFrame": 431
+    },
+    {
+      "index": 45,
+      "word": "funciona",
+      "startSec": 14.3875,
+      "endSec": 14.8375,
+      "startFrame": 432,
+      "endFrame": 445
+    },
+    {
+      "index": 46,
+      "word": "igual",
+      "startSec": 14.85,
+      "endSec": 15.1375,
+      "startFrame": 446,
+      "endFrame": 454
+    },
+    {
+      "index": 47,
+      "word": "compra",
+      "startSec": 15.15,
+      "endSec": 15.4875,
+      "startFrame": 454,
+      "endFrame": 465
+    },
+    {
+      "index": 48,
+      "word": "parcelada",
+      "startSec": 15.5,
+      "endSec": 16.15,
+      "startFrame": 465,
+      "endFrame": 484
+    },
+    {
+      "index": 49,
+      "word": "pega",
+      "startSec": 16.4,
+      "endSec": 16.675,
+      "startFrame": 492,
+      "endFrame": 500
+    },
+    {
+      "index": 50,
+      "word": "40 mil",
+      "startSec": 16.6875,
+      "endSec": 17.4375,
+      "startFrame": 501,
+      "endFrame": 523
+    },
+    {
+      "index": 51,
+      "word": "divide",
+      "startSec": 17.7375,
+      "endSec": 18.1375,
+      "startFrame": 532,
+      "endFrame": 544
+    },
+    {
+      "index": 52,
+      "word": "em",
+      "startSec": 18.15,
+      "endSec": 18.2,
+      "startFrame": 544,
+      "endFrame": 546
+    },
+    {
+      "index": 53,
+      "word": "60 pedaços",
+      "startSec": 18.2125,
+      "endSec": 19.05,
+      "startFrame": 546,
+      "endFrame": 572
+    },
+    {
+      "index": 54,
+      "word": "iguais",
+      "startSec": 19.0625,
+      "endSec": 19.425,
+      "startFrame": 572,
+      "endFrame": 583
+    },
+    {
+      "index": 55,
+      "word": "e",
+      "startSec": 19.4375,
+      "endSec": 19.55,
+      "startFrame": 583,
+      "endFrame": 586
+    },
+    {
+      "index": 56,
+      "word": "coloca",
+      "startSec": 19.5625,
+      "endSec": 19.9875,
+      "startFrame": 587,
+      "endFrame": 600
+    },
+    {
+      "index": 57,
+      "word": "um",
+      "startSec": 20.0,
+      "endSec": 20.0875,
+      "startFrame": 600,
+      "endFrame": 603
+    },
+    {
+      "index": 58,
+      "word": "jurinho",
+      "startSec": 20.1,
+      "endSec": 20.45,
+      "startFrame": 603,
+      "endFrame": 614
+    },
+    {
+      "index": 59,
+      "word": "em",
+      "startSec": 20.4625,
+      "endSec": 20.55,
+      "startFrame": 614,
+      "endFrame": 616
+    },
+    {
+      "index": 60,
+      "word": "cima",
+      "startSec": 20.5625,
+      "endSec": 20.9625,
+      "startFrame": 617,
+      "endFrame": 629
+    },
+    {
+      "index": 61,
+      "word": "Só",
+      "startSec": 21.825,
+      "endSec": 22.1625,
+      "startFrame": 655,
+      "endFrame": 665
+    },
+    {
+      "index": 62,
+      "word": "que",
+      "startSec": 22.175,
+      "endSec": 22.2625,
+      "startFrame": 665,
+      "endFrame": 668
+    },
+    {
+      "index": 63,
+      "word": "o",
+      "startSec": 22.275,
+      "endSec": 22.3,
+      "startFrame": 668,
+      "endFrame": 669
+    },
+    {
+      "index": 64,
+      "word": "sistema",
+      "startSec": 22.3125,
+      "endSec": 22.75,
+      "startFrame": 669,
+      "endFrame": 682
+    },
+    {
+      "index": 65,
+      "word": "bancário",
+      "startSec": 22.7625,
+      "endSec": 23.2,
+      "startFrame": 683,
+      "endFrame": 696
+    },
+    {
+      "index": 66,
+      "word": "brasileiro",
+      "startSec": 23.2125,
+      "endSec": 23.775,
+      "startFrame": 696,
+      "endFrame": 713
+    },
+    {
+      "index": 67,
+      "word": "não",
+      "startSec": 23.7875,
+      "endSec": 23.9625,
+      "startFrame": 714,
+      "endFrame": 719
+    },
+    {
+      "index": 68,
+      "word": "funciona",
+      "startSec": 23.975,
+      "endSec": 24.5375,
+      "startFrame": 719,
+      "endFrame": 736
+    },
+    {
+      "index": 69,
+      "word": "assim",
+      "startSec": 24.55,
+      "endSec": 24.925,
+      "startFrame": 736,
+      "endFrame": 748
+    },
+    {
+      "index": 70,
+      "word": "Quase",
+      "startSec": 25.7875,
+      "endSec": 26.1875,
+      "startFrame": 774,
+      "endFrame": 786
+    },
+    {
+      "index": 71,
+      "word": "todo",
+      "startSec": 26.2,
+      "endSec": 26.475,
+      "startFrame": 786,
+      "endFrame": 794
+    },
+    {
+      "index": 72,
+      "word": "financiamento",
+      "startSec": 26.4875,
+      "endSec": 27.2125,
+      "startFrame": 795,
+      "endFrame": 816
+    },
+    {
+      "index": 73,
+      "word": "de",
+      "startSec": 27.225,
+      "endSec": 27.3125,
+      "startFrame": 817,
+      "endFrame": 819
+    },
+    {
+      "index": 74,
+      "word": "veículo",
+      "startSec": 27.325,
+      "endSec": 27.775,
+      "startFrame": 820,
+      "endFrame": 833
+    },
+    {
+      "index": 75,
+      "word": "aqui",
+      "startSec": 27.7875,
+      "endSec": 28.0375,
+      "startFrame": 834,
+      "endFrame": 841
+    },
+    {
+      "index": 76,
+      "word": "usa",
+      "startSec": 28.05,
+      "endSec": 28.275,
+      "startFrame": 842,
+      "endFrame": 848
+    },
+    {
+      "index": 77,
+      "word": "uma",
+      "startSec": 28.2875,
+      "endSec": 28.425,
+      "startFrame": 849,
+      "endFrame": 853
+    },
+    {
+      "index": 78,
+      "word": "fórmula",
+      "startSec": 28.4375,
+      "endSec": 28.8625,
+      "startFrame": 853,
+      "endFrame": 866
+    },
+    {
+      "index": 79,
+      "word": "chamada",
+      "startSec": 28.875,
+      "endSec": 29.3125,
+      "startFrame": 866,
+      "endFrame": 879
+    },
+    {
+      "index": 80,
+      "word": "Tabela",
+      "startSec": 29.325,
+      "endSec": 29.7125,
+      "startFrame": 880,
+      "endFrame": 891
+    },
+    {
+      "index": 81,
+      "word": "Price",
+      "startSec": 29.725,
+      "endSec": 30.225,
+      "startFrame": 892,
+      "endFrame": 907
+    },
+    {
+      "index": 82,
+      "word": "E",
+      "startSec": 31.0875,
+      "endSec": 31.2125,
+      "startFrame": 933,
+      "endFrame": 936
+    },
+    {
+      "index": 83,
+      "word": "a",
+      "startSec": 31.225,
+      "endSec": 31.3125,
+      "startFrame": 937,
+      "endFrame": 939
+    },
+    {
+      "index": 84,
+      "word": "Tabela",
+      "startSec": 31.325,
+      "endSec": 31.725,
+      "startFrame": 940,
+      "endFrame": 952
+    },
+    {
+      "index": 85,
+      "word": "Price",
+      "startSec": 31.7375,
+      "endSec": 32.1625,
+      "startFrame": 952,
+      "endFrame": 965
+    },
+    {
+      "index": 86,
+      "word": "foi",
+      "startSec": 32.175,
+      "endSec": 32.3,
+      "startFrame": 965,
+      "endFrame": 969
+    },
+    {
+      "index": 87,
+      "word": "desenhada",
+      "startSec": 32.3125,
+      "endSec": 32.8875,
+      "startFrame": 969,
+      "endFrame": 987
+    },
+    {
+      "index": 88,
+      "word": "com",
+      "startSec": 32.9,
+      "endSec": 33.025,
+      "startFrame": 987,
+      "endFrame": 991
+    },
+    {
+      "index": 89,
+      "word": "uma",
+      "startSec": 33.0375,
+      "endSec": 33.1625,
+      "startFrame": 991,
+      "endFrame": 995
+    },
+    {
+      "index": 90,
+      "word": "precisão",
+      "startSec": 33.175,
+      "endSec": 33.6125,
+      "startFrame": 995,
+      "endFrame": 1008
+    },
+    {
+      "index": 91,
+      "word": "cirúrgica",
+      "startSec": 33.625,
+      "endSec": 34.2,
+      "startFrame": 1009,
+      "endFrame": 1026
+    },
+    {
+      "index": 92,
+      "word": "para",
+      "startSec": 34.2125,
+      "endSec": 34.3875,
+      "startFrame": 1026,
+      "endFrame": 1032
+    },
+    {
+      "index": 93,
+      "word": "uma",
+      "startSec": 34.4,
+      "endSec": 34.525,
+      "startFrame": 1032,
+      "endFrame": 1036
+    },
+    {
+      "index": 94,
+      "word": "única",
+      "startSec": 34.5375,
+      "endSec": 34.9,
+      "startFrame": 1036,
+      "endFrame": 1047
+    },
+    {
+      "index": 95,
+      "word": "missão",
+      "startSec": 34.9125,
+      "endSec": 35.3125,
+      "startFrame": 1047,
+      "endFrame": 1059
+    },
+    {
+      "index": 96,
+      "word": "fazer",
+      "startSec": 35.675,
+      "endSec": 35.9625,
+      "startFrame": 1070,
+      "endFrame": 1079
+    },
+    {
+      "index": 97,
+      "word": "o",
+      "startSec": 35.975,
+      "endSec": 36.0375,
+      "startFrame": 1079,
+      "endFrame": 1081
+    },
+    {
+      "index": 98,
+      "word": "banco",
+      "startSec": 36.05,
+      "endSec": 36.3625,
+      "startFrame": 1082,
+      "endFrame": 1091
+    },
+    {
+      "index": 99,
+      "word": "receber",
+      "startSec": 36.375,
+      "endSec": 36.8375,
+      "startFrame": 1091,
+      "endFrame": 1105
+    },
+    {
+      "index": 100,
+      "word": "o",
+      "startSec": 36.85,
+      "endSec": 36.9,
+      "startFrame": 1106,
+      "endFrame": 1107
+    },
+    {
+      "index": 101,
+      "word": "máximo",
+      "startSec": 36.9125,
+      "endSec": 37.3625,
+      "startFrame": 1107,
+      "endFrame": 1121
+    },
+    {
+      "index": 102,
+      "word": "de",
+      "startSec": 37.375,
+      "endSec": 37.475,
+      "startFrame": 1121,
+      "endFrame": 1124
+    },
+    {
+      "index": 103,
+      "word": "juros",
+      "startSec": 37.4875,
+      "endSec": 37.8625,
+      "startFrame": 1125,
+      "endFrame": 1136
+    },
+    {
+      "index": 104,
+      "word": "possível",
+      "startSec": 37.875,
+      "endSec": 38.4125,
+      "startFrame": 1136,
+      "endFrame": 1152
+    },
+    {
+      "index": 105,
+      "word": "nos",
+      "startSec": 38.425,
+      "endSec": 38.5875,
+      "startFrame": 1153,
+      "endFrame": 1158
+    },
+    {
+      "index": 106,
+      "word": "primeiros",
+      "startSec": 38.6,
+      "endSec": 39.0375,
+      "startFrame": 1158,
+      "endFrame": 1171
+    },
+    {
+      "index": 107,
+      "word": "meses",
+      "startSec": 39.05,
+      "endSec": 39.5125,
+      "startFrame": 1172,
+      "endFrame": 1185
+    },
+    {
+      "index": 108,
+      "word": "enquanto",
+      "startSec": 39.8375,
+      "endSec": 40.1625,
+      "startFrame": 1195,
+      "endFrame": 1205
+    },
+    {
+      "index": 109,
+      "word": "a",
+      "startSec": 40.175,
+      "endSec": 40.2,
+      "startFrame": 1205,
+      "endFrame": 1206
+    },
+    {
+      "index": 110,
+      "word": "sua",
+      "startSec": 40.2125,
+      "endSec": 40.425,
+      "startFrame": 1206,
+      "endFrame": 1213
+    },
+    {
+      "index": 111,
+      "word": "dívida",
+      "startSec": 40.4375,
+      "endSec": 40.825,
+      "startFrame": 1213,
+      "endFrame": 1225
+    },
+    {
+      "index": 112,
+      "word": "real",
+      "startSec": 40.8375,
+      "endSec": 41.15,
+      "startFrame": 1225,
+      "endFrame": 1234
+    },
+    {
+      "index": 113,
+      "word": "quase",
+      "startSec": 41.1625,
+      "endSec": 41.5625,
+      "startFrame": 1235,
+      "endFrame": 1247
+    },
+    {
+      "index": 114,
+      "word": "não",
+      "startSec": 41.575,
+      "endSec": 41.75,
+      "startFrame": 1247,
+      "endFrame": 1252
+    },
+    {
+      "index": 115,
+      "word": "sai",
+      "startSec": 41.7625,
+      "endSec": 42.05,
+      "startFrame": 1253,
+      "endFrame": 1262
+    },
+    {
+      "index": 116,
+      "word": "do",
+      "startSec": 42.0625,
+      "endSec": 42.15,
+      "startFrame": 1262,
+      "endFrame": 1264
+    },
+    {
+      "index": 117,
+      "word": "lugar",
+      "startSec": 42.1625,
+      "endSec": 42.5,
+      "startFrame": 1265,
+      "endFrame": 1275
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.275,
+      "startFrame": 3,
+      "endFrame": 98,
+      "text": "Se você já pagou 15 ou 20 parcelas do seu carro ou da",
+      "words": [
+        {
+          "index": 0,
+          "word": "Se",
+          "startSec": 0.1,
+          "endSec": 0.3,
+          "startFrame": 3,
+          "endFrame": 9
+        },
+        {
+          "index": 1,
+          "word": "você",
+          "startSec": 0.3125,
+          "endSec": 0.575,
+          "startFrame": 9,
+          "endFrame": 17
+        },
+        {
+          "index": 2,
+          "word": "já",
+          "startSec": 0.5875,
+          "endSec": 0.7,
+          "startFrame": 18,
+          "endFrame": 21
+        },
+        {
+          "index": 3,
+          "word": "pagou",
+          "startSec": 0.7125,
+          "endSec": 1.05,
+          "startFrame": 21,
+          "endFrame": 32
+        },
+        {
+          "index": 4,
+          "word": "15 ou",
+          "startSec": 1.0625,
+          "endSec": 1.5625,
+          "startFrame": 32,
+          "endFrame": 47
+        },
+        {
+          "index": 5,
+          "word": "20 parcelas",
+          "startSec": 1.575,
+          "endSec": 2.375,
+          "startFrame": 47,
+          "endFrame": 71
+        },
+        {
+          "index": 6,
+          "word": "do",
+          "startSec": 2.3875,
+          "endSec": 2.4875,
+          "startFrame": 72,
+          "endFrame": 75
+        },
+        {
+          "index": 7,
+          "word": "seu",
+          "startSec": 2.5,
+          "endSec": 2.7,
+          "startFrame": 75,
+          "endFrame": 81
+        },
+        {
+          "index": 8,
+          "word": "carro",
+          "startSec": 2.7125,
+          "endSec": 3.0375,
+          "startFrame": 81,
+          "endFrame": 91
+        },
+        {
+          "index": 9,
+          "word": "ou",
+          "startSec": 3.05,
+          "endSec": 3.1625,
+          "startFrame": 92,
+          "endFrame": 95
+        },
+        {
+          "index": 10,
+          "word": "da",
+          "startSec": 3.175,
+          "endSec": 3.275,
+          "startFrame": 95,
+          "endFrame": 98
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.2875,
+      "endSec": 6.1375,
+      "startFrame": 99,
+      "endFrame": 184,
+      "text": "sua moto olhou pro saldo devedor e pensou",
+      "words": [
+        {
+          "index": 11,
+          "word": "sua",
+          "startSec": 3.2875,
+          "endSec": 3.55,
+          "startFrame": 99,
+          "endFrame": 106
+        },
+        {
+          "index": 12,
+          "word": "moto",
+          "startSec": 3.5625,
+          "endSec": 3.95,
+          "startFrame": 107,
+          "endFrame": 118
+        },
+        {
+          "index": 13,
+          "word": "olhou",
+          "startSec": 4.2875,
+          "endSec": 4.5625,
+          "startFrame": 129,
+          "endFrame": 137
+        },
+        {
+          "index": 14,
+          "word": "pro",
+          "startSec": 4.575,
+          "endSec": 4.7125,
+          "startFrame": 137,
+          "endFrame": 141
+        },
+        {
+          "index": 15,
+          "word": "saldo",
+          "startSec": 4.725,
+          "endSec": 5.0875,
+          "startFrame": 142,
+          "endFrame": 153
+        },
+        {
+          "index": 16,
+          "word": "devedor",
+          "startSec": 5.1,
+          "endSec": 5.55,
+          "startFrame": 153,
+          "endFrame": 166
+        },
+        {
+          "index": 17,
+          "word": "e",
+          "startSec": 5.5625,
+          "endSec": 5.6125,
+          "startFrame": 167,
+          "endFrame": 168
+        },
+        {
+          "index": 18,
+          "word": "pensou",
+          "startSec": 5.625,
+          "endSec": 6.1375,
+          "startFrame": 169,
+          "endFrame": 184
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 6.5125,
+      "endSec": 9.1375,
+      "startFrame": 195,
+      "endFrame": 274,
+      "text": "Espera aí por que eu ainda devo quase tudo o que",
+      "words": [
+        {
+          "index": 19,
+          "word": "Espera",
+          "startSec": 6.5125,
+          "endSec": 6.825,
+          "startFrame": 195,
+          "endFrame": 205
+        },
+        {
+          "index": 20,
+          "word": "aí",
+          "startSec": 6.8375,
+          "endSec": 7.0625,
+          "startFrame": 205,
+          "endFrame": 212
+        },
+        {
+          "index": 21,
+          "word": "por",
+          "startSec": 7.325,
+          "endSec": 7.5,
+          "startFrame": 220,
+          "endFrame": 225
+        },
+        {
+          "index": 22,
+          "word": "que",
+          "startSec": 7.5125,
+          "endSec": 7.6375,
+          "startFrame": 225,
+          "endFrame": 229
+        },
+        {
+          "index": 23,
+          "word": "eu",
+          "startSec": 7.65,
+          "endSec": 7.7875,
+          "startFrame": 230,
+          "endFrame": 234
+        },
+        {
+          "index": 24,
+          "word": "ainda",
+          "startSec": 7.8,
+          "endSec": 8.05,
+          "startFrame": 234,
+          "endFrame": 242
+        },
+        {
+          "index": 25,
+          "word": "devo",
+          "startSec": 8.0625,
+          "endSec": 8.3,
+          "startFrame": 242,
+          "endFrame": 249
+        },
+        {
+          "index": 26,
+          "word": "quase",
+          "startSec": 8.3125,
+          "endSec": 8.725,
+          "startFrame": 249,
+          "endFrame": 262
+        },
+        {
+          "index": 27,
+          "word": "tudo",
+          "startSec": 8.7375,
+          "endSec": 9.025,
+          "startFrame": 262,
+          "endFrame": 271
+        },
+        {
+          "index": 28,
+          "word": "o",
+          "startSec": 9.0375,
+          "endSec": 9.0625,
+          "startFrame": 271,
+          "endFrame": 272
+        },
+        {
+          "index": 29,
+          "word": "que",
+          "startSec": 9.075,
+          "endSec": 9.1375,
+          "startFrame": 272,
+          "endFrame": 274
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 9.15,
+      "endSec": 11.0125,
+      "startFrame": 274,
+      "endFrame": 330,
+      "text": "eu peguei a culpa não é sua",
+      "words": [
+        {
+          "index": 30,
+          "word": "eu",
+          "startSec": 9.15,
+          "endSec": 9.2125,
+          "startFrame": 274,
+          "endFrame": 276
+        },
+        {
+          "index": 31,
+          "word": "peguei",
+          "startSec": 9.225,
+          "endSec": 9.6,
+          "startFrame": 277,
+          "endFrame": 288
+        },
+        {
+          "index": 32,
+          "word": "a",
+          "startSec": 9.8375,
+          "endSec": 9.9375,
+          "startFrame": 295,
+          "endFrame": 298
+        },
+        {
+          "index": 33,
+          "word": "culpa",
+          "startSec": 9.95,
+          "endSec": 10.3,
+          "startFrame": 298,
+          "endFrame": 309
+        },
+        {
+          "index": 34,
+          "word": "não",
+          "startSec": 10.3125,
+          "endSec": 10.5,
+          "startFrame": 309,
+          "endFrame": 315
+        },
+        {
+          "index": 35,
+          "word": "é",
+          "startSec": 10.5125,
+          "endSec": 10.575,
+          "startFrame": 315,
+          "endFrame": 317
+        },
+        {
+          "index": 36,
+          "word": "sua",
+          "startSec": 10.5875,
+          "endSec": 11.0125,
+          "startFrame": 318,
+          "endFrame": 330
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 11.875,
+      "endSec": 15.4875,
+      "startFrame": 356,
+      "endFrame": 465,
+      "text": "É que quase todo mundo acha que financiamento funciona igual compra",
+      "words": [
+        {
+          "index": 37,
+          "word": "É",
+          "startSec": 11.875,
+          "endSec": 12.0,
+          "startFrame": 356,
+          "endFrame": 360
+        },
+        {
+          "index": 38,
+          "word": "que",
+          "startSec": 12.0125,
+          "endSec": 12.15,
+          "startFrame": 360,
+          "endFrame": 364
+        },
+        {
+          "index": 39,
+          "word": "quase",
+          "startSec": 12.1625,
+          "endSec": 12.5625,
+          "startFrame": 365,
+          "endFrame": 377
+        },
+        {
+          "index": 40,
+          "word": "todo",
+          "startSec": 12.575,
+          "endSec": 12.8625,
+          "startFrame": 377,
+          "endFrame": 386
+        },
+        {
+          "index": 41,
+          "word": "mundo",
+          "startSec": 12.875,
+          "endSec": 13.1625,
+          "startFrame": 386,
+          "endFrame": 395
+        },
+        {
+          "index": 42,
+          "word": "acha",
+          "startSec": 13.175,
+          "endSec": 13.45,
+          "startFrame": 395,
+          "endFrame": 404
+        },
+        {
+          "index": 43,
+          "word": "que",
+          "startSec": 13.4625,
+          "endSec": 13.575,
+          "startFrame": 404,
+          "endFrame": 407
+        },
+        {
+          "index": 44,
+          "word": "financiamento",
+          "startSec": 13.5875,
+          "endSec": 14.375,
+          "startFrame": 408,
+          "endFrame": 431
+        },
+        {
+          "index": 45,
+          "word": "funciona",
+          "startSec": 14.3875,
+          "endSec": 14.8375,
+          "startFrame": 432,
+          "endFrame": 445
+        },
+        {
+          "index": 46,
+          "word": "igual",
+          "startSec": 14.85,
+          "endSec": 15.1375,
+          "startFrame": 446,
+          "endFrame": 454
+        },
+        {
+          "index": 47,
+          "word": "compra",
+          "startSec": 15.15,
+          "endSec": 15.4875,
+          "startFrame": 454,
+          "endFrame": 465
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 15.5,
+      "endSec": 20.45,
+      "startFrame": 465,
+      "endFrame": 614,
+      "text": "parcelada pega 40 mil divide em 60 pedaços iguais e coloca um jurinho",
+      "words": [
+        {
+          "index": 48,
+          "word": "parcelada",
+          "startSec": 15.5,
+          "endSec": 16.15,
+          "startFrame": 465,
+          "endFrame": 484
+        },
+        {
+          "index": 49,
+          "word": "pega",
+          "startSec": 16.4,
+          "endSec": 16.675,
+          "startFrame": 492,
+          "endFrame": 500
+        },
+        {
+          "index": 50,
+          "word": "40 mil",
+          "startSec": 16.6875,
+          "endSec": 17.4375,
+          "startFrame": 501,
+          "endFrame": 523
+        },
+        {
+          "index": 51,
+          "word": "divide",
+          "startSec": 17.7375,
+          "endSec": 18.1375,
+          "startFrame": 532,
+          "endFrame": 544
+        },
+        {
+          "index": 52,
+          "word": "em",
+          "startSec": 18.15,
+          "endSec": 18.2,
+          "startFrame": 544,
+          "endFrame": 546
+        },
+        {
+          "index": 53,
+          "word": "60 pedaços",
+          "startSec": 18.2125,
+          "endSec": 19.05,
+          "startFrame": 546,
+          "endFrame": 572
+        },
+        {
+          "index": 54,
+          "word": "iguais",
+          "startSec": 19.0625,
+          "endSec": 19.425,
+          "startFrame": 572,
+          "endFrame": 583
+        },
+        {
+          "index": 55,
+          "word": "e",
+          "startSec": 19.4375,
+          "endSec": 19.55,
+          "startFrame": 583,
+          "endFrame": 586
+        },
+        {
+          "index": 56,
+          "word": "coloca",
+          "startSec": 19.5625,
+          "endSec": 19.9875,
+          "startFrame": 587,
+          "endFrame": 600
+        },
+        {
+          "index": 57,
+          "word": "um",
+          "startSec": 20.0,
+          "endSec": 20.0875,
+          "startFrame": 600,
+          "endFrame": 603
+        },
+        {
+          "index": 58,
+          "word": "jurinho",
+          "startSec": 20.1,
+          "endSec": 20.45,
+          "startFrame": 603,
+          "endFrame": 614
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 20.4625,
+      "endSec": 20.9625,
+      "startFrame": 614,
+      "endFrame": 629,
+      "text": "em cima",
+      "words": [
+        {
+          "index": 59,
+          "word": "em",
+          "startSec": 20.4625,
+          "endSec": 20.55,
+          "startFrame": 614,
+          "endFrame": 616
+        },
+        {
+          "index": 60,
+          "word": "cima",
+          "startSec": 20.5625,
+          "endSec": 20.9625,
+          "startFrame": 617,
+          "endFrame": 629
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 21.825,
+      "endSec": 24.925,
+      "startFrame": 655,
+      "endFrame": 748,
+      "text": "Só que o sistema bancário brasileiro não funciona assim",
+      "words": [
+        {
+          "index": 61,
+          "word": "Só",
+          "startSec": 21.825,
+          "endSec": 22.1625,
+          "startFrame": 655,
+          "endFrame": 665
+        },
+        {
+          "index": 62,
+          "word": "que",
+          "startSec": 22.175,
+          "endSec": 22.2625,
+          "startFrame": 665,
+          "endFrame": 668
+        },
+        {
+          "index": 63,
+          "word": "o",
+          "startSec": 22.275,
+          "endSec": 22.3,
+          "startFrame": 668,
+          "endFrame": 669
+        },
+        {
+          "index": 64,
+          "word": "sistema",
+          "startSec": 22.3125,
+          "endSec": 22.75,
+          "startFrame": 669,
+          "endFrame": 682
+        },
+        {
+          "index": 65,
+          "word": "bancário",
+          "startSec": 22.7625,
+          "endSec": 23.2,
+          "startFrame": 683,
+          "endFrame": 696
+        },
+        {
+          "index": 66,
+          "word": "brasileiro",
+          "startSec": 23.2125,
+          "endSec": 23.775,
+          "startFrame": 696,
+          "endFrame": 713
+        },
+        {
+          "index": 67,
+          "word": "não",
+          "startSec": 23.7875,
+          "endSec": 23.9625,
+          "startFrame": 714,
+          "endFrame": 719
+        },
+        {
+          "index": 68,
+          "word": "funciona",
+          "startSec": 23.975,
+          "endSec": 24.5375,
+          "startFrame": 719,
+          "endFrame": 736
+        },
+        {
+          "index": 69,
+          "word": "assim",
+          "startSec": 24.55,
+          "endSec": 24.925,
+          "startFrame": 736,
+          "endFrame": 748
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 25.7875,
+      "endSec": 29.7125,
+      "startFrame": 774,
+      "endFrame": 891,
+      "text": "Quase todo financiamento de veículo aqui usa uma fórmula chamada Tabela",
+      "words": [
+        {
+          "index": 70,
+          "word": "Quase",
+          "startSec": 25.7875,
+          "endSec": 26.1875,
+          "startFrame": 774,
+          "endFrame": 786
+        },
+        {
+          "index": 71,
+          "word": "todo",
+          "startSec": 26.2,
+          "endSec": 26.475,
+          "startFrame": 786,
+          "endFrame": 794
+        },
+        {
+          "index": 72,
+          "word": "financiamento",
+          "startSec": 26.4875,
+          "endSec": 27.2125,
+          "startFrame": 795,
+          "endFrame": 816
+        },
+        {
+          "index": 73,
+          "word": "de",
+          "startSec": 27.225,
+          "endSec": 27.3125,
+          "startFrame": 817,
+          "endFrame": 819
+        },
+        {
+          "index": 74,
+          "word": "veículo",
+          "startSec": 27.325,
+          "endSec": 27.775,
+          "startFrame": 820,
+          "endFrame": 833
+        },
+        {
+          "index": 75,
+          "word": "aqui",
+          "startSec": 27.7875,
+          "endSec": 28.0375,
+          "startFrame": 834,
+          "endFrame": 841
+        },
+        {
+          "index": 76,
+          "word": "usa",
+          "startSec": 28.05,
+          "endSec": 28.275,
+          "startFrame": 842,
+          "endFrame": 848
+        },
+        {
+          "index": 77,
+          "word": "uma",
+          "startSec": 28.2875,
+          "endSec": 28.425,
+          "startFrame": 849,
+          "endFrame": 853
+        },
+        {
+          "index": 78,
+          "word": "fórmula",
+          "startSec": 28.4375,
+          "endSec": 28.8625,
+          "startFrame": 853,
+          "endFrame": 866
+        },
+        {
+          "index": 79,
+          "word": "chamada",
+          "startSec": 28.875,
+          "endSec": 29.3125,
+          "startFrame": 866,
+          "endFrame": 879
+        },
+        {
+          "index": 80,
+          "word": "Tabela",
+          "startSec": 29.325,
+          "endSec": 29.7125,
+          "startFrame": 880,
+          "endFrame": 891
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 29.725,
+      "endSec": 30.225,
+      "startFrame": 892,
+      "endFrame": 907,
+      "text": "Price",
+      "words": [
+        {
+          "index": 81,
+          "word": "Price",
+          "startSec": 29.725,
+          "endSec": 30.225,
+          "startFrame": 892,
+          "endFrame": 907
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 31.0875,
+      "endSec": 34.3875,
+      "startFrame": 933,
+      "endFrame": 1032,
+      "text": "E a Tabela Price foi desenhada com uma precisão cirúrgica para",
+      "words": [
+        {
+          "index": 82,
+          "word": "E",
+          "startSec": 31.0875,
+          "endSec": 31.2125,
+          "startFrame": 933,
+          "endFrame": 936
+        },
+        {
+          "index": 83,
+          "word": "a",
+          "startSec": 31.225,
+          "endSec": 31.3125,
+          "startFrame": 937,
+          "endFrame": 939
+        },
+        {
+          "index": 84,
+          "word": "Tabela",
+          "startSec": 31.325,
+          "endSec": 31.725,
+          "startFrame": 940,
+          "endFrame": 952
+        },
+        {
+          "index": 85,
+          "word": "Price",
+          "startSec": 31.7375,
+          "endSec": 32.1625,
+          "startFrame": 952,
+          "endFrame": 965
+        },
+        {
+          "index": 86,
+          "word": "foi",
+          "startSec": 32.175,
+          "endSec": 32.3,
+          "startFrame": 965,
+          "endFrame": 969
+        },
+        {
+          "index": 87,
+          "word": "desenhada",
+          "startSec": 32.3125,
+          "endSec": 32.8875,
+          "startFrame": 969,
+          "endFrame": 987
+        },
+        {
+          "index": 88,
+          "word": "com",
+          "startSec": 32.9,
+          "endSec": 33.025,
+          "startFrame": 987,
+          "endFrame": 991
+        },
+        {
+          "index": 89,
+          "word": "uma",
+          "startSec": 33.0375,
+          "endSec": 33.1625,
+          "startFrame": 991,
+          "endFrame": 995
+        },
+        {
+          "index": 90,
+          "word": "precisão",
+          "startSec": 33.175,
+          "endSec": 33.6125,
+          "startFrame": 995,
+          "endFrame": 1008
+        },
+        {
+          "index": 91,
+          "word": "cirúrgica",
+          "startSec": 33.625,
+          "endSec": 34.2,
+          "startFrame": 1009,
+          "endFrame": 1026
+        },
+        {
+          "index": 92,
+          "word": "para",
+          "startSec": 34.2125,
+          "endSec": 34.3875,
+          "startFrame": 1026,
+          "endFrame": 1032
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 34.4,
+      "endSec": 35.3125,
+      "startFrame": 1032,
+      "endFrame": 1059,
+      "text": "uma única missão",
+      "words": [
+        {
+          "index": 93,
+          "word": "uma",
+          "startSec": 34.4,
+          "endSec": 34.525,
+          "startFrame": 1032,
+          "endFrame": 1036
+        },
+        {
+          "index": 94,
+          "word": "única",
+          "startSec": 34.5375,
+          "endSec": 34.9,
+          "startFrame": 1036,
+          "endFrame": 1047
+        },
+        {
+          "index": 95,
+          "word": "missão",
+          "startSec": 34.9125,
+          "endSec": 35.3125,
+          "startFrame": 1047,
+          "endFrame": 1059
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 35.675,
+      "endSec": 39.0375,
+      "startFrame": 1070,
+      "endFrame": 1171,
+      "text": "fazer o banco receber o máximo de juros possível nos primeiros",
+      "words": [
+        {
+          "index": 96,
+          "word": "fazer",
+          "startSec": 35.675,
+          "endSec": 35.9625,
+          "startFrame": 1070,
+          "endFrame": 1079
+        },
+        {
+          "index": 97,
+          "word": "o",
+          "startSec": 35.975,
+          "endSec": 36.0375,
+          "startFrame": 1079,
+          "endFrame": 1081
+        },
+        {
+          "index": 98,
+          "word": "banco",
+          "startSec": 36.05,
+          "endSec": 36.3625,
+          "startFrame": 1082,
+          "endFrame": 1091
+        },
+        {
+          "index": 99,
+          "word": "receber",
+          "startSec": 36.375,
+          "endSec": 36.8375,
+          "startFrame": 1091,
+          "endFrame": 1105
+        },
+        {
+          "index": 100,
+          "word": "o",
+          "startSec": 36.85,
+          "endSec": 36.9,
+          "startFrame": 1106,
+          "endFrame": 1107
+        },
+        {
+          "index": 101,
+          "word": "máximo",
+          "startSec": 36.9125,
+          "endSec": 37.3625,
+          "startFrame": 1107,
+          "endFrame": 1121
+        },
+        {
+          "index": 102,
+          "word": "de",
+          "startSec": 37.375,
+          "endSec": 37.475,
+          "startFrame": 1121,
+          "endFrame": 1124
+        },
+        {
+          "index": 103,
+          "word": "juros",
+          "startSec": 37.4875,
+          "endSec": 37.8625,
+          "startFrame": 1125,
+          "endFrame": 1136
+        },
+        {
+          "index": 104,
+          "word": "possível",
+          "startSec": 37.875,
+          "endSec": 38.4125,
+          "startFrame": 1136,
+          "endFrame": 1152
+        },
+        {
+          "index": 105,
+          "word": "nos",
+          "startSec": 38.425,
+          "endSec": 38.5875,
+          "startFrame": 1153,
+          "endFrame": 1158
+        },
+        {
+          "index": 106,
+          "word": "primeiros",
+          "startSec": 38.6,
+          "endSec": 39.0375,
+          "startFrame": 1158,
+          "endFrame": 1171
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 39.05,
+      "endSec": 42.5,
+      "startFrame": 1172,
+      "endFrame": 1275,
+      "text": "meses enquanto a sua dívida real quase não sai do lugar",
+      "words": [
+        {
+          "index": 107,
+          "word": "meses",
+          "startSec": 39.05,
+          "endSec": 39.5125,
+          "startFrame": 1172,
+          "endFrame": 1185
+        },
+        {
+          "index": 108,
+          "word": "enquanto",
+          "startSec": 39.8375,
+          "endSec": 40.1625,
+          "startFrame": 1195,
+          "endFrame": 1205
+        },
+        {
+          "index": 109,
+          "word": "a",
+          "startSec": 40.175,
+          "endSec": 40.2,
+          "startFrame": 1205,
+          "endFrame": 1206
+        },
+        {
+          "index": 110,
+          "word": "sua",
+          "startSec": 40.2125,
+          "endSec": 40.425,
+          "startFrame": 1206,
+          "endFrame": 1213
+        },
+        {
+          "index": 111,
+          "word": "dívida",
+          "startSec": 40.4375,
+          "endSec": 40.825,
+          "startFrame": 1213,
+          "endFrame": 1225
+        },
+        {
+          "index": 112,
+          "word": "real",
+          "startSec": 40.8375,
+          "endSec": 41.15,
+          "startFrame": 1225,
+          "endFrame": 1234
+        },
+        {
+          "index": 113,
+          "word": "quase",
+          "startSec": 41.1625,
+          "endSec": 41.5625,
+          "startFrame": 1235,
+          "endFrame": 1247
+        },
+        {
+          "index": 114,
+          "word": "não",
+          "startSec": 41.575,
+          "endSec": 41.75,
+          "startFrame": 1247,
+          "endFrame": 1252
+        },
+        {
+          "index": 115,
+          "word": "sai",
+          "startSec": 41.7625,
+          "endSec": 42.05,
+          "startFrame": 1253,
+          "endFrame": 1262
+        },
+        {
+          "index": 116,
+          "word": "do",
+          "startSec": 42.0625,
+          "endSec": 42.15,
+          "startFrame": 1262,
+          "endFrame": 1264
+        },
+        {
+          "index": 117,
+          "word": "lugar",
+          "startSec": 42.1625,
+          "endSec": 42.5,
+          "startFrame": 1265,
+          "endFrame": 1275
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}

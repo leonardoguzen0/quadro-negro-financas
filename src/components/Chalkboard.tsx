@@ -1,21 +1,15 @@
 import React from 'react';
-import { AbsoluteFill, Img, staticFile } from 'remotion';
+import { AbsoluteFill } from 'remotion';
+import {
+  CHALKBOARD_BACKGROUNDS,
+  ChalkBackground,
+  ChalkBackgroundSource,
+  ChalkboardBackgroundKey,
+} from './ChalkBackground';
 import { CHALK_COLORS } from './chalkTheme';
 
-export const CHALKBOARD_BACKGROUNDS = {
-  classica: '01_lousa_preta_classica.jpg',
-  verde_escolar: '02_lousa_verde_escolar.jpg',
-  ardosia_carvao: '03_ardosia_carvao_texturizada.jpg',
-  grade_quadriculada: '04_lousa_grade_quadriculada.jpg',
-  moldura_madeira: '05_lousa_moldura_madeira.jpg',
-  bordas_financas: '06_lousa_bordas_financas.jpg',
-  azul_marinho: '07_lousa_azul_marinho.jpg',
-  alerta_vermelho: '08_lousa_alerta_vermelho_sutil.jpg',
-  positivo_verde: '09_lousa_positivo_verde_sutil.jpg',
-  grade_pontilhada: '10_lousa_grade_pontilhada.jpg',
-} as const;
-
-export type ChalkboardBackgroundKey = keyof typeof CHALKBOARD_BACKGROUNDS;
+export { CHALKBOARD_BACKGROUNDS };
+export type { ChalkboardBackgroundKey };
 
 /**
  * Escolhe automaticamente o background mais adequado ao contexto/tema da cena.
@@ -89,7 +83,13 @@ export interface ChalkboardProps {
    * Use 'auto' (padrão) para escolher automaticamente com base em `context`
    * (ou 'classica' quando `context` não for informado).
    */
-  background?: ChalkboardBackgroundKey | 'auto';
+  background?: ChalkBackgroundSource | 'auto';
+  /** Background secundário opcional para transição/corte no meio da cena */
+  switchToBackground?: ChalkBackgroundSource;
+  /** Frame em que ocorre a transição para `switchToBackground` */
+  switchBackgroundAt?: number;
+  /** Duração do crossfade entre backgrounds em frames (0 = corte direto, padrão 10) */
+  backgroundTransitionFrames?: number;
   /** Texto/título da cena usado na seleção automática de background */
   context?: string;
   /** Exibe moldura discreta nas bordas (desativada automaticamente em backgrounds que já têm moldura) */
@@ -112,6 +112,9 @@ export interface ChalkboardProps {
 export const Chalkboard: React.FC<ChalkboardProps> = ({
   children,
   background = 'auto',
+  switchToBackground,
+  switchBackgroundAt,
+  backgroundTransitionFrames = 10,
   context,
   showFrame = true,
   showChalkDust = false,
@@ -119,11 +122,13 @@ export const Chalkboard: React.FC<ChalkboardProps> = ({
   padding = '64px 88px',
   style,
 }) => {
-  const resolvedKey: ChalkboardBackgroundKey =
+  const resolvedSource: ChalkBackgroundSource =
     background === 'auto' ? resolveChalkboardBackground(context) : background;
-  const bgFile = CHALKBOARD_BACKGROUNDS[resolvedKey];
   const hasBuiltInFrame =
-    resolvedKey === 'moldura_madeira' || resolvedKey === 'bordas_financas';
+    resolvedSource === 'moldura_madeira' ||
+    resolvedSource === 'bordas_financas' ||
+    resolvedSource === '05_lousa_moldura_madeira.jpg' ||
+    resolvedSource === '06_lousa_bordas_financas.jpg';
 
   return (
     <AbsoluteFill
@@ -133,31 +138,14 @@ export const Chalkboard: React.FC<ChalkboardProps> = ({
         color: CHALK_COLORS.white,
       }}
     >
-      {/* Background real Full HD da lousa */}
-      <Img
-        src={staticFile(`backgrounds/${bgFile}`)}
-        style={{
-          position: 'absolute',
-          inset: 0,
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          zIndex: 0,
-        }}
+      {/* Background real Full HD da lousa com suporte a transição limpa */}
+      <ChalkBackground
+        background={resolvedSource}
+        switchTo={switchToBackground}
+        switchAt={switchBackgroundAt}
+        transitionFrames={backgroundTransitionFrames}
+        overlayOpacity={overlayOpacity}
       />
-
-      {/* Overlay sutil para garantir alto contraste do giz em todos os backgrounds */}
-      {overlayOpacity > 0 && (
-        <div
-          style={{
-            position: 'absolute',
-            inset: 0,
-            background: `radial-gradient(ellipse at 50% 45%, rgba(16, 22, 20, ${overlayOpacity * 0.6}) 0%, rgba(10, 14, 13, ${overlayOpacity * 1.4}) 100%)`,
-            pointerEvents: 'none',
-            zIndex: 1,
-          }}
-        />
-      )}
 
       {/* Filtros SVG globais de textura de giz */}
       <svg

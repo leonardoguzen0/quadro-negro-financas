@@ -1,0 +1,2250 @@
+{
+  "clipId": "video03-quitar-financiamento-Clipe13",
+  "slug": "clipe13",
+  "audioFile": "audio/video03-quitar-financiamento/clipe13.mp3",
+  "voice": "pt-BR-AntonioNeural",
+  "fps": 30,
+  "audioDurationSeconds": 63.168,
+  "durationSeconds": 63.668,
+  "durationInFrames": 1910,
+  "text": "Agora olha o tamanho real da pancada na nossa simulação daquele carro de 40 mil financiados em 5 anos, onde você pagaria 29 mil reais só de juros. No Cenário 1, o Modo Sobrevivência, você só consegue separar 300 reais extras por mês. Parece pouco? Mesmo assim, você corta o financiamento de 60 para 41 meses — tira quase um ano e sete meses das costas — e economiza 10.305 reais em juros. No Cenário 2, o Modo Acelerado, juntando 1.000 reais extras por mês, aqueles 5 anos viram apenas 2 anos cravados, e você arranca 18.517 reais da mão do banco. E no Cenário 3, o Modo Tubarão — juntando renda extra, desapego, 13º e férias pra jogar 2.000 reais por mês — você quita um financiamento de 5 anos em apenas 15 meses. Um ano e três meses, zero dívida e 22.434 reais economizados no seu bolso.",
+  "words": [
+    {
+      "index": 0,
+      "word": "Agora",
+      "startSec": 0.1,
+      "endSec": 0.575,
+      "startFrame": 3,
+      "endFrame": 17
+    },
+    {
+      "index": 1,
+      "word": "olha",
+      "startSec": 0.5875,
+      "endSec": 0.825,
+      "startFrame": 18,
+      "endFrame": 25
+    },
+    {
+      "index": 2,
+      "word": "o",
+      "startSec": 0.8375,
+      "endSec": 0.875,
+      "startFrame": 25,
+      "endFrame": 26
+    },
+    {
+      "index": 3,
+      "word": "tamanho",
+      "startSec": 0.8875,
+      "endSec": 1.2625,
+      "startFrame": 27,
+      "endFrame": 38
+    },
+    {
+      "index": 4,
+      "word": "real",
+      "startSec": 1.275,
+      "endSec": 1.5625,
+      "startFrame": 38,
+      "endFrame": 47
+    },
+    {
+      "index": 5,
+      "word": "da",
+      "startSec": 1.575,
+      "endSec": 1.675,
+      "startFrame": 47,
+      "endFrame": 50
+    },
+    {
+      "index": 6,
+      "word": "pancada",
+      "startSec": 1.6875,
+      "endSec": 2.1875,
+      "startFrame": 51,
+      "endFrame": 66
+    },
+    {
+      "index": 7,
+      "word": "na",
+      "startSec": 2.2,
+      "endSec": 2.2875,
+      "startFrame": 66,
+      "endFrame": 69
+    },
+    {
+      "index": 8,
+      "word": "nossa",
+      "startSec": 2.3,
+      "endSec": 2.5875,
+      "startFrame": 69,
+      "endFrame": 78
+    },
+    {
+      "index": 9,
+      "word": "simulação",
+      "startSec": 2.6,
+      "endSec": 3.1625,
+      "startFrame": 78,
+      "endFrame": 95
+    },
+    {
+      "index": 10,
+      "word": "daquele",
+      "startSec": 3.175,
+      "endSec": 3.5375,
+      "startFrame": 95,
+      "endFrame": 106
+    },
+    {
+      "index": 11,
+      "word": "carro",
+      "startSec": 3.55,
+      "endSec": 3.875,
+      "startFrame": 106,
+      "endFrame": 116
+    },
+    {
+      "index": 12,
+      "word": "de",
+      "startSec": 3.8875,
+      "endSec": 3.975,
+      "startFrame": 117,
+      "endFrame": 119
+    },
+    {
+      "index": 13,
+      "word": "40 mil",
+      "startSec": 3.9875,
+      "endSec": 4.6,
+      "startFrame": 120,
+      "endFrame": 138
+    },
+    {
+      "index": 14,
+      "word": "financiados",
+      "startSec": 4.6125,
+      "endSec": 5.3125,
+      "startFrame": 138,
+      "endFrame": 159
+    },
+    {
+      "index": 15,
+      "word": "em",
+      "startSec": 5.325,
+      "endSec": 5.5,
+      "startFrame": 160,
+      "endFrame": 165
+    },
+    {
+      "index": 16,
+      "word": "5 anos",
+      "startSec": 5.5125,
+      "endSec": 6.225,
+      "startFrame": 165,
+      "endFrame": 187
+    },
+    {
+      "index": 17,
+      "word": "onde",
+      "startSec": 6.5125,
+      "endSec": 6.7375,
+      "startFrame": 195,
+      "endFrame": 202
+    },
+    {
+      "index": 18,
+      "word": "você",
+      "startSec": 6.75,
+      "endSec": 6.9875,
+      "startFrame": 202,
+      "endFrame": 210
+    },
+    {
+      "index": 19,
+      "word": "pagaria",
+      "startSec": 7.0,
+      "endSec": 7.4875,
+      "startFrame": 210,
+      "endFrame": 225
+    },
+    {
+      "index": 20,
+      "word": "29 mil",
+      "startSec": 7.5,
+      "endSec": 8.2125,
+      "startFrame": 225,
+      "endFrame": 246
+    },
+    {
+      "index": 21,
+      "word": "reais",
+      "startSec": 8.225,
+      "endSec": 8.6,
+      "startFrame": 247,
+      "endFrame": 258
+    },
+    {
+      "index": 22,
+      "word": "só",
+      "startSec": 8.6125,
+      "endSec": 8.7875,
+      "startFrame": 258,
+      "endFrame": 264
+    },
+    {
+      "index": 23,
+      "word": "de",
+      "startSec": 8.8,
+      "endSec": 8.9,
+      "startFrame": 264,
+      "endFrame": 267
+    },
+    {
+      "index": 24,
+      "word": "juros",
+      "startSec": 8.9125,
+      "endSec": 9.4125,
+      "startFrame": 267,
+      "endFrame": 282
+    },
+    {
+      "index": 25,
+      "word": "No",
+      "startSec": 10.275,
+      "endSec": 10.4375,
+      "startFrame": 308,
+      "endFrame": 313
+    },
+    {
+      "index": 26,
+      "word": "Cenário",
+      "startSec": 10.45,
+      "endSec": 10.8875,
+      "startFrame": 314,
+      "endFrame": 327
+    },
+    {
+      "index": 27,
+      "word": "1",
+      "startSec": 10.9,
+      "endSec": 11.0875,
+      "startFrame": 327,
+      "endFrame": 333
+    },
+    {
+      "index": 28,
+      "word": "o",
+      "startSec": 11.4,
+      "endSec": 11.4375,
+      "startFrame": 342,
+      "endFrame": 343
+    },
+    {
+      "index": 29,
+      "word": "Modo",
+      "startSec": 11.45,
+      "endSec": 11.775,
+      "startFrame": 344,
+      "endFrame": 353
+    },
+    {
+      "index": 30,
+      "word": "Sobrevivência",
+      "startSec": 11.7875,
+      "endSec": 12.6125,
+      "startFrame": 354,
+      "endFrame": 378
+    },
+    {
+      "index": 31,
+      "word": "você",
+      "startSec": 12.9,
+      "endSec": 13.15,
+      "startFrame": 387,
+      "endFrame": 394
+    },
+    {
+      "index": 32,
+      "word": "só",
+      "startSec": 13.1625,
+      "endSec": 13.3375,
+      "startFrame": 395,
+      "endFrame": 400
+    },
+    {
+      "index": 33,
+      "word": "consegue",
+      "startSec": 13.35,
+      "endSec": 13.8,
+      "startFrame": 400,
+      "endFrame": 414
+    },
+    {
+      "index": 34,
+      "word": "separar",
+      "startSec": 13.8125,
+      "endSec": 14.2875,
+      "startFrame": 414,
+      "endFrame": 429
+    },
+    {
+      "index": 35,
+      "word": "300 reais",
+      "startSec": 14.3,
+      "endSec": 15.225,
+      "startFrame": 429,
+      "endFrame": 457
+    },
+    {
+      "index": 36,
+      "word": "extras",
+      "startSec": 15.2375,
+      "endSec": 15.7,
+      "startFrame": 457,
+      "endFrame": 471
+    },
+    {
+      "index": 37,
+      "word": "por",
+      "startSec": 15.7125,
+      "endSec": 15.8875,
+      "startFrame": 471,
+      "endFrame": 477
+    },
+    {
+      "index": 38,
+      "word": "mês",
+      "startSec": 15.9,
+      "endSec": 16.3,
+      "startFrame": 477,
+      "endFrame": 489
+    },
+    {
+      "index": 39,
+      "word": "Parece",
+      "startSec": 17.1625,
+      "endSec": 17.6375,
+      "startFrame": 515,
+      "endFrame": 529
+    },
+    {
+      "index": 40,
+      "word": "pouco",
+      "startSec": 17.65,
+      "endSec": 18.0625,
+      "startFrame": 530,
+      "endFrame": 542
+    },
+    {
+      "index": 41,
+      "word": "Mesmo",
+      "startSec": 18.925,
+      "endSec": 19.2875,
+      "startFrame": 568,
+      "endFrame": 579
+    },
+    {
+      "index": 42,
+      "word": "assim",
+      "startSec": 19.3,
+      "endSec": 19.6375,
+      "startFrame": 579,
+      "endFrame": 589
+    },
+    {
+      "index": 43,
+      "word": "você",
+      "startSec": 19.9875,
+      "endSec": 20.2625,
+      "startFrame": 600,
+      "endFrame": 608
+    },
+    {
+      "index": 44,
+      "word": "corta",
+      "startSec": 20.275,
+      "endSec": 20.6125,
+      "startFrame": 608,
+      "endFrame": 618
+    },
+    {
+      "index": 45,
+      "word": "o",
+      "startSec": 20.625,
+      "endSec": 20.65,
+      "startFrame": 619,
+      "endFrame": 620
+    },
+    {
+      "index": 46,
+      "word": "financiamento",
+      "startSec": 20.6625,
+      "endSec": 21.4375,
+      "startFrame": 620,
+      "endFrame": 643
+    },
+    {
+      "index": 47,
+      "word": "de",
+      "startSec": 21.45,
+      "endSec": 21.5375,
+      "startFrame": 644,
+      "endFrame": 646
+    },
+    {
+      "index": 48,
+      "word": "60 para",
+      "startSec": 21.55,
+      "endSec": 22.2125,
+      "startFrame": 646,
+      "endFrame": 666
+    },
+    {
+      "index": 49,
+      "word": "41 meses",
+      "startSec": 22.225,
+      "endSec": 23.2,
+      "startFrame": 667,
+      "endFrame": 696
+    },
+    {
+      "index": 50,
+      "word": "tira",
+      "startSec": 23.4625,
+      "endSec": 23.7,
+      "startFrame": 704,
+      "endFrame": 711
+    },
+    {
+      "index": 51,
+      "word": "quase",
+      "startSec": 23.7125,
+      "endSec": 24.1,
+      "startFrame": 711,
+      "endFrame": 723
+    },
+    {
+      "index": 52,
+      "word": "um",
+      "startSec": 24.1125,
+      "endSec": 24.3,
+      "startFrame": 723,
+      "endFrame": 729
+    },
+    {
+      "index": 53,
+      "word": "ano",
+      "startSec": 24.3125,
+      "endSec": 24.525,
+      "startFrame": 729,
+      "endFrame": 736
+    },
+    {
+      "index": 54,
+      "word": "e",
+      "startSec": 24.5375,
+      "endSec": 24.575,
+      "startFrame": 736,
+      "endFrame": 737
+    },
+    {
+      "index": 55,
+      "word": "sete",
+      "startSec": 24.5875,
+      "endSec": 24.925,
+      "startFrame": 738,
+      "endFrame": 748
+    },
+    {
+      "index": 56,
+      "word": "meses",
+      "startSec": 24.9375,
+      "endSec": 25.2625,
+      "startFrame": 748,
+      "endFrame": 758
+    },
+    {
+      "index": 57,
+      "word": "das",
+      "startSec": 25.275,
+      "endSec": 25.475,
+      "startFrame": 758,
+      "endFrame": 764
+    },
+    {
+      "index": 58,
+      "word": "costas",
+      "startSec": 25.4875,
+      "endSec": 25.9625,
+      "startFrame": 765,
+      "endFrame": 779
+    },
+    {
+      "index": 59,
+      "word": "e",
+      "startSec": 26.225,
+      "endSec": 26.2625,
+      "startFrame": 787,
+      "endFrame": 788
+    },
+    {
+      "index": 60,
+      "word": "economiza",
+      "startSec": 26.275,
+      "endSec": 26.9,
+      "startFrame": 788,
+      "endFrame": 807
+    },
+    {
+      "index": 61,
+      "word": "10.305 reais",
+      "startSec": 26.9125,
+      "endSec": 28.6875,
+      "startFrame": 807,
+      "endFrame": 861
+    },
+    {
+      "index": 62,
+      "word": "em",
+      "startSec": 28.7,
+      "endSec": 28.875,
+      "startFrame": 861,
+      "endFrame": 866
+    },
+    {
+      "index": 63,
+      "word": "juros",
+      "startSec": 28.8875,
+      "endSec": 29.3625,
+      "startFrame": 867,
+      "endFrame": 881
+    },
+    {
+      "index": 64,
+      "word": "No",
+      "startSec": 30.225,
+      "endSec": 30.3875,
+      "startFrame": 907,
+      "endFrame": 912
+    },
+    {
+      "index": 65,
+      "word": "Cenário",
+      "startSec": 30.4,
+      "endSec": 30.8375,
+      "startFrame": 912,
+      "endFrame": 925
+    },
+    {
+      "index": 66,
+      "word": "2",
+      "startSec": 30.85,
+      "endSec": 31.175,
+      "startFrame": 926,
+      "endFrame": 935
+    },
+    {
+      "index": 67,
+      "word": "o",
+      "startSec": 31.4625,
+      "endSec": 31.525,
+      "startFrame": 944,
+      "endFrame": 946
+    },
+    {
+      "index": 68,
+      "word": "Modo",
+      "startSec": 31.5375,
+      "endSec": 31.8125,
+      "startFrame": 946,
+      "endFrame": 954
+    },
+    {
+      "index": 69,
+      "word": "Acelerado",
+      "startSec": 31.825,
+      "endSec": 32.4,
+      "startFrame": 955,
+      "endFrame": 972
+    },
+    {
+      "index": 70,
+      "word": "juntando",
+      "startSec": 32.7,
+      "endSec": 33.25,
+      "startFrame": 981,
+      "endFrame": 998
+    },
+    {
+      "index": 71,
+      "word": "1.000 reais",
+      "startSec": 33.2625,
+      "endSec": 33.7375,
+      "startFrame": 998,
+      "endFrame": 1012
+    },
+    {
+      "index": 72,
+      "word": "extras",
+      "startSec": 33.75,
+      "endSec": 34.15,
+      "startFrame": 1012,
+      "endFrame": 1024
+    },
+    {
+      "index": 73,
+      "word": "por",
+      "startSec": 34.1625,
+      "endSec": 34.3375,
+      "startFrame": 1025,
+      "endFrame": 1030
+    },
+    {
+      "index": 74,
+      "word": "mês",
+      "startSec": 34.35,
+      "endSec": 34.725,
+      "startFrame": 1030,
+      "endFrame": 1042
+    },
+    {
+      "index": 75,
+      "word": "aqueles",
+      "startSec": 34.9875,
+      "endSec": 35.325,
+      "startFrame": 1050,
+      "endFrame": 1060
+    },
+    {
+      "index": 76,
+      "word": "5 anos",
+      "startSec": 35.3375,
+      "endSec": 35.9625,
+      "startFrame": 1060,
+      "endFrame": 1079
+    },
+    {
+      "index": 77,
+      "word": "viram",
+      "startSec": 35.975,
+      "endSec": 36.25,
+      "startFrame": 1079,
+      "endFrame": 1088
+    },
+    {
+      "index": 78,
+      "word": "apenas",
+      "startSec": 36.2625,
+      "endSec": 36.6375,
+      "startFrame": 1088,
+      "endFrame": 1099
+    },
+    {
+      "index": 79,
+      "word": "2 anos",
+      "startSec": 36.65,
+      "endSec": 37.175,
+      "startFrame": 1100,
+      "endFrame": 1115
+    },
+    {
+      "index": 80,
+      "word": "cravados",
+      "startSec": 37.1875,
+      "endSec": 37.8125,
+      "startFrame": 1116,
+      "endFrame": 1134
+    },
+    {
+      "index": 81,
+      "word": "e",
+      "startSec": 38.15,
+      "endSec": 38.2125,
+      "startFrame": 1144,
+      "endFrame": 1146
+    },
+    {
+      "index": 82,
+      "word": "você",
+      "startSec": 38.225,
+      "endSec": 38.5,
+      "startFrame": 1147,
+      "endFrame": 1155
+    },
+    {
+      "index": 83,
+      "word": "arranca",
+      "startSec": 38.5125,
+      "endSec": 38.9375,
+      "startFrame": 1155,
+      "endFrame": 1168
+    },
+    {
+      "index": 84,
+      "word": "18.517 reais",
+      "startSec": 38.95,
+      "endSec": 41.325,
+      "startFrame": 1168,
+      "endFrame": 1240
+    },
+    {
+      "index": 85,
+      "word": "da",
+      "startSec": 41.3375,
+      "endSec": 41.45,
+      "startFrame": 1240,
+      "endFrame": 1244
+    },
+    {
+      "index": 86,
+      "word": "mão",
+      "startSec": 41.4625,
+      "endSec": 41.6625,
+      "startFrame": 1244,
+      "endFrame": 1250
+    },
+    {
+      "index": 87,
+      "word": "do",
+      "startSec": 41.675,
+      "endSec": 41.7875,
+      "startFrame": 1250,
+      "endFrame": 1254
+    },
+    {
+      "index": 88,
+      "word": "banco",
+      "startSec": 41.8,
+      "endSec": 42.175,
+      "startFrame": 1254,
+      "endFrame": 1265
+    },
+    {
+      "index": 89,
+      "word": "E",
+      "startSec": 43.0375,
+      "endSec": 43.125,
+      "startFrame": 1291,
+      "endFrame": 1294
+    },
+    {
+      "index": 90,
+      "word": "no",
+      "startSec": 43.1375,
+      "endSec": 43.2375,
+      "startFrame": 1294,
+      "endFrame": 1297
+    },
+    {
+      "index": 91,
+      "word": "Cenário",
+      "startSec": 43.25,
+      "endSec": 43.65,
+      "startFrame": 1298,
+      "endFrame": 1310
+    },
+    {
+      "index": 92,
+      "word": "3",
+      "startSec": 43.6625,
+      "endSec": 44.0375,
+      "startFrame": 1310,
+      "endFrame": 1321
+    },
+    {
+      "index": 93,
+      "word": "o",
+      "startSec": 44.3125,
+      "endSec": 44.3875,
+      "startFrame": 1329,
+      "endFrame": 1332
+    },
+    {
+      "index": 94,
+      "word": "Modo",
+      "startSec": 44.4,
+      "endSec": 44.75,
+      "startFrame": 1332,
+      "endFrame": 1342
+    },
+    {
+      "index": 95,
+      "word": "Tubarão",
+      "startSec": 44.7625,
+      "endSec": 45.2,
+      "startFrame": 1343,
+      "endFrame": 1356
+    },
+    {
+      "index": 96,
+      "word": "juntando",
+      "startSec": 45.4875,
+      "endSec": 46.0125,
+      "startFrame": 1365,
+      "endFrame": 1380
+    },
+    {
+      "index": 97,
+      "word": "renda",
+      "startSec": 46.025,
+      "endSec": 46.35,
+      "startFrame": 1381,
+      "endFrame": 1390
+    },
+    {
+      "index": 98,
+      "word": "extra",
+      "startSec": 46.3625,
+      "endSec": 46.725,
+      "startFrame": 1391,
+      "endFrame": 1402
+    },
+    {
+      "index": 99,
+      "word": "desapego",
+      "startSec": 46.9375,
+      "endSec": 47.55,
+      "startFrame": 1408,
+      "endFrame": 1426
+    },
+    {
+      "index": 100,
+      "word": "13º e",
+      "startSec": 47.8125,
+      "endSec": 48.725,
+      "startFrame": 1434,
+      "endFrame": 1462
+    },
+    {
+      "index": 101,
+      "word": "férias",
+      "startSec": 48.7375,
+      "endSec": 49.1625,
+      "startFrame": 1462,
+      "endFrame": 1475
+    },
+    {
+      "index": 102,
+      "word": "pra",
+      "startSec": 49.175,
+      "endSec": 49.3125,
+      "startFrame": 1475,
+      "endFrame": 1479
+    },
+    {
+      "index": 103,
+      "word": "jogar",
+      "startSec": 49.325,
+      "endSec": 49.7125,
+      "startFrame": 1480,
+      "endFrame": 1491
+    },
+    {
+      "index": 104,
+      "word": "2.000 reais",
+      "startSec": 49.725,
+      "endSec": 50.475,
+      "startFrame": 1492,
+      "endFrame": 1514
+    },
+    {
+      "index": 105,
+      "word": "por",
+      "startSec": 50.4875,
+      "endSec": 50.6625,
+      "startFrame": 1515,
+      "endFrame": 1520
+    },
+    {
+      "index": 106,
+      "word": "mês",
+      "startSec": 50.675,
+      "endSec": 51.0375,
+      "startFrame": 1520,
+      "endFrame": 1531
+    },
+    {
+      "index": 107,
+      "word": "você",
+      "startSec": 51.3,
+      "endSec": 51.6,
+      "startFrame": 1539,
+      "endFrame": 1548
+    },
+    {
+      "index": 108,
+      "word": "quita",
+      "startSec": 51.6125,
+      "endSec": 51.8625,
+      "startFrame": 1548,
+      "endFrame": 1556
+    },
+    {
+      "index": 109,
+      "word": "um",
+      "startSec": 51.875,
+      "endSec": 51.9375,
+      "startFrame": 1556,
+      "endFrame": 1558
+    },
+    {
+      "index": 110,
+      "word": "financiamento",
+      "startSec": 51.95,
+      "endSec": 52.7375,
+      "startFrame": 1558,
+      "endFrame": 1582
+    },
+    {
+      "index": 111,
+      "word": "de",
+      "startSec": 52.75,
+      "endSec": 52.8625,
+      "startFrame": 1582,
+      "endFrame": 1586
+    },
+    {
+      "index": 112,
+      "word": "5 anos",
+      "startSec": 52.875,
+      "endSec": 53.4875,
+      "startFrame": 1586,
+      "endFrame": 1605
+    },
+    {
+      "index": 113,
+      "word": "em",
+      "startSec": 53.5,
+      "endSec": 53.65,
+      "startFrame": 1605,
+      "endFrame": 1610
+    },
+    {
+      "index": 114,
+      "word": "apenas",
+      "startSec": 53.6625,
+      "endSec": 54.15,
+      "startFrame": 1610,
+      "endFrame": 1624
+    },
+    {
+      "index": 115,
+      "word": "15 meses",
+      "startSec": 54.1625,
+      "endSec": 55.0625,
+      "startFrame": 1625,
+      "endFrame": 1652
+    },
+    {
+      "index": 116,
+      "word": "Um",
+      "startSec": 55.925,
+      "endSec": 56.1375,
+      "startFrame": 1678,
+      "endFrame": 1684
+    },
+    {
+      "index": 117,
+      "word": "ano",
+      "startSec": 56.15,
+      "endSec": 56.3875,
+      "startFrame": 1684,
+      "endFrame": 1692
+    },
+    {
+      "index": 118,
+      "word": "e",
+      "startSec": 56.4,
+      "endSec": 56.4625,
+      "startFrame": 1692,
+      "endFrame": 1694
+    },
+    {
+      "index": 119,
+      "word": "três",
+      "startSec": 56.475,
+      "endSec": 56.7625,
+      "startFrame": 1694,
+      "endFrame": 1703
+    },
+    {
+      "index": 120,
+      "word": "meses",
+      "startSec": 56.775,
+      "endSec": 57.2375,
+      "startFrame": 1703,
+      "endFrame": 1717
+    },
+    {
+      "index": 121,
+      "word": "zero",
+      "startSec": 57.475,
+      "endSec": 57.8125,
+      "startFrame": 1724,
+      "endFrame": 1734
+    },
+    {
+      "index": 122,
+      "word": "dívida",
+      "startSec": 57.825,
+      "endSec": 58.15,
+      "startFrame": 1735,
+      "endFrame": 1744
+    },
+    {
+      "index": 123,
+      "word": "e",
+      "startSec": 58.1625,
+      "endSec": 58.2125,
+      "startFrame": 1745,
+      "endFrame": 1746
+    },
+    {
+      "index": 124,
+      "word": "22.434 reais",
+      "startSec": 58.225,
+      "endSec": 60.6625,
+      "startFrame": 1747,
+      "endFrame": 1820
+    },
+    {
+      "index": 125,
+      "word": "economizados",
+      "startSec": 60.675,
+      "endSec": 61.55,
+      "startFrame": 1820,
+      "endFrame": 1846
+    },
+    {
+      "index": 126,
+      "word": "no",
+      "startSec": 61.5625,
+      "endSec": 61.6375,
+      "startFrame": 1847,
+      "endFrame": 1849
+    },
+    {
+      "index": 127,
+      "word": "seu",
+      "startSec": 61.65,
+      "endSec": 61.8625,
+      "startFrame": 1850,
+      "endFrame": 1856
+    },
+    {
+      "index": 128,
+      "word": "bolso",
+      "startSec": 61.875,
+      "endSec": 62.2875,
+      "startFrame": 1856,
+      "endFrame": 1869
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "startSec": 0.1,
+      "endSec": 3.5375,
+      "startFrame": 3,
+      "endFrame": 106,
+      "text": "Agora olha o tamanho real da pancada na nossa simulação daquele",
+      "words": [
+        {
+          "index": 0,
+          "word": "Agora",
+          "startSec": 0.1,
+          "endSec": 0.575,
+          "startFrame": 3,
+          "endFrame": 17
+        },
+        {
+          "index": 1,
+          "word": "olha",
+          "startSec": 0.5875,
+          "endSec": 0.825,
+          "startFrame": 18,
+          "endFrame": 25
+        },
+        {
+          "index": 2,
+          "word": "o",
+          "startSec": 0.8375,
+          "endSec": 0.875,
+          "startFrame": 25,
+          "endFrame": 26
+        },
+        {
+          "index": 3,
+          "word": "tamanho",
+          "startSec": 0.8875,
+          "endSec": 1.2625,
+          "startFrame": 27,
+          "endFrame": 38
+        },
+        {
+          "index": 4,
+          "word": "real",
+          "startSec": 1.275,
+          "endSec": 1.5625,
+          "startFrame": 38,
+          "endFrame": 47
+        },
+        {
+          "index": 5,
+          "word": "da",
+          "startSec": 1.575,
+          "endSec": 1.675,
+          "startFrame": 47,
+          "endFrame": 50
+        },
+        {
+          "index": 6,
+          "word": "pancada",
+          "startSec": 1.6875,
+          "endSec": 2.1875,
+          "startFrame": 51,
+          "endFrame": 66
+        },
+        {
+          "index": 7,
+          "word": "na",
+          "startSec": 2.2,
+          "endSec": 2.2875,
+          "startFrame": 66,
+          "endFrame": 69
+        },
+        {
+          "index": 8,
+          "word": "nossa",
+          "startSec": 2.3,
+          "endSec": 2.5875,
+          "startFrame": 69,
+          "endFrame": 78
+        },
+        {
+          "index": 9,
+          "word": "simulação",
+          "startSec": 2.6,
+          "endSec": 3.1625,
+          "startFrame": 78,
+          "endFrame": 95
+        },
+        {
+          "index": 10,
+          "word": "daquele",
+          "startSec": 3.175,
+          "endSec": 3.5375,
+          "startFrame": 95,
+          "endFrame": 106
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "startSec": 3.55,
+      "endSec": 8.6,
+      "startFrame": 106,
+      "endFrame": 258,
+      "text": "carro de 40 mil financiados em 5 anos onde você pagaria 29 mil reais",
+      "words": [
+        {
+          "index": 11,
+          "word": "carro",
+          "startSec": 3.55,
+          "endSec": 3.875,
+          "startFrame": 106,
+          "endFrame": 116
+        },
+        {
+          "index": 12,
+          "word": "de",
+          "startSec": 3.8875,
+          "endSec": 3.975,
+          "startFrame": 117,
+          "endFrame": 119
+        },
+        {
+          "index": 13,
+          "word": "40 mil",
+          "startSec": 3.9875,
+          "endSec": 4.6,
+          "startFrame": 120,
+          "endFrame": 138
+        },
+        {
+          "index": 14,
+          "word": "financiados",
+          "startSec": 4.6125,
+          "endSec": 5.3125,
+          "startFrame": 138,
+          "endFrame": 159
+        },
+        {
+          "index": 15,
+          "word": "em",
+          "startSec": 5.325,
+          "endSec": 5.5,
+          "startFrame": 160,
+          "endFrame": 165
+        },
+        {
+          "index": 16,
+          "word": "5 anos",
+          "startSec": 5.5125,
+          "endSec": 6.225,
+          "startFrame": 165,
+          "endFrame": 187
+        },
+        {
+          "index": 17,
+          "word": "onde",
+          "startSec": 6.5125,
+          "endSec": 6.7375,
+          "startFrame": 195,
+          "endFrame": 202
+        },
+        {
+          "index": 18,
+          "word": "você",
+          "startSec": 6.75,
+          "endSec": 6.9875,
+          "startFrame": 202,
+          "endFrame": 210
+        },
+        {
+          "index": 19,
+          "word": "pagaria",
+          "startSec": 7.0,
+          "endSec": 7.4875,
+          "startFrame": 210,
+          "endFrame": 225
+        },
+        {
+          "index": 20,
+          "word": "29 mil",
+          "startSec": 7.5,
+          "endSec": 8.2125,
+          "startFrame": 225,
+          "endFrame": 246
+        },
+        {
+          "index": 21,
+          "word": "reais",
+          "startSec": 8.225,
+          "endSec": 8.6,
+          "startFrame": 247,
+          "endFrame": 258
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startSec": 8.6125,
+      "endSec": 9.4125,
+      "startFrame": 258,
+      "endFrame": 282,
+      "text": "só de juros",
+      "words": [
+        {
+          "index": 22,
+          "word": "só",
+          "startSec": 8.6125,
+          "endSec": 8.7875,
+          "startFrame": 258,
+          "endFrame": 264
+        },
+        {
+          "index": 23,
+          "word": "de",
+          "startSec": 8.8,
+          "endSec": 8.9,
+          "startFrame": 264,
+          "endFrame": 267
+        },
+        {
+          "index": 24,
+          "word": "juros",
+          "startSec": 8.9125,
+          "endSec": 9.4125,
+          "startFrame": 267,
+          "endFrame": 282
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startSec": 10.275,
+      "endSec": 15.225,
+      "startFrame": 308,
+      "endFrame": 457,
+      "text": "No Cenário 1 o Modo Sobrevivência você só consegue separar 300 reais",
+      "words": [
+        {
+          "index": 25,
+          "word": "No",
+          "startSec": 10.275,
+          "endSec": 10.4375,
+          "startFrame": 308,
+          "endFrame": 313
+        },
+        {
+          "index": 26,
+          "word": "Cenário",
+          "startSec": 10.45,
+          "endSec": 10.8875,
+          "startFrame": 314,
+          "endFrame": 327
+        },
+        {
+          "index": 27,
+          "word": "1",
+          "startSec": 10.9,
+          "endSec": 11.0875,
+          "startFrame": 327,
+          "endFrame": 333
+        },
+        {
+          "index": 28,
+          "word": "o",
+          "startSec": 11.4,
+          "endSec": 11.4375,
+          "startFrame": 342,
+          "endFrame": 343
+        },
+        {
+          "index": 29,
+          "word": "Modo",
+          "startSec": 11.45,
+          "endSec": 11.775,
+          "startFrame": 344,
+          "endFrame": 353
+        },
+        {
+          "index": 30,
+          "word": "Sobrevivência",
+          "startSec": 11.7875,
+          "endSec": 12.6125,
+          "startFrame": 354,
+          "endFrame": 378
+        },
+        {
+          "index": 31,
+          "word": "você",
+          "startSec": 12.9,
+          "endSec": 13.15,
+          "startFrame": 387,
+          "endFrame": 394
+        },
+        {
+          "index": 32,
+          "word": "só",
+          "startSec": 13.1625,
+          "endSec": 13.3375,
+          "startFrame": 395,
+          "endFrame": 400
+        },
+        {
+          "index": 33,
+          "word": "consegue",
+          "startSec": 13.35,
+          "endSec": 13.8,
+          "startFrame": 400,
+          "endFrame": 414
+        },
+        {
+          "index": 34,
+          "word": "separar",
+          "startSec": 13.8125,
+          "endSec": 14.2875,
+          "startFrame": 414,
+          "endFrame": 429
+        },
+        {
+          "index": 35,
+          "word": "300 reais",
+          "startSec": 14.3,
+          "endSec": 15.225,
+          "startFrame": 429,
+          "endFrame": 457
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startSec": 15.2375,
+      "endSec": 16.3,
+      "startFrame": 457,
+      "endFrame": 489,
+      "text": "extras por mês",
+      "words": [
+        {
+          "index": 36,
+          "word": "extras",
+          "startSec": 15.2375,
+          "endSec": 15.7,
+          "startFrame": 457,
+          "endFrame": 471
+        },
+        {
+          "index": 37,
+          "word": "por",
+          "startSec": 15.7125,
+          "endSec": 15.8875,
+          "startFrame": 471,
+          "endFrame": 477
+        },
+        {
+          "index": 38,
+          "word": "mês",
+          "startSec": 15.9,
+          "endSec": 16.3,
+          "startFrame": 477,
+          "endFrame": 489
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startSec": 17.1625,
+      "endSec": 18.0625,
+      "startFrame": 515,
+      "endFrame": 542,
+      "text": "Parece pouco",
+      "words": [
+        {
+          "index": 39,
+          "word": "Parece",
+          "startSec": 17.1625,
+          "endSec": 17.6375,
+          "startFrame": 515,
+          "endFrame": 529
+        },
+        {
+          "index": 40,
+          "word": "pouco",
+          "startSec": 17.65,
+          "endSec": 18.0625,
+          "startFrame": 530,
+          "endFrame": 542
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startSec": 18.925,
+      "endSec": 19.6375,
+      "startFrame": 568,
+      "endFrame": 589,
+      "text": "Mesmo assim",
+      "words": [
+        {
+          "index": 41,
+          "word": "Mesmo",
+          "startSec": 18.925,
+          "endSec": 19.2875,
+          "startFrame": 568,
+          "endFrame": 579
+        },
+        {
+          "index": 42,
+          "word": "assim",
+          "startSec": 19.3,
+          "endSec": 19.6375,
+          "startFrame": 579,
+          "endFrame": 589
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startSec": 19.9875,
+      "endSec": 24.525,
+      "startFrame": 600,
+      "endFrame": 736,
+      "text": "você corta o financiamento de 60 para 41 meses tira quase um ano",
+      "words": [
+        {
+          "index": 43,
+          "word": "você",
+          "startSec": 19.9875,
+          "endSec": 20.2625,
+          "startFrame": 600,
+          "endFrame": 608
+        },
+        {
+          "index": 44,
+          "word": "corta",
+          "startSec": 20.275,
+          "endSec": 20.6125,
+          "startFrame": 608,
+          "endFrame": 618
+        },
+        {
+          "index": 45,
+          "word": "o",
+          "startSec": 20.625,
+          "endSec": 20.65,
+          "startFrame": 619,
+          "endFrame": 620
+        },
+        {
+          "index": 46,
+          "word": "financiamento",
+          "startSec": 20.6625,
+          "endSec": 21.4375,
+          "startFrame": 620,
+          "endFrame": 643
+        },
+        {
+          "index": 47,
+          "word": "de",
+          "startSec": 21.45,
+          "endSec": 21.5375,
+          "startFrame": 644,
+          "endFrame": 646
+        },
+        {
+          "index": 48,
+          "word": "60 para",
+          "startSec": 21.55,
+          "endSec": 22.2125,
+          "startFrame": 646,
+          "endFrame": 666
+        },
+        {
+          "index": 49,
+          "word": "41 meses",
+          "startSec": 22.225,
+          "endSec": 23.2,
+          "startFrame": 667,
+          "endFrame": 696
+        },
+        {
+          "index": 50,
+          "word": "tira",
+          "startSec": 23.4625,
+          "endSec": 23.7,
+          "startFrame": 704,
+          "endFrame": 711
+        },
+        {
+          "index": 51,
+          "word": "quase",
+          "startSec": 23.7125,
+          "endSec": 24.1,
+          "startFrame": 711,
+          "endFrame": 723
+        },
+        {
+          "index": 52,
+          "word": "um",
+          "startSec": 24.1125,
+          "endSec": 24.3,
+          "startFrame": 723,
+          "endFrame": 729
+        },
+        {
+          "index": 53,
+          "word": "ano",
+          "startSec": 24.3125,
+          "endSec": 24.525,
+          "startFrame": 729,
+          "endFrame": 736
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startSec": 24.5375,
+      "endSec": 29.3625,
+      "startFrame": 736,
+      "endFrame": 881,
+      "text": "e sete meses das costas e economiza 10.305 reais em juros",
+      "words": [
+        {
+          "index": 54,
+          "word": "e",
+          "startSec": 24.5375,
+          "endSec": 24.575,
+          "startFrame": 736,
+          "endFrame": 737
+        },
+        {
+          "index": 55,
+          "word": "sete",
+          "startSec": 24.5875,
+          "endSec": 24.925,
+          "startFrame": 738,
+          "endFrame": 748
+        },
+        {
+          "index": 56,
+          "word": "meses",
+          "startSec": 24.9375,
+          "endSec": 25.2625,
+          "startFrame": 748,
+          "endFrame": 758
+        },
+        {
+          "index": 57,
+          "word": "das",
+          "startSec": 25.275,
+          "endSec": 25.475,
+          "startFrame": 758,
+          "endFrame": 764
+        },
+        {
+          "index": 58,
+          "word": "costas",
+          "startSec": 25.4875,
+          "endSec": 25.9625,
+          "startFrame": 765,
+          "endFrame": 779
+        },
+        {
+          "index": 59,
+          "word": "e",
+          "startSec": 26.225,
+          "endSec": 26.2625,
+          "startFrame": 787,
+          "endFrame": 788
+        },
+        {
+          "index": 60,
+          "word": "economiza",
+          "startSec": 26.275,
+          "endSec": 26.9,
+          "startFrame": 788,
+          "endFrame": 807
+        },
+        {
+          "index": 61,
+          "word": "10.305 reais",
+          "startSec": 26.9125,
+          "endSec": 28.6875,
+          "startFrame": 807,
+          "endFrame": 861
+        },
+        {
+          "index": 62,
+          "word": "em",
+          "startSec": 28.7,
+          "endSec": 28.875,
+          "startFrame": 861,
+          "endFrame": 866
+        },
+        {
+          "index": 63,
+          "word": "juros",
+          "startSec": 28.8875,
+          "endSec": 29.3625,
+          "startFrame": 867,
+          "endFrame": 881
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startSec": 30.225,
+      "endSec": 34.725,
+      "startFrame": 907,
+      "endFrame": 1042,
+      "text": "No Cenário 2 o Modo Acelerado juntando 1.000 reais extras por mês",
+      "words": [
+        {
+          "index": 64,
+          "word": "No",
+          "startSec": 30.225,
+          "endSec": 30.3875,
+          "startFrame": 907,
+          "endFrame": 912
+        },
+        {
+          "index": 65,
+          "word": "Cenário",
+          "startSec": 30.4,
+          "endSec": 30.8375,
+          "startFrame": 912,
+          "endFrame": 925
+        },
+        {
+          "index": 66,
+          "word": "2",
+          "startSec": 30.85,
+          "endSec": 31.175,
+          "startFrame": 926,
+          "endFrame": 935
+        },
+        {
+          "index": 67,
+          "word": "o",
+          "startSec": 31.4625,
+          "endSec": 31.525,
+          "startFrame": 944,
+          "endFrame": 946
+        },
+        {
+          "index": 68,
+          "word": "Modo",
+          "startSec": 31.5375,
+          "endSec": 31.8125,
+          "startFrame": 946,
+          "endFrame": 954
+        },
+        {
+          "index": 69,
+          "word": "Acelerado",
+          "startSec": 31.825,
+          "endSec": 32.4,
+          "startFrame": 955,
+          "endFrame": 972
+        },
+        {
+          "index": 70,
+          "word": "juntando",
+          "startSec": 32.7,
+          "endSec": 33.25,
+          "startFrame": 981,
+          "endFrame": 998
+        },
+        {
+          "index": 71,
+          "word": "1.000 reais",
+          "startSec": 33.2625,
+          "endSec": 33.7375,
+          "startFrame": 998,
+          "endFrame": 1012
+        },
+        {
+          "index": 72,
+          "word": "extras",
+          "startSec": 33.75,
+          "endSec": 34.15,
+          "startFrame": 1012,
+          "endFrame": 1024
+        },
+        {
+          "index": 73,
+          "word": "por",
+          "startSec": 34.1625,
+          "endSec": 34.3375,
+          "startFrame": 1025,
+          "endFrame": 1030
+        },
+        {
+          "index": 74,
+          "word": "mês",
+          "startSec": 34.35,
+          "endSec": 34.725,
+          "startFrame": 1030,
+          "endFrame": 1042
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startSec": 34.9875,
+      "endSec": 41.45,
+      "startFrame": 1050,
+      "endFrame": 1244,
+      "text": "aqueles 5 anos viram apenas 2 anos cravados e você arranca 18.517 reais da",
+      "words": [
+        {
+          "index": 75,
+          "word": "aqueles",
+          "startSec": 34.9875,
+          "endSec": 35.325,
+          "startFrame": 1050,
+          "endFrame": 1060
+        },
+        {
+          "index": 76,
+          "word": "5 anos",
+          "startSec": 35.3375,
+          "endSec": 35.9625,
+          "startFrame": 1060,
+          "endFrame": 1079
+        },
+        {
+          "index": 77,
+          "word": "viram",
+          "startSec": 35.975,
+          "endSec": 36.25,
+          "startFrame": 1079,
+          "endFrame": 1088
+        },
+        {
+          "index": 78,
+          "word": "apenas",
+          "startSec": 36.2625,
+          "endSec": 36.6375,
+          "startFrame": 1088,
+          "endFrame": 1099
+        },
+        {
+          "index": 79,
+          "word": "2 anos",
+          "startSec": 36.65,
+          "endSec": 37.175,
+          "startFrame": 1100,
+          "endFrame": 1115
+        },
+        {
+          "index": 80,
+          "word": "cravados",
+          "startSec": 37.1875,
+          "endSec": 37.8125,
+          "startFrame": 1116,
+          "endFrame": 1134
+        },
+        {
+          "index": 81,
+          "word": "e",
+          "startSec": 38.15,
+          "endSec": 38.2125,
+          "startFrame": 1144,
+          "endFrame": 1146
+        },
+        {
+          "index": 82,
+          "word": "você",
+          "startSec": 38.225,
+          "endSec": 38.5,
+          "startFrame": 1147,
+          "endFrame": 1155
+        },
+        {
+          "index": 83,
+          "word": "arranca",
+          "startSec": 38.5125,
+          "endSec": 38.9375,
+          "startFrame": 1155,
+          "endFrame": 1168
+        },
+        {
+          "index": 84,
+          "word": "18.517 reais",
+          "startSec": 38.95,
+          "endSec": 41.325,
+          "startFrame": 1168,
+          "endFrame": 1240
+        },
+        {
+          "index": 85,
+          "word": "da",
+          "startSec": 41.3375,
+          "endSec": 41.45,
+          "startFrame": 1240,
+          "endFrame": 1244
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startSec": 41.4625,
+      "endSec": 42.175,
+      "startFrame": 1244,
+      "endFrame": 1265,
+      "text": "mão do banco",
+      "words": [
+        {
+          "index": 86,
+          "word": "mão",
+          "startSec": 41.4625,
+          "endSec": 41.6625,
+          "startFrame": 1244,
+          "endFrame": 1250
+        },
+        {
+          "index": 87,
+          "word": "do",
+          "startSec": 41.675,
+          "endSec": 41.7875,
+          "startFrame": 1250,
+          "endFrame": 1254
+        },
+        {
+          "index": 88,
+          "word": "banco",
+          "startSec": 41.8,
+          "endSec": 42.175,
+          "startFrame": 1254,
+          "endFrame": 1265
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startSec": 43.0375,
+      "endSec": 47.55,
+      "startFrame": 1291,
+      "endFrame": 1426,
+      "text": "E no Cenário 3 o Modo Tubarão juntando renda extra desapego",
+      "words": [
+        {
+          "index": 89,
+          "word": "E",
+          "startSec": 43.0375,
+          "endSec": 43.125,
+          "startFrame": 1291,
+          "endFrame": 1294
+        },
+        {
+          "index": 90,
+          "word": "no",
+          "startSec": 43.1375,
+          "endSec": 43.2375,
+          "startFrame": 1294,
+          "endFrame": 1297
+        },
+        {
+          "index": 91,
+          "word": "Cenário",
+          "startSec": 43.25,
+          "endSec": 43.65,
+          "startFrame": 1298,
+          "endFrame": 1310
+        },
+        {
+          "index": 92,
+          "word": "3",
+          "startSec": 43.6625,
+          "endSec": 44.0375,
+          "startFrame": 1310,
+          "endFrame": 1321
+        },
+        {
+          "index": 93,
+          "word": "o",
+          "startSec": 44.3125,
+          "endSec": 44.3875,
+          "startFrame": 1329,
+          "endFrame": 1332
+        },
+        {
+          "index": 94,
+          "word": "Modo",
+          "startSec": 44.4,
+          "endSec": 44.75,
+          "startFrame": 1332,
+          "endFrame": 1342
+        },
+        {
+          "index": 95,
+          "word": "Tubarão",
+          "startSec": 44.7625,
+          "endSec": 45.2,
+          "startFrame": 1343,
+          "endFrame": 1356
+        },
+        {
+          "index": 96,
+          "word": "juntando",
+          "startSec": 45.4875,
+          "endSec": 46.0125,
+          "startFrame": 1365,
+          "endFrame": 1380
+        },
+        {
+          "index": 97,
+          "word": "renda",
+          "startSec": 46.025,
+          "endSec": 46.35,
+          "startFrame": 1381,
+          "endFrame": 1390
+        },
+        {
+          "index": 98,
+          "word": "extra",
+          "startSec": 46.3625,
+          "endSec": 46.725,
+          "startFrame": 1391,
+          "endFrame": 1402
+        },
+        {
+          "index": 99,
+          "word": "desapego",
+          "startSec": 46.9375,
+          "endSec": 47.55,
+          "startFrame": 1408,
+          "endFrame": 1426
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startSec": 47.8125,
+      "endSec": 52.7375,
+      "startFrame": 1434,
+      "endFrame": 1582,
+      "text": "13º e férias pra jogar 2.000 reais por mês você quita um financiamento",
+      "words": [
+        {
+          "index": 100,
+          "word": "13º e",
+          "startSec": 47.8125,
+          "endSec": 48.725,
+          "startFrame": 1434,
+          "endFrame": 1462
+        },
+        {
+          "index": 101,
+          "word": "férias",
+          "startSec": 48.7375,
+          "endSec": 49.1625,
+          "startFrame": 1462,
+          "endFrame": 1475
+        },
+        {
+          "index": 102,
+          "word": "pra",
+          "startSec": 49.175,
+          "endSec": 49.3125,
+          "startFrame": 1475,
+          "endFrame": 1479
+        },
+        {
+          "index": 103,
+          "word": "jogar",
+          "startSec": 49.325,
+          "endSec": 49.7125,
+          "startFrame": 1480,
+          "endFrame": 1491
+        },
+        {
+          "index": 104,
+          "word": "2.000 reais",
+          "startSec": 49.725,
+          "endSec": 50.475,
+          "startFrame": 1492,
+          "endFrame": 1514
+        },
+        {
+          "index": 105,
+          "word": "por",
+          "startSec": 50.4875,
+          "endSec": 50.6625,
+          "startFrame": 1515,
+          "endFrame": 1520
+        },
+        {
+          "index": 106,
+          "word": "mês",
+          "startSec": 50.675,
+          "endSec": 51.0375,
+          "startFrame": 1520,
+          "endFrame": 1531
+        },
+        {
+          "index": 107,
+          "word": "você",
+          "startSec": 51.3,
+          "endSec": 51.6,
+          "startFrame": 1539,
+          "endFrame": 1548
+        },
+        {
+          "index": 108,
+          "word": "quita",
+          "startSec": 51.6125,
+          "endSec": 51.8625,
+          "startFrame": 1548,
+          "endFrame": 1556
+        },
+        {
+          "index": 109,
+          "word": "um",
+          "startSec": 51.875,
+          "endSec": 51.9375,
+          "startFrame": 1556,
+          "endFrame": 1558
+        },
+        {
+          "index": 110,
+          "word": "financiamento",
+          "startSec": 51.95,
+          "endSec": 52.7375,
+          "startFrame": 1558,
+          "endFrame": 1582
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startSec": 52.75,
+      "endSec": 55.0625,
+      "startFrame": 1582,
+      "endFrame": 1652,
+      "text": "de 5 anos em apenas 15 meses",
+      "words": [
+        {
+          "index": 111,
+          "word": "de",
+          "startSec": 52.75,
+          "endSec": 52.8625,
+          "startFrame": 1582,
+          "endFrame": 1586
+        },
+        {
+          "index": 112,
+          "word": "5 anos",
+          "startSec": 52.875,
+          "endSec": 53.4875,
+          "startFrame": 1586,
+          "endFrame": 1605
+        },
+        {
+          "index": 113,
+          "word": "em",
+          "startSec": 53.5,
+          "endSec": 53.65,
+          "startFrame": 1605,
+          "endFrame": 1610
+        },
+        {
+          "index": 114,
+          "word": "apenas",
+          "startSec": 53.6625,
+          "endSec": 54.15,
+          "startFrame": 1610,
+          "endFrame": 1624
+        },
+        {
+          "index": 115,
+          "word": "15 meses",
+          "startSec": 54.1625,
+          "endSec": 55.0625,
+          "startFrame": 1625,
+          "endFrame": 1652
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startSec": 55.925,
+      "endSec": 61.6375,
+      "startFrame": 1678,
+      "endFrame": 1849,
+      "text": "Um ano e três meses zero dívida e 22.434 reais economizados no",
+      "words": [
+        {
+          "index": 116,
+          "word": "Um",
+          "startSec": 55.925,
+          "endSec": 56.1375,
+          "startFrame": 1678,
+          "endFrame": 1684
+        },
+        {
+          "index": 117,
+          "word": "ano",
+          "startSec": 56.15,
+          "endSec": 56.3875,
+          "startFrame": 1684,
+          "endFrame": 1692
+        },
+        {
+          "index": 118,
+          "word": "e",
+          "startSec": 56.4,
+          "endSec": 56.4625,
+          "startFrame": 1692,
+          "endFrame": 1694
+        },
+        {
+          "index": 119,
+          "word": "três",
+          "startSec": 56.475,
+          "endSec": 56.7625,
+          "startFrame": 1694,
+          "endFrame": 1703
+        },
+        {
+          "index": 120,
+          "word": "meses",
+          "startSec": 56.775,
+          "endSec": 57.2375,
+          "startFrame": 1703,
+          "endFrame": 1717
+        },
+        {
+          "index": 121,
+          "word": "zero",
+          "startSec": 57.475,
+          "endSec": 57.8125,
+          "startFrame": 1724,
+          "endFrame": 1734
+        },
+        {
+          "index": 122,
+          "word": "dívida",
+          "startSec": 57.825,
+          "endSec": 58.15,
+          "startFrame": 1735,
+          "endFrame": 1744
+        },
+        {
+          "index": 123,
+          "word": "e",
+          "startSec": 58.1625,
+          "endSec": 58.2125,
+          "startFrame": 1745,
+          "endFrame": 1746
+        },
+        {
+          "index": 124,
+          "word": "22.434 reais",
+          "startSec": 58.225,
+          "endSec": 60.6625,
+          "startFrame": 1747,
+          "endFrame": 1820
+        },
+        {
+          "index": 125,
+          "word": "economizados",
+          "startSec": 60.675,
+          "endSec": 61.55,
+          "startFrame": 1820,
+          "endFrame": 1846
+        },
+        {
+          "index": 126,
+          "word": "no",
+          "startSec": 61.5625,
+          "endSec": 61.6375,
+          "startFrame": 1847,
+          "endFrame": 1849
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startSec": 61.65,
+      "endSec": 62.2875,
+      "startFrame": 1850,
+      "endFrame": 1869,
+      "text": "seu bolso",
+      "words": [
+        {
+          "index": 127,
+          "word": "seu",
+          "startSec": 61.65,
+          "endSec": 61.8625,
+          "startFrame": 1850,
+          "endFrame": 1856
+        },
+        {
+          "index": 128,
+          "word": "bolso",
+          "startSec": 61.875,
+          "endSec": 62.2875,
+          "startFrame": 1856,
+          "endFrame": 1869
+        }
+      ]
+    }
+  ],
+  "videoId": "video03-quitar-financiamento"
+}
