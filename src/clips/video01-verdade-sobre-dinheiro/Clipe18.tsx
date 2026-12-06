@@ -30,6 +30,7 @@ export const Clipe18: React.FC = () => {
   const frame = useCurrentFrame();
 
   const scaleProg = useDrawProgress(30, 38);
+  const governosProg = useDrawProgress(F_GOVERNOS, 24);
   const tilt = interpolate(frame, [F_QUEM_DEVE, F_ATIVOS + 40], [0, -14], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
@@ -149,7 +150,7 @@ export const Clipe18: React.FC = () => {
             <text x={1310} y={358} textAnchor="middle" fill="#39FF9E" fontFamily={CHALK_FONTS.caveat} fontSize={52} fontWeight={700} opacity={scaleProg} style={{ filter: 'url(#chalk-text-texture)' }}>
               DONOS DE ATIVOS REAIS
             </text>
-            <text x={1310} y={472} textAnchor="middle" fill={CHALK_COLORS.cream} fontFamily={CHALK_FONTS.patrick} fontSize={28} opacity={useDrawProgress(F_GOVERNOS, 24)}>
+            <text x={1310} y={472} textAnchor="middle" fill={CHALK_COLORS.cream} fontFamily={CHALK_FONTS.patrick} fontSize={28} opacity={governosProg}>
               Governos + Investidores vencem o jogo
             </text>
           </g>

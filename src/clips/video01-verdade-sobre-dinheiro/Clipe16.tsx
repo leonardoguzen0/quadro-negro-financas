@@ -29,6 +29,7 @@ const F_TRAVA = getWordFrame(ts.words, 'trava', { fallback: 1150 });
 
 export const Clipe16: React.FC = () => {
   const qProg = useDrawProgress(F_ONDE, 28);
+  const naoExisteProg = useDrawProgress(F_NAO_EXISTE, 22);
   const pyr1 = useDrawProgress(F_OUTRA, 24);
   const pyr2 = useDrawProgress(F_OUTRA + 32, 24);
   const pyr3 = useDrawProgress(F_OUTRA + 64, 24);
@@ -110,7 +111,7 @@ export const Clipe16: React.FC = () => {
           <text x={445} y={450} textAnchor="middle" fill={CHALK_COLORS.yellow} fontFamily={CHALK_FONTS.caveat} fontSize={58} fontWeight={700} opacity={qProg}>
             + R$ 1.000 (JUROS)
           </text>
-          <text x={445} y={495} textAnchor="middle" fill={CHALK_COLORS.coral} fontFamily={CHALK_FONTS.patrick} fontSize={30} opacity={useDrawProgress(F_NAO_EXISTE, 22)}>
+          <text x={445} y={495} textAnchor="middle" fill={CHALK_COLORS.coral} fontFamily={CHALK_FONTS.patrick} fontSize={30} opacity={naoExisteProg}>
             Esse dinheiro NÃO FOI CRIADO no sistema!
           </text>
 

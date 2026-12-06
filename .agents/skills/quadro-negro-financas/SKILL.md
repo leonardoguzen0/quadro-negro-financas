@@ -92,6 +92,7 @@ execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a 
 - **Framerate**: `30 fps`
 - **Duração por clipe**: Definida exatamente por `durationInFrames` do `*_timestamps.json` gerado pelo `edge-tts` (normalmente 15 a 60 segundos = `450` a `1800` frames).
 - **Áudio**: Armazenar em `public/audio/<VIDEO_ID>/<slug>.mp3` e referenciar com `<Audio src={staticFile(timestamps.audioFile)} />`.
+- **Regras de Hooks do React (obrigatório)**: Sempre declarar todos os hooks (`useCurrentFrame`, `useVideoConfig`, `useMemo`, `useDrawProgress`, etc.) no topo absoluto do componente, **antes** de qualquer retorno condicional (`if (...) return null`) ou JSX, e nunca chamar hooks dentro de `if`, loops ou ternários, para evitar **React Error #310** no render.
 
 ## 3. Estética de Lousa Escura e Paleta Giz Pastel
 

@@ -131,16 +131,6 @@ export const ChalkStamp: React.FC<{
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  if (frame < startFrame) {
-    return null;
-  }
-
-  const pop = spring({
-    frame: frame - startFrame,
-    fps,
-    config: { damping: 12, stiffness: 190, mass: 0.7 },
-  });
-
   const boxW = width ?? Math.max(210, text.length * size * 0.58 + 48);
 
   const paths = useMemo(() => {
@@ -159,6 +149,16 @@ export const ChalkStamp: React.FC<{
     });
     return [...roughGen.toPaths(outer), ...roughGen.toPaths(inner)];
   }, [boxW, height, color, seed]);
+
+  if (frame < startFrame) {
+    return null;
+  }
+
+  const pop = spring({
+    frame: frame - startFrame,
+    fps,
+    config: { damping: 12, stiffness: 190, mass: 0.7 },
+  });
 
   return (
     <div
