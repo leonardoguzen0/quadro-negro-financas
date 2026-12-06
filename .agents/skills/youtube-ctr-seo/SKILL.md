@@ -31,14 +31,13 @@ Todo vídeo `<VIDEO_ID>` deve ter **3 composições `<Still>` independentes** re
 - **Arquivo local**: `src/clips/<VIDEO_ID>/Thumbnails.tsx`
 - **Exportação no Colab**: renderizadas automaticamente via `npx remotion still` como `.png` em `/content/drive/MyDrive/YouTube_Financas_Clipes/<VIDEO_ID>/thumbnails/`
 
-### Regras Visuais — Quadro Negro Limpo + Mascote (Alto CTR no Celular)
+### Regras Visuais — Quadro Negro Limpo + Mascote Gigante (`BigSharkThumbnail`)
 1. **Sem poluição visual e sem glow neon exagerado**:
-   - Fundo de lousa escura `#1A2421` limpo e respirável (`<Chalkboard showFrame={false} showChalkDust>`).
-   - **Proibido** encher a tela de caixas, grades, badges empilhados ou brilho neon artificial (`box-shadow`/`text-shadow` neon pesado). A força vem do **espaço negativo da lousa** + **giz orgânico limpo**.
-2. **Composição em 3 elementos (regra de ouro)**:
-   - **Lado A — Mascote `<ChalkShark pose="..." staticMode />`**: tubarão em giz reagindo com emoção clara (ex.: `chocado`, `apontando`, `panico`, `bravo`, `olhos_dinheiro`, `espantado_exclamacao`), usando `flipX` quando necessário para olhar/apontar em direção ao texto/elemento.
-   - **Centro/Apoio — 1 elemento principal em giz (`roughjs`)**: um único ícone/ilustração forte e reconhecível em 0,3 segundos (ex.: cofrinho rachando, seta/gráfico simples, nota encolhendo, 3 baldes).
-   - **Lado B — No máximo 2 a 3 palavras/números GIGANTES em giz**: fonte `Caveat` (`weight: 700`) em tamanho massivo (`115px` a `200px`), leitura instantânea em tela pequena de celular.
+   - Use sempre o componente oficial `src/components/BigSharkThumbnail.tsx` sobre um background limpo de lousa (`01_lousa_preta_classica.jpg`, `08_lousa_alerta_vermelho_sutil.jpg` ou `09_lousa_positivo_verde_sutil.jpg`, `showFrame={false}`).
+   - **Proibido** encher a tela de desenhos pequenos, grades, caixas empilhadas ou brilho neon artificial. A força vem do **contraste limpo entre o mascote gigante à esquerda e a tipografia gigante à direita**.
+2. **Composição oficial 50/50 (regra de ouro)**:
+   - **Metade Esquerda (`left: -34` a `-60`, `bottom: -34` a `-44`, `sharkSize: 660` a `735`)**: mascote tubarão **GIGANTE** ancorado no canto inferior esquerdo (ocupando ~50% da largura e ~75–82% da altura, estilo closeup recortado na base), usando `flipX` nas poses voltadas para a esquerda (`apontando`, `desconfiado_oculos`) para encarar/apontar direto para o texto.
+   - **Metade Direita (`left: ~605..1240`)**: **apenas texto gigante e limpo em giz** (`Caveat` `weight: 700`, `110px` a `278px`, 2 a 3 linhas curtíssimas de altíssimo impacto), acompanhado no máximo de um sublinhado em giz (`ThumbUnderline`), preço riscado (`ThumbStrikeText`) ou selo limpo (`ThumbChalkPill`).
 3. **Paleta Giz Limpa (alto contraste natural na lousa)**:
    - **Branco giz**: `#F4F3EE` (texto âncora)
    - **Amarelo giz**: `#F7E396` / `#FFE066` (número ou palavra-chave de impacto)
