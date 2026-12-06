@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkBox,
   ChalkClipShell,
@@ -102,6 +104,10 @@ export const Clipe05: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="05/18 • A ORIGEM REAL: PROMESSAS">
+      <SfxEvent sfx="chalk_write" from={F_MESO} />
+      <SfxEvent sfx="pop" from={F_ARGILA - 20} />
+      <SfxEvent sfx="whoosh" from={F_MOEDAS - 20} />
+      <ChalkShark pose="anotando_estudando" x={760} y={220} size={235} delay={F_ARGILA - 10} />
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 18 }}>
         <ChalkText
           text="O Que Veio Primeiro: Promessas"

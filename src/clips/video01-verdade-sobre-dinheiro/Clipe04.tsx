@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -139,6 +141,10 @@ export const Clipe04: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="04/18 • A HISTÓRIA DO ESCAMBO">
+      <SfxEvent sfx="chalk_write" from={18} />
+      <SfxEvent sfx="alert_drop" from={F_FALSA} />
+      <SfxEvent sfx="whoosh" from={F_LIVROS - 15} />
+      <ChalkShark pose="desconfiado_oculos" x={1515} y={10} size={230} delay={F_FALSA} />
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 40, marginTop: 24 }}>
         {/* Esquerda: Peixe <-> Pão com grande X vermelho + MITO */}
         <div style={{ position: 'relative', width: 790 }}>

@@ -2,6 +2,8 @@ import React, { useMemo } from 'react';
 import { useCurrentFrame } from 'remotion';
 import { ChalkChart } from '../../components/ChalkChart';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkClipShell,
   ChalkStamp,
@@ -64,6 +66,11 @@ export const Clipe17: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="17/18 • A META OFICIAL DE INFLAÇÃO">
+      <SfxEvent sfx="chalk_write" from={20} />
+      <SfxEvent sfx="alert_drop" from={F_META} />
+      <SfxEvent sfx="whoosh" from={F_BRASIL} />
+      <SfxEvent sfx="crack" from={F_SERRANDO} />
+      <ChalkShark pose="bravo" x={865} y={18} size={215} delay={F_META} />
       {/* Cabeçalho com a régua sendo serrada + carimbo META DE INFLAÇÃO */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 8 }}>
         <div>

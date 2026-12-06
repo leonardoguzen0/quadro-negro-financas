@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -102,6 +104,10 @@ export const Clipe12: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="12/18 • A FRAUDE GANHA UMA COROA">
+      <SfxEvent sfx="chalk_write" from={F_BANCO} />
+      <SfxEvent sfx="alert_drop" from={F_COROA} />
+      <SfxEvent sfx="whoosh" from={F_PLANETA} />
+      <ChalkShark pose="desconfiado_oculos" x={1520} y={-8} size={225} delay={F_COROA - 15} />
       <div style={{ marginTop: 14 }}>
         <ChalkText
           text="BANCO DA INGLATERRA — 1694"

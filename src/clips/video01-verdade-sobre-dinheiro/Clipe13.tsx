@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkBox,
   ChalkClipShell,
@@ -107,6 +109,11 @@ export const Clipe13: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="13/18 • O FIM DO PADRÃO OURO (1971)">
+      <SfxEvent sfx="chalk_write" from={F_1944 - 15} />
+      <SfxEvent sfx="whoosh" from={F_FRANCA} />
+      <SfxEvent sfx="crack" from={F_NIXON + 18} />
+      <SfxEvent sfx="alert_drop" from={F_CORTADA - 30} />
+      <ChalkShark pose="chocado" x={1515} y={372} size={220} delay={F_NIXON} />
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 14 }}>
         <ChalkText
           text="1944 — BRETTON WOODS"

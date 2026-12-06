@@ -52,10 +52,13 @@ execute **obrigatoriamente** as 5 etapas abaixo em ordem (consultando também a 
   - Timestamps exatos em `src/data/<VIDEO_ID>/clipe01_timestamps.json` com `videoId`, `clipId` (`<VIDEO_ID>-Clipe01`), `audioFile`, `fps: 30`, `durationInFrames`, `segments` e `words` contendo `startFrame` e `endFrame` exatos.
 - *Nota de ambiente:* Como `edge-tts` acessa a rede (Microsoft Speech), se a execução sandboxed não tiver rede, rode o comando com acesso à rede habilitado.
 
-### Etapa (B) — Criar Cada Clipe em `src/clips/<VIDEO_ID>/` Sincronizado com `<Audio>`
+### Etapa (B) — Criar Cada Clipe em `src/clips/<VIDEO_ID>/` Sincronizado com `<Audio>`, `<ChalkShark>` e `<SfxEvent>`
 - Crie um componente independente por clipe em `src/clips/<VIDEO_ID>/` (ex.: `src/clips/video01-juros-compostos/Clipe01.tsx`).
-- Importe o JSON `src/data/<VIDEO_ID>/clipe01_timestamps.json` e inclua `<Audio src={staticFile(timestamps.audioFile)} />` dentro do `<Chalkboard>`.
-- Sincronize títulos, subtítulos, curvas de gráfico, cards, anotações e legendas usando diretamente os `startFrame` e `endFrame` reais do JSON (ex.: `getWordFrame(timestamps.words, 'palavra')` ou `secToFrame(sec, 30)`).
+- Importe o JSON `src/data/<VIDEO_ID>/clipe01_timestamps.json` e inclua `<Audio src={staticFile(timestamps.audioFile)} />` dentro do `<Chalkboard>` (via `<ChalkClipShell>`).
+- **Obrigatório — Mascote `<ChalkShark>`**: inclua o mascote tubarão (`src/components/ChalkShark.tsx`) em cenas-chave de todos os novos clipes, escolhendo a pose mais expressiva dentre as **20 poses reais** em `public/mascote/`:
+  `neutro`, `pensando`, `chocado`, `apontando`, `panico`, `positivo_joinha`, `feliz_rindo`, `desconfiado_oculos`, `triste`, `bravo`, `professor_lousa`, `gritando_surpreso`, `comemorando`, `entediado_sono`, `nervoso_timido`, `espantado_exclamacao`, `duvida_tanto_faz`, `anotando_estudando`, `olhos_dinheiro`, `envergonhado`.
+- **Obrigatório — Efeitos Sonoros `<SfxEvent>`**: adicione de 2 a 4 `<SfxEvent>` (`src/components/SfxEvent.tsx`) sincronizados nos frames exatos das ações visuais (título escrevendo, impacto, quebra, dinheiro, transição), usando os 6 SFX locais em `public/sfx/` (`chalk_write`, `pop`, `whoosh`, `alert_drop`, `crack`, `cash_ding`) com volume equilibrado (`0.15` a `0.25`) para nunca competir com a narração.
+- Sincronize títulos, subtítulos, curvas de gráfico, cards, mascote, SFX e legendas usando diretamente os `startFrame` e `endFrame` reais do JSON (ex.: `getWordFrame(timestamps.words, 'palavra')` ou `secToFrame(sec, 30)`).
 - Exporte `durationInFrames` vindo do próprio JSON (`timestamps.durationInFrames`).
 
 ### Etapa (C) — Criar 3 Thumbnails (`<Still>`) e Pacote SEO (Skill `youtube-ctr-seo`)
@@ -176,7 +179,9 @@ Todos os gráficos, caixas, setas, sublinhados e ilustrações devem usar `rough
 
 ```text
 scripts/
-└── gerar_audio.py                       # Gera MP3 (edge-tts) + *_timestamps.json por VIDEO_ID
+├── gerar_audio.py                       # Gera MP3 (edge-tts) + *_timestamps.json por VIDEO_ID
+├── gerar_roteiro_docx.py                # Converte roteiro.txt em roteiro.docx formatado
+└── generate_sfx.py                      # Gera os 6 SFX locais sem copyright em public/sfx/
 src/
 ├── Root.tsx                             # <VIDEO_ID>-Clipe01..NN + <VIDEO_ID>-Thumb01..03
 ├── index.ts                             # Entry point do Remotion (registerRoot)
@@ -189,7 +194,10 @@ src/
 │   ├── chalkTheme.ts                    # Paleta giz pastel, fontes, secToFrame e getWordFrame
 │   ├── Chalkboard.tsx                   # Fundo de lousa #1A2421 + filtros SVG de giz
 │   ├── ChalkText.tsx                    # Texto manuscrito com escrita progressiva
-│   └── ChalkChart.tsx                   # Gráfico financeiro em roughjs sincronizado
+│   ├── ChalkChart.tsx                   # Gráfico financeiro em roughjs sincronizado
+│   ├── ChalkPrimitives.tsx              # Primitivos roughjs, carimbos, setas e legendas
+│   ├── ChalkShark.tsx                   # Mascote tubarão em giz (20 poses PNG)
+│   └── SfxEvent.tsx                     # Efeitos sonoros sincronizados (<Sequence> + <Audio>)
 └── data/
     └── <VIDEO_ID>/                      # Roteiro, Timestamps JSON e Pacote SEO YouTube
         ├── roteiro.txt
@@ -198,8 +206,10 @@ src/
         ├── clipe02_timestamps.json
         └── youtube_seo.txt
 public/
-└── audio/
-    └── <VIDEO_ID>/                      # Narrações em MP3 geradas pelo edge-tts
-        ├── clipe01.mp3
-        └── clipe02.mp3
+├── audio/
+│   └── <VIDEO_ID>/                      # Narrações em MP3 geradas pelo edge-tts
+│       ├── clipe01.mp3
+│       └── clipe02.mp3
+├── mascote/                             # 20 PNGs transparentes do mascote tubarão (01..20)
+└── sfx/                                 # 6 efeitos sonoros locais (chalk_write, pop, whoosh, alert_drop, crack, cash_ding)
 ```

@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkClipShell,
@@ -126,6 +128,11 @@ export const Clipe08: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="08/18 • O PRIMEIRO PAPEL-MOEDA OFICIAL">
+      <SfxEvent sfx="chalk_write" from={F_GOVERNO - 20} />
+      <SfxEvent sfx="alert_drop" from={F_GOVERNO + 12} />
+      <SfxEvent sfx="whoosh" from={F_IMPRIMIRAM} />
+      <SfxEvent sfx="crack" from={F_CONFIANCA - 30} />
+      <ChalkShark pose="panico" x={1505} y={-6} size={235} delay={F_DESASTRE} />
       <div style={{ marginTop: 14 }}>
         <ChalkText
           text="Quando o Governo Assume a Impressora"

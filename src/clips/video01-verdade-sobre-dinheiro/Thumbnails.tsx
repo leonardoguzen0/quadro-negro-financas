@@ -1,366 +1,122 @@
 import React, { useMemo } from 'react';
-import { AbsoluteFill } from 'remotion';
 import { Chalkboard } from '../../components/Chalkboard';
 import { roughGen, RoughPaths } from '../../components/ChalkPrimitives';
-import { CHALK_FONTS } from '../../components/chalkTheme';
+import { ChalkShark } from '../../components/ChalkShark';
+import { CHALK_COLORS, CHALK_FONTS } from '../../components/chalkTheme';
 
-const CTR_COLORS = {
-  yellow: '#FFE64D',
-  neonGreen: '#39FF9E',
-  red: '#FF5C5C',
-  white: '#FFFFFF',
-  muted: '#C8D4CE',
+const CLEAN_CHALK = {
+  white: CHALK_COLORS.white,
+  yellow: '#FFE066',
+  red: '#FF6B6B',
+  cream: CHALK_COLORS.cream,
 };
 
-const ThumbBackdrop: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <Chalkboard showFrame={false} showChalkDust padding="0px">
-    <AbsoluteFill
-      style={{
-        background:
-          'radial-gradient(ellipse at 50% 45%, rgba(34,48,43,0.18) 0%, rgba(13,20,18,0.68) 100%)',
-        padding: '44px 56px',
-        boxSizing: 'border-box',
-      }}
-    >
-      {children}
-    </AbsoluteFill>
-  </Chalkboard>
-);
-
 /**
- * Thumb01 (1280x720) — Ângulo: Curiosidade / Contraste
- * "GUARDAR vs O JOGO REAL" (cofrinho rachado em vermelho vs curva verde neon)
+ * Thumb01 (1280x720) — Padrão Quadro Negro Limpo + ChalkShark
+ * 03_chocado + "PARE DE GUARDAR" + "-88%" + cofrinho quebrando em giz
  */
 export const Thumb01: React.FC = () => {
   const geo = useMemo(() => {
-    const divider = roughGen.line(635, 36, 615, 684, {
-      stroke: CTR_COLORS.yellow,
-      strokeWidth: 7,
-      roughness: 1.9,
+    // Cofrinho em giz branco rachando (posicionado à direita sem encostar no texto)
+    const body = roughGen.ellipse(1065, 255, 235, 165, {
+      stroke: CLEAN_CHALK.white,
+      strokeWidth: 5.5,
+      roughness: 1.8,
       seed: 9101,
     });
-    // Cofrinho rachado à esquerda
-    const pigBody = roughGen.ellipse(295, 455, 250, 175, {
-      stroke: CTR_COLORS.red,
-      strokeWidth: 6.5,
-      fill: CTR_COLORS.red,
-      fillStyle: 'hachure',
-      hachureGap: 14,
-      roughness: 1.8,
+    const snout = roughGen.ellipse(942, 260, 44, 58, {
+      stroke: CLEAN_CHALK.white,
+      strokeWidth: 4.8,
       seed: 9102,
     });
-    const pigSnout = roughGen.ellipse(162, 460, 48, 64, {
-      stroke: CTR_COLORS.red,
-      strokeWidth: 5.5,
-      seed: 9103,
+    const ear = roughGen.polygon(
+      [
+        [982, 180],
+        [1005, 136],
+        [1032, 175],
+      ],
+      { stroke: CLEAN_CHALK.white, strokeWidth: 4.5, seed: 9103 },
+    );
+    const leg1 = roughGen.rectangle(992, 330, 32, 44, { stroke: CLEAN_CHALK.white, strokeWidth: 4.2, seed: 9104 });
+    const leg2 = roughGen.rectangle(1105, 330, 32, 44, { stroke: CLEAN_CHALK.white, strokeWidth: 4.2, seed: 9105 });
+    const crackMain = roughGen.linearPath(
+      [
+        [1070, 172],
+        [1052, 222],
+        [1088, 258],
+        [1060, 305],
+        [1080, 338],
+      ],
+      { stroke: CLEAN_CHALK.red, strokeWidth: 7.5, roughness: 1.6, seed: 9106 },
+    );
+    const crackSide = roughGen.linearPath(
+      [
+        [1088, 258],
+        [1128, 240],
+        [1152, 268],
+      ],
+      { stroke: CLEAN_CHALK.red, strokeWidth: 5.5, seed: 9107 },
+    );
+    const shard1 = roughGen.polygon(
+      [
+        [1036, 378],
+        [1062, 370],
+        [1052, 396],
+      ],
+      { stroke: CLEAN_CHALK.cream, strokeWidth: 3.2, seed: 9108 },
+    );
+    const shard2 = roughGen.polygon(
+      [
+        [1092, 384],
+        [1116, 376],
+        [1108, 402],
+      ],
+      { stroke: CLEAN_CHALK.cream, strokeWidth: 3.2, seed: 9109 },
+    );
+    const underline = roughGen.line(400, 412, 865, 404, {
+      stroke: CLEAN_CHALK.yellow,
+      strokeWidth: 7,
+      roughness: 1.7,
+      seed: 9110,
     });
-    const pigCrack = roughGen.linearPath(
-      [
-        [300, 366],
-        [282, 422],
-        [324, 460],
-        [292, 535],
-      ],
-      { stroke: CTR_COLORS.yellow, strokeWidth: 7, seed: 9104 },
-    );
-
-    // Curva exponencial verde neon subindo à direita (canto inferior direito livre)
-    const upCurve = roughGen.curve(
-      [
-        [710, 560],
-        [835, 520],
-        [975, 410],
-        [1145, 215],
-      ],
-      { stroke: CTR_COLORS.neonGreen, strokeWidth: 10, roughness: 1.5, seed: 9105 },
-    );
-    const arrowHead = roughGen.linearPath(
-      [
-        [1092, 224],
-        [1148, 212],
-        [1138, 270],
-      ],
-      { stroke: CTR_COLORS.neonGreen, strokeWidth: 9, seed: 9106 },
-    );
 
     return {
-      divider: roughGen.toPaths(divider),
-      pig: [...roughGen.toPaths(pigBody), ...roughGen.toPaths(pigSnout), ...roughGen.toPaths(pigCrack)],
-      up: [...roughGen.toPaths(upCurve), ...roughGen.toPaths(arrowHead)],
+      pig: [
+        ...roughGen.toPaths(body),
+        ...roughGen.toPaths(snout),
+        ...roughGen.toPaths(ear),
+        ...roughGen.toPaths(leg1),
+        ...roughGen.toPaths(leg2),
+        ...roughGen.toPaths(shard1),
+        ...roughGen.toPaths(shard2),
+      ],
+      cracks: [...roughGen.toPaths(crackMain), ...roughGen.toPaths(crackSide)],
+      underline: roughGen.toPaths(underline),
     };
   }, []);
 
   return (
-    <ThumbBackdrop>
-      <svg
-        width={1280}
-        height={720}
-        viewBox="0 0 1280 720"
-        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
-      >
-        <RoughPaths paths={geo.divider} progress={1} />
+    <Chalkboard showFrame={false} showChalkDust padding="0px">
+      <svg width={1280} height={720} viewBox="0 0 1280 720" style={{ position: 'absolute', inset: 0 }}>
         <RoughPaths paths={geo.pig} progress={1} />
-        <RoughPaths paths={geo.up} progress={1} />
+        <RoughPaths paths={geo.cracks} progress={1} />
+        <RoughPaths paths={geo.underline} progress={1} />
       </svg>
 
-      {/* Lado Esquerdo: GUARDAR = -88% */}
-      <div style={{ position: 'absolute', left: 54, top: 44, width: 540 }}>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 126,
-            fontWeight: 700,
-            lineHeight: 0.92,
-            color: CTR_COLORS.red,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 24px rgba(0,0,0,0.8)',
-          }}
-        >
-          GUARDAR
-        </div>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 104,
-            fontWeight: 700,
-            lineHeight: 0.95,
-            color: CTR_COLORS.white,
-            marginTop: 4,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 22px rgba(0,0,0,0.8)',
-          }}
-        >
-          -88% VALOR
-        </div>
-      </div>
+      {/* Mascote tubarão chocado à esquerda */}
+      <ChalkShark pose="chocado" x={30} y={248} size={355} staticMode rotate={-3} />
 
-      {/* Lado Direito: O JOGO REAL */}
-      <div style={{ position: 'absolute', left: 682, top: 44, width: 550 }}>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 126,
-            fontWeight: 700,
-            lineHeight: 0.92,
-            color: CTR_COLORS.neonGreen,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 24px rgba(0,0,0,0.8)',
-          }}
-        >
-          O JOGO
-        </div>
+      {/* Texto principal limpo e gigante, sem encostar no cofrinho */}
+      <div style={{ position: 'absolute', left: 396, top: 82 }}>
         <div
           style={{
             fontFamily: CHALK_FONTS.caveat,
             fontSize: 122,
             fontWeight: 700,
             lineHeight: 0.92,
-            color: CTR_COLORS.yellow,
+            color: CLEAN_CHALK.white,
+            whiteSpace: 'nowrap',
             filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 24px rgba(0,0,0,0.8)',
-          }}
-        >
-          REAL
-        </div>
-      </div>
-    </ThumbBackdrop>
-  );
-};
-
-/**
- * Thumb02 (1280x720) — Ângulo: Número / Resultado Chocante
- * "R$ 100 -> R$ 12" gigante + gráfico despencando em vermelho + destaque "97% DIGITAL"
- */
-export const Thumb02: React.FC = () => {
-  const geo = useMemo(() => {
-    const axisY = roughGen.line(685, 110, 685, 560, { stroke: CTR_COLORS.white, strokeWidth: 5, seed: 9201 });
-    const axisX = roughGen.line(685, 560, 1215, 560, { stroke: CTR_COLORS.white, strokeWidth: 5, seed: 9202 });
-    const crashCurve = roughGen.curve(
-      [
-        [705, 155],
-        [835, 225],
-        [980, 380],
-        [1165, 520],
-      ],
-      { stroke: CTR_COLORS.red, strokeWidth: 11, roughness: 1.7, seed: 9203 },
-    );
-    const arrowDown = roughGen.linearPath(
-      [
-        [1112, 522],
-        [1172, 526],
-        [1156, 468],
-      ],
-      { stroke: CTR_COLORS.red, strokeWidth: 9, seed: 9204 },
-    );
-    const underline = roughGen.line(55, 515, 575, 505, {
-      stroke: CTR_COLORS.yellow,
-      strokeWidth: 9,
-      roughness: 1.8,
-      seed: 9205,
-    });
-    const pill = roughGen.rectangle(60, 555, 420, 96, {
-      stroke: CTR_COLORS.neonGreen,
-      strokeWidth: 5,
-      fill: CTR_COLORS.neonGreen,
-      fillStyle: 'hachure',
-      hachureGap: 14,
-      seed: 9206,
-    });
-    return {
-      chart: [
-        ...roughGen.toPaths(axisY),
-        ...roughGen.toPaths(axisX),
-        ...roughGen.toPaths(crashCurve),
-        ...roughGen.toPaths(arrowDown),
-      ],
-      accents: [...roughGen.toPaths(underline), ...roughGen.toPaths(pill)],
-    };
-  }, []);
-
-  return (
-    <ThumbBackdrop>
-      <svg
-        width={1280}
-        height={720}
-        viewBox="0 0 1280 720"
-        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
-      >
-        <RoughPaths paths={geo.chart} progress={1} />
-        <RoughPaths paths={geo.accents} progress={1} />
-      </svg>
-
-      {/* Números gigantes à esquerda */}
-      <div style={{ position: 'absolute', left: 56, top: 44, width: 610 }}>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 152,
-            fontWeight: 700,
-            lineHeight: 0.9,
-            color: CTR_COLORS.white,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 26px rgba(0,0,0,0.85)',
-          }}
-        >
-          R$ 100
-        </div>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 168,
-            fontWeight: 700,
-            lineHeight: 0.92,
-            color: CTR_COLORS.yellow,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 28px rgba(0,0,0,0.85)',
-          }}
-        >
-          ➔ R$ 12
-        </div>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 112,
-            fontWeight: 700,
-            lineHeight: 1,
-            color: CTR_COLORS.red,
-            marginTop: 6,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 24px rgba(0,0,0,0.85)',
-          }}
-        >
-          DERRETEU -88%
-        </div>
-      </div>
-
-      {/* Badge 97% embaixo à esquerda (mantendo canto inferior direito livre) */}
-      <div
-        style={{
-          position: 'absolute',
-          left: 88,
-          top: 572,
-          fontFamily: CHALK_FONTS.caveat,
-          fontSize: 64,
-          fontWeight: 700,
-          color: CTR_COLORS.neonGreen,
-          filter: 'url(#chalk-text-texture)',
-        }}
-      >
-        97% É DO NADA!
-      </div>
-    </ThumbBackdrop>
-  );
-};
-
-/**
- * Thumb03 (1280x720) — Ângulo: Alerta / Urgência
- * "PARE DE GUARDAR!" gigante + nota de R$ 100 riscada com X vermelho + selo "ARMADILHA!"
- */
-export const Thumb03: React.FC = () => {
-  const geo = useMemo(() => {
-    const bill = roughGen.rectangle(710, 145, 495, 295, {
-      stroke: CTR_COLORS.white,
-      strokeWidth: 6,
-      fill: CTR_COLORS.white,
-      fillStyle: 'hachure',
-      hachureGap: 18,
-      fillWeight: 0.9,
-      seed: 9301,
-    });
-    const x1 = roughGen.line(685, 115, 1225, 465, { stroke: CTR_COLORS.red, strokeWidth: 16, roughness: 1.9, seed: 9302 });
-    const x2 = roughGen.line(1225, 115, 685, 465, { stroke: CTR_COLORS.red, strokeWidth: 16, roughness: 1.9, seed: 9303 });
-
-    const alertBox = roughGen.rectangle(66, 510, 520, 118, {
-      stroke: CTR_COLORS.red,
-      strokeWidth: 6.5,
-      fill: CTR_COLORS.red,
-      fillStyle: 'hachure',
-      hachureGap: 14,
-      seed: 9304,
-    });
-    return {
-      bill: roughGen.toPaths(bill),
-      cross: [...roughGen.toPaths(x1), ...roughGen.toPaths(x2)],
-      alertBox: roughGen.toPaths(alertBox),
-    };
-  }, []);
-
-  return (
-    <ThumbBackdrop>
-      <svg
-        width={1280}
-        height={720}
-        viewBox="0 0 1280 720"
-        style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}
-      >
-        <RoughPaths paths={geo.bill} progress={1} />
-        <text
-          x={958}
-          y={322}
-          textAnchor="middle"
-          fill={CTR_COLORS.yellow}
-          fontFamily={CHALK_FONTS.caveat}
-          fontSize={132}
-          fontWeight={700}
-          style={{ filter: 'url(#chalk-text-texture)' }}
-        >
-          R$ 100
-        </text>
-        <RoughPaths paths={geo.cross} progress={1} />
-        <RoughPaths paths={geo.alertBox} progress={1} />
-      </svg>
-
-      {/* Texto gigante de alerta à esquerda */}
-      <div style={{ position: 'absolute', left: 58, top: 52, width: 630 }}>
-        <div
-          style={{
-            fontFamily: CHALK_FONTS.caveat,
-            fontSize: 168,
-            fontWeight: 700,
-            lineHeight: 0.88,
-            color: CTR_COLORS.yellow,
-            filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 26px rgba(0,0,0,0.85)',
           }}
         >
           PARE DE
@@ -368,35 +124,222 @@ export const Thumb03: React.FC = () => {
         <div
           style={{
             fontFamily: CHALK_FONTS.caveat,
-            fontSize: 164,
+            fontSize: 132,
             fontWeight: 700,
-            lineHeight: 0.9,
-            color: CTR_COLORS.white,
+            lineHeight: 0.92,
+            color: CLEAN_CHALK.yellow,
+            whiteSpace: 'nowrap',
             filter: 'url(#chalk-text-texture)',
-            textShadow: '0 6px 26px rgba(0,0,0,0.85)',
           }}
         >
-          GUARDAR!
+          GUARDAR
         </div>
       </div>
 
-      {/* Carimbo de alerta embaixo à esquerda (canto inferior direito livre) */}
+      {/* Número de impacto -88% (mantendo canto inferior direito livre) */}
       <div
         style={{
           position: 'absolute',
-          left: 102,
-          top: 526,
+          left: 445,
+          top: 448,
           fontFamily: CHALK_FONTS.caveat,
-          fontSize: 82,
+          fontSize: 188,
           fontWeight: 700,
-          color: CTR_COLORS.white,
-          letterSpacing: '0.04em',
+          lineHeight: 0.95,
+          color: CLEAN_CHALK.red,
+          whiteSpace: 'nowrap',
           filter: 'url(#chalk-text-texture)',
-          textShadow: '0 4px 16px rgba(0,0,0,0.85)',
         }}
       >
-        ARMADILHA!
+        -88%
       </div>
-    </ThumbBackdrop>
+    </Chalkboard>
+  );
+};
+
+/**
+ * Thumb02 (1280x720) — Padrão Quadro Negro Limpo + ChalkShark
+ * 04_apontando (flipX apontando para a direita) + "97%" + "DO NADA!"
+ */
+export const Thumb02: React.FC = () => {
+  const geo = useMemo(() => {
+    const circle = roughGen.ellipse(860, 260, 470, 290, {
+      stroke: CLEAN_CHALK.yellow,
+      strokeWidth: 6.5,
+      roughness: 2,
+      seed: 9201,
+    });
+    const underline = roughGen.line(625, 588, 1085, 578, {
+      stroke: CLEAN_CHALK.red,
+      strokeWidth: 8,
+      roughness: 1.8,
+      seed: 9202,
+    });
+    return {
+      circle: roughGen.toPaths(circle),
+      underline: roughGen.toPaths(underline),
+    };
+  }, []);
+
+  return (
+    <Chalkboard showFrame={false} showChalkDust padding="0px">
+      <svg width={1280} height={720} viewBox="0 0 1280 720" style={{ position: 'absolute', inset: 0 }}>
+        <RoughPaths paths={geo.circle} progress={1} />
+        <RoughPaths paths={geo.underline} progress={1} />
+      </svg>
+
+      {/* Mascote apontando da esquerda para o número gigante à direita */}
+      <ChalkShark pose="apontando" x={44} y={208} size={470} flipX staticMode />
+
+      {/* Número e frase curtíssima de alto impacto */}
+      <div style={{ position: 'absolute', left: 575, top: 82, width: 580, textAlign: 'center' }}>
+        <div
+          style={{
+            fontFamily: CHALK_FONTS.caveat,
+            fontSize: 278,
+            fontWeight: 700,
+            lineHeight: 0.88,
+            color: CLEAN_CHALK.yellow,
+            filter: 'url(#chalk-text-texture)',
+          }}
+        >
+          97%
+        </div>
+        <div
+          style={{
+            fontFamily: CHALK_FONTS.caveat,
+            fontSize: 138,
+            fontWeight: 700,
+            lineHeight: 0.95,
+            color: CLEAN_CHALK.white,
+            marginTop: 58,
+            filter: 'url(#chalk-text-texture)',
+          }}
+        >
+          DO NADA!
+        </div>
+      </div>
+    </Chalkboard>
+  );
+};
+
+/**
+ * Thumb03 (1280x720) — Padrão Quadro Negro Limpo + ChalkShark
+ * 05_panico + "R$ 100 → R$ 12" em linha única + nota apagando em giz
+ */
+export const Thumb03: React.FC = () => {
+  const geo = useMemo(() => {
+    // Nota de R$ 100 em giz apagando/encolhendo embaixo (canto inferior direito livre)
+    const fullOutline = roughGen.rectangle(425, 455, 585, 138, {
+      stroke: CHALK_COLORS.muted,
+      strokeWidth: 3.4,
+      roughness: 1.5,
+      seed: 9301,
+    });
+    const remainingSlice = roughGen.rectangle(425, 455, 88, 138, {
+      stroke: CLEAN_CHALK.red,
+      strokeWidth: 5.5,
+      fill: CLEAN_CHALK.red,
+      fillStyle: 'hachure',
+      hachureGap: 11,
+      seed: 9302,
+    });
+    const arrow = roughGen.curve(
+      [
+        [765, 206],
+        [812, 196],
+        [858, 206],
+      ],
+      { stroke: CLEAN_CHALK.red, strokeWidth: 9.5, roughness: 1.5, seed: 9303 },
+    );
+    const arrowHead = roughGen.linearPath(
+      [
+        [830, 180],
+        [862, 206],
+        [830, 232],
+      ],
+      { stroke: CLEAN_CHALK.red, strokeWidth: 9.5, seed: 9304 },
+    );
+
+    return {
+      bill: [...roughGen.toPaths(fullOutline), ...roughGen.toPaths(remainingSlice)],
+      arrow: [...roughGen.toPaths(arrow), ...roughGen.toPaths(arrowHead)],
+    };
+  }, []);
+
+  return (
+    <Chalkboard showFrame={false} showChalkDust padding="0px">
+      <svg width={1280} height={720} viewBox="0 0 1280 720" style={{ position: 'absolute', inset: 0 }}>
+        <RoughPaths paths={geo.bill} progress={1} />
+        <RoughPaths paths={geo.arrow} progress={1} />
+        <text
+          x={760}
+          y={536}
+          textAnchor="middle"
+          fill={CHALK_COLORS.cream}
+          fontFamily={CHALK_FONTS.patrick}
+          fontSize={36}
+          style={{ filter: 'url(#chalk-text-texture)' }}
+        >
+          APAGADO PELA INFLAÇÃO
+        </text>
+      </svg>
+
+      {/* Mascote em pânico à esquerda */}
+      <ChalkShark pose="panico" x={28} y={220} size={365} staticMode rotate={-2} />
+
+      {/* Comparação gigante em linha única com margem confortável: R$ 100 -> R$ 12 */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 420,
+          top: 126,
+          fontFamily: CHALK_FONTS.caveat,
+          fontSize: 132,
+          fontWeight: 700,
+          lineHeight: 1,
+          color: CLEAN_CHALK.white,
+          whiteSpace: 'nowrap',
+          filter: 'url(#chalk-text-texture)',
+        }}
+      >
+        R$ 100
+      </div>
+
+      <div
+        style={{
+          position: 'absolute',
+          left: 888,
+          top: 116,
+          fontFamily: CHALK_FONTS.caveat,
+          fontSize: 148,
+          fontWeight: 700,
+          lineHeight: 1,
+          color: CLEAN_CHALK.yellow,
+          whiteSpace: 'nowrap',
+          filter: 'url(#chalk-text-texture)',
+        }}
+      >
+        R$ 12
+      </div>
+
+      {/* Frase curta e limpa (2 palavras) */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 425,
+          top: 306,
+          fontFamily: CHALK_FONTS.caveat,
+          fontSize: 108,
+          fontWeight: 700,
+          lineHeight: 1,
+          color: CLEAN_CHALK.red,
+          whiteSpace: 'nowrap',
+          filter: 'url(#chalk-text-texture)',
+        }}
+      >
+        DERRETEU -88%!
+      </div>
+    </Chalkboard>
   );
 };

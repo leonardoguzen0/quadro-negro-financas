@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -184,6 +186,12 @@ export const Clipe01: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="01/18 • O MAPA DO DINHEIRO">
+      <SfxEvent sfx="chalk_write" from={F_INICIO + 10} />
+      <SfxEvent sfx="crack" from={F_PROBLEMA} />
+      <SfxEvent sfx="alert_drop" from={F_NAO_JOGA} />
+      <SfxEvent sfx="whoosh" from={F_MAPA} />
+      <SfxEvent sfx="pop" from={F_SEGREDO} />
+      <ChalkShark pose="chocado" x={1525} y={18} size={220} delay={F_PROBLEMA} />
       {/* Linha superior: Cofrinho rachando à esquerda + "GUARDE DINHEIRO" riscado à direita */}
       <div
         style={{

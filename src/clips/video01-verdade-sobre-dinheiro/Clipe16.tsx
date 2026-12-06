@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -63,6 +65,11 @@ export const Clipe16: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="16/18 • DE ONDE VÊM OS JUROS?">
+      <SfxEvent sfx="chalk_write" from={15} />
+      <SfxEvent sfx="alert_drop" from={F_ONDE} />
+      <SfxEvent sfx="whoosh" from={F_OUTRA} />
+      <SfxEvent sfx="alert_drop" from={F_TRAVA - 60} />
+      <ChalkShark pose="nervoso_timido" x={1520} y={-8} size={225} delay={F_ONDE} />
       <div style={{ marginTop: 10 }}>
         <ChalkText
           text="A Matemática Impossível da Dívida"

@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkBox,
   ChalkClipShell,
@@ -120,6 +122,10 @@ export const Clipe06: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="06/18 • O TEMPO VS. O DINHEIRO">
+      <SfxEvent sfx="chalk_write" from={F_REGUA} />
+      <SfxEvent sfx="whoosh" from={F_DIFERENCA + 40} />
+      <SfxEvent sfx="alert_drop" from={F_SILENCIO} />
+      <ChalkShark pose="pensando" x={1485} y={488} size={225} delay={F_SILENCIO - 10} />
       {/* Bloco superior: Relógio + 1 MINUTO = 60 SEGUNDOS + Cadeado */}
       <div style={{ marginTop: 22 }}>
         <ChalkBox width={1740} height={295} startFrame={F_MINUTO - 40} color={CHALK_COLORS.blue} seed={600} padding="14px 36px">

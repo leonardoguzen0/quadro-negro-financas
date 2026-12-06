@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -183,6 +185,10 @@ export const Clipe02: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="02/18 • A ILHA DE YAP (1903)">
+      <SfxEvent sfx="chalk_write" from={15} />
+      <SfxEvent sfx="whoosh" from={F_YAP} />
+      <SfxEvent sfx="pop" from={F_ELEFANTE} />
+      <ChalkShark pose="pensando" x={1520} y={-10} size={225} delay={F_PEDRA - 20} />
       <div style={{ marginTop: 22 }}>
         <ChalkText
           text="O Dinheiro de Pedra da Ilha de Yap"

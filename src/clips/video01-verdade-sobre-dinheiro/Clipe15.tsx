@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -117,6 +119,11 @@ export const Clipe15: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="15/18 • O SEGREDO DOS 97%">
+      <SfxEvent sfx="chalk_write" from={15} />
+      <SfxEvent sfx="whoosh" from={F_97} />
+      <SfxEvent sfx="cash_ding" from={F_DIGITA} />
+      <SfxEvent sfx="alert_drop" from={F_NADA} />
+      <ChalkShark pose="espantado_exclamacao" x={1520} y={-8} size={230} delay={F_97} />
       <div style={{ marginTop: 10 }}>
         <ChalkText
           text="O Segredo dos 97%: Como o Dinheiro Nasce Hoje"

@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkBox,
   ChalkClipShell,
@@ -107,6 +109,11 @@ export const Clipe18: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="18/18 • QUEM GANHA ESSE JOGO?">
+      <SfxEvent sfx="whoosh" from={F_QUEM_DEVE} />
+      <SfxEvent sfx="alert_drop" from={F_SISTEMA - 10} />
+      <SfxEvent sfx="cash_ding" from={F_ATIVOS} />
+      <SfxEvent sfx="pop" from={F_PARTE2 - 15} />
+      <ChalkShark pose="apontando" x={1510} y={-8} size={235} delay={F_SISTEMA} />
       {/* Frase central de impacto no topo */}
       <div style={{ textAlign: 'center', marginTop: 8 }}>
         <ChalkText

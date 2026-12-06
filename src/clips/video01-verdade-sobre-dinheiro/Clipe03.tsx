@@ -1,6 +1,8 @@
 import React, { useMemo } from 'react';
 import { Easing, interpolate, useCurrentFrame } from 'remotion';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkClipShell,
@@ -125,6 +127,10 @@ export const Clipe03: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="03/18 • A PEDRA NO FUNDO DO MAR">
+      <SfxEvent sfx="whoosh" from={F_VIROU} />
+      <SfxEvent sfx="pop" from={F_CIRCULANDO + 12} />
+      <SfxEvent sfx="cash_ding" from={F_ACORDO - 25} />
+      <ChalkShark pose="espantado_exclamacao" x={1480} y={32} size={245} delay={F_CIRCULANDO} />
       <div style={{ position: 'relative', width: '100%', height: 690, marginTop: 14 }}>
         <svg width={1760} height={680} viewBox="40 30 1700 640" style={{ overflow: 'visible' }}>
           {/* Ondas e fundo do mar */}

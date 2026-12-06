@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -107,6 +109,10 @@ export const Clipe09: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="09/18 • LONDRES, SÉCULO XVII">
+      <SfxEvent sfx="chalk_write" from={F_LONDRES} />
+      <SfxEvent sfx="whoosh" from={F_RECIBO - 10} />
+      <SfxEvent sfx="cash_ding" from={F_IDEIA} />
+      <ChalkShark pose="olhos_dinheiro" x={625} y={365} size={235} delay={F_IDEIA - 10} />
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 14 }}>
         <ChalkText
           text="Londres, Século XVII — O Cofre do Ourives"

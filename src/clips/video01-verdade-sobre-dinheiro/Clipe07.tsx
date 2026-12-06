@@ -1,5 +1,7 @@
 import React, { useMemo } from 'react';
 import { ChalkText } from '../../components/ChalkText';
+import { ChalkShark } from '../../components/ChalkShark';
+import { SfxEvent } from '../../components/SfxEvent';
 import {
   ChalkArrow,
   ChalkBox,
@@ -122,6 +124,11 @@ export const Clipe07: React.FC = () => {
 
   return (
     <ChalkClipShell timestamps={ts} chapterTag="07/18 • DA ÂNCORA DE METAL AO RECIBO">
+      <SfxEvent sfx="chalk_write" from={F_OURO - 15} />
+      <SfxEvent sfx="pop" from={F_ANCORA} />
+      <SfxEvent sfx="whoosh" from={F_RECIBO - 20} />
+      <SfxEvent sfx="cash_ding" from={F_LEVE} />
+      <ChalkShark pose="professor_lousa" x={1515} y={-8} size={230} delay={F_CHINA - 10} />
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 36, marginTop: 22 }}>
         {/* Esquerda: Ouro e Prata com escudo "ÂNCORA FÍSICA" */}
         <div style={{ width: 640, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
